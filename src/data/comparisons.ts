@@ -1122,6 +1122,69 @@ export const comparisons: Comparison[] = [
       { title: "Net vs. Gross Discount Rate", href: "/compare/net-vs-gross-discount-rate", description: "Showing the two rates separately or only their difference." },
     ],
   },
+  // Wave 9 (2026-11-30), editorial batch 9: the two claims a death can give
+  // rise to, which the wrongful death guide describes together; this page
+  // sets them side by side so the components can be assigned to the right one.
+  {
+    slug: "wrongful-death-vs-survival-damages",
+    title: "Wrongful Death vs. Survival Damages",
+    answer:
+      "A wrongful death claim measures the survivors' loss from the death; a survival action measures the decedent's own loss from injury to death, held by the estate.",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-11-30",
+    dateModified: "2026-11-30",
+    a: {
+      label: "Wrongful Death Claim",
+      summary:
+        "A wrongful death claim belongs to the people who depended on the decedent, or to a representative suing for them, and it measures what the death took from them: the financial support the decedent would have provided from earnings and retirement income, less what the decedent would have spent on personal consumption, the household services the decedent would have performed, and, where the framework allows, the guidance, care, and companionship the survivors lost. The economic components run from the death forward over the decedent's worklife and life expectancy and over each survivor's period of dependency, and the [[/services/wrongful-death-economic-loss|wrongful death economic loss]] analysis describes how each is built.",
+      url: "/services/wrongful-death-economic-loss",
+    },
+    b: {
+      label: "Survival Action",
+      summary:
+        "A survival action is the decedent's own claim, which the law allows the estate to carry on after the death as if the decedent had lived to bring it. It measures what the decedent lost between the injury and the death: the earnings not received in that interval, the medical expenses incurred, and the conscious pain and suffering the decedent experienced, with the economic part limited to the first two unless the framework also gives the estate the decedent's future earnings or accumulations. Where it does, the measure becomes the earnings the decedent would have kept after personal consumption or after the support provided to others, and the [[/case-types/wrongful-death|wrongful death case type]] page describes how the two claims are presented together.",
+      url: "/case-types/wrongful-death",
+    },
+    rows: [
+      { dimension: "Who holds the claim", a: "The survivors the statute names, or a representative suing for them", b: "The estate, through its personal representative, standing in the decedent's place" },
+      { dimension: "What is measured", a: "The loss to the survivors caused by the death", b: "The loss the decedent suffered, as if the decedent had lived to sue" },
+      { dimension: "The period", a: "From the death forward, over the decedent's expected life and each survivor's dependency", b: "From the injury to the death, extended to the decedent's expected life only where the framework gives the estate the future earnings" },
+      { dimension: "The earnings component", a: "The support the decedent would have provided from future earnings and retirement income", b: "The earnings lost between injury and death; in some frameworks, the decedent's future net earnings or accumulations" },
+      { dimension: "The personal consumption deduction", a: "Taken, because the survivors lost support and not the whole of the earnings", b: "Not taken on the pre-death earnings; taken, or replaced by a savings measure, where future earnings are the estate's" },
+      { dimension: "Household services", a: "The services the decedent would have performed for the household, at replacement cost", b: "Generally not an element, since the decedent's own loss of services between injury and death is brief and belongs to the survivors thereafter" },
+      { dimension: "Non-economic elements", a: "Loss of society, guidance, and companionship, where the framework allows, valued by the fact finder", b: "The decedent's conscious pain and suffering before death, valued by the fact finder" },
+      { dimension: "Who receives the recovery", a: "The survivors, in the shares the statute or the court sets", b: "The estate, and through it the heirs or the will, after the estate's creditors" },
+    ],
+    whenUseA:
+      "The wrongful death claim is the vehicle for the economic loss wherever the decedent left dependents, because the support and the services the survivors lost are the losses the death caused and the frameworks measure them there. The economist builds the decedent's earnings base from the records, carries it over the [[/methods/worklife-expectancy|worklife expectancy]], adds the retirement income the decedent would have shared past worklife, deducts the share the decedent would have consumed personally under the [[/methods/personal-consumption-tables|personal consumption method]], values the household services over the decedent's life expectancy, and presents each survivor's loss over that survivor's own period of dependency, a spouse's through the decedent's expected life and a child's through majority or the end of schooling. The [[/guides/wrongful-death-damages-explained|wrongful death guide]] describes the full analysis, and in a [[/case-types/wrongful-death/california|wrongful death matter venued in California]], which pairs the heirs' claim with a survival action for the estate, the economic components sit almost entirely on this side.",
+    whenUseB:
+      "The survival action carries the economic loss in two situations. The first is the interval between injury and death, where the decedent lived long enough to lose earnings and incur medical expenses, and the estate recovers those as the decedent would have; the economist tabulates the earnings not received over that interval from the pay records and the dates, with no consumption deduction, since the decedent lost the whole of the earnings and not a share of support. The second is the framework that gives the estate the decedent's future earnings or accumulations in place of, or alongside, the survivors' support claim, which is the position in some venues and the only economic claim where the decedent left no dependents at all; there the economist projects the earnings over worklife, deducts personal consumption or measures the savings the decedent would have accumulated, as the venue directs, and the measure is the estate's rather than any survivor's. The [[/guides/personal-consumption-in-wrongful-death|personal consumption guide]] explains why the deduction depends on which measure governs, and counsel identifies the measure before the report is written.",
+    overlap:
+      "The two claims arise from one death and are usually brought together, and the economist's task is to assign each component to the claim that recovers it and to count nothing twice. The decedent's earnings between injury and death belong to the survival action; the support the survivors would have received from the earnings after the death belongs to the wrongful death claim; and the same dollar cannot be both the decedent's lost earnings and the survivors' lost support. Where the framework gives the estate the decedent's future earnings as well, the survivors' support claim and the estate's earnings claim overlap almost entirely, and the venue's rule on which governs, or how they are reconciled, decides the schedule. The report is organized by claim, with the components labeled by which recovers them, the consumption deduction shown where it is taken and omitted where it is not, and the horizons stated for each stream, so that counsel can argue the elements the venue allows and the fact finder can exclude the ones it does not. The [[/methods/personal-consumption-tables|personal consumption method]] and the [[/guides/wrongful-death-damages-explained|wrongful death guide]] describe the components; this page is about which claim each one belongs to.",
+    faqs: [
+      {
+        question: "Can a wrongful death claim and a survival action be brought together?",
+        answer:
+          "In most frameworks, yes, and they usually are. The survival action recovers what the decedent lost between the injury and the death, and the wrongful death claim recovers what the survivors lost from the death onward, so the two divide the timeline rather than the loss. The economist's report presents the components by claim and by period, which keeps the earnings lost before death and the support lost after it from being counted twice.",
+      },
+      {
+        question: "Does the estate recover the decedent's future earnings in a survival action?",
+        answer:
+          "Only where the framework says so. Most measure the survival action by the decedent's loss up to the death and leave the future to the survivors' claim, but some give the estate the decedent's future net earnings or the accumulations the decedent would have saved, either alongside the survivors' claim or in its place, and that is the only economic claim where the decedent left no dependents. The venue's measure decides, and the report follows the measure counsel identifies.",
+      },
+      {
+        question: "Which claim carries the economic loss when the decedent had no dependents?",
+        answer:
+          "The survival action, or a wrongful death claim measured for the estate, depending on the framework. With no one who lost support, the survivors' measure yields little, and the economic loss, if the venue recognizes one, is the estate's: the earnings the decedent would have kept after personal consumption, or the savings the decedent would have accumulated, projected over worklife and reduced to present value. Where the venue recognizes neither, the economic claim is limited to the interval between injury and death.",
+      },
+    ],
+    sources: refsToSources(["NCHS_LIFE_TABLES","BLS_CEX","BLS_ATUS","SKOOG_CIECKA_KRUEGER_2011"]),
+    related: [
+      { title: "Wrongful Death Damages Explained", href: "/guides/wrongful-death-damages-explained", description: "The full analysis, component by component." },
+      { title: "Personal Consumption in Wrongful Death", href: "/guides/personal-consumption-in-wrongful-death", description: "Why the deduction depends on which claim governs." },
+      { title: "Personal Consumption Deduction", href: "/methods/personal-consumption-tables", description: "The tables and the household basis." },
+    ],
+  },
 ];
 
 export function getComparison(slug: string): Comparison | undefined {

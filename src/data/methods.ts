@@ -977,6 +977,59 @@ export const methods: Methodology[] = [
     ],
     sources: refsToSources(["AICPA_SSVS1","AAEFE_JLE","NAFE_JFE","BLS_CPI"]),
   },
+  // Wave 9 (2026-11-30), editorial batch 9: the presentation that shows what
+  // the choice of discount and growth rates does to a present value, with the
+  // total offset and the below-market conventions as points on the same scale.
+  {
+    slug: "net-discount-rate-sensitivity",
+    name: "Net Discount Rate Sensitivity",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-11-30",
+    dateModified: "2026-11-30",
+    metaDescription: "A net discount rate sensitivity table recomputes a present value across the range of rates the evidence supports, so the court sees what each rate choice does.",
+    summary:
+      "The net discount rate is the difference between the rate at which a future loss stream is discounted and the rate at which it grows, and it is the one number that decides how much a long projection is worth today. A net discount rate sensitivity analysis recomputes the present value of the loss across a range of net rates, from the total offset convention at the low end, where the two rates cancel, through the historical real rates the published series support, to the highest net rate either side can defend, and presents the results in a table beside the report's primary figure. The table does not replace the economist's choice of rate; it shows the court and the parties how far the present value moves when that choice moves, which on a projection of several decades is the largest single sensitivity in the report.",
+    whenUsed:
+      "The analysis accompanies every present value of a long future stream: the earnings in a [[/services/lost-earnings-and-earning-capacity|lost earnings and earning capacity]] claim, the support and services in a [[/services/wrongful-death-economic-loss|wrongful death]] claim, the care costs and household services in a [[/services/personal-injury-economic-damages|personal injury]] claim, and the front pay horizon in an [[/services/employment-and-wage-loss-damages|employment]] matter. It matters most where the horizon is long, as it is for a young plaintiff or a minor, and where the venue leaves the rate to the evidence, since the parties will then argue different rates and the table shows what the difference is worth. The [[/methods/present-value-and-discounting|present value method]] describes the discounting mechanic the table varies, and the [[/compare/present-value-vs-total-offset|present value versus total offset]] comparison places the two conventions the table brackets. In a [[/case-types/personal-injury/pennsylvania|personal injury matter venued in Pennsylvania]], where the total offset is directed for lost earnings, the table serves the other direction, showing what the directed convention assumes against the market rates, and anywhere else it is the schedule that lets the fact finder adopt either side's rate without a new calculation.",
+    steps: [
+      "State the report's primary discount rate and growth rate, the series each was read from, and the historical window used, so the net rate the primary figure rests on is explicit before any alternative is shown",
+      "Fix the range of net rates the evidence supports: the total offset at the low end, the real rate implied by the long-run relationship between the published safe yields and the published wage series through the middle, and the highest net rate the opposing side is likely to argue at the top",
+      "Hold every other input constant, the earnings base, the horizon, the fringe benefit rate, the consumption deduction in a death claim, so that the table isolates the net rate and attributes no movement to anything else",
+      "Recompute the present value of each future stream at each net rate in the range, in steps small enough that the fact finder can interpolate to a rate the table does not list, and keep the past loss, which is not discounted, on a separate line",
+      "Present the results as a table beside the primary figure, with the total offset and the primary rate marked, and state in the text which inputs the table does not vary and where those are shown",
+      "Where the growth rate and the discount rate are argued separately rather than as a net, add a second table that varies the two independently, so that a mismatch between the nominal and real conventions cannot hide inside the net",
+    ],
+    dataSources: [
+      "Published yields on government securities across the maturities that match the horizon, for the discount rate and its historical range",
+      "Published wage and compensation series, for the growth rate and the historical relationship between wage growth and safe yields",
+      "Price indexes, for stating the yields and the growth series on the same inflation basis before the net rate is taken",
+      "Yields on inflation-protected government securities, for a direct reading of the real rate at the low end of the range",
+      "The decisions and conventions of the venue, where a rate or an offset is directed, for the point on the scale the venue has fixed",
+    ],
+    limitations:
+      "The table isolates one input, and a reader who sees only the spread of present values can mistake the net rate for the only contested assumption, when the horizon, the base, and the growth path often matter as much; the report presents the other sensitivities separately and says so. A range chosen too wide, running to rates no published series has produced, makes every figure in it look uncertain and invites the fact finder to split the difference between an extreme and the evidence, and a range chosen too narrow hides the position the other side will take. The net rate also assumes that the growth rate and the discount rate share an inflation basis, as the nominal and real comparison explains, and a table built on a mismatched pair is a precise presentation of a wrong number. Where the stream has components that grow at different rates, wages, replacement services, and medical costs, one net rate does not describe the whole, and the table has to vary each component's net rate or state which it varied. The analysis is a presentation of the arithmetic, and it cannot say which rate is right; that is the economist's judgment, stated with its basis, and the table shows what the judgment is worth.",
+    admissibilityHistory:
+      "The sensitivity table is a presentation of the calculation rather than a method of its own, and no court has excluded testimony for showing the result at more than one rate; the practice is recommended in the profession's own guidance on reports. The rate question beneath it has been left to the evidence in federal practice, where the Supreme Court declined to fix a discount rate for maritime injury claims, described the choice among the market rate, a real rate, and the total offset as one the fact finder may make on the evidence, and warned against false precision, and in most state courts. A few venues have fixed the point on the scale by decision or statute, directing the total offset for lost earnings as Pennsylvania has, and in those venues the table shows the directed convention against the alternatives rather than replacing it. Challenges reach the rate itself: a discount rate read from securities of the wrong maturity or a single day's yield, a growth rate from a window chosen for its result, a nominal rate paired with a real one, or a net rate asserted without the series behind it. A report that states its rate and its basis and shows the present value across the range the evidence supports has generally been examined on cross rather than excluded, and the [[/compare/net-vs-gross-discount-rate|net versus gross discount rate]] comparison explains the related choice of whether to show the two rates separately or only their difference.",
+    relevantServices: ["lost-earnings-and-earning-capacity","wrongful-death-economic-loss","personal-injury-economic-damages","employment-and-wage-loss-damages"],
+    faqs: [
+      {
+        question: "What range of net discount rates should a sensitivity table cover?",
+        answer:
+          "The range the evidence supports and no wider: the total offset at the low end, where the discount and growth rates cancel, the real rates the long-run relationship between safe yields and wage growth has produced through the middle, and at the top the highest net rate the opposing side can defend from the same series. A table that runs past that range makes every figure in it look uncertain, and one that stops short of the other side's position leaves the fact finder without the figure it will be asked to adopt.",
+      },
+      {
+        question: "Does a sensitivity table mean the economist is unsure of the discount rate?",
+        answer:
+          "No. The report states one rate as its opinion, with the series and the window it came from, and the table shows what the present value becomes if the fact finder adopts a different rate instead. The two serve different readers: the primary figure is the economist's conclusion, and the table is the arithmetic the court needs when the parties disagree about the rate, so that neither side has to call its economist back to recompute the loss.",
+      },
+      {
+        question: "Why is a long projection more sensitive to the net discount rate than a short one?",
+        answer:
+          "Because the net rate compounds over every year of the horizon, so a small difference in the rate becomes a large difference in the weight given to the distant years. On a stream of a few years the discounting barely moves the total; on a stream of several decades the last years are worth a fraction of their face amount at one net rate and a much larger fraction at a rate only slightly lower. The table makes that compounding visible instead of leaving it inside a single present value.",
+      },
+    ],
+    sources: refsToSources(["TREASURY_YIELD","BLS_ECI","BLS_CPI","JONES_LAUGHLIN_PFEIFER","KACZKOWSKI_V_BOLUBASZ"]),
+  },
 ];
 
 export function getMethod(slug: string): Methodology | undefined {

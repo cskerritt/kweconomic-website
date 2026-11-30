@@ -106,6 +106,7 @@ describe("economics editorial data", () => {
       "household-services-methodology",
       "lost-profits-but-for-analysis",
       "mitigation-and-offsets",
+      "net-discount-rate-sensitivity",
       "personal-consumption-tables",
       "present-value-and-discounting",
       "reasonable-royalty-analysis",
@@ -135,6 +136,7 @@ describe("economics editorial data", () => {
       "how-worklife-expectancy-is-chosen",
       "income-determination-in-divorce",
       "intercompany-royalty-rates-in-litigation",
+      "life-expectancy-adjustments-after-injury",
       "lost-profits-for-a-new-business",
       "lost-profits-vs-lost-business-value",
       "mitigation-in-employment-cases",
@@ -149,6 +151,7 @@ describe("economics editorial data", () => {
       "what-is-a-forensic-economist",
       "when-do-you-need-an-economic-expert",
       "when-to-retain-an-economist-in-a-medical-malpractice-case",
+      "why-hedonic-damages-are-not-an-economic-calculation",
       "wrongful-death-damages-explained",
     ]));
   it("comparisons", () =>
@@ -171,6 +174,7 @@ describe("economics editorial data", () => {
       "plaintiff-economist-vs-defense-economist",
       "present-value-vs-total-offset",
       "transfer-pricing-documentation-vs-expert-report",
+      "wrongful-death-vs-survival-damages",
     ]));
   it("knowledge, insights, white papers", () => {
     expect(slugs(knowledge)).toEqual(["expert-witness-testimony-guide", "guide-to-economic-damages"]);
@@ -186,6 +190,7 @@ describe("economics editorial data", () => {
     expect(slugs(insights)).toContain("what-business-tax-returns-add-to-a-lost-profits-claim");
     expect(slugs(insights)).toContain("what-general-ledgers-add-to-a-lost-profits-claim");
     expect(slugs(insights)).toContain("what-bank-statements-add-to-a-damages-claim");
+    expect(slugs(insights)).toContain("what-quickbooks-exports-add-to-a-lost-profits-claim");
     expect(slugs(whitePapers)).toEqual(["business-valuation-standards-in-litigation", "daubert-ready-economic-damages-report"]);
     expect(whitePapers.every((w) => w.discipline === "Economic")).toBe(true);
   });
@@ -245,10 +250,10 @@ describe("author and date signals on every editorial page", () => {
       ...knowledge.map((k) => ({ page: `knowledge/${k.slug}`, ...k })),
       ...whitePapers.map((w) => ({ page: `white-papers/${w.slug}`, ...w })),
     ];
-    // 18 methods, 33 guides, 18 comparisons, 2 knowledge guides, 2 white papers (waves 1 to 8 each added one, two,
+    // 19 methods, 35 guides, 19 comparisons, 2 knowledge guides, 2 white papers (waves 1 to 9 each added one, two,
     // and one; the transfer pricing batch of 2026-10-05 and the intellectual property batch of 2026-10-06 each
     // added one, two, and one).
-    expect(dated.length).toBe(18 + 33 + 18 + 2 + 2);
+    expect(dated.length).toBe(19 + 35 + 19 + 2 + 2);
     for (const x of dated) {
       expect(ROSTER, `${x.page} authorSlug`).toContain(x.authorSlug);
       expect(x.datePublished, `${x.page} datePublished`).toMatch(ISO_DATE);
@@ -269,7 +274,7 @@ describe("author and date signals on every editorial page", () => {
 describe("titles and meta descriptions are written for the SERP", () => {
   it("every editorial <title> is 40-60 characters with the brand suffix", () => {
     const titles = pageTitles();
-    expect(titles.length).toBe(18 + 33 + 18 + 2 + 12 + 2);
+    expect(titles.length).toBe(19 + 35 + 19 + 2 + 13 + 2);
     for (const { page, title } of titles) {
       expect(title.length, `${page}: "${title}" (${title.length})`).toBeLessThanOrEqual(60);
       expect(title.length, `${page}: "${title}" (${title.length})`).toBeGreaterThanOrEqual(40);
@@ -286,7 +291,7 @@ describe("titles and meta descriptions are written for the SERP", () => {
   });
   it("every meta description is a complete written sentence of 110-160 characters (no auto-cut, no markers)", () => {
     const descs = metaDescriptions();
-    expect(descs.length).toBe(18 + 33 + 18 + 2 + 12 + 2);
+    expect(descs.length).toBe(19 + 35 + 19 + 2 + 13 + 2);
     for (const { page, text } of descs) {
       expect(text.length, `${page} (${text.length})`).toBeLessThanOrEqual(160);
       expect(text.length, `${page} (${text.length})`).toBeGreaterThanOrEqual(110);
@@ -477,8 +482,8 @@ describe("insight posts", () => {
       expect(rel.map((r) => r.slug), p.slug).not.toContain(p.slug);
     }
     // The Economics post has no category sibling, so the fallback is what
-    // fills its block: the first three other posts, in file order. The ten
-    // Records posts (waves 1 to 8, the transfer pricing batch of 2026-10-05,
+    // fills its block: the first three other posts, in file order. The eleven
+    // Records posts (waves 1 to 9, the transfer pricing batch of 2026-10-05,
     // and the intellectual property batch of 2026-10-06) are each other's
     // same-category match, in file order.
     expect(getRelatedPosts("components-of-an-economic-damages-report", "Economics").map((r) => r.slug)).toEqual([
@@ -496,6 +501,7 @@ describe("insight posts", () => {
       "what-business-tax-returns-add-to-a-lost-profits-claim",
       "what-general-ledgers-add-to-a-lost-profits-claim",
       "what-bank-statements-add-to-a-damages-claim",
+      "what-quickbooks-exports-add-to-a-lost-profits-claim",
     ]);
     expect(getRelatedPosts("what-pay-stubs-add-to-a-lost-earnings-claim", "Records").map((r) => r.slug)).toEqual([
       "what-a-w-2-adds-to-a-lost-earnings-claim",
@@ -507,6 +513,7 @@ describe("insight posts", () => {
       "what-business-tax-returns-add-to-a-lost-profits-claim",
       "what-general-ledgers-add-to-a-lost-profits-claim",
       "what-bank-statements-add-to-a-damages-claim",
+      "what-quickbooks-exports-add-to-a-lost-profits-claim",
     ]);
     expect(getRelatedPosts("what-union-contracts-add-to-a-lost-earnings-claim", "Records").map((r) => r.slug)).toEqual([
       "what-a-w-2-adds-to-a-lost-earnings-claim",
@@ -518,6 +525,7 @@ describe("insight posts", () => {
       "what-business-tax-returns-add-to-a-lost-profits-claim",
       "what-general-ledgers-add-to-a-lost-profits-claim",
       "what-bank-statements-add-to-a-damages-claim",
+      "what-quickbooks-exports-add-to-a-lost-profits-claim",
     ]);
     expect(getRelatedPosts("what-benefit-summaries-add-to-a-lost-earnings-claim", "Records").map((r) => r.slug)).toEqual([
       "what-a-w-2-adds-to-a-lost-earnings-claim",
@@ -529,6 +537,7 @@ describe("insight posts", () => {
       "what-business-tax-returns-add-to-a-lost-profits-claim",
       "what-general-ledgers-add-to-a-lost-profits-claim",
       "what-bank-statements-add-to-a-damages-claim",
+      "what-quickbooks-exports-add-to-a-lost-profits-claim",
     ]);
     expect(getRelatedPosts("what-intercompany-agreements-add-to-a-transfer-pricing-dispute", "Records").map((r) => r.slug)).toEqual([
       "what-a-w-2-adds-to-a-lost-earnings-claim",
@@ -540,6 +549,7 @@ describe("insight posts", () => {
       "what-business-tax-returns-add-to-a-lost-profits-claim",
       "what-general-ledgers-add-to-a-lost-profits-claim",
       "what-bank-statements-add-to-a-damages-claim",
+      "what-quickbooks-exports-add-to-a-lost-profits-claim",
     ]);
     expect(getRelatedPosts("what-license-agreements-add-to-an-ip-damages-claim", "Records").map((r) => r.slug)).toEqual([
       "what-a-w-2-adds-to-a-lost-earnings-claim",
@@ -551,6 +561,7 @@ describe("insight posts", () => {
       "what-business-tax-returns-add-to-a-lost-profits-claim",
       "what-general-ledgers-add-to-a-lost-profits-claim",
       "what-bank-statements-add-to-a-damages-claim",
+      "what-quickbooks-exports-add-to-a-lost-profits-claim",
     ]);
     expect(getRelatedPosts("what-business-tax-returns-add-to-a-lost-profits-claim", "Records").map((r) => r.slug)).toEqual([
       "what-a-w-2-adds-to-a-lost-earnings-claim",
@@ -562,6 +573,7 @@ describe("insight posts", () => {
       "what-license-agreements-add-to-an-ip-damages-claim",
       "what-general-ledgers-add-to-a-lost-profits-claim",
       "what-bank-statements-add-to-a-damages-claim",
+      "what-quickbooks-exports-add-to-a-lost-profits-claim",
     ]);
     expect(getRelatedPosts("what-general-ledgers-add-to-a-lost-profits-claim", "Records").map((r) => r.slug)).toEqual([
       "what-a-w-2-adds-to-a-lost-earnings-claim",
@@ -573,6 +585,7 @@ describe("insight posts", () => {
       "what-license-agreements-add-to-an-ip-damages-claim",
       "what-business-tax-returns-add-to-a-lost-profits-claim",
       "what-bank-statements-add-to-a-damages-claim",
+      "what-quickbooks-exports-add-to-a-lost-profits-claim",
     ]);
     expect(getRelatedPosts("what-bank-statements-add-to-a-damages-claim", "Records").map((r) => r.slug)).toEqual([
       "what-a-w-2-adds-to-a-lost-earnings-claim",
@@ -584,6 +597,19 @@ describe("insight posts", () => {
       "what-license-agreements-add-to-an-ip-damages-claim",
       "what-business-tax-returns-add-to-a-lost-profits-claim",
       "what-general-ledgers-add-to-a-lost-profits-claim",
+      "what-quickbooks-exports-add-to-a-lost-profits-claim",
+    ]);
+    expect(getRelatedPosts("what-quickbooks-exports-add-to-a-lost-profits-claim", "Records").map((r) => r.slug)).toEqual([
+      "what-a-w-2-adds-to-a-lost-earnings-claim",
+      "what-tax-returns-add-to-a-lost-earnings-claim",
+      "what-pay-stubs-add-to-a-lost-earnings-claim",
+      "what-union-contracts-add-to-a-lost-earnings-claim",
+      "what-benefit-summaries-add-to-a-lost-earnings-claim",
+      "what-intercompany-agreements-add-to-a-transfer-pricing-dispute",
+      "what-license-agreements-add-to-an-ip-damages-claim",
+      "what-business-tax-returns-add-to-a-lost-profits-claim",
+      "what-general-ledgers-add-to-a-lost-profits-claim",
+      "what-bank-statements-add-to-a-damages-claim",
     ]);
   });
   it("the admissibility post and its companion guide name Daubert and Frye", () => {
