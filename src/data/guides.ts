@@ -2552,6 +2552,157 @@ export const guides: Guide[] = [
       { title: "Business Valuation", href: "/services/business-valuation" },
     ],
   },
+  // Wave 9 (2026-11-30), editorial batch 9: the horizon that bounds every
+  // loss that continues as long as the person does. The medical opinion
+  // supplies any reduction; the economist applies it, stream by stream, and
+  // never derives it.
+  {
+    slug: "life-expectancy-adjustments-after-injury",
+    title: "Life Expectancy Adjustments After Injury",
+    metaDescription: "A reduced life expectancy after injury shortens the care horizon, not the but-for projection; here is how the economist applies the medical opinion.",
+    tldr:
+      "Life expectancy is the number of additional years a person is expected to live from a given age, and in a damages report it sets the horizon for every loss that continues as long as the person does: household services, future care, retirement income, and the support a decedent would have provided. The economist reads it from the current published life tables and departs from the table only on a medical opinion in the record that the injury, or a condition unrelated to it, has shortened the person's life. This guide explains which streams run over life expectancy and which over worklife, how the table value is read, how a medical opinion of reduced expectancy is applied without the economist making a medical judgment, why the but-for and post-injury streams can carry different horizons, how a survival-weighted stream differs from a single horizon, and where opposing reports go wrong.",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-11-30",
+    dateModified: "2026-11-30",
+    sections: [
+      {
+        id: "what-life-expectancy-sets",
+        heading: "What life expectancy sets in a damages report",
+        bodyHtml:
+          "<p>Life expectancy is the expected number of additional years of life for a person of a given age and sex, an average over many possible lifespans rather than a prediction for the one person in the case. In a damages report it is the horizon for every loss that does not stop at retirement. The replacement cost of <a href=\"/services/household-services-valuation\">household services</a> runs over it, because the work at home continues after the paid work ends. The cost of future care runs over it, because care is needed as long as the person lives. In a death claim, the support a decedent would have provided from retirement income, and the services the decedent would have performed, run over the decedent's expectancy and the survivors' own. Earnings do not: they run over the <a href=\"/methods/worklife-expectancy\">worklife expectancy</a>, which ends earlier because people leave the labor force before they die, and the <a href=\"/guides/how-worklife-expectancy-is-chosen\">worklife guide</a> explains that horizon separately.</p><p>Because several of the largest streams in an injury report run over it, a change in life expectancy of a few years moves the present value of the care and services components by a proportionate share of their future portion, and on a long projection for a young person that is a material part of the total. The horizon is therefore examined closely by both sides, and the report states its source for each stream rather than running everything to one date.</p>",
+      },
+      {
+        id: "reading-the-table",
+        heading: "How the table value is read",
+        bodyHtml:
+          "<p>The economist reads life expectancy from the current national life tables published by the federal vital statistics agency, which report, for each age and sex, the expected years of life remaining among people of that age in the population. The report names the table, its edition, and the row it read, because the tables are revised as each year's mortality data are compiled and because the row depends on facts the record has to fix: the person's age on the valuation date and the sex the table is stratified by. Where the tables are published separately by population group, the report states which table it used and why, and presents the alternative where counsel asks for it.</p><p>Two conventions exist for carrying the table forward. A period table reports the expectancy under the mortality rates observed in a single recent year, as if those rates would persist; a cohort projection adjusts them for the improvement in mortality that a person born in a given year is expected to see over a lifetime. Most reports use the period table as published, which is the convention the opposing economist will expect, and a report that adjusts for projected improvement states the adjustment and its source. Either way, the table supplies an expectancy for a person with no information beyond age and sex, and the next question is whether the record supports a departure from it.</p>",
+      },
+      {
+        id: "when-the-record-supports-an-adjustment",
+        heading: "When the record supports an adjustment",
+        bodyHtml:
+          "<p>The economist is not a medical expert and does not decide whether an injury has shortened a life. A reduced life expectancy enters the report from one place only: a medical opinion in the record, from a treating or retained medical expert, that the injury, a spinal cord injury or a severe brain injury for example, is expected to shorten the person's life to a stated age or by a stated number of years, or that a condition unrelated to the injury does so. The economist applies the opinion as stated, identifies its source and date, and does not substitute a figure derived from the medical literature for an opinion the record does not contain. Where the record holds differing medical opinions, the report presents the horizon under each, so that the fact finder's choice between the experts has a figure attached to it.</p><p>The form of the opinion matters. An opinion stated as a number of years lost, as an expectancy to a stated age, or as a proportion of the normal expectancy each converts to a horizon differently, and an opinion that says only that the person's life will be shortened, without a measure, gives the economist nothing to apply. Counsel should ask the medical expert for the opinion in a form the economist can use before the economic report is written, and the <a href=\"/services/personal-injury-economic-damages\">personal injury economic damages</a> analysis treats the medical horizon as an input it adopts, not a conclusion it reaches. The same discipline applies on the defense side: a shortened expectancy argued from the diagnosis alone, without a medical opinion in the record, is not an adjustment the defense economist can make either.</p>",
+      },
+      {
+        id: "different-horizons-for-different-streams",
+        heading: "Why the but-for and post-injury streams can carry different horizons",
+        bodyHtml:
+          "<p>The but-for projection describes the life the person would have lived without the injury, and the household services the person would have provided over that life are what the household lost. They run over the uninjured expectancy, read from the table, because the injury is what took them. The cost of future care describes the life the person will actually live, and it is incurred only while the person is alive, so where the record supports a reduced expectancy the care projection runs over the reduced horizon. A report that applies the reduced expectancy to the but-for services stream has understated the loss the injury caused, and a report that runs the care projection over the uninjured expectancy when a reduction is in the record has overstated the care the person will need; each error is visible on the schedule, and each is the first question the other side's economist will ask.</p><p>The <a href=\"/services/life-care-plan-cost-projection\">life care plan cost projection</a> is where the second horizon does its work: each item of care is priced and projected over the years the medical opinion supports, and the present value depends on that horizon as much as on the prices. The <a href=\"/guides/household-services-in-personal-injury\">household services guide</a> describes the first. Where the injury itself took years of life, some frameworks allow the survivors or the estate to recover the earnings or the services of the years that were lost, and whether the venue does is a question for counsel; the report presents that component separately where counsel asks for it, with the horizon it rests on stated, so that it can be included or excluded as the law requires.</p>",
+      },
+      {
+        id: "single-horizon-or-survival-weighted",
+        heading: "A single horizon or a survival-weighted stream",
+        bodyHtml:
+          "<p>There are two accepted ways to carry a loss over life expectancy. The first runs the stream to the expectancy and stops, treating the expectancy as a fixed horizon. The second weights each year's loss by the probability, from the same life table, that the person survives to that year, so that the stream tapers rather than ending; the expected total is the same for a level stream, but the distribution over time differs, and once the stream is discounted or grows at its own rate the two conventions do not give the same present value. Both are accepted, the report states which it adopted, and the <a href=\"/methods/present-value-and-discounting\">present value method</a> describes how either stream is discounted.</p><p>A reduced expectancy complicates the second convention, because the medical opinion supplies a horizon and not a survival curve. The economist has to state how the reduction was applied: by scaling the table's survival probabilities so that the expectancy matches the opinion, or by reading the table at an older age whose expectancy equals the opinion's, and the two produce different tapers. Neither is wrong; what is wrong is applying a reduction without saying how, and a report that shows the method can be reproduced by the other side from the same table and the same opinion.</p>",
+      },
+      {
+        id: "where-opposing-reports-go-wrong",
+        heading: "Where opposing reports go wrong",
+        bodyHtml:
+          "<p>The recurring errors are the ones the sections above anticipate. A reduction in life expectancy derived by the economist from the medical literature, or from the diagnosis, with no medical opinion in the record to support it. A reduction applied to the but-for services stream as well as to the care stream. A care projection run over the uninjured expectancy when the record holds a reduction. A superseded edition of the tables, or a row read at the age at injury rather than the age at the valuation date. An opinion stated as a proportion applied as a number of years. A survival-weighted stream with no statement of how the reduction was built into the curve. And the most common of all, earnings run to life expectancy as if the person would never have retired, which mixes the two horizons the <a href=\"/guides/how-to-read-an-opposing-economists-report\">reading guide</a> says to separate first.</p><p>In a <a href=\"/case-types/spinal-cord-injury/florida\">spinal cord injury matter venued in Florida</a>, or anywhere, the horizon is a venue question as well as a medical one, since the frameworks differ on whether the lost years are themselves recoverable and on whether care is measured over the reduced or the normal expectancy. The <a href=\"/guides/how-to-rebut-an-economic-damages-report\">rebuttal guide</a> lists the questions that expose each error, and the first of them is which horizon each schedule assumes and where it came from.</p>",
+      },
+      {
+        id: "what-each-side-should-expect",
+        heading: "What each side should expect in the report",
+        bodyHtml:
+          "<p>Each side should expect a report that names the life table and the row, states the horizon for each stream separately, identifies the medical opinion behind any reduction and applies it as stated, and shows the convention used to carry the stream, a fixed horizon or a survival-weighted taper. Where the record holds more than one medical opinion, the report presents the care and services components under each, and where the venue leaves the lost-years question open, the report shows that component on its own line so counsel can argue it and the fact finder can exclude it.</p><p>The defense economist's work is the same analysis from the other side: confirming that the table is current and the row is right, that the reduction rests on a medical opinion and not on the economist's reading of the literature, that it was applied to the care stream and not to the but-for services stream, and that the taper, where one was used, was built in a way the report explains. Where the plaintiff's report has run care over the full expectancy against a reduction in the record, or has run earnings to life expectancy, the defense report shows the correction and its effect, and the <a href=\"/services/expert-rebuttal-and-report-review\">report review</a> service describes how the horizon schedules are tested input by input.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Who decides whether an injury has shortened a plaintiff's life expectancy?",
+        answer:
+          "The medical experts. A reduced expectancy enters the economic report only from a medical opinion in the record, stated as years lost, as an expectancy to a stated age, or as a proportion of the normal expectancy, and the economist applies it as stated and names its source. An economist who derives a reduction from the diagnosis or from the medical literature has offered a medical opinion the economist is not qualified to give.",
+      },
+      {
+        question: "Does a reduced life expectancy shorten the lost earnings projection?",
+        answer:
+          "Usually not, because earnings run over worklife expectancy, which ends before life expectancy for most people, so a reduction in the years of life rarely reaches the years of work. It reaches the streams that continue after retirement: future care, household services, and retirement income, and those are the schedules a reduction moves. Where the medical opinion shortens life to an age inside the worklife horizon, the earnings projection ends there too, and the report says so.",
+      },
+      {
+        question: "Should future care costs run over the uninjured or the reduced life expectancy?",
+        answer:
+          "Over the reduced expectancy where the record supports one, because care is incurred only while the person lives. The but-for household services run over the uninjured expectancy, because they describe the life the person would have lived without the injury, and the two streams carry different horizons in the same report. Whether the lost years themselves are recoverable is a question for counsel, and the report shows that component separately where it is claimed.",
+      },
+    ],
+    sources: refsToSources(["NCHS_LIFE_TABLES","CDC_LIFE_TABLES","SKOOG_CIECKA_KRUEGER_2011","BLS_ATUS"]),
+    related: [
+      { title: "Worklife Expectancy", href: "/methods/worklife-expectancy" },
+      { title: "Household Services in Personal Injury", href: "/guides/household-services-in-personal-injury" },
+      { title: "Personal Injury Economic Damages", href: "/services/personal-injury-economic-damages" },
+    ],
+  },
+  // Wave 9 (2026-11-30), editorial batch 9: the category of loss the economist
+  // does not compute, and why the calculation once offered for it does not
+  // measure what it claims to. The guide keeps the boundary between the
+  // economic components and the fact finder's award visible on both sides.
+  {
+    slug: "why-hedonic-damages-are-not-an-economic-calculation",
+    title: "Why Hedonic Damages Are Not an Economic Calculation",
+    metaTitle: "Hedonic Damages: Not an Economic Calculation",
+    metaDescription: "Hedonic damages compensate the lost enjoyment of life, a non-economic loss the fact finder values without a formula; here is why no economist computes them.",
+    tldr:
+      "Hedonic damages compensate the loss of the enjoyment of life: the pleasure of living, the activities and relationships an injury takes away, apart from the earnings, benefits, services, and care that an economist measures. They are non-economic damages, valued by the fact finder from the evidence about the person's life rather than from records and data, and the calculation once offered for them, which scaled studies of what populations pay to reduce small risks of death into a value for one person's enjoyment, does not measure what it claims to and has generally been excluded where the reliability framework governs. This guide explains what the category is, what the proposed calculation did and why it fails, how courts have treated the testimony, what the economist measures instead and how the boundary is kept, and what each side should expect in a report.",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-11-30",
+    dateModified: "2026-11-30",
+    sections: [
+      {
+        id: "what-hedonic-damages-are",
+        heading: "What hedonic damages are",
+        bodyHtml:
+          "<p>Hedonic damages are compensation for the loss of the enjoyment of life, the diminished capacity to take pleasure in the ordinary and particular activities of living that an injury causes, and, in a death case under some frameworks, the value of the life itself apart from what the decedent would have earned or provided. The word comes from the branch of philosophy concerned with pleasure, and the category is older than the attempts to compute it. Some venues recognize it as a separate element of damages, some treat it as part of pain and suffering, and some do not recognize it in a death claim at all; counsel identifies which, as with every element of the framework.</p><p>Whatever the venue calls it, the category belongs to the non-economic side of the line the <a href=\"/knowledge/guide-to-economic-damages\">guide to economic damages</a> draws. Economic damages are the losses that can be measured in dollars from records and data: earnings, benefits, household services, support, care, profits, and business value. Non-economic damages, pain, suffering, disfigurement, and the loss of enjoyment of life, are valued by the fact finder from the testimony about the person, without an economic calculation, because there is no record of what the enjoyment of a life was worth and no market in which it was priced. A forensic economist addresses the economic side only.</p>",
+      },
+      {
+        id: "the-proposed-calculation",
+        heading: "The calculation that was proposed and why it does not hold",
+        bodyHtml:
+          "<p>The attempt to compute hedonic damages borrowed a number from a different question. Economists who study safety estimate how much a population is willing to pay to reduce a small risk of death, from the extra wages workers accept for riskier jobs and from what people pay for safety devices, and divide that willingness by the size of the risk reduction to express it as the value of a statistical life, a figure regulators use to compare the cost of a safety rule with the lives it is expected to save across a population. The proposed hedonic calculation took that figure, subtracted the economic components already in the claim, and, for an injured person, multiplied the remainder by a proportion of enjoyment lost, usually supplied by a psychologist's rating, to produce a dollar value for the loss of enjoyment of one person's life.</p><p>The calculation fails at each step. The underlying studies measure what people pay at the margin to make a small risk a little smaller; they do not measure what anyone would pay to avoid certain death, what a particular life was worth to the person living it, or what the enjoyment of that life was worth, and the authors of the studies have said so. The figures differ widely from study to study, so the choice of study drives the result. And the proportion of enjoyment lost is not an economic quantity at all: it is a judgment about the quality of a life, dressed in a percentage, that the fact finder is already charged with making. The method, in short, applies a population average built for public policy to an individual loss the fact finder values without a formula, and the arithmetic does not turn the one into the other.</p>",
+      },
+      {
+        id: "how-courts-have-treated-the-testimony",
+        heading: "How courts have treated the testimony",
+        bodyHtml:
+          "<p>Where the reliability framework governs, federal courts have generally excluded expert testimony that places a dollar value on the enjoyment of life, on the ground that the method does not reliably measure the thing it is offered to prove and that the fact finder needs no expert to value a loss the law commits to its judgment. Some state courts admitted the testimony in some periods, and a few have left it to the fact finder to weigh, so the question is a venue question, and the <a href=\"/guides/federal-vs-state-court-daubert\">federal versus state court guide</a> and the <a href=\"/insights/daubert-vs-frye-expert-testimony-standards\">admissibility post</a> explain the frameworks the answer depends on.</p><p>Two things stay distinct. Whether the venue recognizes hedonic damages as a category is one question, answered by the venue's damages law; whether an expert may put a number on them is another, answered by its admissibility rules. A venue can recognize the category and exclude the testimony, which is the usual position: the fact finder may award for the loss of enjoyment of life on the evidence about the person, and no witness computes it. The consequence for the economic report is that a hedonic figure in it invites a challenge not only to that figure but to the report that carried it, since a reliability challenge that succeeds against one schedule is argued against the economist's judgment on the rest.</p>",
+      },
+      {
+        id: "what-the-economist-measures-instead",
+        heading: "What the economist measures instead, and where the boundary runs",
+        bodyHtml:
+          "<p>The economist measures the components that have records and data behind them. In a <a href=\"/services/personal-injury-economic-damages\">personal injury claim</a>: the earnings and benefits the person would have received and can no longer earn, the household services the person can no longer perform, priced at the local cost of replacing them, and the future care the medical plan calls for, each reduced to present value. In a <a href=\"/services/wrongful-death-economic-loss\">wrongful death claim</a>: the support the decedent would have provided from earnings and retirement income, less personal consumption, and the services the decedent would have performed. None of these is the enjoyment of life, and the report does not call any of them that.</p><p>The boundary matters because some of what an injured person has lost casts an economic shadow. A person who can no longer garden, cook, or care for children has lost the pleasure of those activities and has also lost work the household must now pay someone to do; the second loss is measured as <a href=\"/services/household-services-valuation\">household services</a>, at replacement cost, and the first is left to the fact finder. The report says which it has measured, so that the economic award and the non-economic award do not both compensate the same hours. A report that values the replacement cost of the garden work and also offers a hedonic figure for the loss of gardening has counted the activity twice, and a report that leaves the replacement cost out because the activity was a pleasure has counted it not at all.</p>",
+      },
+      {
+        id: "what-each-side-should-expect",
+        heading: "What each side should expect in the report",
+        bodyHtml:
+          "<p>Plaintiff counsel should expect an economic report that measures the economic components fully, states the boundary with the non-economic award, and offers no hedonic figure; the loss of enjoyment of life is argued from the testimony of the person, the family, and the treating providers, and a number from an economist adds a challenge without adding proof. Defense counsel should expect the same report from the other side and should not read the absence of a hedonic figure as a concession that the category is unavailable; where the venue recognizes it, the fact finder may award it on the evidence, and the defense economist's work is to test whatever economic figures were offered, not to value the enjoyment of life from the other direction.</p><p>Where an opposing report does carry a hedonic calculation, the questions are the ones this guide has set out: which study supplied the value of a statistical life and what that study measured, how the economic components were subtracted, who supplied the proportion of enjoyment lost and on what basis, and whether the venue admits the testimony at all. The <a href=\"/guides/how-to-rebut-an-economic-damages-report\">rebuttal guide</a> lists the general questions, and in a <a href=\"/case-types/personal-injury/new-york\">personal injury matter venued in New York</a>, or anywhere, counsel should settle before the report is written whether the venue recognizes the category, whether it is separate from pain and suffering, and who may speak to it.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Can a forensic economist put a dollar value on the loss of enjoyment of life?",
+        answer:
+          "Not reliably, and in the venues that apply the reliability framework the testimony has generally been excluded. The figure once offered came from studies of what populations pay to reduce small risks of death, which measure a marginal willingness to pay and not the worth of a particular life or of its pleasures, scaled by a proportion of enjoyment lost that is a judgment rather than a measurement. The economist measures the economic components and leaves the enjoyment of life to the fact finder.",
+      },
+      {
+        question: "Are hedonic damages the same as pain and suffering?",
+        answer:
+          "They are related but not identical, and the frameworks differ on whether they are separate elements. Pain and suffering compensate what the person feels; the loss of enjoyment of life compensates what the person can no longer do and take pleasure in. Some venues award them separately, some fold the second into the first, and some do not recognize the second in a death claim. Both are non-economic, valued by the fact finder without a calculation, and neither appears in the economist's schedules.",
+      },
+      {
+        question: "Does leaving hedonic damages out of the economic report reduce the claim?",
+        answer:
+          "No. The category, where the venue recognizes it, is argued to the fact finder from the testimony about the person's life, and the economic report neither adds to nor subtracts from it. What the report does is keep the boundary visible: the household work the person can no longer do is measured at replacement cost, the pleasure of doing it is left to the fact finder, and the two awards compensate different losses rather than the same hours twice.",
+      },
+    ],
+    sources: refsToSources(["DAUBERT","KUMHO_TIRE","FRE_702","NAFE_JFE","AAEFE_JLE"]),
+    related: [
+      { title: "Guide to Economic Damages", href: "/knowledge/guide-to-economic-damages" },
+      { title: "Daubert vs. Frye in Federal and State Court", href: "/guides/federal-vs-state-court-daubert" },
+      { title: "Personal Injury Economic Damages", href: "/services/personal-injury-economic-damages" },
+    ],
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
