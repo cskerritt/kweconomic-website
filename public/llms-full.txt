@@ -1695,6 +1695,32 @@ A: No. The report states one rate as its opinion, with the series and the window
 Q: Why is a long projection more sensitive to the net discount rate than a short one?
 A: Because the net rate compounds over every year of the horizon, so a small difference in the rate becomes a large difference in the weight given to the distant years. On a stream of a few years the discounting barely moves the total; on a stream of several decades the last years are worth a fraction of their face amount at one net rate and a much larger fraction at a rate only slightly lower. The table makes that compounding visible instead of leaving it inside a single present value.
 
+### Life Expectancy Tables
+URL: https://kweconomics.com/methods/life-expectancy-tables
+
+A life table is a statistical table that follows a hypothetical population from birth, applying the death rates observed at each age in a reference year, and reports for every age the probability of dying before the next birthday, the number still alive, and the expected years of life remaining. The federal vital statistics agency publishes the national tables each year by age and sex, and in some editions by population group, from the death certificates and the population estimates of the reference year. In a damages report the table supplies the horizon for every loss that continues as long as the person lives, and the survivorship column supplies the probabilities that weight a stream presented as an expected value. The economist reads the current edition at the person's exact age on the valuation date, states the row and the edition, departs from the table only on a medical opinion in the record, and keeps the life horizon distinct from the shorter worklife horizon that governs earnings.
+
+When used: The life table supplies the horizon for every stream in a damages report that continues as long as the person lives rather than as long as the person works: the replacement cost of household services, which runs past retirement; the cost of future care in a personal injury claim and the life care plan cost projection that prices it; the support a decedent would have provided from retirement income in a wrongful death claim, over the decedent's expectancy and each survivor's; and the survival probabilities that weight any stream presented as an expected value rather than run to a fixed horizon. Earnings run over the shorter worklife expectancy, and the two horizons are kept distinct in the report. The life expectancy adjustments guide explains how a medical opinion of reduced expectancy is applied to the table value; this page is about the table itself, how it is built, which edition is read, and how the row is chosen. In a wrongful death matter venued in Texas, or anywhere, the table is the first source the report names, and the horizon for the services and the support streams is read from it before anything else is computed.
+
+Steps:
+1. Identify the current edition of the national life tables published by the federal vital statistics agency, record its reference year and release date, and confirm that no later edition has superseded it on the valuation date
+2. Fix the facts the row depends on: the person's exact age on the valuation date, the sex the table is stratified by, and, where the tables are published separately by population group, the table counsel has asked the report to use and the alternative to present
+3. Read the expectation of life at the person's age from the chosen table, which is the average remaining years for people of that age under the death rates of the reference year, and compute the horizon date by adding it to the valuation date
+4. Where a stream is presented as an expected value rather than run to a fixed horizon, read the survivorship column, compute the probability of surviving from the person's age to each future year, and weight that year's loss by it
+5. Where a medical opinion in the record reduces the expectancy, apply it as stated, by years lost, by expectancy to a stated age, or as a proportion, and state how the survival curve was adjusted where the stream is survival-weighted
+6. State the table, the edition, the row, the horizon date, and the convention for carrying each stream in the report, so the other side can reproduce every figure from the same published table
+
+Limitations: A life table reports an average over a population, not a prediction for the one person in the case, and about half of the people at any age will outlive the expectancy it states; the report presents it as the expected value it is, and the survival-weighted stream shows the distribution the single horizon hides. The period table applies the death rates of one recent year to every future age, so it assumes that mortality will neither improve nor worsen over the person's remaining life, an assumption that has understated longevity for most of the past century; a cohort projection corrects for expected improvement, but the national tables are published as period tables, and a report that adjusts for improvement is adding a projection the table does not contain and has to say so. The tables are stratified by age and sex and, in some editions, by population group, and by nothing else: a person's health, occupation, income, and habits are not in the row, and the economist does not adjust for them without a medical opinion in the record. The tables are also revised as each year's mortality data are compiled, and an edition read at the date of injury can be superseded by the valuation date, so the report names the edition and the date it was current. None of this is a reason to depart from the table; it is the reason the report states exactly how the table was used.
+
+Q: What is the difference between a period life table and a cohort life table?
+A: A period table applies the death rates observed in a single recent year to every age, as if those rates would hold for the rest of the person's life, and it is the form in which the national tables are published. A cohort table follows the people born in one year through their actual and projected mortality, so it builds in the improvement in death rates a person is expected to see over a lifetime, and it reports a longer expectancy. Most reports use the period table as published and say so; one that adjusts for projected improvement states the adjustment and its source.
+
+Q: Why is the life table read at the person's age on the valuation date rather than at the date of injury?
+A: Because the horizon measures the years of life remaining from the date the losses are valued, and a person who has already lived from the injury to the trial has a different expectancy at the older age, usually a later horizon date, since the table's expectancy declines by less than a year for each year lived. Reading the row at the age at injury and adding it to the valuation date compresses the horizon by the years that passed in between, and the report states the age it read and the date it read it at.
+
+Q: Does the life table say when the plaintiff will die?
+A: No. It reports the average years remaining for people of that age and sex under the reference year's death rates, and about half of them will live longer than the average and half shorter. The report uses the expectancy as the expected horizon for the streams that run over life, or weights each future year by the probability of surviving to it, and either way presents a statistical expectation rather than a prediction about one person.
+
 ## Guides for Attorneys
 
 ### What Is a Forensic Economist?
@@ -2257,6 +2283,38 @@ A: They are related but not identical, and the frameworks differ on whether they
 Q: Does leaving hedonic damages out of the economic report reduce the claim?
 A: No. The category, where the venue recognizes it, is argued to the fact finder from the testimony about the person's life, and the economic report neither adds to nor subtracts from it. What the report does is keep the boundary visible: the household work the person can no longer do is measured at replacement cost, the pleasure of doing it is left to the fact finder, and the two awards compensate different losses rather than the same hours twice.
 
+### Prejudgment Interest in a Damages Claim
+URL: https://kweconomics.com/guides/prejudgment-interest-in-damages
+
+Prejudgment interest is the amount added to a damages award to compensate for the time between the date a loss was suffered and the date of the judgment that pays for it, and it is the mirror image of present value discounting: discounting brings future losses back to the valuation date, and prejudgment interest brings past losses forward to it. Whether it is awarded, from what date, at what rate, and on which elements of the damages are questions of law the venue answers, and counsel identifies the rule; the economist's work is to build the past-loss schedule so that the interest can be applied to it without counting the time value of money twice. This guide explains what prejudgment interest compensates, how past and future losses are treated on each side of the valuation date, who sets the rate and what the economist does with it, where double counting hides, how the past-loss schedule is built, how commercial and employment claims differ, and what each side should expect in the report.
+
+Sections: What prejudgment interest compensates; Past losses are brought forward, future losses are brought back; Who sets the rate, and what the economist does with it; Where double counting hides; How the past-loss schedule is built; Lost profits, contract, and employment claims; What each side should expect in the report
+
+Q: Does the forensic economist calculate prejudgment interest?
+A: Only where the venue allows it and counsel asks. Whether interest is awarded, from what date, at what rate, and on which elements are legal questions the venue answers, and in many venues the clerk computes it on the judgment. The economist's part is the past-loss schedule by year, in the dollars of each year with the dates of accrual, so that the interest can be applied to it, and where counsel asks for the computation the report names the rate, its source, and whether it is simple or compound.
+
+Q: Is prejudgment interest applied to future damages?
+A: No. Future losses have not yet been suffered, and the discounting that reduces them to present value already accounts for the time between the judgment and each future year. Prejudgment interest runs on the past losses, from the date each accrued to the judgment, and the two adjustments meet at the valuation date: the future stream is brought back to it and the past stream is brought forward to it, so the total is a single sum as of one date.
+
+Q: Can adding prejudgment interest to past lost earnings count inflation twice?
+A: It can, where the past earnings have been restated in the dollars of the valuation date and a nominal interest rate is then applied to them. A nominal rate already contains compensation for inflation, so the restatement and the rate compensate for the same price change twice. The schedule avoids it by stating each year's loss in the dollars of that year and applying the nominal rate from that year, or by restating the losses and applying a real rate, but not by mixing the two conventions.
+
+### Taxes in a Lost Earnings Claim
+URL: https://kweconomics.com/guides/taxes-in-lost-earnings-claims
+
+Taxes enter a lost earnings claim through one question: whether the earnings the plaintiff lost are measured before or after the income and payroll taxes that would have been withheld from them. An award for a personal physical injury is generally not taxed as income, so an award measured on gross earnings replaces income the plaintiff would have paid tax on with a sum the plaintiff keeps whole, while an award measured after tax replaces only what the plaintiff would have taken home. Which measure governs is a question of law that differs by venue and by the kind of claim, and counsel identifies it; the economist builds the measure the venue requires, states the tax assumptions behind it, and keeps the discount rate and the fringe benefits on the same basis as the earnings. This guide explains why the question arises, what each measure contains, how an after-tax projection is built, how fringe benefits and the discount rate interact with it, why employment awards are treated differently, where opposing reports go wrong, and what each side should expect.
+
+Sections: Why taxes come up in a lost earnings claim; The before-tax and the after-tax measure; How an after-tax projection is built; Taxes and fringe benefits; Employment awards are taxed differently; Taxes and the discount rate; Where opposing reports go wrong; What each side should expect in the report
+
+Q: Is a lost earnings award taxable to the plaintiff?
+A: For a personal physical injury, generally not: the federal income tax excludes damages received on account of such an injury, and most states follow. That exclusion is why the measure matters, since gross earnings would have been taxed and the award replacing them is not. An award of back pay or front pay in an employment claim is different: it is taxed as wages in the year received, so the gross measure is the one that makes the plaintiff whole there.
+
+Q: Should an after-tax earnings projection use an after-tax discount rate?
+A: Yes. The plaintiff who invests the award pays tax on the interest or dividends it earns, so the return the plaintiff actually receives is the after-tax yield, and a stream measured after tax is discounted at that yield. Gross earnings pair with the gross yield. Mixing the two, after-tax earnings discounted at the gross yield or gross earnings at the after-tax rate, moves the present value in a direction that has nothing to do with the loss, and the report states which basis it used for both.
+
+Q: Does the economist add a sum for the extra tax on a lump-sum back pay award?
+A: Only where the venue allows it and counsel asks. Several years of back pay received in one year can be taxed in a higher bracket than the wages would have reached year by year, and some courts have allowed an offsetting amount so the plaintiff is not left short by the tax on the award. The economist computes it by comparing the tax on the lump sum with the tax the wages would have borne in each year, applies it to the net award after mitigation, and shows it on its own line.
+
 ## Comparisons
 
 ### Forensic Economist vs. Forensic Accountant
@@ -2639,6 +2697,26 @@ A: Only where the framework says so. Most measure the survival action by the dec
 Q: Which claim carries the economic loss when the decedent had no dependents?
 A: The survival action, or a wrongful death claim measured for the estate, depending on the framework. With no one who lost support, the survivors' measure yields little, and the economic loss, if the venue recognizes one, is the estate's: the earnings the decedent would have kept after personal consumption, or the savings the decedent would have accumulated, projected over worklife and reduced to present value. Where the venue recognizes neither, the economic claim is limited to the interval between injury and death.
 
+### Income Approach vs. Market Approach
+URL: https://kweconomics.com/compare/income-approach-vs-market-approach
+
+Income Approach compared with Market Approach.
+
+When Income Approach applies: The income approach governs where the business's own prospects are the best evidence of its worth and where the record supports a projection: an established company with a history of earnings and a credible budget, a professional practice whose value is the stream its owner will draw from it, or a business whose comparables are so few or so different that a market multiple would be a guess dressed as a price. The discounted cash flow method carries a multi-period projection to a terminal value and discounts the whole; the capitalization of earnings method capitalizes a single normalized year where the company has reached a steady state. In a shareholder dispute venued in Delaware, where the courts have often relied on a discounted cash flow analysis when the record supports reliable projections, and in a divorce where the business is a closely held company with no market, the income approach is usually the primary method, and the business valuation guide explains how its inputs are stated so that each can be tested.
+
+When Market Approach applies: The market approach governs where buyers and sellers have spoken: an industry with many observable transactions in companies like the subject, a company that has itself sold stock in arm's length transactions near the valuation date, or a public company whose trading price is the market's own appraisal. It is also the approach a court or an opposing expert will ask about even where the income approach is primary, because a value that cannot be reconciled with what comparable companies sold for invites the question of why a buyer would pay it. Where the comparables are public companies, the multiples carry the basis of a freely traded minority interest and are adjusted for the subject's size and the interest's control and marketability, as the marketability discounts guide explains; where they are private sales, the prices usually reflect control and the whole company, and are adjusted the other way. The fair market value versus fair value comparison explains why the standard of value decides which of those adjustments the venue allows, and the business valuation service describes how the comparables are documented so that each can be examined.
+
+Where they overlap: In practice a valuation for litigation applies both approaches where the record allows and reconciles them, because each tests the other: an income value far above every comparable multiple suggests a projection or a discount rate that the market does not share, and a market value that the subject's own cash flows cannot support suggests comparables that are not comparable. The professional standards that govern valuation reports require the analyst to consider each of the recognized approaches and to explain why any was not used, so a report that applies one approach and is silent about the other has a gap the opposing expert will fill. The reconciliation is a judgment, weighted toward the approach whose inputs the record supports best, and the report states the weights and the reason for them rather than averaging the results. Both approaches value the same thing on the same date under the same standard of value and the same premise, going concern or liquidation, and both end with the same adjustments for control and marketability where the standard allows them; the valuation approaches method describes the third approach, the asset approach, that neither of these replaces where the business is worth more as a collection of assets than as an operation. The lost profits versus business valuation comparison explains how a valuation under either approach differs from a damages claim for the profits a business lost.
+
+Q: Can a litigation valuation use both the income approach and the market approach?
+A: Yes, and the professional standards expect the analyst to consider every recognized approach and to explain why any was set aside. Where the record supports both, the report presents each value, reconciles them with stated weights, and explains the weighting by the quality of each approach's inputs; where the comparables are too few or too different, the report says so and relies on the income approach, with the market evidence kept as a check rather than discarded.
+
+Q: Why do the income approach and the market approach produce different values for the same business?
+A: Because they rest on different evidence: the income approach on the subject's own expected cash flows and the risk of receiving them, the market approach on what buyers paid for other companies that resemble the subject only in part. A gap between them means that the projection, the discount rate, the comparables, or the adjustments differ from what the other approach implies, and the reconciliation is where the analyst explains which evidence the record supports better.
+
+Q: Which approach do courts prefer in a shareholder or divorce valuation?
+A: Neither as a rule. Courts have accepted both and have criticized each where its inputs were weak: a discounted cash flow built on management projections prepared for the litigation, or a market multiple drawn from companies many times the subject's size. The approach a court credits is the one whose inputs the record supports, which is why the report documents the projection or the comparables in enough detail that the court can see what each value rests on.
+
 ## Knowledge Center
 
 ### Guide to Economic Damages
@@ -2747,6 +2825,13 @@ URL: https://kweconomics.com/insights/what-quickbooks-exports-add-to-a-lost-prof
 Published: 2026-11-30
 
 Most small and mid-sized businesses keep their books in QuickBooks or a similar accounting program, and the printed general ledger is a report the program generates, not the record itself. The export of the company file carries what the report leaves out: every transaction with the user who entered it and the date it was last changed, the audit trail of edits and deletions, the customer, item, and class detail behind each posting, the reconciliation history, and both the accrual and the cash view of the same entries. This post explains what each of those adds to a lost profits claim, what the export cannot show, and which records to produce with it.
+
+### What Personnel Files Add to an Employment Damages Claim
+URL: https://kweconomics.com/insights/what-personnel-files-add-to-an-employment-damages-claim
+
+Published: 2026-12-07
+
+The personnel file is the employer's own record of the employment: the offer letter and the pay rate it set, every raise and the review that preceded it, the promotions and the ones passed over, the discipline and the warnings, the benefit elections, and the separation documents. In an employment damages claim it fixes the earnings base, the path the earnings were on, and the dates that bound the back pay period, and in an injury claim it supplies the career history the projection rests on. This post explains what each part of the file adds, what the file cannot show, and which records to produce with it.
 
 ## White Papers
 

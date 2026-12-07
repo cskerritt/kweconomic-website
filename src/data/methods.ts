@@ -1030,6 +1030,60 @@ export const methods: Methodology[] = [
     ],
     sources: refsToSources(["TREASURY_YIELD","BLS_ECI","BLS_CPI","JONES_LAUGHLIN_PFEIFER","KACZKOWSKI_V_BOLUBASZ"]),
   },
+  // Wave 10 (2026-12-07), editorial batch 10: the published table the life
+  // expectancy horizon is read from, how it is built, which edition and row
+  // are read, and the two conventions for carrying a stream over it. The
+  // adjustments guide covers the medical opinion; this page covers the table.
+  {
+    slug: "life-expectancy-tables",
+    name: "Life Expectancy Tables",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    metaDescription: "The national life tables give the expected years of life remaining at each age; the economist reads the horizon for care, services, and support from them.",
+    summary:
+      "A life table is a statistical table that follows a hypothetical population from birth, applying the death rates observed at each age in a reference year, and reports for every age the probability of dying before the next birthday, the number still alive, and the expected years of life remaining. The federal vital statistics agency publishes the national tables each year by age and sex, and in some editions by population group, from the death certificates and the population estimates of the reference year. In a damages report the table supplies the horizon for every loss that continues as long as the person lives, and the survivorship column supplies the probabilities that weight a stream presented as an expected value. The economist reads the current edition at the person's exact age on the valuation date, states the row and the edition, departs from the table only on a medical opinion in the record, and keeps the life horizon distinct from the shorter worklife horizon that governs earnings.",
+    whenUsed:
+      "The life table supplies the horizon for every stream in a damages report that continues as long as the person lives rather than as long as the person works: the replacement cost of [[/services/household-services-valuation|household services]], which runs past retirement; the cost of future care in a [[/services/personal-injury-economic-damages|personal injury]] claim and the [[/services/life-care-plan-cost-projection|life care plan cost projection]] that prices it; the support a decedent would have provided from retirement income in a [[/services/wrongful-death-economic-loss|wrongful death]] claim, over the decedent's expectancy and each survivor's; and the survival probabilities that weight any stream presented as an expected value rather than run to a fixed horizon. Earnings run over the shorter [[/methods/worklife-expectancy|worklife expectancy]], and the two horizons are kept distinct in the report. The [[/guides/life-expectancy-adjustments-after-injury|life expectancy adjustments guide]] explains how a medical opinion of reduced expectancy is applied to the table value; this page is about the table itself, how it is built, which edition is read, and how the row is chosen. In a [[/case-types/wrongful-death/texas|wrongful death matter venued in Texas]], or anywhere, the table is the first source the report names, and the horizon for the services and the support streams is read from it before anything else is computed.",
+    steps: [
+      "Identify the current edition of the national life tables published by the federal vital statistics agency, record its reference year and release date, and confirm that no later edition has superseded it on the valuation date",
+      "Fix the facts the row depends on: the person's exact age on the valuation date, the sex the table is stratified by, and, where the tables are published separately by population group, the table counsel has asked the report to use and the alternative to present",
+      "Read the expectation of life at the person's age from the chosen table, which is the average remaining years for people of that age under the death rates of the reference year, and compute the horizon date by adding it to the valuation date",
+      "Where a stream is presented as an expected value rather than run to a fixed horizon, read the survivorship column, compute the probability of surviving from the person's age to each future year, and weight that year's loss by it",
+      "Where a medical opinion in the record reduces the expectancy, apply it as stated, by years lost, by expectancy to a stated age, or as a proportion, and state how the survival curve was adjusted where the stream is survival-weighted",
+      "State the table, the edition, the row, the horizon date, and the convention for carrying each stream in the report, so the other side can reproduce every figure from the same published table",
+    ],
+    dataSources: [
+      "The current United States life tables published by the National Center for Health Statistics, by age, sex, and population group, with the reference year the death rates were drawn from",
+      "The agency's life table program page, where each new edition is released and the prior editions are archived, for confirming the current edition on the valuation date",
+      "The person's date of birth and the valuation date, from the record, for the exact age at which the table is read",
+      "Medical opinions in the record on life expectancy, for any departure from the table value",
+      "Published worklife tables, for the earnings horizon the life expectancy horizon is kept distinct from",
+    ],
+    limitations:
+      "A life table reports an average over a population, not a prediction for the one person in the case, and about half of the people at any age will outlive the expectancy it states; the report presents it as the expected value it is, and the survival-weighted stream shows the distribution the single horizon hides. The period table applies the death rates of one recent year to every future age, so it assumes that mortality will neither improve nor worsen over the person's remaining life, an assumption that has understated longevity for most of the past century; a cohort projection corrects for expected improvement, but the national tables are published as period tables, and a report that adjusts for improvement is adding a projection the table does not contain and has to say so. The tables are stratified by age and sex and, in some editions, by population group, and by nothing else: a person's health, occupation, income, and habits are not in the row, and the economist does not adjust for them without a medical opinion in the record. The tables are also revised as each year's mortality data are compiled, and an edition read at the date of injury can be superseded by the valuation date, so the report names the edition and the date it was current. None of this is a reason to depart from the table; it is the reason the report states exactly how the table was used.",
+    admissibilityHistory:
+      "Life expectancy read from the national life tables is among the least contested inputs in a damages report, and courts in every framework have admitted it as the basis for the horizon of future losses; the tables themselves are routinely noticed as published government statistics, and juries in many venues are instructed on the expectancy from them. Challenges reach the use of the table rather than the table: an expectancy read at the age at injury rather than the age at trial, a superseded edition, a horizon applied to the wrong stream, earnings carried to life expectancy instead of worklife, or a reduction in expectancy that the economist derived from the medical literature rather than from a medical opinion in the record, which courts have treated as a medical opinion the economist is not qualified to give. A report that names the edition and the row, keeps the two horizons distinct, and applies any reduction from the medical evidence as stated has generally been examined on cross rather than excluded, and the [[/compare/wrongful-death-vs-survival-damages|wrongful death versus survival damages]] comparison and the [[/methods/personal-consumption-tables|personal consumption method]] describe the streams in a death claim that the table's horizon governs.",
+    relevantServices: ["personal-injury-economic-damages","wrongful-death-economic-loss","household-services-valuation","life-care-plan-cost-projection"],
+    faqs: [
+      {
+        question: "What is the difference between a period life table and a cohort life table?",
+        answer:
+          "A period table applies the death rates observed in a single recent year to every age, as if those rates would hold for the rest of the person's life, and it is the form in which the national tables are published. A cohort table follows the people born in one year through their actual and projected mortality, so it builds in the improvement in death rates a person is expected to see over a lifetime, and it reports a longer expectancy. Most reports use the period table as published and say so; one that adjusts for projected improvement states the adjustment and its source.",
+      },
+      {
+        question: "Why is the life table read at the person's age on the valuation date rather than at the date of injury?",
+        answer:
+          "Because the horizon measures the years of life remaining from the date the losses are valued, and a person who has already lived from the injury to the trial has a different expectancy at the older age, usually a later horizon date, since the table's expectancy declines by less than a year for each year lived. Reading the row at the age at injury and adding it to the valuation date compresses the horizon by the years that passed in between, and the report states the age it read and the date it read it at.",
+      },
+      {
+        question: "Does the life table say when the plaintiff will die?",
+        answer:
+          "No. It reports the average years remaining for people of that age and sex under the reference year's death rates, and about half of them will live longer than the average and half shorter. The report uses the expectancy as the expected horizon for the streams that run over life, or weights each future year by the probability of surviving to it, and either way presents a statistical expectation rather than a prediction about one person.",
+      },
+    ],
+    sources: refsToSources(["NCHS_LIFE_TABLES","CDC_LIFE_TABLES","SKOOG_CIECKA_KRUEGER_2011"]),
+  },
 ];
 
 export function getMethod(slug: string): Methodology | undefined {

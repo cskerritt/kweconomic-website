@@ -1185,6 +1185,70 @@ export const comparisons: Comparison[] = [
       { title: "Personal Consumption Deduction", href: "/methods/personal-consumption-tables", description: "The tables and the household basis." },
     ],
   },
+  // Wave 10 (2026-12-07), editorial batch 10: the two valuation approaches
+  // that rest on evidence rather than on the balance sheet, what each rests
+  // on, where each is strongest, and why a litigation valuation applies and
+  // reconciles both where the record allows.
+  {
+    slug: "income-approach-vs-market-approach",
+    title: "Income Approach vs. Market Approach",
+    answer:
+      "The income approach values a business from the cash flows it is expected to earn; the market approach values it from the prices paid for comparable companies.",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    a: {
+      label: "Income Approach",
+      summary:
+        "The income approach values a business, or an interest in it, as the present value of the economic benefits it is expected to produce for its owner: the cash flows or earnings projected over a period, discounted at a rate that reflects the risk of receiving them, or a single normalized year capitalized at a rate net of expected growth. Its inputs come from the company's own records, the historical statements, the budgets, and the owner's compensation and perquisites that have to be normalized, and from the capital markets, where the rates of return that build the discount rate are observed. The [[/methods/discounted-cash-flow|discounted cash flow]] and [[/methods/capitalization-of-earnings|capitalization of earnings]] methods are its two forms.",
+      url: "/methods/discounted-cash-flow",
+    },
+    b: {
+      label: "Market Approach",
+      summary:
+        "The market approach values a business by reference to the prices at which comparable businesses, or comparable interests in them, have changed hands: the trading prices of public companies in the same industry, the reported prices of private company sales, and prior transactions in the subject company's own stock. Each price is expressed as a multiple of a financial measure, revenue, earnings, or cash flow, and the multiple is applied to the subject's measure after adjustments for the differences in size, growth, risk, and the rights that attach to the interest. The [[/methods/business-valuation-approaches|valuation approaches method]] describes where it sits among the three recognized approaches.",
+      url: "/methods/business-valuation-approaches",
+    },
+    rows: [
+      { dimension: "What it rests on", a: "The subject company's own expected economic benefits", b: "Prices other buyers have paid for comparable companies or interests" },
+      { dimension: "Principal inputs", a: "Projected or normalized cash flows and a discount or capitalization rate", b: "Comparable transaction or trading prices and the multiples derived from them" },
+      { dimension: "Where the data come from", a: "The company's statements, budgets, and records; capital market rates of return", b: "Public company filings and prices; private transaction databases; the company's own prior sales of stock" },
+      { dimension: "The judgment that moves the value most", a: "The projection and the discount rate, each a forecast about risk and growth", b: "The selection of comparables and the adjustment of their multiples to the subject" },
+      { dimension: "Control and marketability", a: "Depends on whether the cash flows are a controlling or a minority stream; marketability adjusted separately", b: "Public multiples carry a marketable minority basis; private sale prices usually carry control; each is adjusted toward the interest valued" },
+      { dimension: "Where it is strongest", a: "A company with a stable record or a defensible forecast and few true comparables", b: "An industry with many observable transactions and a subject that resembles them" },
+      { dimension: "Where it is weakest", a: "A start-up, or a company whose future turns on events the forecast cannot support", b: "A unique business, a thin market, or comparables that differ from the subject in size and risk" },
+      { dimension: "How it is tested on cross", a: "Each projection input and each component of the discount rate against the record and the published rates", b: "Each comparable's fit to the subject and each adjustment to its multiple" },
+    ],
+    whenUseA:
+      "The income approach governs where the business's own prospects are the best evidence of its worth and where the record supports a projection: an established company with a history of earnings and a credible budget, a professional practice whose value is the stream its owner will draw from it, or a business whose comparables are so few or so different that a market multiple would be a guess dressed as a price. The [[/methods/discounted-cash-flow|discounted cash flow method]] carries a multi-period projection to a terminal value and discounts the whole; the [[/methods/capitalization-of-earnings|capitalization of earnings method]] capitalizes a single normalized year where the company has reached a steady state. In a [[/case-types/partnership-and-shareholder-dispute/delaware|shareholder dispute venued in Delaware]], where the courts have often relied on a discounted cash flow analysis when the record supports reliable projections, and in a [[/services/divorce-and-marital-financial-analysis|divorce]] where the business is a closely held company with no market, the income approach is usually the primary method, and the [[/guides/business-valuation-in-litigation|business valuation guide]] explains how its inputs are stated so that each can be tested.",
+    whenUseB:
+      "The market approach governs where buyers and sellers have spoken: an industry with many observable transactions in companies like the subject, a company that has itself sold stock in arm's length transactions near the valuation date, or a public company whose trading price is the market's own appraisal. It is also the approach a court or an opposing expert will ask about even where the income approach is primary, because a value that cannot be reconciled with what comparable companies sold for invites the question of why a buyer would pay it. Where the comparables are public companies, the multiples carry the basis of a freely traded minority interest and are adjusted for the subject's size and the interest's control and marketability, as the [[/guides/discounts-for-lack-of-marketability|marketability discounts guide]] explains; where they are private sales, the prices usually reflect control and the whole company, and are adjusted the other way. The [[/compare/fair-market-value-vs-fair-value|fair market value versus fair value]] comparison explains why the standard of value decides which of those adjustments the venue allows, and the [[/services/business-valuation|business valuation]] service describes how the comparables are documented so that each can be examined.",
+    overlap:
+      "In practice a valuation for litigation applies both approaches where the record allows and reconciles them, because each tests the other: an income value far above every comparable multiple suggests a projection or a discount rate that the market does not share, and a market value that the subject's own cash flows cannot support suggests comparables that are not comparable. The professional standards that govern valuation reports require the analyst to consider each of the recognized approaches and to explain why any was not used, so a report that applies one approach and is silent about the other has a gap the opposing expert will fill. The reconciliation is a judgment, weighted toward the approach whose inputs the record supports best, and the report states the weights and the reason for them rather than averaging the results. Both approaches value the same thing on the same date under the same standard of value and the same premise, going concern or liquidation, and both end with the same adjustments for control and marketability where the standard allows them; the [[/methods/business-valuation-approaches|valuation approaches method]] describes the third approach, the asset approach, that neither of these replaces where the business is worth more as a collection of assets than as an operation. The [[/compare/lost-profits-vs-business-valuation|lost profits versus business valuation]] comparison explains how a valuation under either approach differs from a damages claim for the profits a business lost.",
+    faqs: [
+      {
+        question: "Can a litigation valuation use both the income approach and the market approach?",
+        answer:
+          "Yes, and the professional standards expect the analyst to consider every recognized approach and to explain why any was set aside. Where the record supports both, the report presents each value, reconciles them with stated weights, and explains the weighting by the quality of each approach's inputs; where the comparables are too few or too different, the report says so and relies on the income approach, with the market evidence kept as a check rather than discarded.",
+      },
+      {
+        question: "Why do the income approach and the market approach produce different values for the same business?",
+        answer:
+          "Because they rest on different evidence: the income approach on the subject's own expected cash flows and the risk of receiving them, the market approach on what buyers paid for other companies that resemble the subject only in part. A gap between them means that the projection, the discount rate, the comparables, or the adjustments differ from what the other approach implies, and the reconciliation is where the analyst explains which evidence the record supports better.",
+      },
+      {
+        question: "Which approach do courts prefer in a shareholder or divorce valuation?",
+        answer:
+          "Neither as a rule. Courts have accepted both and have criticized each where its inputs were weak: a discounted cash flow built on management projections prepared for the litigation, or a market multiple drawn from companies many times the subject's size. The approach a court credits is the one whose inputs the record supports, which is why the report documents the projection or the comparables in enough detail that the court can see what each value rests on.",
+      },
+    ],
+    sources: refsToSources(["AICPA_SSVS1","NACVA_STANDARDS"]),
+    related: [
+      { title: "Business Valuation Approaches", href: "/methods/business-valuation-approaches", description: "Where the two approaches sit among the three recognized ones." },
+      { title: "Discounted Cash Flow", href: "/methods/discounted-cash-flow", description: "The multi-period form of the income approach." },
+      { title: "Business Valuation in Litigation", href: "/guides/business-valuation-in-litigation", description: "How a valuation report is built and tested for a court." },
+    ],
+  },
 ];
 
 export function getComparison(slug: string): Comparison | undefined {

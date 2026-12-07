@@ -2703,6 +2703,175 @@ export const guides: Guide[] = [
       { title: "Personal Injury Economic Damages", href: "/services/personal-injury-economic-damages" },
     ],
   },
+  // Wave 10 (2026-12-07), editorial batch 10: the time-value correction on the
+  // past side of the valuation date, kept apart from the discounting on the
+  // future side and from the wage growth and inflation it can double count.
+  // The rate, the start date, and the elements it reaches are the venue's.
+  {
+    slug: "prejudgment-interest-in-damages",
+    title: "Prejudgment Interest in a Damages Claim",
+    metaDescription: "Prejudgment interest compensates for the delay between a past loss and the judgment; here is how the economist keeps it apart from discounting and growth.",
+    tldr:
+      "Prejudgment interest is the amount added to a damages award to compensate for the time between the date a loss was suffered and the date of the judgment that pays for it, and it is the mirror image of present value discounting: discounting brings future losses back to the valuation date, and prejudgment interest brings past losses forward to it. Whether it is awarded, from what date, at what rate, and on which elements of the damages are questions of law the venue answers, and counsel identifies the rule; the economist's work is to build the past-loss schedule so that the interest can be applied to it without counting the time value of money twice. This guide explains what prejudgment interest compensates, how past and future losses are treated on each side of the valuation date, who sets the rate and what the economist does with it, where double counting hides, how the past-loss schedule is built, how commercial and employment claims differ, and what each side should expect in the report.",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    sections: [
+      {
+        id: "what-it-compensates",
+        heading: "What prejudgment interest compensates",
+        bodyHtml:
+          "<p>Prejudgment interest is compensation for delay. A person who lost earnings three years before trial has been without that money for three years, and a judgment that pays the earnings in the nominal amount lost, with nothing for the interval, pays less than the loss, because money received later is worth less than the same sum received when it was due. The interest is the law's correction for that interval, and it belongs to the damages side of the case rather than to the costs: it is part of making the plaintiff whole, not a penalty for the defendant's delay, although some frameworks also use it to discourage delay in settlement.</p><p>It is a creature of the venue. Some frameworks award it as of right on liquidated sums, some leave it to the court's discretion, some provide it by statute at a fixed rate from a fixed date, and some exclude it from particular categories of damages, personal injury awards or non-economic damages for example. The rate, the date it begins to run, whether it is simple or compounded, and whether it reaches the whole award or only the past economic loss are each decided by the venue's law, and counsel identifies the rule before the report is written. The economist does not decide any of those questions; what the economist does is present the past losses in a form the rule can be applied to.</p>",
+      },
+      {
+        id: "the-two-directions-of-time",
+        heading: "Past losses are brought forward, future losses are brought back",
+        bodyHtml:
+          "<p>A damages report fixes a valuation date, usually the expected date of trial or judgment, and every loss is expressed as of that date. Losses that will occur after it are reduced to present value, because a sum paid now can be invested and will grow to the future amount by the time the loss would have occurred; the <a href=\"/methods/present-value-and-discounting\">present value method</a> describes the discounting that does this. Losses that occurred before the valuation date are the other case: the plaintiff has already been without the money, and the sum that makes the plaintiff whole is the loss plus what it would have earned in the interval. Prejudgment interest is that addition, and it is applied to the past losses only, because the future losses have not yet been suffered and the discounting already accounts for the time between the judgment and each future year.</p><p>The symmetry is the point to hold on to. A report that discounts the future stream to the valuation date and also brings the past stream forward to it has treated time consistently on both sides, and the total is a single sum as of one date. A report that discounts the future but leaves the past in nominal amounts has treated the two sides differently, understating the past by the interest the plaintiff did without, and a report that brings the past forward with interest but does not discount the future has overstated the future. Each side of the valuation date gets its own correction, and the correction runs in the direction the date requires.</p>",
+      },
+      {
+        id: "who-sets-the-rate",
+        heading: "Who sets the rate, and what the economist does with it",
+        bodyHtml:
+          "<p>The rate is a legal question before it is an economic one. Where the venue fixes the rate by statute, at a stated percentage or by reference to a published yield, the economist applies the statutory rate where counsel asks for the computation and otherwise leaves it to the court, since in many venues the clerk computes the interest on the judgment and the report should not present a figure the court will recompute. Where the venue leaves the rate to the court's discretion, or to the evidence, the economist can offer an economic rate: the yield the plaintiff could have earned on a safe investment over the interval, read from the published government securities yields for the relevant period, or a rate that reflects the cost the plaintiff bore in going without the money. The report states which rate it applied, where it came from, and that the choice is the court's.</p><p>Simple or compound is the next question, and again the venue answers it. A statutory rate is usually simple unless the statute says otherwise; an economic rate is compound by nature, since an investor earns interest on reinvested interest, and a report that applies a market rate on a simple basis has understated the time value it claims to measure. The report says which it used. Where counsel instructs that interest is to be left to the court entirely, the report presents the past losses by year, in the dollars of the year in which they occurred, with the date each accrued, so that the court or the clerk can apply whatever rate and basis the law provides without a new calculation from the economist.</p>",
+      },
+      {
+        id: "where-double-counting-hides",
+        heading: "Where double counting hides",
+        bodyHtml:
+          "<p>Interest and inflation overlap, and the overlap is where errors enter. A past loss can be stated in the dollars of the year it occurred, which is the historical amount the plaintiff did not receive, or restated in the dollars of the valuation date, which is the historical amount adjusted for the change in prices since. A nominal interest rate, the kind a statute states or a government security pays, already contains compensation for expected inflation; applying it to a past loss stated in historical dollars compensates for both the inflation and the real return the plaintiff forwent, which is correct. Applying the same nominal rate to a past loss that has already been restated in current dollars compensates for the inflation twice, once in the restatement and once inside the rate, and the schedule is overstated by that amount. The <a href=\"/compare/nominal-vs-real-discount-rates\">nominal versus real discount rates</a> comparison describes the same consistency rule on the future side; it applies to the past side with the same force.</p><p>The second overlap is between interest and growth. The earnings a plaintiff would have received in past years are projected from the earnings base at the growth rate the record supports, and the growth already carries each year's earnings to the level that year would have paid; the interest then carries each year's amount forward to the valuation date. The two are different adjustments and both belong on the schedule, but a report that grows the past earnings to the valuation date's wage level and then also applies interest from each year has carried the wage growth twice, because wage growth over a period contains the inflation that the interest rate also contains. The <a href=\"/methods/wage-growth-and-earnings-projection\">wage growth method</a> describes the first adjustment; the past-loss schedule applies it to the year the earnings would have been paid, not to the valuation date, and lets the interest do the rest.</p>",
+      },
+      {
+        id: "building-the-past-loss-schedule",
+        heading: "How the past-loss schedule is built",
+        bodyHtml:
+          "<p>The schedule runs year by year from the date of loss to the valuation date. For each year it states the earnings the person would have received, built from the base and the growth rate the <a href=\"/guides/how-lost-earnings-are-calculated\">lost earnings guide</a> describes; the earnings the person actually received, from the pay records, the wage forms, and the returns; any offset the venue requires, such as benefits received in place of earnings where the collateral source rule does not exclude them; and the net loss for the year. Fringe benefits are carried on the same lines where they are part of the claim, and the <a href=\"/services/lost-earnings-and-earning-capacity\">lost earnings and earning capacity</a> analysis treats the past period as the part of the claim the record can prove most exactly, since the earnings that were and were not received are documented rather than projected.</p><p>Interest, where the economist computes it, is then applied to each year's net loss from the date it accrued. A loss spread across a year is conventionally treated as accruing at the midpoint of the year, so that the interest runs for half the year on that year's loss and for the full intervening years thereafter, and the report states the convention. The result is a column of past losses with interest beside a column without, and a total of each, so that the court can adopt the figure the venue's rule allows. The future stream, discounted to the same valuation date, is shown separately, and the report's total is the sum of the two, each stated as of the one date.</p>",
+      },
+      {
+        id: "commercial-and-employment-claims",
+        heading: "Lost profits, contract, and employment claims",
+        bodyHtml:
+          "<p>In a <a href=\"/services/lost-profits-and-commercial-damages\">lost profits</a> or contract claim the interest question is often answered by the contract itself, which may state a rate for sums overdue, or by a statute that provides interest on liquidated commercial debts from the date each fell due. Where the claim is for profits the business would have earned, the losses accrue over the loss period as the profits would have been earned, and the schedule runs by month or quarter rather than by year where the records support it; the interest then runs from each period to the judgment. In a <a href=\"/case-types/commercial-contract-dispute/new-jersey\">commercial contract dispute venued in New Jersey</a>, or anywhere, whether the lost profits are liquidated enough to carry interest as of right, or carry it only in the court's discretion, is a question counsel settles and the report accommodates by presenting the past profits by period with the dates.</p><p>In an <a href=\"/services/employment-and-wage-loss-damages\">employment claim</a> the back pay period runs from the adverse action to the judgment, and interest on back pay is awarded under most frameworks to make the award whole, often at a rate the statute or the agency's practice supplies. The <a href=\"/compare/back-pay-vs-front-pay\">back pay versus front pay</a> comparison places the two periods on either side of the judgment: back pay is the past stream, carried forward with interest, and front pay is the future stream, discounted back. Mitigation earnings reduce the back pay in the year they were earned before any interest is applied, as the <a href=\"/guides/mitigation-in-employment-cases\">mitigation guide</a> explains, and a report that applies interest to the gross back pay and deducts the mitigation afterward has given the plaintiff interest on earnings the plaintiff received.</p>",
+      },
+      {
+        id: "what-each-side-should-expect",
+        heading: "What each side should expect in the report",
+        bodyHtml:
+          "<p>Each side should expect a past-loss schedule by year, in the dollars of each year, with the dates of accrual stated, the actual earnings and the offsets deducted in the year they occurred, and the future stream discounted separately to the same valuation date. Where interest is computed, the report names the rate and its source, states whether it is simple or compound and from what date it runs, and shows the past total with and without it. Where interest is left to the court, the report says so and presents the schedule in the form the court's computation needs. The report does not take a position on whether the venue allows the interest; that is counsel's and the court's.</p><p>The defense economist's review asks the same questions from the other side: whether the past losses are in historical dollars or restated ones, and whether the rate applied matches that choice; whether the growth and the interest overlap; whether the mitigation and the offsets were deducted before the interest ran; whether the interest reaches elements the venue excludes; and whether the rate is the one the venue provides. The <a href=\"/guides/how-to-rebut-an-economic-damages-report\">rebuttal guide</a> lists the general questions, and the interest schedule is one of the places a precise-looking report can carry a quiet overstatement, since an extra percentage point compounded over several years of past loss moves the total without changing a single input the reader is looking at.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Does the forensic economist calculate prejudgment interest?",
+        answer:
+          "Only where the venue allows it and counsel asks. Whether interest is awarded, from what date, at what rate, and on which elements are legal questions the venue answers, and in many venues the clerk computes it on the judgment. The economist's part is the past-loss schedule by year, in the dollars of each year with the dates of accrual, so that the interest can be applied to it, and where counsel asks for the computation the report names the rate, its source, and whether it is simple or compound.",
+      },
+      {
+        question: "Is prejudgment interest applied to future damages?",
+        answer:
+          "No. Future losses have not yet been suffered, and the discounting that reduces them to present value already accounts for the time between the judgment and each future year. Prejudgment interest runs on the past losses, from the date each accrued to the judgment, and the two adjustments meet at the valuation date: the future stream is brought back to it and the past stream is brought forward to it, so the total is a single sum as of one date.",
+      },
+      {
+        question: "Can adding prejudgment interest to past lost earnings count inflation twice?",
+        answer:
+          "It can, where the past earnings have been restated in the dollars of the valuation date and a nominal interest rate is then applied to them. A nominal rate already contains compensation for inflation, so the restatement and the rate compensate for the same price change twice. The schedule avoids it by stating each year's loss in the dollars of that year and applying the nominal rate from that year, or by restating the losses and applying a real rate, but not by mixing the two conventions.",
+      },
+    ],
+    sources: refsToSources(["TREASURY_YIELD","BLS_CPI","BLS_ECI","JONES_LAUGHLIN_PFEIFER"]),
+    related: [
+      { title: "Present Value and Discounting", href: "/methods/present-value-and-discounting" },
+      { title: "Nominal vs. Real Discount Rates", href: "/compare/nominal-vs-real-discount-rates" },
+      { title: "Lost Earnings and Earning Capacity", href: "/services/lost-earnings-and-earning-capacity" },
+    ],
+  },
+  // Wave 10 (2026-12-07), editorial batch 10: the before-tax and after-tax
+  // measures of lost earnings, which the venue and the kind of claim choose
+  // between, and the consistency the choice imposes on the benefits and the
+  // discount rate. The economist applies the published rules and offers no
+  // tax opinion.
+  {
+    slug: "taxes-in-lost-earnings-claims",
+    title: "Taxes in a Lost Earnings Claim",
+    metaDescription: "Whether lost earnings are measured before or after tax is a venue question; here is how the economist builds each measure and keeps the rate consistent with it.",
+    tldr:
+      "Taxes enter a lost earnings claim through one question: whether the earnings the plaintiff lost are measured before or after the income and payroll taxes that would have been withheld from them. An award for a personal physical injury is generally not taxed as income, so an award measured on gross earnings replaces income the plaintiff would have paid tax on with a sum the plaintiff keeps whole, while an award measured after tax replaces only what the plaintiff would have taken home. Which measure governs is a question of law that differs by venue and by the kind of claim, and counsel identifies it; the economist builds the measure the venue requires, states the tax assumptions behind it, and keeps the discount rate and the fringe benefits on the same basis as the earnings. This guide explains why the question arises, what each measure contains, how an after-tax projection is built, how fringe benefits and the discount rate interact with it, why employment awards are treated differently, where opposing reports go wrong, and what each side should expect.",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-07",
+    dateModified: "2026-12-07",
+    sections: [
+      {
+        id: "why-the-question-arises",
+        heading: "Why taxes come up in a lost earnings claim",
+        bodyHtml:
+          "<p>Earnings are taxed and most damages awards for personal injury are not. Under the federal income tax, damages received on account of a personal physical injury or physical sickness are excluded from gross income, and most states follow the federal rule, so the plaintiff who receives an award for lost earnings keeps the whole of it, while the earnings it replaces would have arrived net of income tax and the employee's share of payroll tax. An award measured on gross earnings therefore gives the plaintiff more purchasing power than the earnings would have provided, by the amount of the tax that would have been withheld, and an award measured on after-tax earnings gives the plaintiff what the earnings would actually have put in hand.</p><p>Which measure the law requires is the question, and the frameworks answer it differently. In claims under certain federal statutes, the Supreme Court has held that the measure is after-tax earnings and that the jury may be told the award is not taxable, reasoning that the plaintiff is to be made whole and not more than whole. Most state courts, by contrast, measure the loss on gross earnings and do not instruct the jury on the tax treatment of the award, on the view that the tax consequences are too speculative or that the exclusion is a benefit the legislature meant the plaintiff to have; a minority require an after-tax measure or allow evidence of it. Counsel identifies the rule for the venue and the claim, and the <a href=\"/guides/how-lost-earnings-are-calculated\">lost earnings guide</a> treats the choice as one of the framework decisions made before the calculation begins.</p>",
+      },
+      {
+        id: "the-two-measures",
+        heading: "The before-tax and the after-tax measure",
+        bodyHtml:
+          "<p>The before-tax measure is the gross earnings: wages, salary, overtime, bonuses, and commissions as the employer paid them, read from the wage forms and the pay records, projected forward at the growth rate the record supports. It is the measure the <a href=\"/compare/gross-vs-net-earnings\">gross versus net earnings</a> comparison describes on its first side, and it has the virtue of resting on figures the records state directly. The after-tax measure starts from the same gross figure and deducts the federal income tax, the state and local income tax where the person would have paid them, and the employee's share of the payroll taxes that fund the federal retirement and health programs, leaving the amount the person would have taken home before any voluntary deductions.</p><p>The deduction is of taxes the person would have paid, not taxes anyone will pay on the award, and the two are different. The employer's share of payroll tax is not deducted, because the employee never received it; it is a cost of employment that belongs, where it is claimed at all, in the fringe benefit analysis. Deferrals the person elected, to a retirement plan or a health account, are not taxes and are not deducted in arriving at after-tax earnings; they are part of the earnings the person chose to save, and the <a href=\"/insights/what-tax-returns-add-to-a-lost-earnings-claim\">tax returns post</a> explains how the return separates the taxes paid from the elections made.</p>",
+      },
+      {
+        id: "building-an-after-tax-projection",
+        heading: "How an after-tax projection is built",
+        bodyHtml:
+          "<p>An after-tax projection applies the tax law to each year's projected gross earnings. The economist states the filing status and the dependents the record supports, applies the standard deduction or the itemized deductions the returns show, computes the federal income tax under the rate schedule in force, adds the state and local income tax under the rules of the state the person would have worked in, and adds the employee's share of payroll tax at the rates and wage ceilings that apply. The result for each year is the earnings the person would have kept, and the projection carries that figure forward in place of the gross one.</p><p>Two conventions govern the future years. The first applies the tax law as it stands on the valuation date to every future year, indexing the brackets and the deductions as the law provides, on the ground that the economist cannot predict future legislation and should not try. The second applies scheduled changes the law already contains, where a provision is set to expire or a rate to change on a stated date. Either is defensible if stated; what is not defensible is a projection that assumes a tax law no statute contains. The economist is not offering a tax opinion and says so: the computation applies the published rules to the projected figures under stated assumptions about the person's circumstances, and a change in those assumptions, a marriage or a move to a state without an income tax, changes the result and is shown where the record supports it.</p>",
+      },
+      {
+        id: "fringe-benefits-and-taxes",
+        heading: "Taxes and fringe benefits",
+        bodyHtml:
+          "<p>Fringe benefits complicate the after-tax measure because most of them were never taxed. The employer's contribution to health insurance, its contribution to a retirement plan, and its share of payroll tax are each a cost of employing the person that the person never saw as taxable income, so an after-tax earnings figure that deducts tax from the wages and then adds the untaxed benefits at their full cost is consistent, and one that applies a tax rate to the benefits as well as the wages has deducted a tax the person would not have paid. The <a href=\"/methods/fringe-benefits-valuation\">fringe benefits method</a> values the employer contributions separately for this reason, and the report states, for each component, whether it is a taxed wage or an untaxed benefit.</p><p>Retirement contributions carry a further wrinkle, since the contribution is untaxed when made and the distribution is taxed when received, often at a lower rate in retirement. A full after-tax treatment either values the contribution net of the tax that would eventually be paid on it or states that the deferral has been treated as untaxed; the report chooses one and says which. On the before-tax side none of this arises, which is one reason most state frameworks have stayed with the gross measure, and a report that mixes the two, gross wages with after-tax benefits or the reverse, has produced a figure that is neither measure.</p>",
+      },
+      {
+        id: "employment-awards",
+        heading: "Employment awards are taxed differently",
+        bodyHtml:
+          "<p>The exclusion for personal physical injury awards does not reach an award for lost wages in an employment claim. Back pay and front pay recovered for discrimination, retaliation, or wrongful discharge are taxable to the plaintiff as wages in the year the award is received, and the employer withholds on them as it would on a paycheck. The measure in an <a href=\"/services/employment-and-wage-loss-damages\">employment claim</a> is therefore the gross earnings, because the plaintiff will pay the tax on the award as the plaintiff would have paid it on the wages, and an after-tax measure would tax the plaintiff twice.</p><p>The lump sum creates its own problem. Several years of back pay received in one year can push the plaintiff into a higher bracket than the wages would have reached if paid year by year, so the plaintiff pays more tax on the award than on the earnings it replaces and is not made whole. Some courts have allowed an additional sum to offset that difference, and where the venue allows it and counsel asks, the economist computes it by comparing the tax on the lump sum with the tax the wages would have borne in each year. The <a href=\"/compare/back-pay-vs-front-pay\">back pay versus front pay</a> comparison places the two periods, and the <a href=\"/guides/mitigation-in-employment-cases\">mitigation guide</a> describes the earnings deducted before either is taxed; the tax component, where it is computed at all, is applied to the net award and presented on its own line so the court can include or exclude it.</p>",
+      },
+      {
+        id: "taxes-and-the-discount-rate",
+        heading: "Taxes and the discount rate",
+        bodyHtml:
+          "<p>The discount rate has to match the earnings measure. A plaintiff who invests an award earns interest or dividends, and that investment income is taxed; so where the earnings are measured after tax, the rate at which the future stream is discounted should also be an after-tax rate, the yield on a safe investment less the tax the plaintiff would pay on it, since the plaintiff's actual return is the after-tax one. The Supreme Court's decisions adopting the after-tax measure for the federal claims before it made the same point about the discount rate, and the <a href=\"/methods/present-value-and-discounting\">present value method</a> describes the rate on both bases.</p><p>Where the earnings are measured before tax, the gross yield is the consistent rate, and a report that discounts gross earnings at an after-tax rate has lowered the rate without lowering the stream, overstating the present value. The reverse error, after-tax earnings discounted at the gross yield, understates it. The rule is the same as for inflation: the stream and the rate are stated on one basis, and the report says which. In a <a href=\"/case-types/personal-injury/texas\">personal injury matter venued in Texas</a>, where there is no state income tax and the state frameworks have their own rule on the measure, the after-tax computation is simpler and the venue rule is the question counsel resolves first.</p>",
+      },
+      {
+        id: "where-opposing-reports-go-wrong",
+        heading: "Where opposing reports go wrong",
+        bodyHtml:
+          "<p>The recurring errors follow from the sections above. An after-tax measure applied in a venue that requires the gross one, or the reverse, which is a framework error the economist cannot cure by the quality of the arithmetic. A tax rate applied to untaxed fringe benefits. The employer's share of payroll tax deducted from the employee's earnings. Elective deferrals treated as taxes. A tax law assumed for future years that no statute contains, or a marginal rate applied where the average rate on the person's whole income is the one that measures the tax actually paid. Gross earnings discounted at an after-tax rate. In an employment claim, an after-tax measure applied to an award that will itself be taxed. And the quietest of them, a report that states its result as net without saying net of what, so that the reader cannot tell whether taxes, deferrals, or both have been removed.</p><p>The <a href=\"/guides/how-to-rebut-an-economic-damages-report\">rebuttal guide</a> lists the general questions, and the tax questions are among the first to ask of any report whose venue leaves the measure open: which measure it used, whether the venue requires that measure, what the tax assumptions were and where they came from, and whether the benefits and the discount rate sit on the same basis as the wages.</p>",
+      },
+      {
+        id: "what-each-side-should-expect",
+        heading: "What each side should expect in the report",
+        bodyHtml:
+          "<p>Each side should expect a report that states the measure it applied and the venue rule it rests on, as identified by counsel; where the measure is after tax, the filing status, the deductions, the rate schedules, and the payroll tax rates applied, with the year's law they come from; the treatment of each fringe benefit as taxed or untaxed; and a discount rate stated on the same basis as the earnings. Where the venue leaves the measure open, or where counsel asks, the report presents both measures so that the court can adopt the one the law requires without a new calculation.</p><p>The defense economist's review tests the same points: the venue rule, the consistency of the stream and the rate, the treatment of the benefits, and the tax assumptions against the returns in the record. Where the plaintiff's report has applied a gross measure in a venue that requires after tax, the defense report shows the after-tax figure and the difference; where it has applied after tax in a venue that does not allow evidence of it, the defense report says so and leaves the correction to counsel and the court. The <a href=\"/services/expert-rebuttal-and-report-review\">report review</a> service describes how the tax assumptions in an opposing report are traced to the returns and the law, and in a <a href=\"/services/wrongful-death-economic-loss\">wrongful death claim</a> the same question arises for the decedent's earnings, where the after-tax measure, if the venue requires it, is taken before the personal consumption deduction, not after.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Is a lost earnings award taxable to the plaintiff?",
+        answer:
+          "For a personal physical injury, generally not: the federal income tax excludes damages received on account of such an injury, and most states follow. That exclusion is why the measure matters, since gross earnings would have been taxed and the award replacing them is not. An award of back pay or front pay in an employment claim is different: it is taxed as wages in the year received, so the gross measure is the one that makes the plaintiff whole there.",
+      },
+      {
+        question: "Should an after-tax earnings projection use an after-tax discount rate?",
+        answer:
+          "Yes. The plaintiff who invests the award pays tax on the interest or dividends it earns, so the return the plaintiff actually receives is the after-tax yield, and a stream measured after tax is discounted at that yield. Gross earnings pair with the gross yield. Mixing the two, after-tax earnings discounted at the gross yield or gross earnings at the after-tax rate, moves the present value in a direction that has nothing to do with the loss, and the report states which basis it used for both.",
+      },
+      {
+        question: "Does the economist add a sum for the extra tax on a lump-sum back pay award?",
+        answer:
+          "Only where the venue allows it and counsel asks. Several years of back pay received in one year can be taxed in a higher bracket than the wages would have reached year by year, and some courts have allowed an offsetting amount so the plaintiff is not left short by the tax on the award. The economist computes it by comparing the tax on the lump sum with the tax the wages would have borne in each year, applies it to the net award after mitigation, and shows it on its own line.",
+      },
+    ],
+    sources: refsToSources(["JONES_LAUGHLIN_PFEIFER","BLS_CPS","BLS_ECEC","BLS_ECI"]),
+    related: [
+      { title: "Gross vs. Net Earnings", href: "/compare/gross-vs-net-earnings" },
+      { title: "Fringe Benefits Valuation", href: "/methods/fringe-benefits-valuation" },
+      { title: "Employment and Wage-Loss Damages", href: "/services/employment-and-wage-loss-damages" },
+    ],
+  },
 ];
 
 export function getGuide(slug: string): Guide | undefined {
