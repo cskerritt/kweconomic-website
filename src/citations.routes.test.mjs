@@ -34,6 +34,9 @@ const STATIC = new Set(
 const slugsIn = (rel) =>
   new Set([...read(rel).matchAll(/slug:\s*"([^"]+)"/g)].map((m) => m[1]));
 
+// The table files jurisdictions/index.ts imports: a table it leaves out has no page, so a link to it must not resolve.
+const TABLE_FILES = [...read("data/jurisdictions/index.ts").matchAll(/^import \{[^}]*\} from "\.\/([^"]+)"/gm)].map((m) => `data/jurisdictions/${m[1]}.ts`);
+
 const COLLECTIONS = {
   guides: slugsIn("data/guides.ts"),
   compare: slugsIn("data/comparisons.ts"),
@@ -45,7 +48,7 @@ const COLLECTIONS = {
   "case-types": slugsIn("data/caseTypes.ts"),
   services: slugsIn("data/services.ts"),
   team: slugsIn("data/team.ts"),
-  jurisdictions: new Set([...slugsIn("data/jurisdictions/newBusinessRule.ts"), ...slugsIn("data/jurisdictions/prejudgmentInterest.ts"), ...slugsIn("data/jurisdictions/wrongfulDeathDamages.ts"), ...slugsIn("data/jurisdictions/collateralSourceRule.ts"), ...slugsIn("data/jurisdictions/fairValueBuyout.ts")]),
+  jurisdictions: new Set(TABLE_FILES.flatMap((f) => [...slugsIn(f)])),
 };
 
 const SERVICE_SUFFIXES = new Set(["cost", "process", "timeline"]);
@@ -78,11 +81,7 @@ const EDITORIAL = [
   "data/guides.ts",
   "data/methods.ts",
   "data/whitePapers.ts",
-  "data/jurisdictions/newBusinessRule.ts",
-  "data/jurisdictions/prejudgmentInterest.ts",
-  "data/jurisdictions/wrongfulDeathDamages.ts",
-  "data/jurisdictions/collateralSourceRule.ts",
-  "data/jurisdictions/fairValueBuyout.ts",
+  ...TABLE_FILES,
 ];
 
 const ALLOWED_ROUTE = /^\/[a-z0-9/-]*$/;

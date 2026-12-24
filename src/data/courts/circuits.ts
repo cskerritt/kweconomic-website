@@ -34,7 +34,7 @@ const BY_CIRCUIT = { title: "Federal Districts by Circuit", href: "/jurisdiction
 const LOST_PROFITS = { title: "Lost Profits and Commercial Damages", href: "/services/lost-profits-and-commercial-damages", description: "But-for revenue, avoided cost, and the loss period." };
 const EARNINGS = { title: "Lost Earnings and Earning Capacity", href: "/services/lost-earnings-and-earning-capacity", description: "Past and future earnings, benefits, and present value." };
 const VALUATION = { title: "Business Valuation", href: "/services/business-valuation", description: "Valuation work for shareholder, partnership, and transaction disputes." };
-const NEW_BUSINESS = { title: "New Business Rule by State", href: "/jurisdictions/new-business-rule", description: "How each state treats lost profits without a track record." };
+const NEW_BUSINESS = { title: "Lost Profits for a New Business", href: "/guides/lost-profits-for-a-new-business", description: "The evidence used when there is no track record." };
 
 interface Draft extends Pick<CircuitCourt, "slug" | "circuit" | "metaDescription" | "tldr" | "coverage" | "opinions" | "sections" | "faqs"> {
   service: CourtPage["related"][number];

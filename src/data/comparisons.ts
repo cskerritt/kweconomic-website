@@ -729,7 +729,6 @@ export const comparisons: Comparison[] = [
     sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS"]),
     related: [
       { title: "Partnership and Shareholder Disputes", href: "/case-types/partnership-and-shareholder-dispute", description: "The economic analysis in a buyout, appraisal, or oppression claim." },
-      { title: "Shareholder Oppression", href: "/case-types/shareholder-oppression", description: "How Delaware, New Jersey, and New York treat discounts and the valuation date in a buyout." },
       { title: "Fair Value Buyout Standards by State", href: "/jurisdictions/fair-value-buyout-standards", description: "The remedy, the standard, and the discounts, one row per state." },
       { title: "Fair Market Value vs. Fair Value", href: "/compare/fair-market-value-vs-fair-value", description: "The two standards defined across every setting." },
       { title: "Business Valuation", href: "/services/business-valuation", description: "Valuation of closely held interests for litigation." },

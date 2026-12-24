@@ -1,15 +1,13 @@
 import { states } from "../states";
 import { collateralSourceRule } from "./collateralSourceRule";
 import { fairValueBuyout } from "./fairValueBuyout";
-import { newBusinessRule } from "./newBusinessRule";
-import { prejudgmentInterest } from "./prejudgmentInterest";
 import type { JurisdictionTable } from "./types";
 import { wrongfulDeathDamages } from "./wrongfulDeathDamages";
 
 export type { JurisdictionRow, JurisdictionTable, RowSource } from "./types";
 
 /** The state-by-state reference tables, one page each at /jurisdictions/<slug> (JurisdictionReference.tsx). */
-export const jurisdictionTables: JurisdictionTable[] = [newBusinessRule, prejudgmentInterest, wrongfulDeathDamages, collateralSourceRule, fairValueBuyout];
+export const jurisdictionTables: JurisdictionTable[] = [wrongfulDeathDamages, collateralSourceRule, fairValueBuyout];
 
 /** The jurisdictions a table can cover: the 50 states and the District of Columbia, in states.ts order by name. */
 export const tableStates = states.filter((s) => s.type !== "territory").sort((a, b) => a.name.localeCompare(b.name));

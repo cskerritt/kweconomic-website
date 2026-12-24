@@ -223,7 +223,7 @@ export const fairValueBuyout: JurisdictionTable = {
       id: "what-the-standard-changes",
       heading: "What does the standard change in the valuation report?",
       bodyHtml:
-        "<p>The value of the company is usually the first conclusion, and the standard decides what happens next. Without shareholder-level discounts, the owner's percentage is applied to that value. Where a discount may be considered, the report shows the value before and after it and ties the figure to evidence about that interest, so the court can accept one step and reject the other.</p><p>The <a href=\"/case-types/shareholder-oppression\">shareholder oppression page</a> compares Delaware, New Jersey, and New York in more depth, and the <a href=\"/guides/discounts-for-lack-of-marketability\">guide to marketability discounts</a> covers the evidence behind the size of one.</p>",
+        "<p>The value of the company is usually the first conclusion, and the standard decides what happens next. Without shareholder-level discounts, the owner's percentage is applied to that value. Where a discount may be considered, the report shows the value before and after it and ties the figure to evidence about that interest, so the court can accept one step and reject the other.</p><p>The <a href=\"/guides/discounts-for-lack-of-marketability\">guide to marketability discounts</a> covers the evidence behind the size of one.</p>",
     },
   ],
   faqs: [
@@ -245,7 +245,7 @@ export const fairValueBuyout: JurisdictionTable = {
     },
   ],
   related: [
-    { title: "Shareholder Oppression", href: "/case-types/shareholder-oppression", description: "The valuation questions in a buyout, with three states compared." },
+    { title: "Partnership and Shareholder Disputes", href: "/case-types/partnership-and-shareholder-dispute", description: "The valuation questions when owners separate." },
     { title: "Discounts for Lack of Marketability", href: "/guides/discounts-for-lack-of-marketability", description: "The evidence that sizes the discount." },
     { title: "Fair Value vs. Fair Market Value", href: "/compare/fair-value-vs-fair-market-value-in-shareholder-disputes", description: "The two standards set side by side." },
   ],

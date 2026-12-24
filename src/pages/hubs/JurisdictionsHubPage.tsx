@@ -43,19 +43,21 @@ export default function JurisdictionsHubPage() {
         </div>
       </div>
 
-      <section className="mb-8">
-        <h2 className="font-serif text-2xl text-navy mb-2">State-by-State Reference Tables</h2>
-        <p className="text-neutral-700 mb-4">
-          One row per state, limited to what a linked statute, court page, or published opinion says, with the date it was read.
-        </p>
-        <ul className="space-y-2 text-sm">
-          {jurisdictionTables.map((t) => (
-            <li key={t.slug}>
-              <Link to={`/jurisdictions/${t.slug}`} className={LINK}>{t.title}</Link>
-            </li>
-          ))}
-        </ul>
-      </section>
+      {jurisdictionTables.length > 0 && (
+        <section className="mb-8">
+          <h2 className="font-serif text-2xl text-navy mb-2">State-by-State Reference Tables</h2>
+          <p className="text-neutral-700 mb-4">
+            One row per state, limited to what a linked statute, court page, or published opinion says, with the date it was read.
+          </p>
+          <ul className="space-y-2 text-sm">
+            {jurisdictionTables.map((t) => (
+              <li key={t.slug}>
+                <Link to={`/jurisdictions/${t.slug}`} className={LINK}>{t.title}</Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       <section className="mb-8">
         <h2 className="font-serif text-2xl text-navy mb-2">State Business Courts</h2>

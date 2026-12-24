@@ -157,7 +157,7 @@ const newYork: CommercialCourt = {
     { label: "New York Civil Practice Law and Rules 4101, issues triable by a jury", url: "https://www.nysenate.gov/legislation/laws/CVP/4101" },
     { label: "New York Civil Practice Law and Rules 3101, scope of disclosure", url: "https://www.nysenate.gov/legislation/laws/CVP/3101" },
   ],
-  related: [HUB_LINK, LOST_PROFITS, { title: "Prejudgment Interest by State", href: "/jurisdictions/prejudgment-interest", description: "The rule and rate basis for past losses in each state." }, CHECKLIST],
+  related: [HUB_LINK, LOST_PROFITS, { title: "Prejudgment Interest in a Damages Claim", href: "/guides/prejudgment-interest-in-damages", description: "How the past-loss schedule and the interest fit together." }, CHECKLIST],
 };
 
 const newJersey: CommercialCourt = {
@@ -289,7 +289,7 @@ const texas: CommercialCourt = {
     { label: "Texas Rules of Civil Procedure", url: "https://www.txcourts.gov/media/1463426/texas-rules-of-civil-procedure.pdf" },
     { label: "E.I. du Pont de Nemours and Co. v. Robinson, 923 S.W.2d 549 (Tex. 1995)", url: "https://static.case.law/sw2d/923/html/0549-01.html" },
   ],
-  related: [HUB_LINK, LOST_PROFITS, { title: "Intellectual Property Damages", href: "/services/intellectual-property-damages", description: "Royalties, lost profits, and unjust enrichment." }, { title: "New Business Rule by State", href: "/jurisdictions/new-business-rule", description: "How each state treats lost profits without a track record." }],
+  related: [HUB_LINK, LOST_PROFITS, { title: "Intellectual Property Damages", href: "/services/intellectual-property-damages", description: "Royalties, lost profits, and unjust enrichment." }, { title: "Lost Profits for a New Business", href: "/guides/lost-profits-for-a-new-business", description: "The evidence used when there is no track record." }],
 };
 
 export const commercialCourts: CommercialCourt[] = [delaware, newYork, newJersey, texas];

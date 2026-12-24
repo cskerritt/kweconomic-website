@@ -266,7 +266,7 @@ const ROUTES = [
   { route: "/case-types/intellectual-property-infringement/american-samoa", pattern: "/case-types/:typeSlug/:stateSlug", Page: CaseTypeState },
   { route: "/case-types/intellectual-property-infringement/guam", pattern: "/case-types/:typeSlug/:stateSlug", Page: CaseTypeState },
   { route: "/attorneys/trial/intellectual-property-infringement", pattern: "/attorneys/:stage/:caseTypeSlug", Page: JourneyStage },
-  { route: `/jurisdictions/${jurisdictionTables[0].slug}`, pattern: "/jurisdictions/:tableSlug", Page: JurisdictionReference },
+  ...jurisdictionTables.slice(0, 1).map((t) => ({ route: `/jurisdictions/${t.slug}`, pattern: "/jurisdictions/:tableSlug", Page: JurisdictionReference })),
   { route: "/jurisdictions/commercial-courts", pattern: "/jurisdictions/commercial-courts", Page: CommercialCourtsHubPage },
   { route: "/jurisdictions/commercial-courts/delaware-court-of-chancery", pattern: "/jurisdictions/commercial-courts/:courtSlug", Page: CommercialCourtPage },
   { route: "/jurisdictions/federal/circuits/first-circuit", pattern: "/jurisdictions/federal/circuits/:circuitSlug", Page: CircuitCourtPage },
