@@ -27,7 +27,7 @@ export function collectRoutes({
   states, pillarServices, serviceCaseTypePairs, caseTypes, credentials, team, journeys, guides,
   knowledgeGuides, insightPosts, methods, comparisons, whitePapers, attorneyStages,
   federalDistricts, jurisdictionTables, releasedStateSlugs, serviceCaseStatePath, citiesByState, serviceCityCities,
-  circuitCourts = [], commercialCourts = [],
+  circuitCourts = [], commercialCourts = [], calculators = [],
 }) {
   const routes = [];
   const seen = new Set();
@@ -42,6 +42,8 @@ export function collectRoutes({
   add("/", "home");
   for (const p of CORE_PATHS) add(p, "core");
   for (const p of HUB_PATHS) add(p, "hub");
+  add("/calculators", "hub");
+  for (const c of calculators) add(`/calculators/${c.slug}`, "calculator");
 
   for (const g of knowledgeGuides) add(`/knowledge/${g.slug}`, "knowledge");
   for (const p of insightPosts) add(`/insights/${p.slug}`, "insight");
@@ -108,7 +110,7 @@ export async function loadRouteData(server) {
   const [
     { states }, services, { caseTypes }, { credentials }, { team }, { journeys },
     { guides }, { knowledgeGuides }, { insightPosts }, { methods }, { comparisons },
-    { whitePapers }, { ATTORNEY_STAGES }, cityIndex, geoLinks, { federalDistricts }, released, { jurisdictionTables }, { circuitCourts }, { commercialCourts },
+    { whitePapers }, { ATTORNEY_STAGES }, cityIndex, geoLinks, { federalDistricts }, released, { jurisdictionTables }, { circuitCourts }, { commercialCourts }, { calculators },
   ] = await Promise.all([
     load("/src/data/states.ts"), load("/src/data/services.ts"), load("/src/data/caseTypes.ts"),
     load("/src/data/credentials.ts"), load("/src/data/team.ts"), load("/src/data/journeys.ts"),
@@ -116,14 +118,14 @@ export async function loadRouteData(server) {
     load("/src/data/methods.ts"), load("/src/data/comparisons.ts"), load("/src/data/whitePapers.ts"),
     load("/src/lib/attorney-stages.ts"), load("/src/data/cities/index.ts"), load("/src/lib/geo-links.ts"),
     load("/src/data/courts/federal-districts.ts"), load("/src/data/serviceCaseTypeStates.ts"),
-    load("/src/data/jurisdictions/index.ts"), load("/src/data/courts/circuits.ts"), load("/src/data/courts/commercial-courts.ts"),
+    load("/src/data/jurisdictions/index.ts"), load("/src/data/courts/circuits.ts"), load("/src/data/courts/commercial-courts.ts"), load("/src/data/calculators.ts"),
   ]);
   const citiesByState = {};
   for (const st of states) citiesByState[st.slug] = await cityIndex.loadStateCities(st.slug);
   const data = {
     states, pillarServices: services.pillarServices(), serviceCaseTypePairs: services.serviceCaseTypePairs(),
     caseTypes, credentials, team, journeys, guides, knowledgeGuides, insightPosts, methods, comparisons,
-    whitePapers, attorneyStages: ATTORNEY_STAGES, federalDistricts, jurisdictionTables, circuitCourts, commercialCourts, releasedStateSlugs: released.releasedStates(),
+    whitePapers, calculators, attorneyStages: ATTORNEY_STAGES, federalDistricts, jurisdictionTables, circuitCourts, commercialCourts, releasedStateSlugs: released.releasedStates(),
     serviceCaseStatePath: released.serviceCaseStatePath, citiesByState, serviceCityCities: geoLinks.serviceCityCities,
   };
   if (!Array.isArray(jurisdictionTables)) throw new Error("routes: jurisdictionTables did not load as an array");

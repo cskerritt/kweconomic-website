@@ -22,7 +22,7 @@ describe("KW Economics route set (spec §5)", () => {
       "/", "/about", "/team", "/contact", "/schedule-consultation", "/services", "/locations",
       "/case-types", "/credentials", "/guides", "/compare", "/methods", "/attorneys", "/jurisdictions", "/jurisdictions/commercial-courts",
       "/knowledge", "/insights", "/white-papers", "/case-studies", "/resources/faq",
-      "/privacy", "/terms", "*",
+      "/privacy", "/terms", "/calculators", "*",
     ]) {
       expect(registeredPaths, `missing route ${p}`).toContain(p);
     }
@@ -35,7 +35,7 @@ describe("KW Economics route set (spec §5)", () => {
       "/services/:serviceSlug/cost", "/services/:serviceSlug/process", "/services/:serviceSlug/timeline",
       "/locations/:stateSlug", "/locations/:stateSlug/:citySlug", "/case-types/:slug",
       "/case-types/:typeSlug/:stateSlug", "/credentials/:slug", "/credentials/:credSlug/:stateSlug",
-      "/guides/:slug", "/compare/:slug", "/methods/:slug", "/attorneys/:stage",
+      "/guides/:slug", "/calculators/:slug", "/compare/:slug", "/methods/:slug", "/attorneys/:stage",
       "/attorneys/:stage/:caseTypeSlug", "/knowledge/:slug", "/insights/:slug", "/white-papers/:slug",
       "/jurisdictions/federal/:districtSlug", "/jurisdictions/:tableSlug", "/jurisdictions/federal/circuits/:circuitSlug", "/jurisdictions/commercial-courts/:courtSlug", "/services/:serviceSlug/case/:typeSlug/:stateSlug",
     ]) {

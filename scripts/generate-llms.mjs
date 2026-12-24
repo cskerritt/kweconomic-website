@@ -144,6 +144,7 @@ async function main() {
     { caseTypes, caseTypeSectionHeadings },
     { credentials },
     { methods },
+    { calculators },
     { guides },
     { comparisons },
     { states },
@@ -167,6 +168,7 @@ async function main() {
     load("/src/data/caseTypes.ts"),
     load("/src/data/credentials.ts"),
     load("/src/data/methods.ts"),
+    load("/src/data/calculators.ts"),
     load("/src/data/guides.ts"),
     load("/src/data/comparisons.ts"),
     load("/src/data/states.ts"),
@@ -294,6 +296,7 @@ async function main() {
   llms.push(`- Credentials: ${SITE}/credentials`);
   llms.push(`- Guides for attorneys: ${SITE}/guides`);
   llms.push(`- Methods: ${SITE}/methods`);
+  llms.push(`- Economic damages calculators: ${SITE}/calculators`);
   llms.push(`- Comparisons: ${SITE}/compare`);
   llms.push(`- Knowledge center: ${SITE}/knowledge`);
   llms.push(`- Insights: ${SITE}/insights`);
@@ -473,6 +476,17 @@ async function main() {
     p(c.scope);
     if (c.admissibilityHistory) p(`How courts weigh it: ${c.admissibilityHistory}`);
     faqBlock(c.faqs);
+  }
+
+  h2("Economic damages calculators");
+  p(`URL: ${SITE}/calculators`);
+  p("The interactive examples use fictional assumptions, annual growth and midyear discounting.");
+  for (const c of calculators) {
+    h3(c.title);
+    p(`URL: ${SITE}/calculators/${c.slug}`);
+    p(c.answer);
+    p(c.formula);
+    p(c.caution);
   }
 
   h2("Methodologies");

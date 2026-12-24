@@ -148,7 +148,15 @@ export default function KnowledgeArticle() {
                 </section>
               )}
 
-              {guide.testimonyGroups && <TestimonyTopics groups={guide.testimonyGroups} />}
+              {guide.testimonyGroups && (
+                <>
+                  <p className="mb-6 text-neutral-700">
+                    <Link className="kw-link" to="/calculators">Try the five economic damages calculators</Link>{" "}
+                    to compare a change in wages, household support, costs or profit with its effect on present value.
+                  </p>
+                  <TestimonyTopics groups={guide.testimonyGroups} />
+                </>
+              )}
 
               {guide.sections.map((section, idx) => {
                 const sectionId = `section-${idx}`;

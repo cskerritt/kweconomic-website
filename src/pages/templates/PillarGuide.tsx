@@ -1,7 +1,8 @@
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { guides } from "@/data/guides";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import DataTable from "@/components/DataTable";
+import { calculatorByArticle } from "@/data/calculators";
 import WorkedExample from "@/components/WorkedExample";
 import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
@@ -22,6 +23,7 @@ const SPEAKABLE = { speakable: { "@type": "SpeakableSpecification", cssSelector:
 
 export default function PillarGuide() {
   const { slug = "" } = useParams();
+  const calculator = calculatorByArticle.get("/guides/" + slug);
   const guide = guides.find((g) => g.slug === slug);
 
   const url = guide ? `${ORG_URL}/guides/${guide.slug}` : "";
@@ -67,6 +69,11 @@ export default function PillarGuide() {
           </section>
         ))}
 
+        {calculator && (
+          <p className="mb-8 rounded-xl border border-neutral-200 p-4">
+            Test your assumptions in the <Link className="kw-link" to={"/calculators/" + calculator.slug}>{calculator.title}</Link>.
+          </p>
+        )}
         <FAQBlock faqs={guide.faqs ?? []} />
         <RelatedContent items={guide.related ?? []} />
         <SourcesBlock sources={guide.sources ?? []} />

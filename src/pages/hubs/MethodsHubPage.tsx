@@ -48,6 +48,10 @@ export default function MethodsHubPage() {
         </div>
       </div>
 
+      <p className="mb-8 text-neutral-700">
+        <Link className="kw-link" to="/calculators">Explore the economic damages calculators</Link>{" "}
+        to see the annual amounts and test how the results change under different assumptions.
+      </p>
       <section aria-labelledby="methods-heading">
         <h2 id="methods-heading" className="font-serif text-2xl text-navy mb-4">All methods</h2>
         <ul className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-4">
