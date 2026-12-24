@@ -201,9 +201,11 @@ const rows: JurisdictionRow[] = [
     "The court noted that the wrongful death act has been described as a survival statute, because it is measured by what the decedent could have recovered.",
     cap("nm/117/html/0422", "Romero v. Byers, 117 N.M. 422 (1994)")),
   row("new-york", "The cited suits were brought by an estate's administrator and for the decedent's grandchildren. Damages go to the distributees.",
-    "Survivors' loss: pecuniary injuries only, such as lost support and services. Grief and loss of society are excluded.",
+    "Survivors' loss: pecuniary injuries only, such as lost support and services. Grief and loss of society are excluded, and a bill to allow damages for grief was vetoed in December 2025.",
     "The cited opinions frame the loss as the support the survivors reasonably expected and do not set out a deduction.",
     "A separate claim for the decedent's conscious pain and suffering, which goes to the estate.",
+    code("N.Y. Est. Powers & Trusts Law sec. 5-4.3", "https://www.nysenate.gov/legislation/laws/EPT/5-4.3"),
+    code("N.Y. Senate Bill S4423 (2025), vetoed", "https://www.nysenate.gov/legislation/bills/2025/S4423"),
     cap("ny-2d/77/html/0663", "Gonzalez v. New York City Housing Authority, 77 N.Y.2d 663 (1991)"),
     cap("ny-2d/44/html/0604", "Ratka v. St. Francis Hospital, 44 N.Y.2d 604 (1978)")),
   row("north-carolina", "The personal representative or collector.",
@@ -336,7 +338,7 @@ export const wrongfulDeathDamages: JurisdictionTable = {
       id: "how-to-read-the-table",
       heading: "What does a row cover, and what does it leave out?",
       bodyHtml:
-        "<p>A row reports the sources it links and nothing more. Most cite the statute alone, and many statutes leave the arithmetic to the courts, so a row that says the text does not mention a deduction is describing the statute and not predicting how a court would rule. Dollar limits, filing deadlines, and special rules for particular defendants are left out.</p><p>Where the source is an opinion, its year is shown, and the statute it applied may have been amended since.</p>",
+        "<p>A row reports the sources it links and nothing more. Most cite the statute alone, and many statutes leave the arithmetic to the courts, so a row that says the text does not mention a deduction is describing the statute and not predicting how a court would rule. Dollar limits, filing deadlines, and special rules for particular defendants are left out.</p><p>Where the source is an opinion, its year is shown, and the statute it applied may have been amended since. The statutes were read in the states' current codes; court decisions after about 2020 could not be searched in full for every state.</p>",
     },
     {
       id: "what-changes-in-the-calculation",
