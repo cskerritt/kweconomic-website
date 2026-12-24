@@ -5,7 +5,7 @@ import CaseTypeState from "./templates/CaseTypeState";
 import CredentialHub from "./templates/CredentialHub";
 import CredentialState from "./templates/CredentialState";
 import { usePageMeta } from "@/hooks/use-page-meta";
-import { caseTypes, getCaseType, caseTypeHubDescription, caseTypeStateDescription } from "@/data/caseTypes";
+import { caseTypes, statePageCaseTypes, getCaseType, caseTypeHubDescription, caseTypeStateDescription } from "@/data/caseTypes";
 import { credentials, getCredential } from "@/data/credentials";
 import { states } from "@/data/states";
 import { placeName } from "@/data/geo-prose.mjs";
@@ -128,7 +128,7 @@ describe("CaseTypeHub /case-types/wrongful-death", () => {
   });
 });
 
-describe("CaseTypeHub across all 16 case types", () => {
+describe("CaseTypeHub across all 19 case types", () => {
   for (const ct of caseTypes) {
     it(`/case-types/${ct.slug} names the same retainable economist and fits the SERP`, () => {
       const { html, title, description } = render(`/case-types/${ct.slug}`, HUB_ROUTE, CaseTypeHub);
@@ -361,8 +361,27 @@ describe("CaseTypeState category gates", () => {
   });
 });
 
+describe("national case types render no state tier", () => {
+  for (const ct of caseTypes.filter((c) => c.nationalOnly)) {
+    it(`/case-types/${ct.slug} prints its table and no state grid, and its state addresses are the 404 page`, () => {
+      const { html } = render(`/case-types/${ct.slug}`, HUB_ROUTE, CaseTypeHub);
+      expect(html).not.toContain('id="by-state"');
+      expect(html).not.toContain(`href="/case-types/${ct.slug}/`);
+      const table = section(html, "comparison");
+      expect(table).toContain("<caption");
+      expect(table.match(/scope="col"/g)).toHaveLength(ct.comparison!.columns.length);
+      expect(table.match(/scope="row"/g)).toHaveLength(ct.comparison!.rows.length);
+      for (const st of states) {
+        const page = render(`/case-types/${ct.slug}/${st.slug}`, STATE_ROUTE, CaseTypeState).html;
+        expect(page, st.slug).toContain("Page not found");
+        expect(page, st.slug).not.toContain(ct.name);
+      }
+    });
+  }
+});
+
 describe("CaseTypeState sweep of every case type x jurisdiction", () => {
-  for (const ct of caseTypes) {
+  for (const ct of statePageCaseTypes()) {
     it(`/case-types/${ct.slug}/* publishes fitted meta, a page-canonical Service, two local FAQs, and clean prose`, () => {
       for (const st of states) {
         const url = `${ORG_URL}/case-types/${ct.slug}/${st.slug}`;

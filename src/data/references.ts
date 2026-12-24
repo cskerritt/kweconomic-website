@@ -85,6 +85,15 @@ import type { Source, SourceType } from "./types";
  * session-bound, so govinfo serves all three. The Texas statute's public
  * page renders the chapter text from the Legislature's statute service,
  * where section 134A.004 and its amendment history were read.
+ *
+ * LIVE-CHECK NOTES (2026-12-23, national case-type sources): every URL in the
+ * group returned HTTP 200 with curl and the cited text was read on the page.
+ * The statutes, the federal regulations, the civil rule, and the Supreme
+ * Court opinions link to LII; ecfr.gov and dol.gov refused curl that day, so
+ * the regulations use LII's copy of the e-CFR and no Department of Labor
+ * page is cited. The court of appeals and state opinions link to the
+ * Caselaw Access Project, whose metadata confirmed each reporter, first page,
+ * court, and decision date. The CISA guide was read on cisa.gov.
  */
 
 export type ReferenceTier = "verified" | "anchor" | "live-verified";
@@ -874,6 +883,224 @@ export const REFERENCES: Record<string, Reference> = {
     "case-law",
     "Computer Sciences Corp. v. Tata Consultancy Services Ltd., No. 24-10749 (5th Cir. Nov. 21, 2025).",
     "https://www.govinfo.gov/content/pkg/USCOURTS-ca5-24-10749/pdf/USCOURTS-ca5-24-10749-0.pdf",
+  ),
+  // National case-type sources (live-verified 2026-12-23; see the LIVE-CHECK
+  // NOTES above). Trade secret and unfair competition, then business
+  // interruption, then wage and hour. The pages that cite these entries carry
+  // no figure, award, or outcome from any case.
+  // Subsection (a): the civil action for a false designation of origin and for
+  // misrepresentation in commercial advertising or promotion.
+  LANHAM_ACT_1125: R(
+    "LANHAM_ACT_1125",
+    "live-verified",
+    "case-law",
+    "15 U.S.C. sec. 1125 (false designations of origin, false descriptions, and dilution forbidden).",
+    "https://www.law.cornell.edu/uscode/text/15/1125",
+  ),
+  // Under California's version of the uniform act a royalty is available only
+  // where neither the owner's loss nor the misappropriator's enrichment can be
+  // proved, the example behind the pages' statement that some states allow the
+  // royalty only as a fallback.
+  CACIQUE_REISER: R(
+    "CACIQUE_REISER",
+    "live-verified",
+    "case-law",
+    "Cacique, Inc. v. Robert Reiser & Co., 169 F.3d 619 (9th Cir. 1999).",
+    "https://static.case.law/f3d/169/html/0619-01.html",
+  ),
+  // California's statute voids employee noncompetition agreements unless a
+  // statutory exception applies: the example of a state that will not enforce
+  // most of them.
+  EDWARDS_ARTHUR_ANDERSEN: R(
+    "EDWARDS_ARTHUR_ANDERSEN",
+    "live-verified",
+    "case-law",
+    "Edwards v. Arthur Andersen LLP, 44 Cal. 4th 937 (2008).",
+    "https://static.case.law/cal-4th/44/html/0937-01.html",
+  ),
+  // Business interruption policy measuring net income plus continuing normal
+  // operating expenses: an insured that would have run a net loss larger than
+  // those expenses recovers nothing under that wording (certified question,
+  // Tennessee law).
+  DNE_CONTINENTAL: R(
+    "DNE_CONTINENTAL",
+    "live-verified",
+    "case-law",
+    "Continental Insurance Co. v. DNE Corp., 834 S.W.2d 930 (Tenn. 1992).",
+    "https://static.case.law/sw2d/834/html/0930-01.html",
+  ),
+  // Under the policy's loss provision, pre-loss sales are the strongest evidence
+  // of what the business would have done, and make-up sales after reopening are
+  // not taken into account (Texas law).
+  FINGER_FURNITURE: R(
+    "FINGER_FURNITURE",
+    "live-verified",
+    "case-law",
+    "Finger Furniture Co. v. Commonwealth Insurance Co., 404 F.3d 312 (5th Cir. 2005).",
+    "https://static.case.law/f3d/404/html/0312-01.html",
+  ),
+  // The same reading of a materially identical provision where sales after
+  // reopening ran above the pre-loss level (Mississippi law).
+  CATLIN_IMPERIAL_PALACE: R(
+    "CATLIN_IMPERIAL_PALACE",
+    "live-verified",
+    "case-law",
+    "Catlin Syndicate Ltd. v. Imperial Palace of Mississippi, Inc., 600 F.3d 511 (5th Cir. 2010).",
+    "https://static.case.law/f3d/600/html/0511-01.html",
+  ),
+  // The restoration period as the hypothetical time it would reasonably take to
+  // repair, rebuild, or replace the store, not the time the surrounding complex
+  // takes to rebuild.
+  DUANE_READE: R(
+    "DUANE_READE",
+    "live-verified",
+    "case-law",
+    "Duane Reade, Inc. v. St. Paul Fire & Marine Insurance Co., 411 F.3d 384 (2d Cir. 2005).",
+    "https://static.case.law/f3d/411/html/0384-01.html",
+  ),
+  // Business interruption and contingent business interruption clauses compared:
+  // damage to property the insured uses or operates, against damage to property
+  // of a supplier or customer.
+  ZURICH_ABM: R(
+    "ZURICH_ABM",
+    "live-verified",
+    "case-law",
+    "Zurich American Insurance Co. v. ABM Industries, Inc., 397 F.3d 158 (2d Cir. 2005).",
+    "https://static.case.law/f3d/397/html/0158-01.html",
+  ),
+  // Contingent business interruption and extra expense claims for higher
+  // transport and raw material costs after damage to suppliers' property.
+  ADM_PHOENIX: R(
+    "ADM_PHOENIX",
+    "live-verified",
+    "case-law",
+    "Archer-Daniels-Midland Co. v. Phoenix Assurance Co., 936 F. Supp. 534 (S.D. Ill. 1996).",
+    "https://static.case.law/f-supp/936/html/0534-01.html",
+  ),
+  // Joint guide on ransomware preparation and response: restoration from
+  // offline backups, and systems restored in an order set by how critical
+  // each is to operations.
+  CISA_RANSOMWARE_GUIDE: R(
+    "CISA_RANSOMWARE_GUIDE",
+    "live-verified",
+    "gov",
+    "Cybersecurity and Infrastructure Security Agency. (n.d.). #StopRansomware guide. U.S. Department of Homeland Security. Retrieved December 23, 2026.",
+    "https://www.cisa.gov/stopransomware/ransomware-guide",
+  ),
+  // Overtime at one and one-half times the regular rate over forty hours in a
+  // workweek, and the payments excluded from the regular rate (subsection (e)).
+  FLSA_207: R(
+    "FLSA_207",
+    "live-verified",
+    "case-law",
+    "29 U.S.C. sec. 207 (maximum hours).",
+    "https://www.law.cornell.edu/uscode/text/29/207",
+  ),
+  // Subsection (c): the employer's duty to make, keep, and preserve records of
+  // wages and hours.
+  FLSA_211: R(
+    "FLSA_211",
+    "live-verified",
+    "case-law",
+    "29 U.S.C. sec. 211 (collection of data).",
+    "https://www.law.cornell.edu/uscode/text/29/211",
+  ),
+  // Subsection (b): unpaid overtime and an equal amount as liquidated damages,
+  // and an action for employees similarly situated that each joins in writing.
+  FLSA_216: R(
+    "FLSA_216",
+    "live-verified",
+    "case-law",
+    "29 U.S.C. sec. 216 (penalties).",
+    "https://www.law.cornell.edu/uscode/text/29/216",
+  ),
+  // Two years, or three for a willful violation.
+  FLSA_255: R(
+    "FLSA_255",
+    "live-verified",
+    "case-law",
+    "29 U.S.C. sec. 255 (statute of limitations).",
+    "https://www.law.cornell.edu/uscode/text/29/255",
+  ),
+  // The court's discretion to reduce or withhold liquidated damages where the
+  // employer shows good faith and reasonable grounds.
+  FLSA_260: R(
+    "FLSA_260",
+    "live-verified",
+    "case-law",
+    "29 U.S.C. sec. 260 (liquidated damages).",
+    "https://www.law.cornell.edu/uscode/text/29/260",
+  ),
+  // Regular rate and overtime computation, including salaried and fluctuating
+  // hours pay.
+  CFR_29_778: R(
+    "CFR_29_778",
+    "live-verified",
+    "case-law",
+    "29 C.F.R. pt. 778 (overtime compensation).",
+    "https://www.law.cornell.edu/cfr/text/29/part-778",
+  ),
+  // Hours worked: work suffered or permitted, short rest periods counted, and
+  // bona fide meal periods not counted where the employee is relieved of duty.
+  CFR_29_785: R(
+    "CFR_29_785",
+    "live-verified",
+    "case-law",
+    "29 C.F.R. pt. 785 (hours worked).",
+    "https://www.law.cornell.edu/cfr/text/29/part-785",
+  ),
+  // The payroll and time records an employer must keep.
+  CFR_29_516: R(
+    "CFR_29_516",
+    "live-verified",
+    "case-law",
+    "29 C.F.R. pt. 516 (records to be kept by employers).",
+    "https://www.law.cornell.edu/cfr/text/29/part-516",
+  ),
+  // Where the employer kept no adequate records, the employees may show the
+  // amount and extent of the work as a matter of just and reasonable inference,
+  // and the burden shifts to the employer (328 U.S. at 687-88).
+  MT_CLEMENS: R(
+    "MT_CLEMENS",
+    "live-verified",
+    "case-law",
+    "Anderson v. Mt. Clemens Pottery Co., 328 U.S. 680 (1946).",
+    "https://www.law.cornell.edu/supremecourt/text/328/680",
+  ),
+  // A representative sample may prove hours worked for a class where each member
+  // could have relied on it in an individual action.
+  TYSON_BOUAPHAKEO: R(
+    "TYSON_BOUAPHAKEO",
+    "live-verified",
+    "case-law",
+    "Tyson Foods, Inc. v. Bouaphakeo, 577 U.S. 442 (2016).",
+    "https://www.law.cornell.edu/supremecourt/text/14-1146",
+  ),
+  // A class damages model must measure only the damages attributable to the
+  // theory of liability the class pursues.
+  COMCAST_BEHREND: R(
+    "COMCAST_BEHREND",
+    "live-verified",
+    "case-law",
+    "Comcast Corp. v. Behrend, 569 U.S. 27 (2013).",
+    "https://www.law.cornell.edu/supremecourt/text/11-864",
+  ),
+  // Sampling may be an appropriate means of proof in some wage and hour class
+  // actions, but the plan needs expert input, a tolerable margin of error, and
+  // room for the employer's individual defenses (California law).
+  DURAN_US_BANK: R(
+    "DURAN_US_BANK",
+    "live-verified",
+    "case-law",
+    "Duran v. U.S. Bank National Ass'n, 59 Cal. 4th 1 (2014).",
+    "https://static.case.law/cal-4th/59/html/0001-01.html",
+  ),
+  FRCP_23: R(
+    "FRCP_23",
+    "live-verified",
+    "case-law",
+    "Fed. R. Civ. P. 23.",
+    "https://www.law.cornell.edu/rules/frcp/rule_23",
   ),
 };
 

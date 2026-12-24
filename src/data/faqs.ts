@@ -6,7 +6,7 @@ const PHONE_DISPLAY = ORG_PHONE_DISPLAY;
 
 // Date the FAQ copy was last revised. Printed in the page byline and stamped
 // on the FAQPage node as dateModified; the static shell prints the same value.
-export const FAQ_DATE_MODIFIED = "2026-10-06";
+export const FAQ_DATE_MODIFIED = "2026-12-23";
 
 // Single source of truth for the site FAQ. Imported by the FAQ page
 // (src/pages/FAQ.tsx) and by the llms.txt generator (scripts/generate-llms.mjs),
@@ -29,7 +29,7 @@ export const faqs: Faq[] = [
   {
     question: "What types of matters does a forensic economist handle?",
     answer:
-      "Economic damages analyses are prepared for [[/case-types/personal-injury|personal injury]], [[/case-types/wrongful-death|wrongful death]], [[/case-types/medical-malpractice|medical malpractice]], [[/case-types/motor-vehicle-accident|motor vehicle]], [[/case-types/traumatic-brain-injury|traumatic brain injury]], [[/case-types/spinal-cord-injury|spinal cord injury]], [[/case-types/workers-compensation|workers' compensation]], and [[/case-types/product-liability|product liability]] matters; [[/case-types/employment-discrimination|employment discrimination]] and [[/case-types/wrongful-termination|wrongful termination]] claims; and [[/case-types/commercial-contract-dispute|commercial contract]], [[/case-types/partnership-and-shareholder-dispute|shareholder and partnership]], [[/case-types/divorce-and-marital-dissolution|divorce]], [[/case-types/fraud-and-embezzlement|fraud and embezzlement]], and [[/case-types/intellectual-property-infringement|intellectual property infringement]] matters, and arm's length analyses are prepared for [[/case-types/tax-and-transfer-pricing-dispute|tax and transfer pricing disputes]] over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.",
+      "Economic damages analyses are prepared for [[/case-types/personal-injury|personal injury]], [[/case-types/wrongful-death|wrongful death]], [[/case-types/medical-malpractice|medical malpractice]], [[/case-types/motor-vehicle-accident|motor vehicle]], [[/case-types/traumatic-brain-injury|traumatic brain injury]], [[/case-types/spinal-cord-injury|spinal cord injury]], [[/case-types/workers-compensation|workers' compensation]], and [[/case-types/product-liability|product liability]] matters; [[/case-types/employment-discrimination|employment discrimination]], [[/case-types/wrongful-termination|wrongful termination]], and [[/case-types/wage-and-hour-class-action|wage and hour class action]] claims; and [[/case-types/commercial-contract-dispute|commercial contract]], [[/case-types/partnership-and-shareholder-dispute|shareholder and partnership]], [[/case-types/divorce-and-marital-dissolution|divorce]], [[/case-types/fraud-and-embezzlement|fraud and embezzlement]], [[/case-types/business-interruption|business interruption]], [[/case-types/trade-secret-and-unfair-competition|trade secret and unfair competition]], and [[/case-types/intellectual-property-infringement|intellectual property infringement]] matters, and arm's length analyses are prepared for [[/case-types/tax-and-transfer-pricing-dispute|tax and transfer pricing disputes]] over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.",
   },
   {
     question: "What records does the economist need?",

@@ -236,9 +236,17 @@ describe("service x case-type declarations agree with the case-type hubs", () =>
     }
   });
 
+  it("no pillar declares a national case type, whose pairs would publish state pages", () => {
+    const national = caseTypes.filter((c) => c.nationalOnly).map((c) => c.slug);
+    expect(national).toHaveLength(3);
+    for (const s of pillarServices()) for (const slug of national) expect(s.caseTypes, `${s.slug} x ${slug}`).not.toContain(slug);
+  });
+
   it("hub references to undeclared pairs are limited to the known set", () => {
     const undeclared: string[] = [];
-    for (const ct of caseTypes) {
+    // A national case type never declares a pair (previous test), so its hub
+    // links pillar pages only; the known set covers every other hub.
+    for (const ct of caseTypes.filter((c) => !c.nationalOnly)) {
       for (const slug of ct.relevantServices) {
         const s = getServiceBySlug(slug)!;
         if (!s.caseTypes.includes(ct.slug)) undeclared.push(`${slug} x ${ct.slug}`);

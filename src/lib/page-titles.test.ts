@@ -16,7 +16,7 @@ import { FIXED_ROUTES, pageMetaFromSource } from "../../scripts/lib/page-source-
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import type { City } from "@/types";
-import { caseTypes } from "@/data/caseTypes";
+import { caseTypes, statePageCaseTypes } from "@/data/caseTypes";
 import { credentials, credentialStateHeadings } from "@/data/credentials";
 import { states } from "@/data/states";
 import { federalDistricts } from "@/data/courts/federal-districts";
@@ -100,7 +100,7 @@ function allTitles(): Map<string, string> {
   for (const st of states) {
     add(`/locations/${st.slug}`, stateHubTitle(st, ORG_NAME));
     for (const city of citiesByState[st.slug] ?? []) add(`/locations/${st.slug}/${city.slug}`, cityHubTitle(city, st, ORG_NAME));
-    for (const c of caseTypes) add(`/case-types/${c.slug}/${st.slug}`, caseTypeStateTitle(c, st, ORG_NAME));
+    for (const c of statePageCaseTypes()) add(`/case-types/${c.slug}/${st.slug}`, caseTypeStateTitle(c, st, ORG_NAME));
     for (const cred of credentials) add(`/credentials/${cred.slug}/${st.slug}`, credentialStateHeadings(cred, st.name).title);
   }
   // The hub stem is titleBase, or the framing block's own stem (the family-law matter).

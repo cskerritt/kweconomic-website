@@ -3,7 +3,7 @@ import { placeName, placeAttr } from "@/data/geo-prose.mjs";
 import { getFederalDistrict, siblingDistricts, federalCourtName, FEDERAL_SERVICE_SLUGS } from "@/data/courts/federal-districts";
 import { states } from "@/data/states";
 import { pillarServices } from "@/data/services";
-import { caseTypes } from "@/data/caseTypes";
+import { statePageCaseTypes } from "@/data/caseTypes";
 import { retainableExperts } from "@/data/team";
 import { getRegulationsByState } from "@/data/regulations/state-regs";
 import { refsToSources } from "@/data/references";
@@ -111,7 +111,7 @@ export default function FederalDistrict() {
       <section id="case-types" className="mb-6">
         <h2 className="font-serif text-2xl text-navy mb-2">{state.name} case types</h2>
         <ul className="grid grid-cols-2 md:grid-cols-3 gap-2 text-sm">
-          {caseTypes.map((c) => (
+          {statePageCaseTypes().map((c) => (
             <li key={c.slug}><Link to={`/case-types/${c.slug}/${state.slug}`} className="text-navy hover:text-amber-dark hover:underline">{c.name}</Link></li>
           ))}
         </ul>

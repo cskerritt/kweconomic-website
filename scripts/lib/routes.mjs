@@ -79,6 +79,8 @@ export function collectRoutes({
 
   for (const c of caseTypes) {
     add(`/case-types/${c.slug}`, "case-type-hub");
+    // A national case type (caseTypes.ts nationalOnly) has a hub and journeys, no state pages.
+    if (c.nationalOnly) continue;
     for (const st of states) add(`/case-types/${c.slug}/${st.slug}`, "case-type-state");
   }
   for (const cred of credentials) {

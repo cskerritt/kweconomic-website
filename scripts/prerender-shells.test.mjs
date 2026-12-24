@@ -26,7 +26,7 @@ import { MemoryRouter, Routes, Route } from "react-router-dom";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { SITE_URL, ORG_NAME, DEFAULT_OG_IMAGE } from "@/lib/brand";
 import { faqs as siteFaqs } from "@/data/faqs";
-import { caseTypes } from "@/data/caseTypes";
+import { caseTypes, statePageCaseTypes } from "@/data/caseTypes";
 import { credentials } from "@/data/credentials";
 import { guides } from "@/data/guides";
 import { comparisons } from "@/data/comparisons";
@@ -253,6 +253,7 @@ const ROUTES = [
   { route: "/services/intellectual-property-damages/case/intellectual-property-infringement/american-samoa", pattern: "/services/:serviceSlug/case/:typeSlug/:stateSlug", Page: ServiceCaseTypeState },
   { route: "/services/lost-profits-and-commercial-damages/case/intellectual-property-infringement/texas", pattern: "/services/:serviceSlug/case/:typeSlug/:stateSlug", Page: ServiceCaseTypeState },
   { route: "/services/intellectual-property-damages/case/partnership-and-shareholder-dispute/delaware", pattern: "/services/:serviceSlug/case/:typeSlug/:stateSlug", Page: ServiceCaseTypeState },
+  { route: "/case-types/business-interruption", pattern: "/case-types/:slug", Page: CaseTypeHub },
   { route: "/case-types/intellectual-property-infringement", pattern: "/case-types/:slug", Page: CaseTypeHub },
   { route: "/case-types/intellectual-property-infringement/new-york", pattern: "/case-types/:typeSlug/:stateSlug", Page: CaseTypeState },
   { route: "/case-types/intellectual-property-infringement/american-samoa", pattern: "/case-types/:typeSlug/:stateSlug", Page: CaseTypeState },
@@ -451,7 +452,7 @@ describe.skipIf(!hasDist)("what a non-JS crawler is given (requires dist/)", () 
     ]);
     expectLinks("/locations/new-jersey", [
       ...pillars.map((s) => `/services/${s.slug}/new-jersey`),
-      ...caseTypes.map((c) => `/case-types/${c.slug}/new-jersey`),
+      ...statePageCaseTypes().map((c) => `/case-types/${c.slug}/new-jersey`),
       ...credentials.map((c) => `/credentials/${c.slug}/new-jersey`),
       "/locations/new-jersey/hackensack",
     ]);

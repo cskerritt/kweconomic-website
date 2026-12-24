@@ -14,6 +14,7 @@ import {
   sitemapReadyCitySlugs,
 } from "../src/data/contentReadiness.ts";
 import { serviceCaseTypePairs } from "../src/data/services.ts";
+import { statePageCaseTypes } from "../src/data/caseTypes.ts";
 import { federalDistricts } from "../src/data/courts/federal-districts.ts";
 import { releasedStates, serviceCaseStatePath, STATE_BATCHES } from "../src/data/serviceCaseTypeStates.ts";
 import { collectSitemapPageUrls, extractLocs } from "./lib/sitemap-urls.mjs";
@@ -494,12 +495,14 @@ describe("ungated sections stay complete", () => {
     expect(childUrls["sitemap-core.xml"].map(pathOf)).not.toContain("/jurisdictions");
   });
 
-  it("case-types child lists the hub, every case type, and every case type x state", () => {
-    expect(caseTypes).toHaveLength(16);
+  it("case-types child lists the hub, every case type, and every case type x state except the national ones", () => {
+    expect(caseTypes).toHaveLength(19);
+    const withStates = statePageCaseTypes().map((c) => c.slug);
+    expect(withStates).toHaveLength(16);
     const expected = [
       "/case-types",
       ...caseTypes.map((c) => `/case-types/${c}`),
-      ...caseTypes.flatMap((c) => states.map((st) => `/case-types/${c}/${st}`)),
+      ...withStates.flatMap((c) => states.map((st) => `/case-types/${c}/${st}`)),
     ].sort();
     expect(childUrls["sitemap-case-types.xml"].map(pathOf).sort()).toEqual(expected);
   });

@@ -2,7 +2,7 @@ import type { Faq, Source } from "./types";
 import { refsToSources } from "./references";
 
 /**
- * Attorney journeys: four stages x sixteen case types, written from the
+ * Attorney journeys: four stages x every case type, written from the
  * economist's standpoint. Each stage answers the question counsel is actually
  * asking at that point: whether the loss justifies an economist and what to
  * gather first (considering), how to scope the engagement and what to send
@@ -880,6 +880,147 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["PATENT_284", "GEORGIA_PACIFIC", "PANDUIT"]),
   },
+  {
+    stage: "considering",
+    caseTypeSlug: "trade-secret-and-unfair-competition",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "Bring in an economist when the case will turn on why customers or sales moved, not only on whether they did. A departing sales team, a competitor's sudden launch, or a disputed covenant can all produce a drop in revenue that looks like damages and may be ordinary competition. An early review costs little compared with a full report and answers the questions that shape the pleading: which accounts are plausibly tied to the conduct, how long the advantage could have lasted, and whether the loss, the defendant's gain, or a royalty is the measure the records can support. It is most useful before an injunction hearing, because evidence that harm can be measured in money, or cannot, bears on that motion too.",
+    checklist: [
+      "List the customers, bids, or products believed to have been affected, with the date each one changed",
+      "Mark the dates of the departure, the disclosure, the competing launch, and any public release of the information",
+      "Collect every agreement that restricts the former employee or partner and note the term of each covenant",
+      "Compare the owner's customer retention in the years before the events with its retention afterward",
+      "Ask counsel which state's law governs each claim, since enforceability and the available measures vary",
+    ],
+    questionsToAsk: [
+      "Is the revenue decline large enough, and concentrated enough, to separate from normal customer turnover?",
+      "Which measure do the records in hand favor: our lost profits, the defendant's gain, or a royalty?",
+      "What would you need from the defendant to test whether these accounts moved because of the information?",
+      "How would your view change if the covenant is held unenforceable?",
+    ],
+    timeline: "One to three weeks for a first view of the affected accounts and the likely measures, once customer sales data and the agreements are available. Emergency injunction schedules can call for a narrower review in days.",
+    requiredDocuments: [
+      "Sales and margin by customer for at least three years before the events and to date",
+      "The confidentiality, non-compete, and non-solicitation agreements at issue",
+      "The complaint or demand letter, with the identified secrets or the statements challenged",
+      "Resignation notices, customer transfer requests, and messages about the move",
+    ],
+    pitfalls: [
+      "Counting every account that left after a resignation as an account that was taken",
+      "Pleading a loss period that runs past the covenant or past the time an honest competitor would have needed",
+      "Waiting to preserve customer relationship data until after the departing employee's records are overwritten",
+    ],
+    faqs: [
+      {
+        question: "Is an economist useful before a preliminary injunction hearing in a trade secret case?",
+        answer:
+          "Often. The court will hear argument on whether the harm can be repaired with money, and an economist can explain which losses are measurable from sales records and which, such as the spread of the information to others, are hard to price. The work is limited to the records available at that stage, and the economist says so, because an early estimate given too confidently can be used against the final report.",
+      },
+      {
+        question: "How large should a customer loss be before damages work is worthwhile?",
+        answer:
+          "There is no set size. What matters is whether the profit on the accounts at issue, over a realistic head start or covenant period, is meaningful beside the cost of proving it. A few customers with high margins and long relationships can justify the work when hundreds of small one-time buyers do not. A short review of customer-level margins usually answers the question before either side commits to a full analysis.",
+      },
+    ],
+    sources: refsToSources(["DTSA_1836", "UNIFORM_TRADE_SECRETS_ACT", "EDWARDS_ARTHUR_ANDERSEN"]),
+  },
+  {
+    stage: "considering",
+    caseTypeSlug: "business-interruption",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "An economist belongs in a business interruption matter as soon as the parties disagree about what the business would have earned, how long it should have taken to recover, or which expenses really stopped. Small, short closures with steady sales can often be resolved from the books by an accountant or an adjuster. Growth, seasonality, a new location, a partial shutdown, a supplier's failure, or a staged system recovery calls for a model. Early involvement also protects the evidence, because daily sales, staffing decisions, and restoration logs are easier to capture during the recovery than to reconstruct a year later. Whether the policy responds to the event is for coverage counsel, and the economist's first question is which terms to assume.",
+    checklist: [
+      "Get from counsel the event, the coverage or liability theory, and the terms the measurement should assume",
+      "Fix the dates that matter: the event, partial reopening, full reopening, and the return of normal sales",
+      "Preserve daily sales, system logs, and staffing records from the recovery period now",
+      "Open a separate ledger code for each extra expense and keep the reason with the invoice",
+      "Check the policy's notice, proof of loss, and suit deadlines with counsel",
+    ],
+    questionsToAsk: [
+      "Do our sales history and the market support the growth we are claiming?",
+      "Which of our costs would you expect to have continued, and which should have fallen?",
+      "How would the loss change if the restoration period is shorter than the actual closure?",
+      "What should we be recording today that we will wish we had later?",
+    ],
+    timeline: "About two weeks for a preliminary range once monthly financial statements and the event timeline are available. A claim with several locations or a long cyber recovery takes longer to scope.",
+    requiredDocuments: [
+      "Monthly profit and loss statements for three or more years before the event",
+      "Sales records at the most detailed level available through the recovery period",
+      "The policy and correspondence with the insurer, or the contract and notice of claim against the responsible party",
+      "A dated timeline of the event, the repairs or system restoration, and the reopening",
+    ],
+    pitfalls: [
+      "Treating the full length of the closure as the measured period without testing what delayed the repair",
+      "Submitting a claim for lost sales rather than for lost income after saved expenses",
+      "Mixing upgrades and improvements with the extra expense of getting back to where the business was",
+    ],
+    faqs: [
+      {
+        question: "When is an adjuster's or accountant's calculation enough in a business interruption claim?",
+        answer:
+          "When the closure was complete and brief, sales were steady, and nobody disputes the dates or the expenses, the books may settle the matter without an expert economist. The need grows with uncertainty about the but-for world: expansion, a seasonal peak, a disaster that changed demand across the region, or a slowdown rather than a stop. It also grows when the matter is headed to appraisal, arbitration, or suit.",
+      },
+      {
+        question: "Should an economist be involved while the business is still recovering?",
+        answer:
+          "It helps. During the recovery the economist can say which sales, labor, and system records will be needed, how to code extra expense, and what evidence would show that customers were lost rather than delayed. The operating decisions remain the owner's. Work done then is usually consulting work, and counsel should decide how it is retained so that privilege and later testimony are both considered.",
+      },
+    ],
+    sources: refsToSources(["DUANE_READE", "DNE_CONTINENTAL", "ZURICH_ABM"]),
+  },
+  {
+    stage: "considering",
+    caseTypeSlug: "wage-and-hour-class-action",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "Consider an economist as soon as a wage claim is pleaded for a group, because the first contested questions are about data: which systems hold the hours, how far back they go, and whether they can answer the question for everyone at once. One employee's unpaid overtime can be worked out with a spreadsheet. A class of any size raises questions of sampling, uniformity, and regular rate that affect whether the case can be certified and what it is worth. An early exposure model helps the plaintiff's side decide which claims to press and helps the employer judge risk, preserve the right records, and evaluate mediation, often before either side has the full production.",
+    checklist: [
+      "Identify the claims: overtime, misclassification, off-the-clock work, breaks, or a mix",
+      "Estimate the class size, the average tenure, and the number of workweeks in the period",
+      "Ask which timekeeping, payroll, access, and login systems exist and how long each keeps its data",
+      "Have counsel state the federal and state pay rules and limitation periods that apply to each claim",
+      "Send preservation notices that cover system logs as well as payroll",
+    ],
+    questionsToAsk: [
+      "How sensitive is the exposure to each additional minute per shift or missed break per week?",
+      "Can these hours be measured from records, or will we need a sample or a survey?",
+      "Which variation across sites or jobs could defeat a class-wide method?",
+      "What data fields should the first request ask for, and in what format?",
+    ],
+    timeline: "Two to three weeks for a first exposure range from a roster, a payroll extract, and counsel's assumptions. The range narrows as punch and system data arrive.",
+    requiredDocuments: [
+      "The complaint and the proposed class and subclass definitions",
+      "A roster with positions, locations, and employment dates",
+      "A payroll extract with earnings codes for a test period",
+      "Timekeeping, overtime, rounding, and break policies in effect during the period",
+    ],
+    pitfalls: [
+      "Multiplying one witness's worst week by the whole class",
+      "Asking for summary reports when the analysis needs punch-level data",
+      "Letting short-lived system logs expire because the preservation notice named only payroll",
+    ],
+    faqs: [
+      {
+        question: "What does an early exposure model tell counsel in a wage and hour case?",
+        answer:
+          "It shows which facts matter. With the number of employees, workweeks, and pay rates in place, the model reveals how much of the total depends on the assumed violation rate, on the limitation period, and on each pay rule. Counsel can then spend discovery on the inputs that move the result. The first range is an illustration of stated assumptions, not a finding that violations took place.",
+      },
+      {
+        question: "Is an economist needed if the payroll records look complete?",
+        answer:
+          "Possibly, because complete payroll records show what was paid, not whether every hour was recorded or every payment was included in the overtime rate. The economist can compare the punches with independent system data and recompute a sample of weeks. If the two agree, that is valuable to the defense. If they do not, the comparison shows where the gap lies and whether it is widespread.",
+      },
+    ],
+    sources: refsToSources(["FLSA_207", "CFR_29_516", "MT_CLEMENS"]),
+  },
   // ── Retaining stage ───────────────────────────────────────────
   {
     stage: "retaining",
@@ -1721,6 +1862,147 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["PATENT_284", "DTSA_1836", "FRCP_26"]),
   },
+  {
+    stage: "retaining",
+    caseTypeSlug: "trade-secret-and-unfair-competition",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "At retention, the scope should follow the claims rather than a single damages figure. State which wrongs the analysis covers, which customers or products are in dispute, which state's rules apply to each covenant, and which measures counsel wants computed in the alternative. The economist also needs to know who will define the secret and who will testify about how long an honest competitor would have needed to develop it, because the head start rests on that evidence. Access is the practical hurdle. Customer lists and margins are sensitive to both sides, so the protective order should name the economist and staff and say how the competitor's sales data may be used.",
+    checklist: [
+      "Clear conflicts for both companies, the departing employees, their new employer, and the major customers at issue",
+      "Write the scope claim by claim, with the measures to be computed for each",
+      "Name the technical witness who will support the development time and the identity of the secrets",
+      "Arrange access under the protective order before requesting the competitor's customer data",
+      "Set a date to freeze the list of disputed accounts, with a process for adding or dropping one",
+    ],
+    questionsToAsk: [
+      "How will you decide which accounts belong in the claim, and what will you do with the doubtful ones?",
+      "What will you need from a technical expert to support the length of the head start?",
+      "How will your schedules show the total if one claim is dismissed?",
+      "Have you worked for either company, the individuals, or the customers involved?",
+    ],
+    timeline: "One to two weeks to clear conflicts, sign the protective order, and transfer the first files. Account-level work begins when both sides' customer data are available.",
+    requiredDocuments: [
+      "The operative pleading and the identification of the trade secrets, if one has been served",
+      "Customer-level sales, price, and cost data with a stable customer number",
+      "The covenants, compensation plans, and separation agreements for each departing employee",
+      "The protective order, the schedule, and any injunction already entered",
+    ],
+    pitfalls: [
+      "Leaving the choice of governing law open until the draft report, when the measures may have to be rebuilt",
+      "Giving the economist a list of lost customers without the customers that stayed",
+      "Asking the economist to define the secret or to say how it was taken",
+    ],
+    faqs: [
+      {
+        question: "What should the engagement letter cover in a trade secret and unfair competition case?",
+        answer:
+          "The claims and the measures for each, the products and customers within scope, the period to be analyzed, and the assumptions counsel is supplying, such as which covenants are enforceable. It should also state the confidentiality terms, the deliverables, and the fee basis by phase. Because claims are often narrowed on motion, the letter should say that schedules will be built so that a dropped claim can be removed without starting again.",
+      },
+      {
+        question: "Can one economist address both the lost profits and the defendant's gain?",
+        answer:
+          "Yes, and there is an advantage in it, because the two have to be reconciled to avoid counting the same sale twice. The economist uses the owner's records for the loss and the defendant's records for the gain, then compares them customer by customer. A separate technical witness still supports the nature of the information and the time it would have taken to develop independently.",
+      },
+    ],
+    sources: refsToSources(["DTSA_1836", "UNIFORM_TRADE_SECRETS_ACT", "FRCP_26"]),
+  },
+  {
+    stage: "retaining",
+    caseTypeSlug: "business-interruption",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "Engagements in business interruption matters go well when the terms of the measurement are written down before the modeling begins. Counsel should give the economist the period to assume, or the alternatives, along with the definition of loss in the policy or the damages rule in the liability claim, and any waiting period, limit, or coinsurance term. The economist should say in the same exchange what will not be offered: an opinion on whether the event is covered or on what the policy means. Other witnesses need to be lined up early, since a construction or engineering expert supports the repair time and a forensic technology expert supports the outage in a cyber claim.",
+    checklist: [
+      "Put counsel's assumptions about dates, definitions, and policy terms in a written instruction",
+      "Clear conflicts for the insured, the insurers and any participating reinsurers, the broker, and key suppliers",
+      "Identify the witness who will support the reasonable length of the repair or system restoration",
+      "Send financial data in native electronic form, not as printed statements",
+      "Decide whether the work is for adjustment, appraisal, arbitration, or trial, because the report differs",
+    ],
+    questionsToAsk: [
+      "Which alternatives for the restoration period will you model from the start?",
+      "How will you separate the effect of our shutdown from what happened to the wider market?",
+      "What will your schedules show if a coverage ruling removes part of the claim?",
+      "Will you test expenses at the account level or by category, and why?",
+    ],
+    timeline: "One to two weeks to settle instructions and collect the first data. The analysis commonly takes several weeks more, with the longest wait usually for sales detail and repair evidence.",
+    requiredDocuments: [
+      "Written instructions from counsel on the period, the definition of loss, and any terms to be applied",
+      "The general ledger, payroll register, and sales detail in electronic form",
+      "Prior proofs of loss, adjuster worksheets, and payments received to date",
+      "The engineering, construction, or technology reports that bear on the length of the outage",
+    ],
+    pitfalls: [
+      "Asking the economist to interpret an endorsement that the parties dispute",
+      "Omitting advance payments already received, so that the claim is overstated",
+      "Retaining the economist and the construction expert on assumptions about timing that do not match",
+    ],
+    faqs: [
+      {
+        question: "What instructions should counsel give the economist in a business interruption matter?",
+        answer:
+          "The start and end dates to assume or the alternatives to model, the definition of the loss that governs, how make-up sales should be treated, and any waiting period, limit, or deductible to apply. The instructions belong in writing because they will be disclosed if the economist testifies, and because a reader should be able to see which parts of the result come from the law and which from the economic evidence.",
+      },
+      {
+        question: "Which other experts does a business interruption economist depend on?",
+        answer:
+          "Usually the person who can say how long recovery should have taken. For property damage that is a construction or engineering expert, and for a cyber event it is a forensic technology specialist who can date the outage and each stage of restoration. An industry witness may support capacity or demand. The economist states each borrowed opinion and shows what happens to the loss if it changes.",
+      },
+    ],
+    sources: refsToSources(["DUANE_READE", "CISA_RANSOMWARE_GUIDE", "FRCP_26"]),
+  },
+  {
+    stage: "retaining",
+    caseTypeSlug: "wage-and-hour-class-action",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "Retaining an economist in a wage and hour class case is largely a matter of agreeing on data, method, and stage. The stage matters because certification, mediation, and trial ask different questions: whether damages can be measured in common, what the exposure is likely to be, and what the class is owed. The engagement should name the systems to be produced, the fields required, and the person who can explain them, and it should settle early whether a sample or survey is likely, since a sound design takes time and may need the other side's cooperation or the court's approval. Counsel supplies the pay rules, the class definition, and the instruction on penalties.",
+    checklist: [
+      "Clear conflicts for the employer, its affiliates, staffing agencies, and the named plaintiffs",
+      "State which stage the work serves and which claims it covers",
+      "Agree on a data request with field names, formats, and the period needed",
+      "Settle how employee identities will be protected in the files sent to the economist",
+      "Decide who will design any sample or survey, and before what date",
+    ],
+    questionsToAsk: [
+      "What sample size would you need for a margin of error the court is likely to accept?",
+      "How will you handle duplicate, missing, or edited punches, and how will you document it?",
+      "How will your damages method line up with each theory of liability we plan to certify?",
+      "Who on your team will process the data, and can that work be reproduced by the other side?",
+    ],
+    timeline: "Two weeks for retention and the data request, then several weeks to receive, join, and validate the files. A survey or a stratified sample adds time for design, fieldwork, and review.",
+    requiredDocuments: [
+      "The class definition, the claims, and the certification schedule",
+      "Punch, payroll, and human resources files with a common employee identifier",
+      "The data dictionary and a contact who maintains each system",
+      "Counsel's written statement of the pay rules, limitation periods, and penalties to apply",
+    ],
+    pitfalls: [
+      "Drawing a sample from the employees who are easiest to reach",
+      "Accepting files that cannot be joined because each system uses a different employee number",
+      "Settling the class definition without asking whether the data can identify its members",
+    ],
+    faqs: [
+      {
+        question: "What data should be requested first in a wage and hour class action?",
+        answer:
+          "Punch-level timekeeping with its edit history, payroll by pay period with earnings codes, and a roster with jobs, locations, and dates, all carrying the same employee identifier. A data dictionary should come with them. System logs that show activity are next, and are often the most perishable. A small test extract lets the economist find gaps and format problems before the full production is made.",
+      },
+      {
+        question: "Should the economist be retained before class certification?",
+        answer:
+          "In most class cases, yes. Certification can turn on whether damages, and sometimes hours, can be shown by a method common to the class, and that method has to be more than a promise. The plaintiff's economist explains and tests the model on available data. The defense economist examines whether the pattern really is common and whether the model measures the harm the theory of liability describes.",
+      },
+    ],
+    sources: refsToSources(["CFR_29_516", "COMCAST_BEHREND", "FRCP_23"]),
+  },
   // ── Preparing for Deposition ──────────────────────────────────
   {
     stage: "preparing-deposition",
@@ -2554,6 +2836,147 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["ECOFACTOR_GOOGLE", "LASERDYNAMICS", "FRE_702"]),
   },
+  {
+    stage: "preparing-deposition",
+    caseTypeSlug: "trade-secret-and-unfair-competition",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "Expect the deposition to go account by account. Opposing counsel will choose the customers with the weakest link to the alleged conduct and ask the economist to explain why each one is in the claim. The next line of questions is usually the head start, where the economist must be clear about which part of the opinion comes from a technical witness and which from market evidence, and after that the overlap between lost profits, the defendant's gain, and any contract claim. Preparation should therefore center on the disputed-customer list, the retention rate, the avoided costs, and the schedule that shows each dollar counted once.",
+    checklist: [
+      "Review the file for each large or doubtful account, including evidence that points the other way",
+      "Rehearse the source of the head start: technical evidence, comparable development, or market timing",
+      "Confirm that the reconciliation between loss, gain, and contract damages balances",
+      "Know the result with the ten most contested accounts removed",
+      "Check that the retention rate uses the period before the events and excludes the disputed customers",
+    ],
+    questionsToAsk: [
+      "Which accounts would you drop first if the evidence on causation weakened?",
+      "What did you do to rule out price, service, and personal loyalty as reasons for the move?",
+      "Which costs did you treat as avoided, and how did you test them?",
+      "What happens to your opinion if the secret is defined more narrowly?",
+    ],
+    timeline: "Two sessions over the ten days before the deposition work well: one on the customer files and one on the head start, overlap, and alternative results.",
+    requiredDocuments: [
+      "The final report with the customer schedule and the overlap reconciliation",
+      "The underlying file for each disputed account",
+      "The technical expert's report on the secret and the development time",
+      "The opposing report and the testimony of the salespeople and customers",
+    ],
+    pitfalls: [
+      "Defending every account with equal confidence when the evidence is uneven",
+      "Presenting the head start as the economist's own technical opinion",
+      "Being unable to state the result if the covenant claim falls away",
+    ],
+    faqs: [
+      {
+        question: "How should the economist answer questions about customers with no direct evidence of diversion?",
+        answer:
+          "By saying plainly what the record shows and how the account was treated. Some accounts may be included because their timing and pattern match others that are documented, and that inference should be stated as one. The economist should also give the result without them. A witness who separates documented, inferred, and doubtful accounts is more credible than one who defends the whole list as a block.",
+      },
+      {
+        question: "What will opposing counsel ask about the head-start period?",
+        answer:
+          "Where the length came from, why it is not shorter, and whether the economist is qualified to give it. The answer should identify the technical witness and the market evidence relied on, explain what an independent developer would have had to do, and show the damages at other lengths. The economist should avoid defending engineering judgments that belong to someone else.",
+      },
+    ],
+    sources: refsToSources(["UNIFORM_TRADE_SECRETS_ACT", "SYNTEL_TRIZETTO", "FRE_702"]),
+  },
+  {
+    stage: "preparing-deposition",
+    caseTypeSlug: "business-interruption",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "A business interruption deposition usually tests three things: whether the projected sales were realistic, whether the restoration period was assumed or proved, and whether the expense treatment was checked against the ledger. The economist should be ready to say which dates came from counsel, which came from a construction or technology witness, and what the loss would be under others. Questions that ask for an interpretation of the policy should be met with the instruction the economist was given, not with an opinion on coverage. The most useful preparation is to walk from the financial statements to the claimed figure and back without opening the model.",
+    checklist: [
+      "Trace each month of but-for sales to the history, the trend, and any order or booking relied on",
+      "List every assumption that came from counsel or another expert, with its source",
+      "Pull the invoices for the largest continuing expenses and the largest extra expenses",
+      "Review how sales in the months after reopening were treated and why",
+      "Prepare the loss at each alternative restoration date",
+    ],
+    questionsToAsk: [
+      "Why did you choose this base period, and what does the loss look like with another?",
+      "How did you allow for a market that the same event had changed?",
+      "Which expenses did you treat as partly variable, and on what evidence?",
+      "Did the claimed extra expense reduce the income loss, and by how much?",
+    ],
+    timeline: "One session to rebuild the calculation from source records and a second for likely questions, both in the two weeks before testimony.",
+    requiredDocuments: [
+      "The report, the native model, and the source financial records",
+      "Counsel's written instructions on the period and the policy terms",
+      "The construction, engineering, or forensic technology reports relied on",
+      "The insurer's or opposing expert's calculation, with a line-by-line comparison",
+    ],
+    pitfalls: [
+      "Offering a view on what the policy covers when asked an informal question about it",
+      "Describing all payroll as continuing without showing who was kept and why",
+      "Failing to notice that some lost orders were filled after the reopening",
+    ],
+    faqs: [
+      {
+        question: "What if opposing counsel asks the economist to interpret the policy?",
+        answer:
+          "The economist should say that policy interpretation is outside the assignment, identify the terms counsel asked to be assumed, and explain how the calculation applies them. It is fair to describe what the numbers would be under a different reading. It is not the economist's place to say which reading is correct, and an answer that strays into coverage gives the other side a reason to challenge the rest.",
+      },
+      {
+        question: "How are attacks on the but-for sales projection answered?",
+        answer:
+          "With the record from before the event. The economist shows the trend, the seasonal pattern, capacity, and orders already booked, and explains what outside data confirmed them. If the projection exceeds anything the business had achieved, the reasons should be documented and an alternative without that growth should be ready. The point is to show that the projection was tested rather than chosen for its size.",
+      },
+    ],
+    sources: refsToSources(["FINGER_FURNITURE", "CATLIN_IMPERIAL_PALACE", "FRE_702"]),
+  },
+  {
+    stage: "preparing-deposition",
+    caseTypeSlug: "wage-and-hour-class-action",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "In a wage and hour deposition the questions tend to follow the data trail. How many records were excluded, who decided, what the edited punches show, how the sample was drawn, how many people did not respond, and what the margin of error means for the class total are all fair subjects. The economist should be able to explain the join between payroll and time records in plain words, defend each filter, and say what the model assumes about liability and what it measures. Opposing counsel will also pick a real employee and ask for that person's result, so several individual records should be worked through by hand beforehand.",
+    checklist: [
+      "Work through ten employees by hand, including some with no apparent loss",
+      "Prepare a log of every record excluded, with the reason and the effect on the total",
+      "Review the sampling frame, the response rate, and the calculation of the margin of error",
+      "Confirm which pay codes were included in the regular rate and on whose instruction",
+      "Run the result by location and job to know where the pattern is weakest",
+    ],
+    questionsToAsk: [
+      "What share of the class shows no damages under your model, and what does that mean?",
+      "Would a different analyst with the same data and rules reach the same number?",
+      "How did you test for bias from the people who did not respond?",
+      "How does the total change if the violation rate is cut in half?",
+    ],
+    timeline: "Allow three weeks: one to rerun and document the data processing, and two for preparation sessions with counsel and the person who wrote the code.",
+    requiredDocuments: [
+      "The report, the code or processing log, and the data dictionaries",
+      "The sample design, the questionnaire, and the response records, if a survey was used",
+      "Individual worksheets for the named plaintiffs and several other class members",
+      "The opposing expert's report and any criticism of the data or the sample",
+    ],
+    pitfalls: [
+      "Sending a witness who cannot explain what the data processing did",
+      "Describing a margin of error as if it measured every source of uncertainty",
+      "Confusing the assumption that a break was missed with proof that it was denied",
+    ],
+    faqs: [
+      {
+        question: "How should an economist defend a sample in a wage and hour deposition?",
+        answer:
+          "By starting with the design. The witness explains who was in the population, how names were drawn, why the size was chosen, how many took part, and what was done about those who did not. The margin of error follows, together with what it does not cover, such as faulty memory or a poorly worded question. Admitting those limits, and showing how they were checked, is stronger than claiming precision.",
+      },
+      {
+        question: "What if some class members have no damages under the model?",
+        answer:
+          "The economist should know how many there are and why. A model that uses each person's records will naturally show no loss for some weeks and some people, which can be evidence that it works. Averages need more care, because they can assign a loss to someone who had none. Whether uninjured members affect certification is a legal question, so the witness reports the count and leaves the consequence to the court.",
+      },
+    ],
+    sources: refsToSources(["TYSON_BOUAPHAKEO", "DURAN_US_BANK", "FRE_702"]),
+  },
   // ── Trial Testimony ───────────────────────────────────────────
   {
     stage: "trial",
@@ -3386,6 +3809,147 @@ export const journeys: JourneyStage[] = [
       },
     ],
     sources: refsToSources(["GEORGIA_PACIFIC", "LUCENT_GATEWAY", "HALO_ELECTRONICS", "DTSA_1836", "UNIFORM_TRADE_SECRETS_ACT", "TEXAS_UTSA_134A"]),
+  },
+  {
+    stage: "trial",
+    caseTypeSlug: "trade-secret-and-unfair-competition",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "At trial the economist has to turn a tangle of claims into one story about customers and time. A chart that follows a few representative accounts from the owner to the defendant explains the case better than a table of totals, provided the accounts chosen are fair examples. The head start can be shown as a line on the same timeline, marking the date by which an honest competitor would have caught up. The final step is a short reconciliation that lets the jury or judge see what each claim contributes and that nothing is counted twice. The economist speaks to the amount and assumes liability without arguing for it.",
+    checklist: [
+      "Choose representative accounts with counsel and be ready to say how they were chosen",
+      "Show the departure, the launch, the covenant term, and the end of the head start on one timeline",
+      "Prepare a verdict-form version of the schedule, claim by claim, with overlaps already removed",
+      "Rehearse the explanation of incremental profit without accounting terms",
+      "Prepare a side-by-side of the two experts' treatment of the disputed accounts",
+    ],
+    questionsToAsk: [
+      "Can you explain in two sentences why this customer is in the claim and that one is not?",
+      "How will you show the jury where the head start ends?",
+      "If the jury rejects the covenant claim, which figure should it look at?",
+      "What do you and the opposing economist agree on?",
+    ],
+    timeline: "The week before testimony is for demonstratives and cross-examination, after rulings on which claims and which secrets will reach the fact finder.",
+    requiredDocuments: [
+      "The final schedules by claim, customer, and period",
+      "The exhibits that document the representative accounts",
+      "The proposed verdict form and jury instructions on damages",
+      "The opposing expert's trial demonstratives and testimony",
+    ],
+    pitfalls: [
+      "Showing a single total that cannot be adjusted when a claim drops out",
+      "Choosing only the most dramatic customer losses as examples",
+      "Letting the damages presentation sound like a second closing argument on liability",
+    ],
+    faqs: [
+      {
+        question: "How is double recovery avoided on the verdict form?",
+        answer:
+          "By giving the fact finder amounts that have already been separated. The economist's schedule shows lost profits, any additional gain to the defendant that the lost profits do not count, and contract damages that cover something different, so adding the lines does not repeat a sale. Counsel and the court decide how the questions are worded. The economist can explain which lines are alternatives and which can stand together.",
+      },
+      {
+        question: "How can an economist explain a head start to a jury?",
+        answer:
+          "As time saved. A runner who starts early leads only until the others would have caught up, and the damages last for that stretch of the race. The economist then ties the picture to the evidence: what work a competitor would have had to do, how long the technical witness says it would have taken, and which sales fell inside that time. Sales after it are left out of the total, and the chart shows them being left out.",
+      },
+    ],
+    sources: refsToSources(["DTSA_1836", "UNIFORM_TRADE_SECRETS_ACT", "CSC_TATA"]),
+  },
+  {
+    stage: "trial",
+    caseTypeSlug: "business-interruption",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "The aim at trial, or before an arbitration or appraisal panel, is to show two lines and the space between them: what the business would have sold and what it did sell. Everything else is an adjustment to that picture. The economist marks the event and the end of the restoration period, takes out the expenses that stopped, adds the extra expense that kept the doors open, and shows separately the effect of any policy term the court has construed. If coverage is still for the jury, the presentation has to avoid suggesting an answer. Clear alternatives matter, because the fact finder may accept a different reopening date than either side proposed.",
+    checklist: [
+      "Prepare one chart of but-for and actual sales with the key dates marked",
+      "Show saved and continuing expenses with two or three examples taken from the ledger",
+      "Prepare the loss week by week so any end date can be read from it",
+      "Keep policy terms on a separate board, applied to the measured loss",
+      "Confirm that court rulings on make-up sales and the restoration period are reflected",
+    ],
+    questionsToAsk: [
+      "How will you explain why a closed business still had expenses?",
+      "Where on your chart would the loss end under the other side's repair schedule?",
+      "How will you show sales that were delayed rather than lost?",
+      "Can the fact finder change one assumption and still use your schedule?",
+    ],
+    timeline: "One to two weeks of preparation after rulings on policy interpretation, since those rulings may settle which alternatives remain in the case.",
+    requiredDocuments: [
+      "The weekly loss schedule with each alternative end date",
+      "The orders and rulings that define the period and the measure of loss",
+      "Source records behind the largest expenses and the pre-event sales trend",
+      "The other side's loss calculation and trial exhibits",
+    ],
+    pitfalls: [
+      "Displaying the insured's gross sales as if they were the loss",
+      "Telling the jury what the policy was meant to cover",
+      "Presenting only one end date when repair evidence is in conflict",
+    ],
+    faqs: [
+      {
+        question: "How does the economist show a jury sales that never happened?",
+        answer:
+          "By beginning with sales that did. The jury first sees the record from before the event, including the ordinary rise and fall of the seasons. The economist then carries that pattern forward, explains any adjustment, and lays actual sales beneath it. The gap between the lines is the lost revenue, and the saved costs are taken out of it in view. Each step can be checked against a document in evidence.",
+      },
+      {
+        question: "What if the court rules on the restoration period in the middle of trial?",
+        answer:
+          "A schedule built by day, week, or month absorbs the ruling. The economist reads the loss at the new end date, adjusts the continuing expenses and the extra expense to match, and states the revised figure without changing the method. Counsel should confirm beforehand how the court wants revised schedules disclosed, so the change does not become a dispute over a new opinion.",
+      },
+    ],
+    sources: refsToSources(["DUANE_READE", "DNE_CONTINENTAL", "FRE_702"]),
+  },
+  {
+    stage: "trial",
+    caseTypeSlug: "wage-and-hour-class-action",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    intro:
+      "Presenting class damages means showing a jury or judge a calculation that is fair to one person and then showing that the same steps were repeated for everyone. A single employee's week works well as the opening example: hours recorded, hours missing, the regular rate, and the unpaid premium. The economist then moves to the class, explains the sample or the system data behind any estimate, and gives the margin of error in ordinary words. Phased trials and representative testimony are common, and the presentation has to match the plan the court approved. Interest, liquidated damages, and penalties are shown apart from wages, because they may be for the court alone.",
+    checklist: [
+      "Build the first demonstrative around one employee's workweek, from punch to unpaid premium",
+      "Show how that calculation was repeated across the class, with counts of people and weeks",
+      "Explain the margin of error with a picture, not a formula",
+      "Prepare totals by claim, subclass, and period so a partial finding can be applied",
+      "Separate wages from penalties and interest on every board",
+    ],
+    questionsToAsk: [
+      "Who is the example employee, and is that week typical?",
+      "How will you explain why testimony from some workers can speak for others?",
+      "What number applies if the jury finds fewer missed breaks than you assumed?",
+      "Which amounts will the court, not the jury, decide?",
+    ],
+    timeline: "Two weeks before testimony, once the trial plan, the final class list, and the court's rulings on representative proof are known.",
+    requiredDocuments: [
+      "The trial plan and the orders on representative evidence and class membership",
+      "Final class data with exclusions, opt-outs, and releases applied",
+      "Schedules by claim, subclass, and violation rate",
+      "The opposing expert's model and its rate assumptions",
+    ],
+    pitfalls: [
+      "Opening with the class total before the fact finder understands one week",
+      "Presenting averages without showing how much individuals differ from them",
+      "Combining penalties with unpaid wages in a number the jury is asked to award",
+    ],
+    faqs: [
+      {
+        question: "How does an economist present class damages to a jury?",
+        answer:
+          "From one person to many. The witness calculates a single workweek on a board, using that person's actual records, and then explains that the computer repeated those steps for each employee and week in the class. Where hours were estimated, the jury hears how the estimate was made and how far off it could reasonably be. Totals by claim follow, so the jury can award some and not others.",
+      },
+      {
+        question: "What happens to the calculation if the jury accepts a lower violation rate?",
+        answer:
+          "A well-built model lets the rate be changed without disturbing the rest. The economist can show the damages for each missed break per week or each block of unpaid minutes, and the jury's finding is multiplied through the same weeks and pay rates. Presenting it that way helps both sides, because the outcome then follows from the evidence on frequency rather than from a choice between two totals.",
+      },
+    ],
+    sources: refsToSources(["MT_CLEMENS", "TYSON_BOUAPHAKEO", "DURAN_US_BANK"]),
   },
 ];
 

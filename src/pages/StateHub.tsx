@@ -17,7 +17,7 @@ import { geoSources, getStateNarrative } from "@/data/narratives";
 import { stateGeographicFaqs } from "@/data/geographicFaqs";
 import { getStateBySlug } from "@/data/states";
 import { pillarServices } from "@/data/services";
-import { caseTypes } from "@/data/caseTypes";
+import { statePageCaseTypes } from "@/data/caseTypes";
 import { credentials } from "@/data/credentials";
 import { useStateCities } from "@/hooks/use-state-cities";
 import { getCourtsByState } from "@/data/courts/state-courts";
@@ -244,7 +244,7 @@ export default function StateHub() {
                 </p>
               </div>
               <ul className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 gap-2 text-sm">
-                {caseTypes.map((ct) => (
+                {statePageCaseTypes().map((ct) => (
                   <li key={ct.slug}>
                     <Link
                       to={`/case-types/${ct.slug}/${state.slug}`}
