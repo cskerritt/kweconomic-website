@@ -7,10 +7,12 @@ import { comparisons } from "../comparisons";
 import { knowledgeGuides } from "../knowledge";
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
-// Hosts a row may cite: the state's own official code, court, or legislature site, and the Harvard Law School
-// Library's reporter scans. A law-firm page or a commercial code site is not a source for a row.
+// Hosts a row may cite: the state's own official code, court, or legislature site (olls.info is where the Colorado
+// legislature's Office of Legislative Legal Services posts its statutes), the Harvard Law School Library's reporter
+// scans, the Rutgers law library's copies of New Jersey opinions, and Cornell's Legal Information Institute. A
+// law-firm page or a commercial case or code site is not a source for a row.
 const OFFICIAL_HOST =
-  /(^|\.)(gov|us)$|^(static\.case\.law|www\.law\.cornell\.edu|law\.justia\.com|www\.courtlistener\.com|malegislature\.gov|sdlegislature\.gov|www\.njcourts\.gov|code\.dccouncil\.gov)$/;
+  /(^|\.)(gov|us)$|^(static\.case\.law|www\.law\.cornell\.edu|malegislature\.gov|sdlegislature\.gov|njlaw\.rutgers\.edu|olls\.info|code\.dccouncil\.gov)$/;
 
 describe.each(jurisdictionTables.map((t) => [t.slug, t] as const))("state table %s", (_slug, table) => {
   it("gives every row at least one official or published source and the date it was read", () => {
