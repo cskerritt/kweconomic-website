@@ -23,6 +23,8 @@ export interface City {
   isStateCapital: boolean;
   msaCode?: string;
   msaName?: string;
+  /** Gets the /locations/<state>/<city> page only: no service, credential or case-type page per city. Listed after the other cities in its file. */
+  locationOnly?: boolean;
 }
 
 export interface ServiceCost {

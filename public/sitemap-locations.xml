@@ -1,8 +1,28 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kweconomics.com/jurisdictions</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/collateral-source-rule</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/commercial-courts</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/commercial-courts/delaware-court-of-chancery</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/commercial-courts/new-jersey-chancery-division</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/commercial-courts/new-york-commercial-division</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/commercial-courts/texas-business-court</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/fair-value-buyout-standards</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/central-district-of-california</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/central-district-of-illinois</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/dc-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/eighth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/eleventh-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/federal-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/fifth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/first-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/fourth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/ninth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/second-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/seventh-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/sixth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/tenth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/third-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/district-court-for-the-northern-mariana-islands</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/district-court-of-guam</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/district-court-of-the-virgin-islands</loc><changefreq>monthly</changefreq></url>
@@ -95,6 +115,7 @@
   <url><loc>https://kweconomics.com/jurisdictions/federal/western-district-of-virginia</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/western-district-of-washington</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/western-district-of-wisconsin</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/wrongful-death-damages</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/alabama</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/alabama/anniston</loc><changefreq>monthly</changefreq></url>
@@ -175,15 +196,23 @@
   <url><loc>https://kweconomics.com/locations/california/los-angeles</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/california/modesto</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/california/oakland</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/california/ontario</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/california/oxnard</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/california/pasadena</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/california/redding</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/california/riverside</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/california/sacramento</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/california/salinas</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/california/san-bernardino</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/california/san-diego</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/california/san-francisco</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/california/san-francisco-bay-area</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/california/san-jose</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/california/santa-ana</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/california/santa-barbara</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/california/santa-rosa</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/california/stockton</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/california/visalia</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/colorado</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/colorado/arvada</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/colorado/aurora</loc><changefreq>monthly</changefreq></url>
@@ -238,17 +267,24 @@
   <url><loc>https://kweconomics.com/locations/florida/cape-coral</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/clearwater</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/coral-springs</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/florida/daytona-beach</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/fort-lauderdale</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/florida/fort-myers</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/gainesville</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/hialeah</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/hollywood</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/jacksonville</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/florida/lakeland</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/miami</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/miramar</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/florida/ocala</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/orlando</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/palm-bay</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/florida/panama-city</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/pembroke-pines</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/florida/pensacola</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/port-st-lucie</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/florida/sarasota</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/st-petersburg</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/tallahassee</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/tampa</loc><changefreq>monthly</changefreq></url>
@@ -319,6 +355,7 @@
   <url><loc>https://kweconomics.com/locations/illinois/joliet</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/illinois/naperville</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/illinois/peoria</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/illinois/rock-island</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/illinois/rockford</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/illinois/schaumburg</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/illinois/springfield</loc><changefreq>monthly</changefreq></url>
@@ -647,6 +684,8 @@
   <url><loc>https://kweconomics.com/locations/north-carolina/fayetteville</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/north-carolina/gastonia</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/north-carolina/greensboro</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/north-carolina/greenville</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/north-carolina/hickory</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/north-carolina/high-point</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/north-carolina/huntersville</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/north-carolina/jacksonville</loc><changefreq>monthly</changefreq></url>
@@ -818,24 +857,39 @@
   <url><loc>https://kweconomics.com/locations/tennessee/nashville</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/tennessee/smyrna</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/abilene</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/amarillo</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/arlington</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/austin</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/beaumont</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/brownsville</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/corpus-christi</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/dallas</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/denton</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/el-paso</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/fort-worth</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/frisco</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/galveston</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/garland</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/grand-prairie</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/houston</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/irving</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/killeen</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/laredo</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/lubbock</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/mcallen</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/mckinney</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/midland</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/odessa</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/plano</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/san-angelo</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/texas/san-antonio</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/sherman</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/texarkana</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/tyler</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/victoria</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/waco</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/texas/wichita-falls</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/us-virgin-islands</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/us-virgin-islands/charlotte-amalie</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/us-virgin-islands/christiansted</loc><changefreq>monthly</changefreq></url>
@@ -895,6 +949,7 @@
   <url><loc>https://kweconomics.com/locations/washington/bellingham</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/washington/everett</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/washington/federal-way</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/locations/washington/kennewick</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/washington/kent</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/washington/kirkland</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/washington/marysville</loc><changefreq>monthly</changefreq></url>

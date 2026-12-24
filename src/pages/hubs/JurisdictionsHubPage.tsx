@@ -2,6 +2,8 @@ import { Link } from "react-router-dom";
 import { states } from "@/data/states";
 import { jurisdictionTables } from "@/data/jurisdictions";
 import { districtsByCircuit } from "@/data/courts/federal-districts";
+import { circuitCourts, circuitPageFor } from "@/data/courts/circuits";
+import { commercialCourts } from "@/data/courts/commercial-courts";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ContactCTA from "@/components/ContactCTA";
 import SchemaOrg from "@/components/SchemaOrg";
@@ -58,13 +60,32 @@ export default function JurisdictionsHubPage() {
       )}
 
       <section className="mb-8">
+        <h2 className="font-serif text-2xl text-navy mb-2">State Business Courts</h2>
+        <p className="text-neutral-700 mb-4">
+          What each court hears, its dollar threshold, who decides, and how expert reports are exchanged.{" "}
+          <Link to="/jurisdictions/commercial-courts" className={LINK}>Compare the four courts</Link>.
+        </p>
+        <ul className="space-y-2 text-sm">
+          {commercialCourts.map((c) => (
+            <li key={c.slug}>
+              <Link to={`/jurisdictions/commercial-courts/${c.slug}`} className={LINK}>{c.name}</Link>
+            </li>
+          ))}
+        </ul>
+      </section>
+
+      <section className="mb-8">
         <h2 className="font-serif text-2xl text-navy mb-2">Federal District Courts by Circuit</h2>
         <p className="text-neutral-700 mb-4">
           Each district page explains how the economic damages report, the expert disclosure, and the deposition are prepared for federal practice, and sets out the state damages framework a diversity matter carries into the federal court.
         </p>
         {Object.entries(byCircuit).map(([circuit, districts]) => (
           <div key={circuit} className="mb-4">
-            <h3 className="font-semibold text-navy mb-1">{circuit} Circuit</h3>
+            <h3 className="font-semibold text-navy mb-1">
+              {circuitPageFor(circuit)
+                ? <Link to={`/jurisdictions/federal/circuits/${circuitPageFor(circuit)!.slug}`} className={LINK}>{circuit} Circuit</Link>
+                : `${circuit} Circuit`}
+            </h3>
             <ul className="grid grid-cols-1 md:grid-cols-2 gap-1 text-sm">
               {districts.map((d) => (
                 <li key={d.slug}>
@@ -73,6 +94,16 @@ export default function JurisdictionsHubPage() {
                 </li>
               ))}
             </ul>
+          </div>
+        ))}
+        {circuitCourts.filter((c) => !c.circuit).map((c) => (
+          <div key={c.slug} className="mb-4">
+            <h3 className="font-semibold text-navy mb-1">
+              <Link to={`/jurisdictions/federal/circuits/${c.slug}`} className={LINK}>{c.name}</Link>
+            </h3>
+            <p className="text-sm text-neutral-700">
+              Defined by subject matter and not by region. It hears patent appeals from every district above, among other cases.
+            </p>
           </div>
         ))}
       </section>

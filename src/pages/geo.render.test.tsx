@@ -11,6 +11,10 @@ import { ORG_NAME } from "@/lib/brand";
 import { renderRoute, visibleText } from "@/test-utils/markup";
 import { expectServiceIdentity } from "@/test-utils/jsonld";
 import { ORG_URL } from "@/lib/schema";
+import { getLocationPage } from "@/data/location-pages";
+import { SERVICE_CITY_TOP, serviceCityCities } from "@/lib/geo-links";
+import { newJerseyCities } from "@/data/cities/new-jersey";
+import { texasCities } from "@/data/cities/texas";
 
 // Server renders of the four geographic templates for what every renderer
 // (a crawler, a static markup pass, a visitor without JS) sees on first paint:
@@ -30,7 +34,9 @@ import { ORG_URL } from "@/lib/schema";
 vi.mock("@/hooks/use-state-cities", async () => {
   const { newJerseyCities } = await import("@/data/cities/new-jersey");
   const { districtOfColumbiaCities } = await import("@/data/cities/district-of-columbia");
+  const { texasCities } = await import("@/data/cities/texas");
   const BY_STATE: Record<string, City[]> = {
+    texas: texasCities,
     "new-jersey": newJerseyCities,
     "district-of-columbia": districtOfColumbiaCities,
   };
@@ -71,6 +77,9 @@ const PAGES = [
   },
 ] as const;
 
+// A location-only city: hand-written copy, no service pages, so no Service node.
+const LOCATION_ONLY_PAGE = { label: "CityPage (location-only)", path: "/locations/texas/galveston", route: "/locations/:stateSlug/:citySlug", Page: CityPage };
+
 describe("the New Jersey court system panel is in the DOM on first paint", () => {
   const courts = getCourtsByState("new-jersey")!;
   for (const { label, path, route, Page, courts: hasPanel } of PAGES.filter((p) => p.courts)) {
@@ -93,7 +102,7 @@ describe("the New Jersey court system panel is in the DOM on first paint", () =>
 });
 
 describe("every geo template carries a References block and no nested main landmark", () => {
-  for (const { label, path, route, Page } of PAGES) {
+  for (const { label, path, route, Page } of [...PAGES, LOCATION_ONLY_PAGE]) {
     it(`${label} (${path})`, () => {
       const { html } = render(path, route, Page);
       expect(html).not.toContain("Loading...");
@@ -140,6 +149,46 @@ describe("the Service entity on every geo template is the page itself", () => {
       expectServiceIdentity(html, `${ORG_URL}${path}`);
     });
   }
+});
+
+describe("ServiceStateCity follows the server's route list", () => {
+  const route = "/services/:serviceSlug/:stateSlug/:citySlug";
+  const base = "/services/lost-earnings-and-earning-capacity";
+
+  it("shows the not-found page for a city without service pages", () => {
+    const unserved = [
+      ["texas", "galveston"], // location-only
+      ["new-jersey", newJerseyCities[SERVICE_CITY_TOP].slug], // past the prerender window
+    ];
+    for (const [state, city] of unserved) {
+      const { html, title } = render(`${base}/${state}/${city}`, route, ServiceStateCity);
+      expect(visibleText(html), city).toContain("Page not found");
+      expect(title, city).toContain("Page Not Found");
+    }
+  });
+
+  it("renders every city the server serves", () => {
+    for (const [state, cities] of [["new-jersey", newJerseyCities], ["texas", texasCities]] as const) {
+      const served = serviceCityCities(cities);
+      expect(served).toHaveLength(SERVICE_CITY_TOP);
+      for (const city of served) {
+        const { html } = render(`${base}/${state}/${city.slug}`, route, ServiceStateCity);
+        expect(visibleText(html), city.slug).not.toContain("Page not found");
+        expect(html, city.slug).toContain(city.name);
+      }
+    }
+  });
+});
+
+describe("CityPage for a location-only city", () => {
+  it("prints the written copy, links no service page for the city, and carries no Service node", () => {
+    const { html, title } = render(LOCATION_ONLY_PAGE.path, LOCATION_ONLY_PAGE.route, LOCATION_ONLY_PAGE.Page);
+    const page = getLocationPage("texas", "galveston")!;
+    expect(visibleText(html)).toContain(page.courtsHeading);
+    expect(title).toContain("Galveston");
+    expect(html).not.toMatch(/href="\/services\/[^"]+\/texas\/galveston"/);
+    expect(html).not.toContain('"@type":"Service"');
+  });
 });
 
 describe("CityPage H1 and meta", () => {

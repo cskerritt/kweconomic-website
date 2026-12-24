@@ -92,7 +92,7 @@ Railway service creation and the DNS cutover are separate follow-ups on Chris's 
 
 ## Page inventory
 
-From `npm run build` at this commit (14,056 prerendered `index.html` pages):
+From `npm run build` at this commit (14,094 prerendered `index.html` pages):
 
 | Family | Pages |
 |---|---|
@@ -103,19 +103,21 @@ From `npm run build` at this commit (14,056 prerendered `index.html` pages):
 | Guide pages | 38 |
 | Comparison pages | 20 |
 | State pages | 56 |
-| City pages | 802 |
+| City pages | 836 |
 | Service x State | 728 |
 | Service x State x City | 6,851 |
 | Case-type x State (16 case types x 56; the four `nationalOnly` case types have none) | 896 |
 | Credential x State | 224 |
 | Federal district court pages (`/jurisdictions/federal/<district>`) | 94 |
-| State reference tables (`/jurisdictions/<table>`; both held) | 0 |
+| Federal circuit pages (`/jurisdictions/federal/circuits/<circuit>`) | 13 |
+| State business courts (`/jurisdictions/commercial-courts` hub + 4) | 5 |
+| State reference tables (`/jurisdictions/<table>`; two more held) | 3 |
 | Service variant (cost/process/timeline) | 39 |
 | Service x Case-type (declared pairs only) | 72 |
 | Service x Case-type x State (`/services/<pillar>/case/<case-type>/<state>`, declared pairs x released state batches) | 4,032 |
 | Attorney journey (4 stage indexes + 4 x 20) | 84 |
 | White paper (hub + 2) | 3 |
-| **Total** | **14,039** |
+| **Total** | **14,094** |
 
 Sitemap index `public/sitemap.xml` (6 children + image sitemap; `news-sitemap.xml` is generated, listed in the index, and declared in robots.txt only while an insight post is inside the two-day Google News window), `<loc>` counts:
 
@@ -124,13 +126,15 @@ Sitemap index `public/sitemap.xml` (6 children + image sitemap; `news-sitemap.xm
 | `sitemap-core.xml` | 203 |
 | `sitemap-services.xml` | 4,428 (hub 1 + 13 pillars + 39 variants + 72 declared service x case pairs + 728 service x state + 3,575 gated city combos; the test ceiling is 4,450, see build notes) |
 | `sitemap-service-case-types.xml` | 4,032 (72 declared service x case-type pairs x all 56 states and territories, batches A to D released; `src/data/serviceCaseTypeStates.ts`; the test ceiling is 4,072) |
-| `sitemap-locations.xml` | 954 (the `/locations` subtree plus the `/jurisdictions` hub and the 94 federal district pages) |
+| `sitemap-locations.xml` | 1,009 (the `/locations` subtree plus the `/jurisdictions` hub, the 94 federal district pages, the 13 federal circuit pages, the 5 business court pages, and the 3 state reference tables) |
 | `sitemap-case-types.xml` | 917 |
 | `sitemap-credentials.xml` | 229 |
 | `image-sitemap.xml` | 8 |
 | `news-sitemap.xml` | written only for posts published in the last two days (1 at the 2026-11-30 build; the next build after the window removes it) |
 
 Service x State x City pages are prerendered for the top slice of each state's cities (`SERVICE_CITY_PRERENDER_TOP = 10`, 6,851 pages) but only the content-ready subset is advertised in the sitemap (`SERVICE_CITY_SITEMAP_TOP = 5` plus prerendered cities with metro labor data, `src/data/contentReadiness.ts`; 3,575 combos). T08 decision (2026-09-05): the gate stays, on all three KW sites. The 2,772 gated combos the audit listed (3,024 since the twelfth pillar, 3,276 since the thirteenth) are prerendered, linked from the Service x State "Cities" grid, self-canonical, and indexable; they are simply not advertised until Search Console evidence supports widening (see "Facts to confirm"). `scripts/sitemap-index.test.mjs` pins the sitemap to the prerender list so no advertised URL is a 404, pins the gate constants, and, after a build, checks that the only shells the sitemap leaves out are the gated combos. Service x case-type pages exist only for the pairs a pillar declares in `services.ts` (`serviceCaseTypePairs()`); an undeclared pair's address 301s to the pillar (`lib/service-case-redirects.server.mjs`). `public/llms.txt` and `public/llms-full.txt` are regenerated from the data files on every build.
+
+Location-only cities (`locationOnly: true`, listed last in their state file) get only `/locations/<state>/<city>`: no service, credential or case-type page per city. Each has a hand-written record in `src/data/location-pages/`; a city without one must not be flagged. The occupation groups a record names are tested against `src/data/labor/location-labor.ts` (`BLS_API_KEY=... node scripts/fetch-location-labor.mjs`).
 
 ## Content model (`src/data`)
 
@@ -157,7 +161,8 @@ Service x State x City pages are prerendered for the top slice of each state's c
 | `regulations/state-regs.ts`, `courts/state-courts.ts` | Per-state expert-testimony rules and court systems |
 | `serviceCaseTypeStates.ts` | The release plan for the service x case type x state family (`STATE_BATCHES`, four batches of 14 states in crawl-priority order, `released` flipped one batch per wave and all four released as of wave 5; `releasedStates()`, `declaredPairs()`, `isReleased()`, `serviceCaseStatePath()`); `ServiceCaseTypeState.tsx` renders `/services/<pillar>/case/<case-type>/<state>` for any declared pair in any state, and the prerender, the sitemap child `sitemap-service-case-types.xml`, and the "by state" grids on the pair and case-type x state pages follow the released set. Title from `serviceCaseStateTitle` (`page-titles.mjs`), description from `serviceCaseStateDescription` (`service-prose.mjs`) |
 | `courts/federal-districts.ts` | The 94 federal district courts derived from `state-courts.ts` (slug, reporter abbreviation, state, circuit); `FederalDistrict.tsx` renders one page each under `/jurisdictions/federal/`, the jurisdictions hub groups them by circuit, and the prerender and sitemap load the same module; `FEDERAL_SERVICE_SLUGS` names the pillars every district page lists as most often retained in federal matters (intellectual property damages added 2026-10-06; transfer pricing left off) |
-| `jurisdictions/*.ts` | The state-by-state reference tables (`new-business-rule`, `prejudgment-interest`; both held until the cited law is checked, so `index.ts` lists none and neither has a page): one row per state confirmed against an official page or published opinion, each with its source links and the date read. `index.ts` derives the sentence naming the states left out; `JurisdictionReference.tsx` renders them; `jurisdictions.test.ts` fails on a row with no source or read date |
+| `courts/circuits.ts`, `courts/commercial-courts.ts` | The federal circuit pages (each rests on at least two of the circuit's own opened opinions) and the four state business court pages with their hub. Both use the `CourtPage` shape in `courts/court-page.ts`: dated source links on the page, not `references.ts` keys. Thresholds and expert rules change, so reread the sources when `readOn` is old. |
+| `jurisdictions/*.ts` | The state-by-state reference tables (`wrongful-death-damages`, `collateral-source-rule`, `fair-value-buyout-standards`; `new-business-rule` and `prejudgment-interest` are held until the cited law is checked, so `index.ts` does not list them): one row per state confirmed against an official page or published opinion, each with its source links and the date read. `index.ts` derives the sentence naming the states left out; `JurisdictionReference.tsx` renders them; `jurisdictions.test.ts` fails on a row with no source or read date |
 | `labor/*.ts` | State and metro labor context (never rendered as rates or wage figures in prose) |
 | `types.ts` | Shared TS types |
 

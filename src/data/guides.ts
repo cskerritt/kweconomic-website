@@ -188,7 +188,7 @@ export const guides: Guide[] = [
       "In a wrongful death matter the economic loss belongs to the survivors, and the question is what the decedent would have contributed to the household over an expected life. The analysis projects earnings and benefits, deducts the decedent's personal consumption, adds the replacement value of household services and other support, measures each survivor's loss over that survivor's period of dependency, and reduces the future portion to present value. The components are presented separately because states differ on which are recoverable and by whom.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "whose-loss-it-is",
@@ -246,6 +246,7 @@ export const guides: Guide[] = [
     ],
     sources: refsToSources(["BLS_CEX", "BLS_ATUS", "NCHS_LIFE_TABLES", "SKOOG_CIECKA_KRUEGER_2011", "TREASURY_YIELD"]),
     related: [
+      { title: "Wrongful Death Damages by State", href: "/jurisdictions/wrongful-death-damages" },
       { title: "Wrongful Death Economic Loss", href: "/services/wrongful-death-economic-loss" },
       { title: "Wrongful Death Case Type", href: "/case-types/wrongful-death" },
       { title: "Household Services Methodology", href: "/methods/household-services-methodology" },
@@ -600,7 +601,7 @@ export const guides: Guide[] = [
       "The collateral source rule governs whether payments the plaintiff received from insurance, public benefits, or other third parties reduce the defendant's liability for damages. Some jurisdictions preserve the traditional rule, under which the defendant gets no credit; many have modified it by statute for specific categories of payment. The economist does not decide the rule; the report presents each collateral payment on its own schedule so counsel can apply the venue's rule.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "traditional-rule",
@@ -658,6 +659,7 @@ export const guides: Guide[] = [
     ],
     sources: refsToSources(["RESTATEMENT_TORTS_920A"]),
     related: [
+      { title: "Collateral Source Rule by State", href: "/jurisdictions/collateral-source-rule" },
       { title: "Mitigation and Offsets", href: "/methods/mitigation-and-offsets" },
       { title: "How Lost Earnings Are Calculated", href: "/guides/how-lost-earnings-are-calculated" },
       { title: "Jurisdictions", href: "/jurisdictions" },
@@ -1200,7 +1202,7 @@ export const guides: Guide[] = [
       "A wrongful death claim compensates the survivors for the support they lost, not for everything the decedent would have earned, and part of every earner's income goes to the earner's own needs. The personal consumption deduction is the share of income the decedent would have spent on food, clothing, transportation, and the other costs of one person, removed from the projected earnings so that what remains is the support the household actually lost. This guide explains where the percentage comes from, what it is applied to, how it changes over the projection, and where opposing reports go wrong with it.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-14",
-    dateModified: "2026-09-14",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "why-the-deduction-exists",
@@ -1258,6 +1260,7 @@ export const guides: Guide[] = [
     ],
     sources: refsToSources(["BLS_CEX", "NCHS_LIFE_TABLES", "BLS_CPS"]),
     related: [
+      { title: "Wrongful Death Damages by State", href: "/jurisdictions/wrongful-death-damages" },
       { title: "Personal Consumption Deduction", href: "/methods/personal-consumption-tables" },
       { title: "Wrongful Death Economic Loss", href: "/services/wrongful-death-economic-loss" },
       { title: "Wrongful Death Damages Explained", href: "/guides/wrongful-death-damages-explained" },
@@ -1684,6 +1687,7 @@ export const guides: Guide[] = [
     ],
     sources: refsToSources(["AICPA_SSVS1","NACVA_STANDARDS","CAVALIER_HARNETT","SIPKO_KOGER","FRIEDMAN_BEWAY"]),
     related: [
+      { title: "Fair Value Buyout Standards by State", href: "/jurisdictions/fair-value-buyout-standards" },
       { title: "Business Valuation", href: "/services/business-valuation" },
       { title: "Fair Value vs. Fair Market Value in Shareholder Disputes", href: "/compare/fair-value-vs-fair-market-value-in-shareholder-disputes" },
       { title: "Business Valuation Approaches", href: "/methods/business-valuation-approaches" },
@@ -3112,6 +3116,8 @@ export const guides: Guide[] = [
     ],
     sources: refsToSources(["FRE_702", "FRE_703", "DAUBERT", "KUMHO_TIRE", "GE_JOINER", "ELEVEN_LINE", "BLUE_DANE", "ZENITH_WHTV", "SARGON", "MANPOWER_ISOP", "ECOFACTOR_GOOGLE"]),
     related: [
+      { title: "Business Courts Compared", href: "/jurisdictions/commercial-courts", description: "Thresholds, decision maker, and expert disclosure in four state courts." },
+      { title: "Federal Districts by Circuit", href: "/jurisdictions", description: "Each circuit's own decisions on economic and damages testimony." },
       { title: "Daubert vs. Frye in Federal and State Court", href: "/guides/federal-vs-state-court-daubert" },
       { title: "Building a Daubert-Ready Economic Damages Report", href: "/white-papers/daubert-ready-economic-damages-report" },
       { title: "How to Rebut an Economic Damages Report", href: "/guides/how-to-rebut-an-economic-damages-report" },

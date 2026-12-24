@@ -38,7 +38,7 @@ export function serviceHasCityPages(serviceSlug: string): boolean {
  * `cities` must be the full state city list from useStateCities/loadStateCities.
  */
 export function serviceCityCities(cities: City[]): City[] {
-  return cities.slice(0, SERVICE_CITY_TOP);
+  return cities.filter((c) => !c.locationOnly).slice(0, SERVICE_CITY_TOP);
 }
 
 /** True when /services/<service>/<state>/<citySlug> pages exist for this city. */

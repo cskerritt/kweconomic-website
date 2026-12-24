@@ -159,6 +159,8 @@ async function main() {
     { releasedStates },
     { OFFICE_PLACES, OFFICE_LIST },
     { jurisdictionTables, tableStates, unconfirmedSentence },
+    { circuitCourts, circuitOpinionTable },
+    { commercialCourts, commercialCourtsHub, commercialCourtTable },
   ] = await Promise.all([
     load("/src/data/services.ts"),
     load("/src/data/team.ts"),
@@ -180,6 +182,8 @@ async function main() {
     load("/src/data/serviceCaseTypeStates.ts"),
     load("/src/lib/brand.ts"),
     load("/src/data/jurisdictions/index.ts"),
+    load("/src/data/courts/circuits.ts"),
+    load("/src/data/courts/commercial-courts.ts"),
   ]);
 
   await server.close();
@@ -299,6 +303,7 @@ async function main() {
   llms.push(`- Frequently asked questions: ${SITE}/resources/faq`);
   llms.push(`- Locations: ${SITE}/locations`);
   llms.push(`- Jurisdictions: ${SITE}/jurisdictions`);
+  llms.push(`- Business courts compared: ${SITE}/jurisdictions/commercial-courts`);
   llms.push(`- Contact: ${SITE}/contact`);
   llms.push(`- Schedule a consultation: ${SITE}/schedule-consultation`);
   llms.push(`- Full reference: ${SITE}/llms-full.txt`);
@@ -509,6 +514,27 @@ async function main() {
     if (missing) p(missing);
     faqBlock(t.faqs);
   }
+
+  h2("State Business Courts");
+  h3(commercialCourtsHub.title);
+  p(`URL: ${SITE}/jurisdictions/commercial-courts`);
+  p(commercialCourtsHub.tldr);
+  tableBlock(commercialCourtTable);
+  faqBlock(commercialCourtsHub.faqs);
+  const courtPage = (c, path, table) => {
+    h3(c.title);
+    p(`URL: ${SITE}${path}`);
+    p(c.tldr);
+    if (table) tableBlock(table);
+    p(`Sections: ${c.sections.map((s) => s.heading).join("; ")}`);
+    for (const s of c.sections) if (s.table) tableBlock(s.table);
+    p(`Sources, read ${c.readOn}: ${c.sources.map((s) => `${s.label} (${s.url})`).join("; ")}`);
+    faqBlock(c.faqs);
+  };
+  for (const c of commercialCourts) courtPage(c, `/jurisdictions/commercial-courts/${c.slug}`);
+
+  h2("Federal Circuits");
+  for (const c of circuitCourts) courtPage(c, `/jurisdictions/federal/circuits/${c.slug}`, circuitOpinionTable(c));
 
   h2("Comparisons");
   for (const c of comparisons) {

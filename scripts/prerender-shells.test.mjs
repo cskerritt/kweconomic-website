@@ -87,6 +87,9 @@ import GuidesHubPage from "@/pages/hubs/GuidesHubPage";
 import ComparisonsHubPage from "@/pages/hubs/ComparisonsHubPage";
 import MethodsHubPage from "@/pages/hubs/MethodsHubPage";
 import JurisdictionsHubPage from "@/pages/hubs/JurisdictionsHubPage";
+import CommercialCourtsHubPage from "@/pages/hubs/CommercialCourtsHubPage";
+import CommercialCourtPage from "@/pages/templates/CommercialCourtPage";
+import CircuitCourtPage from "@/pages/templates/CircuitCourtPage";
 import JurisdictionReference from "@/pages/templates/JurisdictionReference";
 import AttorneysHubPage from "@/pages/hubs/AttorneysHubPage";
 import ExpertProfile from "@/pages/templates/ExpertProfile";
@@ -116,7 +119,8 @@ vi.mock("@/hooks/use-page-meta", () => ({ usePageMeta: vi.fn() }));
 vi.mock("@/hooks/use-state-cities", async () => {
   const { newJerseyCities } = await import("@/data/cities/new-jersey");
   const { districtOfColumbiaCities } = await import("@/data/cities/district-of-columbia");
-  const BY_STATE = { "new-jersey": newJerseyCities, "district-of-columbia": districtOfColumbiaCities };
+  const { texasCities } = await import("@/data/cities/texas");
+  const BY_STATE = { texas: texasCities, "new-jersey": newJerseyCities, "district-of-columbia": districtOfColumbiaCities };
   return {
     useStateCities: (stateSlug) => ({ cities: (stateSlug && BY_STATE[stateSlug]) || [], loading: false }),
   };
@@ -205,6 +209,7 @@ const ROUTES = [
   { route: "/locations/new-jersey", pattern: "/locations/:stateSlug", Page: StateHub },
   { route: "/locations/district-of-columbia", pattern: "/locations/:stateSlug", Page: StateHub },
   { route: "/locations/new-jersey/hackensack", pattern: "/locations/:stateSlug/:citySlug", Page: CityPage },
+  { route: "/locations/texas/galveston", pattern: "/locations/:stateSlug/:citySlug", Page: CityPage },
   { route: "/services/lost-earnings-and-earning-capacity/new-jersey", pattern: "/services/:serviceSlug/:stateSlug", Page: ServiceState },
   { route: "/services/lost-earnings-and-earning-capacity/new-jersey/hackensack", pattern: "/services/:serviceSlug/:stateSlug/:citySlug", Page: ServiceStateCity },
   { route: "/case-types/wrongful-death", pattern: "/case-types/:slug", Page: CaseTypeHub },
@@ -262,6 +267,9 @@ const ROUTES = [
   { route: "/case-types/intellectual-property-infringement/guam", pattern: "/case-types/:typeSlug/:stateSlug", Page: CaseTypeState },
   { route: "/attorneys/trial/intellectual-property-infringement", pattern: "/attorneys/:stage/:caseTypeSlug", Page: JourneyStage },
   ...jurisdictionTables.slice(0, 1).map((t) => ({ route: `/jurisdictions/${t.slug}`, pattern: "/jurisdictions/:tableSlug", Page: JurisdictionReference })),
+  { route: "/jurisdictions/commercial-courts", pattern: "/jurisdictions/commercial-courts", Page: CommercialCourtsHubPage },
+  { route: "/jurisdictions/commercial-courts/delaware-court-of-chancery", pattern: "/jurisdictions/commercial-courts/:courtSlug", Page: CommercialCourtPage },
+  { route: "/jurisdictions/federal/circuits/first-circuit", pattern: "/jurisdictions/federal/circuits/:circuitSlug", Page: CircuitCourtPage },
   { route: "/jurisdictions/federal/district-of-delaware", pattern: "/jurisdictions/federal/:districtSlug", Page: FederalDistrict },
   { route: "/credentials/forensic-economist", pattern: "/credentials/:slug", Page: CredentialHub },
   { route: "/credentials/forensic-economist/new-jersey", pattern: "/credentials/:credSlug/:stateSlug", Page: CredentialState },

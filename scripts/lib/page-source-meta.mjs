@@ -29,6 +29,7 @@ export const FIXED_ROUTES = {
   "/compare": "hubs/ComparisonsHubPage.tsx",
   "/methods": "hubs/MethodsHubPage.tsx",
   "/jurisdictions": "hubs/JurisdictionsHubPage.tsx",
+  "/jurisdictions/commercial-courts": "hubs/CommercialCourtsHubPage.tsx",
   "/attorneys": "hubs/AttorneysHubPage.tsx",
 };
 
