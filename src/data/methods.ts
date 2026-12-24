@@ -1377,7 +1377,7 @@ export const methods: Methodology[] = [
         {
           label: "Extended performance",
           cells: [
-            "The contract finished past its deadline because of the delay, or the contractor proves it planned to finish early and would have",
+            "The contract finished past its deadline because of the delay, or the contractor proves it planned to finish early, was able to, and would have",
             "If neither is shown, the formula gives no recovery in a federal case",
           ],
         },

@@ -116,7 +116,7 @@ const rows: JurisdictionRow[] = [
     "No separate reduction; the jury hears the actual cost of medical care.",
     code("Mo. Rev. Stat. sec. 490.715", "https://revisor.mo.gov/main/OneSection.aspx?section=490.715")),
   row("montana", "Changed by statute for medical expenses", "The statute says its purpose is to abrogate the common law rule in deciding the medical damages a plaintiff may recover. Recovery may not exceed the amounts actually paid, still owed, or needed for future care that is reasonable and necessary.",
-    "The jury, on evidence limited to amounts paid or owed.",
+    "The jury, on evidence limited to amounts paid, still owed, or needed for future care.",
     code("Mont. Code sec. 27-1-308", "https://archive.legmt.gov/bills/mca/title_0270/chapter_0010/part_0030/section_0080/0270-0010-0030-0080.html")),
   row("nebraska", PART, "Compensation from insurance or another source does not reduce damages. In the article that contains the cited section, nonrefundable medical reimbursement insurance is kept from the jury but may be credited against the judgment, less premiums.",
     "The judge, in a separate hearing, where the statute applies; otherwise no reduction.",
