@@ -20,6 +20,8 @@ Full gate before pushing: `npx tsc -b && npx eslint . && npx vitest run && npm r
 
 Other scripts: `generate:sitemaps`, `generate:llms`, `images:webp` (needs `cwebp`), `indexnow` (submits sitemap URLs; set `INDEXNOW_KEY`, optional `INDEXNOW_HOST`).
 
+Before submitting to IndexNow, check out the revision verified as deployed. Submissions read the sitemap and every child from the same Git commit at HEAD. A missing checkout or committed sitemap stops the command. To preview a list offline, use `npm run indexnow -- --dry-run --urls urls.txt` with one absolute URL per line. The preview reads local files and may include unpublished edits. Omitting both URL options selects the entire sitemap.
+
 ## How pages render (since 2026-11-16)
 
 Every route is rendered by React at build time and hydrated in the browser, the way kwvrs.com and kwlcp.com work; the hand-built HTML shells (the old 3,200-line `scripts/prerender.mjs`) are gone, so crawlers and visitors get the same page from one source.
