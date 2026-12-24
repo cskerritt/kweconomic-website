@@ -1,11 +1,12 @@
 import { useParams, Link, Navigate } from "react-router-dom";
-import { ChevronRight } from "lucide-react";
+import { ChevronDown, ChevronRight } from "lucide-react";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { ORG_NAME } from "@/lib/brand";
 import { getGuideBySlug } from "@/data/knowledge";
 import NextSteps from "@/components/NextSteps";
 import AuthorByline from "@/components/AuthorByline";
 import FAQBlock from "@/components/FAQBlock";
+import TestimonyTopics from "@/components/TestimonyTopics";
 import SourcesBlock from "@/components/SourcesBlock";
 import { renderTextWithLinks } from "@/lib/richtext";
 import SchemaOrg from "@/components/SchemaOrg";
@@ -110,6 +111,18 @@ export default function KnowledgeArticle() {
               {guide.title}
             </h1>
             <p className="kw-lead text-lg text-neutral-300 leading-relaxed">{guide.description}</p>
+            {guide.testimonyGroups && (
+              <nav aria-label="Start reading" className="mt-4 flex flex-wrap gap-x-6 text-base font-semibold">
+                <a href="#testimony-topics" className="inline-flex min-h-11 items-center text-amber-light hover:underline underline-offset-4">
+                  Compare testimony by issue
+                  <ChevronDown aria-hidden="true" className="ml-1 h-4 w-4" />
+                </a>
+                <a href="#section-0" className="inline-flex min-h-11 items-center text-white hover:underline underline-offset-4">
+                  Read about the expert's role
+                  <ChevronDown aria-hidden="true" className="ml-1 h-4 w-4" />
+                </a>
+              </nav>
+            )}
           </div>
         </div>
       </section>
@@ -134,6 +147,8 @@ export default function KnowledgeArticle() {
                   </ul>
                 </section>
               )}
+
+              {guide.testimonyGroups && <TestimonyTopics groups={guide.testimonyGroups} />}
 
               {guide.sections.map((section, idx) => {
                 const sectionId = `section-${idx}`;
@@ -172,6 +187,11 @@ export default function KnowledgeArticle() {
                   In This Guide
                 </h3>
                 <nav aria-label="Guide sections" className="space-y-1">
+                  {guide.testimonyGroups && (
+                    <a href="#testimony-topics" className="block w-full text-left text-sm font-semibold text-navy px-2 py-1.5 rounded-lg hover:bg-navy/5 leading-snug">
+                      Testimony by issue
+                    </a>
+                  )}
                   {guide.sections.map((section, idx) => {
                     const sectionId = `section-${idx}`;
                     return (

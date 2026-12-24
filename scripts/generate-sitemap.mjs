@@ -251,6 +251,10 @@ const lastmodOverrides = new Map();
 const setDate = (route, date) => {
   if (typeof date === "string" && /^\d{4}-\d{2}-\d{2}$/.test(date)) lastmodOverrides.set(route, date);
 };
+// A national case-type update need not change the state articles.
+for (const c of data.caseTypeData.caseTypes) {
+  if (c.hubDateModified) setDate(`/case-types/${c.slug}`, c.hubDateModified);
+}
 for (const p of data.insights.insightPosts) setDate(`/insights/${p.slug}`, p.dateModified ?? p.publishedDate);
 for (const g of data.guides.guides) setDate(`/guides/${g.slug}`, g.dateModified);
 for (const c of data.circuits.circuitCourts) setDate(`/jurisdictions/federal/circuits/${c.slug}`, c.dateModified);

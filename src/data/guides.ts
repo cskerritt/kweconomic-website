@@ -1,4 +1,4 @@
-import type { Faq, Source, TableData } from "./types";
+import type { Faq, Source, TableData, WorkedExampleData } from "./types";
 import type { RelatedItem } from "@/components/RelatedContent";
 import { refsToSources } from "./references";
 
@@ -8,6 +8,7 @@ export interface GuideSection {
   bodyHtml: string;
   /** A table rendered under the body, with the section heading above both. */
   table?: TableData;
+  workedExample?: WorkedExampleData;
 }
 
 export interface Guide {
@@ -888,7 +889,7 @@ export const guides: Guide[] = [
       "Support in a divorce depends on each spouse's income, and for a business owner or a high earner the tax return rarely tells the whole story. The economist determines income from cash flow rather than taxable income, normalizes owner compensation and perquisites, analyzes the marital lifestyle where the framework uses it, and addresses the earning capacity of a spouse who is not working. Where a business interest is marital property, the income analysis and the valuation are coordinated so the same dollars are not counted twice.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "why-income-is-contested",
@@ -907,6 +908,20 @@ export const guides: Guide[] = [
         heading: "Cash flow versus taxable income",
         bodyHtml:
           "<p>Taxable income is reduced by depreciation, carryforwards, and elective deductions that do not reduce the cash available to the household, and it can be increased by items that produce no cash. The economist builds income from cash flow: what came in, from all sources, and what was actually spent on the business, over several years to smooth timing. Where the framework defines income for support purposes, the report presents the figure under that definition and shows the reconciliation to the tax return so the court can see the difference and its causes.</p>",
+        workedExample: {
+          heading: "How much of the owner's income reached the household?",
+          assumptions:
+            "For one year, assume an S corporation reports $40,000 of business income for its owner on Schedule K-1. The owner receives $60,000 in salary and $15,000 in distributions. The company also pays a $3,000 personal bill outside those amounts. Ignore taxes and withholding.",
+          caption: "Reported income, cash received and a bill paid directly by the company",
+          columns: ["Question", "Records to reconcile", "Amount"],
+          rows: [
+            { label: "What income appears on the forms?", cells: ["W-2 salary plus K-1 income", "$60,000 + $40,000 = $100,000"] },
+            { label: "What cash reached the owner?", cells: ["Salary plus deposits from distributions", "$60,000 + $15,000 = $75,000"] },
+            { label: "What did the household receive including the bill?", cells: ["Cash plus the separate personal payment", "$75,000 + $3,000 = $78,000"] },
+          ],
+          check:
+            "The $40,000 allocation does not establish a second cash deposit. Compare the distribution ledger with bank records and verify that the personal bill appears only once. The $78,000 describes the resources traced here. It does not determine the amount to use for support.",
+        },
       },
       {
         id: "the-business-interest",

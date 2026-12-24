@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { ChevronRight } from "lucide-react";
 import { caseTypes } from "@/data/caseTypes";
 import { ATTORNEY_STAGES, stageIndexDescription } from "@/lib/attorney-stages";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -41,6 +42,13 @@ export default function AttorneysHubPage() {
             Attorney Resources by Litigation Stage
           </h1>
           <p className="text-lg text-neutral-300 leading-relaxed max-w-2xl">{LEAD}</p>
+          <Link
+            to="/knowledge/expert-witness-testimony-guide#testimony-topics"
+            className="inline-flex items-center min-h-11 mt-3 text-base font-semibold text-amber-light hover:underline underline-offset-4"
+          >
+            Compare economic testimony and supporting records by issue
+            <ChevronRight aria-hidden="true" className="ml-1 h-4 w-4 shrink-0" />
+          </Link>
         </div>
       </div>
 

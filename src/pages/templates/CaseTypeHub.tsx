@@ -8,6 +8,7 @@ import { retainableExperts } from "@/data/team";
 import { states } from "@/data/states";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import DataTable from "@/components/DataTable";
+import WorkedExample from "@/components/WorkedExample";
 import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
 import AuthorByline from "@/components/AuthorByline";
@@ -53,6 +54,7 @@ export default function CaseTypeHub() {
       : null,
   );
   if (!caseType) return <NotFound />;
+  const dateModified = caseType.hubDateModified ?? caseType.dateModified;
   const idx = caseTypes.findIndex((c) => c.slug === slug);
   const prev = idx > 0 ? { label: caseTypes[idx - 1].name, href: `/case-types/${caseTypes[idx - 1].slug}` } : undefined;
   const next = idx < caseTypes.length - 1 ? { label: caseTypes[idx + 1].name, href: `/case-types/${caseTypes[idx + 1].slug}` } : undefined;
@@ -94,7 +96,7 @@ export default function CaseTypeHub() {
         { name: caseType.name, url: `/case-types/${caseType.slug}` },
       ]} />
       <h1 className="font-serif text-4xl text-navy mb-4">{h1}</h1>
-      <AuthorByline slug={author?.slug} datePublished={caseType.datePublished} dateModified={caseType.dateModified} />
+      <AuthorByline slug={author?.slug} datePublished={caseType.datePublished} dateModified={dateModified} />
       <p className="text-lg text-neutral-700 mb-6">{caseType.summary}</p>
 
       <section id="in-short" aria-label="In short" className="rounded-lg border border-neutral-200 bg-neutral-50 p-4 mb-8">
@@ -130,6 +132,7 @@ export default function CaseTypeHub() {
         </ol>
       </section>
 
+      {caseType.workedExample && <WorkedExample example={caseType.workedExample} />}
       {caseType.records && (
         <section id="records" className="mb-6">
           <h2 className="font-serif text-2xl text-navy mb-2">Records the analysis is built from</h2>
@@ -248,7 +251,7 @@ export default function CaseTypeHub() {
           url,
           authorSlug: author?.slug,
           datePublished: caseType.datePublished,
-          dateModified: caseType.dateModified,
+          dateModified,
         }),
         faqPageSchema(caseType.faqs, url),
         breadcrumbSchema([

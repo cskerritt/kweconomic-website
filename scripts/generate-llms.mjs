@@ -327,6 +327,11 @@ async function main() {
     for (const row of t.rows) li(`${row.label} - ${row.cells.map((cell, i) => `${t.columns[i + 1]}: ${cell}`).join("; ")}`);
     full.push("");
   };
+  const workedExampleBlock = (example) => {
+    p(`Fictional example. ${example.assumptions}`);
+    tableBlock(example);
+    p(example.check);
+  };
   const faqBlock = (list) => {
     for (const f of list || []) {
       full.push(`Q: ${stripLinkMarkers(f.question)}`);
@@ -454,6 +459,7 @@ async function main() {
     if (c.damagesExposure) p(`${headings.concentration}: ${c.damagesExposure}`);
     if (c.economicImpact) p(`${headings.method}: ${c.economicImpact}`);
     if (c.comparison) tableBlock(c.comparison);
+    if (c.workedExample) workedExampleBlock(c.workedExample);
     if (c.records) p(`Records: ${c.records.join("; ")}`);
     faqBlock(c.faqs);
   }
@@ -481,6 +487,7 @@ async function main() {
       full.push("");
     }
     if (m.dependsOn) tableBlock(m.dependsOn);
+    if (m.workedExample) workedExampleBlock(m.workedExample);
     if (m.limitations) p(`Limitations: ${stripLinkMarkers(m.limitations)}`);
     if (m.testedBy) p(`What the other side tests: ${m.testedBy.map(stripLinkMarkers).join("; ")}`);
     faqBlock(m.faqs);
@@ -493,7 +500,10 @@ async function main() {
     p(g.tldr);
     if (g.sections && g.sections.length) {
       p(`Sections: ${g.sections.map((s) => s.heading).join("; ")}`);
-      for (const s of g.sections) if (s.table) tableBlock(s.table);
+      for (const s of g.sections) {
+        if (s.workedExample) workedExampleBlock(s.workedExample);
+        if (s.table) tableBlock(s.table);
+      }
     }
     faqBlock(g.faqs);
   }
@@ -552,6 +562,13 @@ async function main() {
     h3(k.title);
     p(`URL: ${SITE}/knowledge/${k.slug}`);
     p(k.description);
+    for (const group of k.testimonyGroups ?? []) {
+      p(group.label);
+      for (const topic of group.topics) {
+        p(topic.label + " (" + SITE + "/services/" + topic.service + ")");
+        p(topic.question + " " + topic.evidence);
+      }
+    }
     if (k.sections && k.sections.length) {
       p(`Sections: ${k.sections.map((s) => s.heading).join("; ")}`);
     }

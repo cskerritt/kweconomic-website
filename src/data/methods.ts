@@ -1,4 +1,4 @@
-import type { Faq, Source, TableData } from "./types";
+import type { Faq, Source, TableData, WorkedExampleData } from "./types";
 import { refsToSources } from "./references";
 
 export interface Methodology {
@@ -17,6 +17,7 @@ export interface Methodology {
   dataSources: string[];
   /** What the result depends on, rendered as a table under the data sources. */
   dependsOn?: TableData;
+  workedExample?: WorkedExampleData;
   limitations: string;
   /** What the other side tests, one line each, rendered as a list after the limitations. */
   testedBy?: string[];
@@ -146,7 +147,7 @@ export const methods: Methodology[] = [
     name: "Wage Growth and Earnings Projection",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-24",
     metaDescription: "An earnings projection carries a documented base forward year by year at a stated growth rate over the worklife horizon, for the but-for and post-event streams.",
     summary:
       "An earnings projection starts from a documented earnings base and carries it forward over the worklife horizon with a growth rate that reflects general wage inflation, the person's stage of career, and any documented promotions or credentials. The projection is stated year by year so the growth assumption can be seen and tested rather than buried in a single multiplier.",
@@ -165,6 +166,21 @@ export const methods: Methodology[] = [
       "BLS Occupational Employment and Wage Statistics for occupational wage levels by area when the history is short or the career had not begun",
       "Census American Community Survey earnings by education, age, and occupation for age-earnings profiles",
     ],
+    workedExample: {
+      heading: "When was the sales commission earned?",
+      assumptions:
+        "Assume a plan pays 5% on quarterly sales above a $100,000 quota. Payroll pays the commission the next month. A later return reduces sales for the original quarter, and payroll recovers the overpayment in the next check.",
+      caption: "First-quarter commission reconciled to the April payment and May recovery",
+      columns: ["Record", "Calculation", "Effect on pay"],
+      rows: [
+        { label: "March sales report", cells: ["$140,000 − $100,000 quota", "$40,000 in sales above quota"] },
+        { label: "April paycheck", cells: ["5% × $40,000", "$2,000 paid"] },
+        { label: "May clawback for a March return", cells: ["5% × $10,000 returned", "$500 recovered"] },
+        { label: "First-quarter commission", cells: ["$2,000 − $500", "$1,500 earned"] },
+      ],
+      check:
+        "Trace the return to the March invoice and match the April payment and May deduction to pay stubs. Under this plan the $1,500 belongs to first-quarter sales even though both payroll entries fall in the second quarter.",
+    },
     limitations:
       "The projection is only as good as the base. A single high or low year, an undocumented promise of promotion, or self-employment income that mixes the owner's labor with a return on capital can distort the result, and each should be addressed in the report. Growth rates drawn from a short historical window can embed unusual inflation. The longer the horizon, the more the choice of growth rate matters, so the report should show the sensitivity.",
     admissibilityHistory:
@@ -194,7 +210,7 @@ export const methods: Methodology[] = [
     name: "Fringe Benefits Valuation",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-24",
     metaDescription: "Fringe benefits are valued at the employer's cost from plan documents, or from published employer cost data where none exist, and added to the earnings streams.",
     summary:
       "Fringe benefits are the part of compensation paid in something other than wages: employer contributions to health insurance and retirement plans, legally required payroll contributions, paid leave, and similar items. The economist values the benefits the person actually received or would have received and adds them to the earnings projection, so that lost compensation is measured as a whole.",
@@ -213,6 +229,19 @@ export const methods: Methodology[] = [
       "Collective bargaining agreements and public employer benefit schedules",
       "Social Security earnings records and pension benefit estimates in the record",
     ],
+    workedExample: {
+      heading: "What changes at the pension vesting date?",
+      assumptions:
+        "Assume a pension plan pays nothing for fewer than five full years of service. At five years the benefit vests in full. Each completed year earns a monthly benefit of $120 starting at age 65. Starting at 62 pays 80% of that amount.",
+      caption: "Monthly pension for two departure dates and two ages at first payment",
+      columns: ["Last day of service", "Monthly benefit at 65", "Monthly benefit at 62"],
+      rows: [
+        { label: "One day before vesting", cells: ["$0 under the assumed rule", "$0"] },
+        { label: "One day after vesting", cells: ["5 × $120 = $600", "80% × $600 = $480"] },
+      ],
+      check:
+        "Check the service credit record and the plan's vesting and early retirement terms. Starting at 62 reduces the monthly payment by $120 in this example but adds three years of payments. Comparing lifetime values would also require a payment horizon and a discount rate.",
+    },
     limitations:
       "A published average benefit rate is a fallback, not a substitute for the person's own plan documents, and applying it to a person who received few benefits overstates the loss. Health insurance is valued at the employer's cost, which is not the same as the cost of replacing coverage individually; the report should say which measure was used and why. Pension losses depend on plan terms and vesting, and a defined benefit plan requires a separate calculation rather than a percentage add-on.",
     admissibilityHistory:

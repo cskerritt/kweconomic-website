@@ -124,8 +124,11 @@ export default function ServicesHub() {
               All Services
             </h2>
             <p className="text-neutral-600 max-w-2xl mx-auto">
-              From records review through deposition and trial testimony, our economists support
-              every stage of litigation with objective, data-driven analysis.
+              Which records support the loss?{" "}
+              <Link to="/knowledge/expert-witness-testimony-guide#testimony-topics" className="kw-link font-medium">
+                Compare economic testimony by issue
+              </Link>
+              .
             </p>
           </div>
           <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">

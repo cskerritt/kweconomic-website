@@ -1,4 +1,4 @@
-import type { Faq, Source, TableData } from "./types";
+import type { Faq, Source, TableData, WorkedExampleData } from "./types";
 import type { RelatedItem } from "@/components/RelatedContent";
 import { refsToSources } from "./references";
 import { expertInquiryOf } from "./regulations/state-regs";
@@ -304,6 +304,9 @@ export interface CaseType {
   sources: Source[];
   /** Structured comparison the hub renders as an HTML table under the exposure section. */
   comparison?: TableData;
+  /** A national illustration can change without revising any state discussion. */
+  hubDateModified?: string;
+  workedExample?: WorkedExampleData;
   /** The records the analysis is built from, one line each, rendered as a list on the hub. */
   records?: string[];
   /** Guides, methods, comparisons, and neighboring case types the hub links
@@ -1315,6 +1318,7 @@ export const caseTypes: CaseType[] = [
     titleBase: "Intellectual Property Infringement Economist",
     datePublished: "2026-10-06",
     dateModified: "2026-10-06",
+    hubDateModified: "2026-12-24",
     // Owner request 2026-10-06. An infringement or misappropriation claim is
     // a damages claim, so the hub title, the H1s, and the section headings
     // keep the shared damages strings; the venue framing replaces only the
@@ -1433,6 +1437,21 @@ export const caseTypes: CaseType[] = [
       "Which measure dominates depends on the right and on how the parties compete. Where the owner and the infringer sell competing products and few substitutes exist, lost profits on the diverted sales and price erosion can exceed any royalty; where the owner licenses rather than sells, or many substitutes share the market, the reasonable royalty usually carries the claim, and the royalty base, the comparability of the licenses, and the cost of the infringer's alternatives move it most. In a trademark or copyright claim for the infringer's profits, the costs the infringer can deduct and the share of profit it can attribute to factors other than the protected right are the usual battleground, and in a trade secret case the length of the protection period and the head start, and whether the owner's loss and the misappropriator's gain overlap, often decide the size of the award. Across every right, apportionment to the protected feature is the most contested input. Enhanced patent damages are for the court, and exemplary trade secret damages are for the court under the federal statute and the uniform act, though some state enactments, such as Texas's, give them to the fact finder; either way they turn on the defendant's conduct, not on the economic measure.",
     economicImpact:
       "The economist starts with the rights, the accused products, and the timeline: when the infringement or misappropriation began, when the owner gave notice or marked its products, when the information became public, and which part of the period is recoverable under the limitation rules each claim carries. The accused products' sales, prices, and costs are rebuilt from the accused party's records by product, period, and customer, and the owner's sales, margins, and capacity from its own. For a reasonable royalty, the economist reconstructs the hypothetical negotiation at the start of the infringement from the comparable licenses, read in full and adjusted for scope, form, and circumstances, from the profit the protected feature made possible, and from the cost of the user's next-best alternative, and settles the rate and the base within the bargaining range; for lost profits, the but-for market is rebuilt from demand, substitutes, and capacity, and the incremental profit is computed on the sales the owner would have made; for the infringer's profits, its claimed costs and the share owed to other factors are tested against its ledger. Each measure is apportioned to the protected right with the technical and survey experts' inputs stated, overlaps are removed, prejudgment interest is computed on the basis the court adopts, and the report shows the result under the opposing base, licenses, and alternatives.",
+    workedExample: {
+      heading: "How much profit relates to the disputed design?",
+      assumptions:
+        "A copyright dispute concerns artwork on a shirt. Set the retailer's quarterly revenue at 1,000 units. Assume the shirts with that artwork generated 300 units of revenue and cost 180 units. How does the result change with the share of profit attributed to the design?",
+      caption: "Product profit and two alternative assumptions about the contribution of the artwork",
+      columns: ["Step", "Calculation", "Result"],
+      rows: [
+        { label: "Exclude unrelated products", cells: ["1,000 − 700", "300 revenue units"] },
+        { label: "Subtract assumed costs", cells: ["300 − 180", "120 profit units"] },
+        { label: "Attribute one fifth to the artwork", cells: ["120 ÷ 5", "24 profit units"] },
+        { label: "Attribute two fifths to the artwork", cells: ["2 × 120 ÷ 5", "48 profit units"] },
+      ],
+      check:
+        "The two shares are alternatives, and neither is a benchmark. Check sales and costs by product code. Compare sales of similar shirts with and without the artwork to assess whether either assumption has support.",
+    },
     relevantServices: ["intellectual-property-damages", "lost-profits-and-commercial-damages", "business-valuation", "expert-rebuttal-and-report-review"],
     relevantCredentials: ["Forensic Economist", "MBA", "PhD"],
     faqs: [
@@ -1899,6 +1918,7 @@ export const caseTypes: CaseType[] = [
     titleBase: "Acquisition and Earn-Out Dispute Economist",
     datePublished: "2026-12-24",
     dateModified: "2026-12-24",
+    hubDateModified: "2026-12-24",
     summaryShort:
       "A post-acquisition dispute asks how much of the price should move after closing: through a working-capital adjustment, an earn-out, or damages for a representation that was not true. Each has its own test, its own evidence, and often its own decision maker.",
     inShort: [
@@ -1971,6 +1991,19 @@ export const caseTypes: CaseType[] = [
     ],
     economicImpact:
       "The economist begins with a list of disputed items rather than a total. Each item is tied to a provision, an amount, and a source document, and counsel confirms the reading of the agreement to be assumed. Working-capital lines are rebuilt from the ledger and tested in the order of authority the agreement gives to its specific policies, past practice, and general accounting principles. The earn-out metric is reproduced from the buyer's books, reconciled to the statement the buyer issued, and then recalculated without the changes said to be a breach, with ordinary market movements left in. For a warranty claim, the financial statements are corrected as counsel instructs, the valuation the parties used is rerun or an independent valuation is prepared, and the effect is compared with the claimed sum. A final reconciliation removes overlaps, such as a receivable written down in the adjustment and claimed again as a breach.",
+    workedExample: {
+      heading: "Can one overhead charge change the earn-out?",
+      assumptions:
+        "Assume the buyer pays an extra 10 units if annual operating profit reaches 20 units and pays nothing extra below that threshold. On the same scale, revenue is 100 units and expenses are 82 units. The parent company allocated 4 of those expense units to the business.",
+      caption: "Operating profit and earn-out under two treatments of the same overhead charge",
+      columns: ["Treatment", "Operating profit", "Earn-out payment"],
+      rows: [
+        { label: "Keep the charge", cells: ["100 − 82 = 18 units", "0 units"] },
+        { label: "Remove the charge", cells: ["100 − 78 = 22 units", "10 units"] },
+      ],
+      check:
+        "Removing 4 units of overhead reduces expenses from 82 to 78 and moves profit across the payment threshold. Check the ledger entry against the agreement's definition of expenses. Counsel can identify which treatments to test.",
+    },
     relevantServices: ["business-valuation", "lost-profits-and-commercial-damages", "fraud-and-asset-tracing", "expert-rebuttal-and-report-review"],
     relevantCredentials: ["Forensic Economist", "MBA", "PhD"],
     faqs: [

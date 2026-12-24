@@ -30,3 +30,9 @@ export interface TableData {
   columns: string[];
   rows: { label: string; cells: string[] }[];
 }
+
+/** Self-contained illustration. Keep its assumptions and limits with the numbers in every format. */
+export interface WorkedExampleData extends TableData {
+  assumptions: string;
+  check: string;
+}

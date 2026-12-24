@@ -8,6 +8,7 @@ import PaginateNav from "@/components/PaginateNav";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import NextSteps from "@/components/NextSteps";
 import DataTable from "@/components/DataTable";
+import WorkedExample from "@/components/WorkedExample";
 import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
 import AuthorByline from "@/components/AuthorByline";
@@ -89,6 +90,7 @@ export default function MethodologyExplainer() {
           <DataTable table={m.dependsOn} />
         </section>
       )}
+      {m.workedExample && <WorkedExample example={m.workedExample} />}
       <section id="limitations" className="mb-6">
         <h2 className="font-serif text-2xl text-navy mb-2">Limitations</h2>
         <p className="text-neutral-700">{renderTextWithLinks(m.limitations)}</p>
