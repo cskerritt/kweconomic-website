@@ -172,7 +172,7 @@ In economic testimony, challenges rarely attack the discipline. They attack inpu
       },
       {
         heading: "Deposition Versus Trial Testimony",
-        content: `Most expert testimony is given at deposition, not at trial. Opposing counsel examines the economist under oath on qualifications, the records reviewed, the method, each input and its source, and the opinions reached, and the transcript will be used at trial to impeach any departure. Preparation is the same as for trial: the economist should be able to defend every schedule in the report from memory, identify the source of every figure, and explain why each alternative the other side proposes was or was not adopted.
+        content: `At deposition, opposing counsel can ask the economist about qualifications, records, methods and the assumptions behind each figure. At trial, counsel may compare the testimony with the deposition transcript. To prepare for either setting, the economist should be able to explain each schedule, identify the source of each figure and describe how alternative assumptions affect the result.
 
 Retaining counsel should schedule a preparation session before the deposition to review the opinions, identify the inputs most likely to be contested, and confirm that the economist has everything produced since the report was written, including new pay records, updated medical opinions, and the opposing economist's report. A supplemental schedule prepared before the deposition is far better than a concession during it.
 
@@ -204,7 +204,7 @@ Timing matters as much as selection. An economist retained early can identify th
       {
         question: "Why is deposition preparation as important as trial preparation?",
         answer:
-          "Because most expert testimony is given at deposition, and the transcript will be used at trial to impeach any departure from it. The economist should be able to defend every schedule from memory, identify the source of every figure, and have reviewed everything produced since the report was written.",
+          "Counsel may compare trial testimony with the deposition transcript. Before the deposition, the economist should review new records, trace each figure to its source and be ready to explain any changes since the report.",
       },
       {
         question: "What happens if an opinion is not in the written report?",

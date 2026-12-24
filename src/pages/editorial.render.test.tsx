@@ -181,6 +181,12 @@ describe("economic testimony by issue", () => {
     }
   });
 
+  it("qualifies the reference to deposition transcripts in the guide and its FAQ", () => {
+    expect(withoutJsonLd(html)).toContain("counsel may compare the testimony with the deposition transcript");
+    expect(withoutJsonLd(html)).toContain("Counsel may compare trial testimony with the deposition transcript");
+    expect(html).not.toMatch(/most expert testimony is given|transcript will be used/i);
+  });
+
   it("pairs one concrete question and evidence example with each published service", () => {
     const targets = [...chooser.matchAll(/href="\/services\/([^"]+)"/g)].map((m) => m[1]);
     expect(targets.sort()).toEqual(pillarServices().map((item) => item.slug).sort());

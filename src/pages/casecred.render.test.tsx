@@ -145,7 +145,11 @@ describe("CaseTypeHub across all 23 case types", () => {
       if (ct.venueFraming) expect(description.length).toBeGreaterThanOrEqual(140);
       expect(section(html, "in-short").match(/<li>/g)).toHaveLength(3);
       expect(section(html, "analysis").match(/<li>/g)).toHaveLength(4);
-      expect(node(html, "Article")?.dateModified).toBe(ct.dateModified);
+      const date = ct.hubDateModified ?? ct.dateModified;
+      expect(date >= ct.dateModified).toBe(true);
+      expect(node(html, "Article")?.dateModified).toBe(date);
+      expect(html).toContain(`<time dateTime="${date}">`);
+      expect(Boolean(section(html, "worked-example"))).toBe(Boolean(ct.workedExample));
       expect(html).toContain("Recommended next step");
       expect(visibleText(html)).not.toMatch(LEGACY_BRAND_PATTERN);
     });
@@ -155,6 +159,14 @@ describe("CaseTypeHub across all 23 case types", () => {
 // ---------------------------------------------------------------------------
 // Case-type x state
 // ---------------------------------------------------------------------------
+
+it("does not copy the national IP illustration or its update date to a state page", () => {
+  const ct = getCaseType("intellectual-property-infringement")!;
+  const { html } = render(`/case-types/${ct.slug}/new-jersey`, STATE_ROUTE, CaseTypeState);
+  expect(html).not.toContain('id="worked-example"');
+  expect(html).toContain(`<time dateTime="${ct.dateModified}">`);
+  expect(html).not.toContain(`<time dateTime="${ct.hubDateModified}">`);
+});
 
 describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
   const { html, title, description } = render("/case-types/wrongful-death/new-jersey", STATE_ROUTE, CaseTypeState);

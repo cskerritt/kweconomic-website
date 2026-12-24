@@ -1102,6 +1102,16 @@ Where the damages concentrate: Which measure dominates depends on the right and 
 
 How the analysis is built: The economist starts with the rights, the accused products, and the timeline: when the infringement or misappropriation began, when the owner gave notice or marked its products, when the information became public, and which part of the period is recoverable under the limitation rules each claim carries. The accused products' sales, prices, and costs are rebuilt from the accused party's records by product, period, and customer, and the owner's sales, margins, and capacity from its own. For a reasonable royalty, the economist reconstructs the hypothetical negotiation at the start of the infringement from the comparable licenses, read in full and adjusted for scope, form, and circumstances, from the profit the protected feature made possible, and from the cost of the user's next-best alternative, and settles the rate and the base within the bargaining range; for lost profits, the but-for market is rebuilt from demand, substitutes, and capacity, and the incremental profit is computed on the sales the owner would have made; for the infringer's profits, its claimed costs and the share owed to other factors are tested against its ledger. Each measure is apportioned to the protected right with the technical and survey experts' inputs stated, overlaps are removed, prejudgment interest is computed on the basis the court adopts, and the report shows the result under the opposing base, licenses, and alternatives.
 
+Fictional example. A copyright dispute concerns artwork on a shirt. Set the retailer's quarterly revenue at 1,000 units. Assume the shirts with that artwork generated 300 units of revenue and cost 180 units. How does the result change with the share of profit attributed to the design?
+
+How much profit relates to the disputed design?:
+- Exclude unrelated products - Calculation: 1,000 − 700; Result: 300 revenue units
+- Subtract assumed costs - Calculation: 300 − 180; Result: 120 profit units
+- Attribute one fifth to the artwork - Calculation: 120 ÷ 5; Result: 24 profit units
+- Attribute two fifths to the artwork - Calculation: 2 × 120 ÷ 5; Result: 48 profit units
+
+The two shares are alternatives, and neither is a benchmark. Check sales and costs by product code. Compare sales of similar shirts with and without the artwork to assess whether either assumption has support.
+
 Q: Which courts hear intellectual property infringement cases?
 A: Patent and copyright claims arise under federal law, and no court of a state, the District of Columbia, or a territory may hear them. The federal district courts hear patent and copyright infringement claims between private parties, a claim against the United States goes to the Court of Federal Claims, and a small copyright claim can also go, if both sides take part, to the Copyright Claims Board in the Copyright Office. Trademark and trade secret claims can be brought in federal court or in a state court, and claims under state law, such as a trade secret claim under a state statute, unfair competition, or a dispute over the royalties owed under a license, are heard in the state's courts unless they are joined with a federal claim or the parties' diverse citizenship brings them within federal jurisdiction. An appeal in a case with a claim or compulsory counterclaim under the patent laws goes to the United States Court of Appeals for the Federal Circuit; other appeals from the district courts go to the regional court of appeals.
 
@@ -1248,6 +1258,14 @@ Price adjustment, earn-out, or warranty claim:
 - Earn-out - The question it asks: Did the business reach the result that triggers further payment, or would it have?; Who often decides it: An accountant on the arithmetic, a court or arbitrator on alleged breaches, as the agreement provides; How it is measured: The contract's own metric, as reported and with the disputed conduct removed; What is usually disputed: Changed operations, allocated costs, and the cause of the shortfall
 - Breach of a representation or warranty - The question it asks: What difference did the inaccurate statement make?; Who often decides it: A court or arbitrator, after any notice and indemnity steps the agreement requires; How it is measured: Indemnifiable cost, or value as warranted less actual value, as counsel instructs; What is usually disputed: Recurring or one-time effect, limits on recovery, and what the price already reflected
 - Fraud in the sale - The question it asks: What did the buyer lose by relying on a false statement?; Who often decides it: A court or arbitrator; How it is measured: The measure the governing law sets, which can differ from the contract measure; What is usually disputed: Whether contractual limits apply, and what the business was truly worth
+
+Fictional example. Assume the buyer pays an extra 10 units if annual operating profit reaches 20 units and pays nothing extra below that threshold. On the same scale, revenue is 100 units and expenses are 82 units. The parent company allocated 4 of those expense units to the business.
+
+Can one overhead charge change the earn-out?:
+- Keep the charge - Operating profit: 100 − 82 = 18 units; Earn-out payment: 0 units
+- Remove the charge - Operating profit: 100 − 78 = 22 units; Earn-out payment: 10 units
+
+Removing 4 units of overhead reduces expenses from 82 to 78 and moves profit across the payment threshold. Check the ledger entry against the agreement's definition of expenses. Counsel can identify which treatments to test.
 
 Records: The purchase agreement with its schedules, accounting principles, sample working-capital calculation, and any amendments; The estimated and final closing statements, objection notices, and supporting workpapers; The target's general ledger, trial balances, and audited or reviewed statements for the years before closing; The buyer's valuation model, investment committee papers, and quality of earnings report; Earn-out statements, post-closing budgets, and records of integration, transferred staff, and shared costs; Notices of claim, escrow releases, insurance recoveries, and the indemnity limits counsel asks to have applied
 
@@ -1530,6 +1548,16 @@ Steps:
 4. Project the but-for earnings year by year over the worklife horizon, then project post-event earnings on the same basis using the vocational and medical evidence in the record
 5. Add fringe benefits to both streams, subtract post-event earnings from but-for earnings, and carry the resulting annual loss into the present value calculation
 
+Fictional example. Assume a plan pays 5% on quarterly sales above a $100,000 quota. Payroll pays the commission the next month. A later return reduces sales for the original quarter, and payroll recovers the overpayment in the next check.
+
+When was the sales commission earned?:
+- March sales report - Calculation: $140,000 − $100,000 quota; Effect on pay: $40,000 in sales above quota
+- April paycheck - Calculation: 5% × $40,000; Effect on pay: $2,000 paid
+- May clawback for a March return - Calculation: 5% × $10,000 returned; Effect on pay: $500 recovered
+- First-quarter commission - Calculation: $2,000 − $500; Effect on pay: $1,500 earned
+
+Trace the return to the March invoice and match the April payment and May deduction to pay stubs. Under this plan the $1,500 belongs to first-quarter sales even though both payroll entries fall in the second quarter.
+
 Limitations: The projection is only as good as the base. A single high or low year, an undocumented promise of promotion, or self-employment income that mixes the owner's labor with a return on capital can distort the result, and each should be addressed in the report. Growth rates drawn from a short historical window can embed unusual inflation. The longer the horizon, the more the choice of growth rate matters, so the report should show the sensitivity.
 
 Q: How many years of earnings history does the economist need?
@@ -1554,6 +1582,14 @@ Steps:
 3. Where records are unavailable, apply published employer cost data for the industry, occupation, and region, and state that a published rate was used
 4. Determine which benefits continue post-event, such as coverage under a spouse's plan or a replacement employer's plan, and net them against the but-for benefits
 5. Carry the benefit stream forward with the earnings projection over the same horizon and reduce it to present value with the rest of the loss
+
+Fictional example. Assume a pension plan pays nothing for fewer than five full years of service. At five years the benefit vests in full. Each completed year earns a monthly benefit of $120 starting at age 65. Starting at 62 pays 80% of that amount.
+
+What changes at the pension vesting date?:
+- One day before vesting - Monthly benefit at 65: $0 under the assumed rule; Monthly benefit at 62: $0
+- One day after vesting - Monthly benefit at 65: 5 × $120 = $600; Monthly benefit at 62: 80% × $600 = $480
+
+Check the service credit record and the plan's vesting and early retirement terms. Starting at 62 reduces the monthly payment by $120 in this example but adds three years of payments. Comparing lifetime values would also require a payment horizon and a discount rate.
 
 Limitations: A published average benefit rate is a fallback, not a substitute for the person's own plan documents, and applying it to a person who received few benefits overstates the loss. Health insurance is valued at the employer's cost, which is not the same as the cost of replacing coverage individually; the report should say which measure was used and why. Pension losses depend on plan terms and vesting, and a defined benefit plan requires a separate calculation rather than a percentage add-on.
 
@@ -2340,6 +2376,15 @@ URL: https://kweconomics.com/guides/income-determination-in-divorce
 Support in a divorce depends on each spouse's income, and for a business owner or a high earner the tax return rarely tells the whole story. The economist determines income from cash flow rather than taxable income, normalizes owner compensation and perquisites, analyzes the marital lifestyle where the framework uses it, and addresses the earning capacity of a spouse who is not working. Where a business interest is marital property, the income analysis and the valuation are coordinated so the same dollars are not counted twice.
 
 Sections: Why income is contested; Owner compensation and perquisites; Cash flow versus taxable income; The business interest and double counting; Lifestyle analysis; The earning capacity of a spouse who is not working; Records that drive the analysis
+
+Fictional example. For one year, assume an S corporation reports $40,000 of business income for its owner on Schedule K-1. The owner receives $60,000 in salary and $15,000 in distributions. The company also pays a $3,000 personal bill outside those amounts. Ignore taxes and withholding.
+
+How much of the owner's income reached the household?:
+- What income appears on the forms? - Records to reconcile: W-2 salary plus K-1 income; Amount: $60,000 + $40,000 = $100,000
+- What cash reached the owner? - Records to reconcile: Salary plus deposits from distributions; Amount: $60,000 + $15,000 = $75,000
+- What did the household receive including the bill? - Records to reconcile: Cash plus the separate personal payment; Amount: $75,000 + $3,000 = $78,000
+
+The $40,000 allocation does not establish a second cash deposit. Compare the distribution ledger with bank records and verify that the personal bill appears only once. The $78,000 describes the resources traced here. It does not determine the amount to use for support.
 
 Q: Is the economist's income figure the same as the support formula's?
 A: The economist determines income under the definition the framework uses and documents it. The formula or the court then applies that income. Where the framework's definition is unsettled, the report presents the figure under each reading.
