@@ -800,6 +800,7 @@ export const guides: Guide[] = [
       { title: "Lost Profits and Commercial Damages", href: "/services/lost-profits-and-commercial-damages" },
       { title: "Lost Profits and But-For Analysis", href: "/methods/lost-profits-but-for-analysis" },
       { title: "Commercial Contract Disputes", href: "/case-types/commercial-contract-dispute" },
+      { title: "Franchise and Dealer Termination", href: "/case-types/franchise-and-dealership-termination" },
     ],
   },
   {

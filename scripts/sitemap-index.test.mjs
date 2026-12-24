@@ -496,7 +496,7 @@ describe("ungated sections stay complete", () => {
   });
 
   it("case-types child lists the hub, every case type, and every case type x state except the national ones", () => {
-    expect(caseTypes).toHaveLength(21);
+    expect(caseTypes).toHaveLength(22);
     const withStates = statePageCaseTypes().map((c) => c.slug);
     expect(withStates).toHaveLength(16);
     const expected = [

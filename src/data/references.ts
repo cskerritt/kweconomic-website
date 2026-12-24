@@ -1225,6 +1225,86 @@ export const REFERENCES: Record<string, Reference> = {
     "Friedman v. Beway Realty Corp., 87 N.Y.2d 161 (1995).",
     "https://static.case.law/ny-2d/87/html/0161-01.html",
   ),
+  // Franchise and dealership termination (live-verified 2026-12-24).
+  // Lost profits or loss of going-concern value, never both for one loss; the
+  // jury's award reflected the dealer's failure to seek another line.
+  MAY_MARINE: R(
+    "MAY_MARINE",
+    "live-verified",
+    "case-law",
+    "C. A. May Marine Supply Co. v. Brunswick Corp., 649 F.2d 1049 (5th Cir. 1981).",
+    "https://static.case.law/f2d/649/html/1049-01.html",
+  ),
+  // Colorado law: lost future profits on top of the sale value lost is a
+  // double recovery.
+  PROTECTORS_USFG: R(
+    "PROTECTORS_USFG",
+    "live-verified",
+    "case-law",
+    "Protectors Insurance Service, Inc. v. U.S. Fidelity & Guaranty Co., 132 F.3d 612 (10th Cir. 1998).",
+    "https://static.case.law/f3d/132/html/0612-01.html",
+  ),
+  // Wisconsin law: damages are normally available, and whether a dealer had to
+  // accept reinstatement in mitigation is a question of reasonableness.
+  FRIEBURG_VAN_DALE: R(
+    "FRIEBURG_VAN_DALE",
+    "live-verified",
+    "case-law",
+    "Frieburg Farm Equipment, Inc. v. Van Dale, Inc., 978 F.2d 395 (7th Cir. 1992).",
+    "https://static.case.law/f2d/978/html/0395-01.html",
+  ),
+  POSTAL_INSTANT_PRESS: R(
+    "POSTAL_INSTANT_PRESS",
+    "live-verified",
+    "case-law",
+    "Postal Instant Press, Inc. v. Sealy, 43 Cal. App. 4th 1704 (1996).",
+    "https://static.case.law/cal-app-4th/43/html/1704-01.html",
+  ),
+  // Unpublished; North Carolina law.
+  MEINEKE_RLB: R(
+    "MEINEKE_RLB",
+    "live-verified",
+    "case-law",
+    "Meineke Car Care Centers, Inc. v. RLB Holdings, LLC, 423 F. App'x 274 (4th Cir. 2011).",
+    "https://static.case.law/f-appx/423/html/0274-02.html",
+  ),
+  // The market value of a lost income-producing asset is set at one point in
+  // time by what a buyer would pay for the chance to earn the profits.
+  SCHONFELD_HILLIARD: R(
+    "SCHONFELD_HILLIARD",
+    "live-verified",
+    "case-law",
+    "Schonfeld v. Hilliard, 218 F.3d 164 (2d Cir. 2000).",
+    "https://static.case.law/f3d/218/html/0164-01.html",
+  ),
+  WISCONSIN_DEALERSHIP_135: R(
+    "WISCONSIN_DEALERSHIP_135",
+    "live-verified",
+    "case-law",
+    "Wis. Stat. sec. 135.06 (action for damages and injunctive relief).",
+    "https://docs.legis.wisconsin.gov/statutes/statutes/135/06",
+  ),
+  DEALER_SUITS_1222: R(
+    "DEALER_SUITS_1222",
+    "live-verified",
+    "case-law",
+    "15 U.S.C. sec. 1222 (authorization of suits against manufacturers; amount of recovery; defenses).",
+    "https://www.law.cornell.edu/uscode/text/15/1222",
+  ),
+  PMPA_2805: R(
+    "PMPA_2805",
+    "live-verified",
+    "case-law",
+    "15 U.S.C. sec. 2805 (enforcement provisions).",
+    "https://www.law.cornell.edu/uscode/text/15/2805",
+  ),
+  FTC_FRANCHISE_436_5: R(
+    "FTC_FRANCHISE_436_5",
+    "live-verified",
+    "gov",
+    "16 C.F.R. sec. 436.5 (disclosure items).",
+    "https://www.law.cornell.edu/cfr/text/16/436.5",
+  ),
 };
 
 /**

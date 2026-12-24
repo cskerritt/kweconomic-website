@@ -1304,6 +1304,43 @@ A: Do not assume so. The rights of a member in a limited liability company come 
 Q: How does a control group's salary affect the minority owner's price?
 A: Through the earnings on which the company is valued. If the controlling owners were paid more than the market rate for the jobs they performed, the excess is treated as profit and raises the value of every share. If they were paid less, the adjustment runs the other way. The economist needs evidence of duties, hours, and market pay for each role, because a general claim that pay was too high does not produce a number.
 
+### Franchise and Dealer Termination
+URL: https://kweconomics.com/case-types/franchise-and-dealership-termination
+
+The damages for a terminated franchise or dealership are the profits lost because the relationship ended, or the value of the business if the termination destroyed it. The first measure fits an operator who survives in some form, such as a dealer that loses one of several product lines. The second fits an operator that had nothing left to run or sell. A business is worth what it can be expected to earn, so awarding its full value and its profits for later years pays for the same earnings twice, and courts have reversed awards that did so. The claim can also run the other way, when a franchisor says an operator who closed early owes the royalties that would have followed. Whether the termination was lawful, and which measure the forum allows, are questions for counsel and the court.
+
+What the economic claim consists of: For the operator, the main component is net profit from the unit after the costs of earning it: goods, labor, royalties, advertising fund contributions, rent, and a market wage for the owner's work. Related income is included where records tie it to the relationship, such as parts and service that followed equipment sales. There may also be costs caused by the ending itself, including inventory that can no longer be sold as authorized stock, signs and equipment built for the brand, and a lease with years left to run. An operator that had not yet opened, or had just opened, may instead claim what it spent, if counsel confirms that measure is available. For the franchisor, the component is the royalty and fee income the unit would have paid, less what it would have cost to support the unit and less income from a replacement operator in the same territory.
+
+Where the damages concentrate: Time is usually the largest variable. An agreement with two years left, one with ten, and one the operator had a conditional right to renew can produce very different totals from the same annual profit. Whether renewal may be assumed is a legal question that turns on the agreement and on any statute that limits nonrenewal, so it is modeled as an alternative rather than built into the base case. Mitigation comes next. An experienced dealer in a market with competing brands may replace the lost line quickly, while an operator bound by a covenant not to compete may be unable to use the location at all. Then comes the quality of the projection: a unit with a steady record supports a forecast from its own results, and a new unit needs evidence from comparable ones. Federal law gives automobile dealers and motor fuel franchisees claims of their own, and some states protect dealers more generally. Wisconsin's dealership statute, for example, allows damages and injunctive relief. The remedy differs from one to the next.
+
+How the analysis is built: The analysis starts at the unit, not the owner's combined tax return. Sales are taken from the point-of-sale system and reconciled to royalty reports, since both sides have relied on those figures at some time for their own purposes. Costs are sorted into those that ended with the brand, those that continued, and those shared with other stores or product lines, and only the profit that would have been added is counted. Growth is drawn from the unit's own record and tested against system averages and local demand. The owner's hours are then priced, because an owner who took no salary has been reporting pay as profit. Where the loss is future profit, it is projected by year, offset by the replacement income shown in the record, and discounted for risk. Where the loss is the business, it is valued at the termination date on what a buyer would have known, including the time left on the agreement and the franchisor's right to approve a transfer. If both a period of reduced operation and a final closing are involved, the two amounts meet at one date and do not overlap.
+
+Lost profits, lost business value, and the other measures:
+- Operator's lost future profits - What it counts: Net profit the unit would have earned; The time it covers: Termination to the end date counsel identifies, such as the end of the term; What comes out of it: Avoided costs, owner's replacement pay, and mitigation income; What is usually disputed: Growth, renewal, and how quickly the loss could have been replaced
+- Operator's lost business value - What it counts: What a buyer would have paid for the business before the termination, less what remains; The time it covers: One date, with later years already reflected in the price; What comes out of it: Sale proceeds, salvage, and any value the operator kept; What is usually disputed: The buyer's assumptions about renewal, transfer approval, and risk
+- Unrecovered investment - What it counts: Build-out, equipment, fees, and opening losses the operator had not earned back; The time it covers: Money spent up to the termination; What comes out of it: Resale value, assets reused elsewhere, and spending recovered through past profit; What is usually disputed: Whether the measure is available, and whether the unit would have earned the money back
+- Franchisor's lost royalties - What it counts: Royalties and fees the unit would have paid; The time it covers: Early closing to the date the term or a replacement unit fills the gap; What comes out of it: Support costs saved and fees from a new operator; What is usually disputed: Whether the operator's breach, or the franchisor's own termination, caused the loss
+
+Records: The franchise or dealer agreement, renewals, guaranties, development agreements, and default and termination notices; Unit-level profit and loss statements, tax returns, and royalty reports for at least three to five years; Point-of-sale data, unit counts by product line, and service and parts records; The franchise disclosure document, including any financial performance representation, and system-wide averages; The lease, equipment loans, inventory counts, and any repurchase offer; Applications to other brands, listings of the location, and financial statements for the replacement business; Purchase offers and transfer requests for the unit or for similar units nearby
+
+Q: How many years of future profit can a terminated franchisee claim?
+A: Counsel supplies the period, because it depends on the agreement, any statute that restricts termination or nonrenewal, and the law on reasonable certainty. The remaining term is a common reference point, but a court may accept a shorter period, especially where a replacement line was within reach. The economist can test whether the unit was likely to last that long, using its debt, its lease expiration, and closures among comparable units, and can report the loss for each year separately.
+
+Q: What if the dealer lost one product line but kept the business?
+A: Then the loss is the profit that line contributed, not the average profit of the store. Sales of the line are traced along with accessories, financing, and service work that came with them. Shared rent and management usually stay in place, so the lost contribution can be larger than the line's reported net income. Customers who bought a different brand from the same dealer reduce the loss.
+
+Q: How is the owner's own work treated in the calculation?
+A: It is priced at what the work would cost to hire out. If the owner managed the store full time without a salary, part of the reported profit was pay for that job. After the termination the owner is free to earn pay elsewhere, so counting the whole amount as lost profit would overstate the claim. The report shows the market wage used, its source, and the profit left for the investment.
+
+Q: Can a franchisor recover royalties for the rest of the term?
+A: Courts have reached different results. A California appellate court refused them where the franchisor chose to terminate over late payments, reasoning that its own decision ended the royalties. A federal appeals court applying North Carolina law, in an unpublished opinion, let a similar claim go forward where the operator had closed its locations. Contract wording matters too. The economist computes the stream net of saved support costs and leaves entitlement to counsel.
+
+Q: How are inventory, equipment, and the lease handled after a termination?
+A: As separate items, valued at what they brought or could reasonably have brought. Branded stock may be worth little to an operator who is no longer authorized to sell it, unless the agreement or a statute requires a repurchase. General equipment can be reused or sold. Lease payments count only for the time the space could not be put to other use, and not if rent has already been deducted in computing the lost profit.
+
+Q: Does reopening under another name reduce the loss?
+A: Usually, by what the new business earns or reasonably should earn. The comparison has to be fair to both sides: conversion costs, a slower start, and lost brand recognition belong in it, and so do royalties no longer paid. If a covenant prevents the operator from using the site or the trade, counsel should say whether the economist is to assume that it is enforceable, since that decides what replacement income was possible.
+
 ## Credentials and Standards
 
 Reference pages on how a forensic economist is qualified to testify on damages: graduate training in economics, finance, and business, the professional standards of the national forensic economics associations, and a record of reports and testimony. No state licenses forensic economists. These pages describe the qualification and how courts weigh it; they do not list the roster and make no claim that the practice or any named person holds an association membership.
@@ -3340,6 +3377,17 @@ A: Yes, as a range with stated limits. Tax returns, an owner's Schedule K-1, pub
 Q: When is a shareholder dispute too small for a full valuation?
 A: When the likely spread between the two sides' prices is close to the cost of proving it. A company with thin earnings and few assets may produce a modest value under any standard. In that case a calculation limited to agreed procedures, or one appraiser retained jointly, may serve better. If an owner also worked in the business, the lost pay may deserve more attention than the shares.
 
+#### Considering an Economist for Franchise and Dealer Termination Cases
+URL: https://kweconomics.com/attorneys/considering/franchise-and-dealership-termination
+
+The early question is what the operator stands to lose and whether money can replace it. If the store is still open, counsel may be weighing an injunction, and an economist can describe the effect of a shutdown on sales, debt, and staff while the brand is still on the building. If the store has closed, the question becomes whether it was making money after a fair wage for the owner. Many disputes shrink at that step, and others grow when shared overhead is treated correctly. Move quickly on data in either case, because access to the franchisor's reporting system may end on the termination date.
+
+Q: Is there a claim if the franchise was losing money when it was terminated?
+A: There may be, but lost profits will be hard to show. A buyer might still have paid something for the location, the territory, or the remaining term. Recent losses may have been temporary, for example during a remodel or because of the conduct in dispute. The economist looks at the trend before the dispute began and says plainly if the records do not support a future profit.
+
+Q: Can an economist help with a request to stop the termination?
+A: Yes, by showing the effect on the business if the brand is lost: which revenue ends, how long cash would last, and which debts would come due. The same evidence can be used by either side, since a loss that can be measured with confidence may be cited as a reason that money is an adequate remedy. Whether the legal standard is met is for the court.
+
 ### Retaining an Economist (https://kweconomics.com/attorneys/retaining)
 Engaging the economist: scope, conflict check, the records request, and how the report fits with the opinions other experts supply. Pick your case type for a step-by-step retention checklist.
 
@@ -3621,6 +3669,17 @@ A: They can, and for a company with sound records it may resolve the matter fast
 
 Q: What access to the company should a minority owner's economist expect?
 A: Enough to test the earnings and no more than the court orders. That usually means ledger detail, tax returns, payroll for the owners, related-party contracts, and a chance to question management. Customer names and pricing may be produced under a confidentiality order, particularly if the departing owner might compete. A refusal should be documented when it happens, along with the assumption used in place of the missing record.
+
+#### Retaining an Economist for Franchise and Dealer Termination Cases
+URL: https://kweconomics.com/attorneys/retaining/franchise-and-dealership-termination
+
+In a termination case much of the best evidence sits with the other side. The franchisor or manufacturer holds system averages, results for nearby units, closure rates, and its own forecast for the territory, and the operator holds the unit's true costs. An economist retained early can write requests that name the reports each system produces. The engagement letter should record the end dates to model, whether renewal is to be assumed or shown as an alternative, and whether the assignment covers one unit or a development agreement for several. Settle too whether an industry witness will speak to what a replacement brand would have accepted.
+
+Q: Can the franchise disclosure document be used to project profits?
+A: Only for what it says. Under the federal franchise rule a franchisor may include financial performance information if it has a reasonable basis, and one that includes none must say so. Where figures appear, they often cover sales rather than profit, or a selected group of units. The economist can use them as one benchmark, after checking which units were counted, and should rely first on the unit's own results.
+
+Q: Should one economist handle several terminated units together?
+A: It is usually efficient, provided each unit has its own schedule. Rent, labor, and competition differ by location, and a ruling may affect one termination notice and not another. Costs that served all units, such as an area manager, need one consistent allocation so they are neither dropped nor counted twice. A combined total can then be built from any set of units left in the case.
 
 ### Preparing for Deposition (https://kweconomics.com/attorneys/preparing-deposition)
 Getting the economist and the report ready for deposition. Pick your case type for the assumptions that will be tested, the documents to assemble, and the common attacks.
@@ -3904,6 +3963,17 @@ A: By declining the characterization and describing the transaction. The economi
 Q: What if an earlier appraisal of the same company reached a very different number?
 A: Differences in purpose may explain it. An appraisal for a gift, a loan, or a divorce may have used another standard, another date, or a discounted block of shares. The economist should identify each difference and estimate its effect, leaving a remainder that is a true disagreement about earnings or risk. An unexplained gap will be put to the witness, so it is better addressed in the report.
 
+#### Preparing for Deposition for Franchise and Dealer Termination Cases
+URL: https://kweconomics.com/attorneys/preparing-deposition/franchise-and-dealership-termination
+
+Expect the examination to follow the projection year by year. Early years invite questions about growth the unit had not shown before; later years invite questions about renewal, remodeling the brand would have required, and new competition. Costs come next, and the usual target is an expense left out of the avoided list, such as a scheduled equipment replacement. The economist should know the unit's worst recent year as well as its best, be able to explain any departure from history, and be ready to state what changes if the loss ends sooner. On replacement income, the witness should separate what the operator did from what the operator could have done, and leave the reasonableness of the choice to the court.
+
+Q: How does the economist answer when sales reports and tax returns disagree?
+A: By having reconciled them before testifying. Differences may come from timing, sales tax, discounts, or revenue outside the royalty base. If an unexplained gap remains, the economist should say which record was used and why, and show the loss under the other. If sales were underreported to the franchisor, the unpaid royalties reduce the operator's true profit, and counsel should know about the issue long before the deposition.
+
+Q: What if the operator turned down a replacement brand?
+A: The economist gives the figures and does not judge the decision. The report can show what the offer would have earned after conversion costs, fees, and a slower start, and what the loss would be if it had been accepted. Whether the refusal was reasonable is often left to the jury. The witness should know the terms of every offer, including any offer to reinstate the operator.
+
 ### Trial Testimony (https://kweconomics.com/attorneys/trial)
 Presenting economic damages at trial. Pick your case type for demonstratives, the present value explanation for the fact finder, and rebuttal of the opposing economist.
 
@@ -4186,6 +4256,17 @@ A: Often, within the limits of the evidence and the law of the state. A judge ma
 Q: Who pays if the company cannot afford the buyout at once?
 A: That is for the statute and the court, which may allow installments, interest, or security, or may order a different purchaser. The economist can show the company's cash flow under each proposal and the present value of the payments to the departing owner. A price paid over years without adequate interest is worth less than the same price paid today, and that difference can be stated in money.
 
+#### Trial Testimony for Franchise and Dealer Termination Cases
+URL: https://kweconomics.com/attorneys/trial/franchise-and-dealership-termination
+
+Jurors know what a franchise looks like from the outside. The task at trial is to show them the inside: what is left from a sale after goods, wages, rent, royalties, and the owner's pay. One typical month, taken from the unit's own books, does that better than a chart of system averages. The economist then sets out the years at issue as separate columns, so the fact finder can stop at the end of the term, at a renewal date, or on the day a replacement business caught up. If the claim is for the value of the business, the presentation turns to a single date and what a buyer would have paid, and the years that follow are left off the board.
+
+Q: How is double counting explained to a jury in a franchise case?
+A: With an everyday comparison. Someone who sells a rental house gets a price that already reflects the rent a new owner will collect, and cannot also keep collecting the rent. A business works the same way: its value on the termination date includes the profits expected afterward. The economist can present one measure, or show profits up to a date and value on that date, with nothing repeated.
+
+Q: Can the damages be updated if the replacement business improves before trial?
+A: Yes, if the court's schedule allows a supplement. More recent results replace the estimate of what the new business would earn, which can lower or raise the loss. The economist should keep the method unchanged, substitute the actual figures, and disclose the revision promptly through counsel. A claim based on business value at the termination date may need less revision, because later events have a more limited role.
+
 ## Frequently Asked Questions
 
 URL: https://kweconomics.com/resources/faq
@@ -4194,7 +4275,7 @@ URL: https://kweconomics.com/resources/faq
 A forensic economist measures economic losses for litigation: lost earnings and fringe benefits, the value of household services, the support a decedent would have provided to survivors, the present value of future care costs, lost profits, and the value of a business interest. The analysis is built from the records in the case and published government data, and every assumption is stated so the calculation can be examined and reproduced. The what is a forensic economist guide describes the discipline.
 
 ### What types of matters does a forensic economist handle?
-Economic damages analyses are prepared for personal injury, wrongful death, medical malpractice, motor vehicle, traumatic brain injury, spinal cord injury, workers' compensation, and product liability matters; employment discrimination, wrongful termination, and wage and hour class action claims; and commercial contract, shareholder and partnership, shareholder oppression, divorce, fraud and embezzlement, business interruption, acquisition and earn-out, trade secret and unfair competition, and intellectual property infringement matters, and arm's length analyses are prepared for tax and transfer pricing disputes over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.
+Economic damages analyses are prepared for personal injury, wrongful death, medical malpractice, motor vehicle, traumatic brain injury, spinal cord injury, workers' compensation, and product liability matters; employment discrimination, wrongful termination, and wage and hour class action claims; and commercial contract, shareholder and partnership, shareholder oppression, divorce, fraud and embezzlement, business interruption, acquisition and earn-out, franchise and dealer termination, trade secret and unfair competition, and intellectual property infringement matters, and arm's length analyses are prepared for tax and transfer pricing disputes over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.
 
 ### What records does the economist need?
 For a personal claim: tax returns and W-2 or 1099 forms for several years before the event, pay stubs and employer records, benefit statements, the medical and functional evidence bearing on the ability to work, and the household's account of the services the person performed. A records checklist is provided at retention, and the when to retain guide lists what to send first.

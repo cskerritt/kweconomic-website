@@ -1115,6 +1115,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["BALSAMIDES", "FRIEDMAN_BEWAY", "AICPA_SSVS1"]),
   },
+  {
+    stage: "considering",
+    caseTypeSlug: "franchise-and-dealership-termination",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "The early question is what the operator stands to lose and whether money can replace it. If the store is still open, counsel may be weighing an injunction, and an economist can describe the effect of a shutdown on sales, debt, and staff while the brand is still on the building. If the store has closed, the question becomes whether it was making money after a fair wage for the owner. Many disputes shrink at that step, and others grow when shared overhead is treated correctly. Move quickly on data in either case, because access to the franchisor's reporting system may end on the termination date.",
+    checklist: [
+      "Export point-of-sale, royalty, and customer data before system access is cut off",
+      "Read the notice for its effective date, cure period, and repurchase terms with counsel",
+      "Work out the unit's profit after a market wage for the owner",
+      "Identify the dates that could end the loss: term, renewal, lease, and loan maturity",
+      "Start a log of efforts to find another brand, tenant, or buyer",
+    ],
+    questionsToAsk: [
+      "Was this unit profitable on its own, apart from the owner's other stores?",
+      "Would the numbers support a hearing on whether the business can survive the termination?",
+      "Is this better described as a lost income stream or as a lost business?",
+      "What did similar units in the area sell for in recent years?",
+    ],
+    timeline: "A few days for a first look when an injunction hearing is near, working from existing statements. One to three weeks for a damages range with unit-level detail.",
+    requiredDocuments: [
+      "The agreement, amendments, and all notices of default or termination",
+      "Three years of unit-level financial statements and royalty reports",
+      "Lease, loan, and guaranty documents",
+      "Correspondence on renewal, transfer, or sale of the unit",
+    ],
+    pitfalls: [
+      "Letting the termination date pass before the sales data is copied",
+      "Estimating the claim from gross sales or from system averages the unit never reached",
+      "Turning down a replacement brand without recording why the terms were unreasonable",
+    ],
+    faqs: [
+      {
+        question: "Is there a claim if the franchise was losing money when it was terminated?",
+        answer:
+          "There may be, but lost profits will be hard to show. A buyer might still have paid something for the location, the territory, or the remaining term. Recent losses may have been temporary, for example during a remodel or because of the conduct in dispute. The economist looks at the trend before the dispute began and says plainly if the records do not support a future profit.",
+      },
+      {
+        question: "Can an economist help with a request to stop the termination?",
+        answer:
+          "Yes, by showing the effect on the business if the brand is lost: which revenue ends, how long cash would last, and which debts would come due. The same evidence can be used by either side, since a loss that can be measured with confidence may be cited as a reason that money is an adequate remedy. Whether the legal standard is met is for the court.",
+      },
+    ],
+    sources: refsToSources(["WISCONSIN_DEALERSHIP_135", "FRIEBURG_VAN_DALE", "DEALER_SUITS_1222"]),
+  },
   // ── Retaining stage ───────────────────────────────────────────
   {
     stage: "retaining",
@@ -2191,6 +2238,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS", "FRCP_26"]),
   },
+  {
+    stage: "retaining",
+    caseTypeSlug: "franchise-and-dealership-termination",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "In a termination case much of the best evidence sits with the other side. The franchisor or manufacturer holds system averages, results for nearby units, closure rates, and its own forecast for the territory, and the operator holds the unit's true costs. An economist retained early can write requests that name the reports each system produces. The engagement letter should record the end dates to model, whether renewal is to be assumed or shown as an alternative, and whether the assignment covers one unit or a development agreement for several. Settle too whether an industry witness will speak to what a replacement brand would have accepted.",
+    checklist: [
+      "Set the base end date and each alternative in writing, with counsel's reason for each",
+      "Clear conflicts across the brand, its parent, neighboring operators, lenders, and landlords",
+      "Request comparable-unit results by age, size, and market under a protective order",
+      "Decide whether unopened units under a development agreement are in the assignment",
+      "Arrange access to the operator's bookkeeper and to the point-of-sale vendor",
+    ],
+    questionsToAsk: [
+      "Which comparable units would you want, and how would you choose them without bias?",
+      "How will you separate this unit from the owner's other stores in the books?",
+      "Will you value the business, project the profit, or prepare both for counsel to choose from?",
+      "What would you treat as reasonable replacement income for this operator?",
+    ],
+    timeline: "Two weeks to settle instructions and serve data requests. The wait for system-wide data, which often needs a protective order, usually sets the pace of the report.",
+    requiredDocuments: [
+      "Counsel's instructions on the termination date, term, renewal, and remedies",
+      "Unit ledgers and payroll in electronic form for each location at issue",
+      "The disclosure document and any earnings information given before the sale of the franchise",
+      "Franchisor reports on comparable units, closures, and transfers",
+    ],
+    pitfalls: [
+      "Requesting only system-wide averages, which can hide differences in age, rent, and market",
+      "Leaving the owner's other businesses out of the data request when they share staff or space",
+      "Assuming that unopened units would have performed like the best existing one",
+    ],
+    faqs: [
+      {
+        question: "Can the franchise disclosure document be used to project profits?",
+        answer:
+          "Only for what it says. Under the federal franchise rule a franchisor may include financial performance information if it has a reasonable basis, and one that includes none must say so. Where figures appear, they often cover sales rather than profit, or a selected group of units. The economist can use them as one benchmark, after checking which units were counted, and should rely first on the unit's own results.",
+      },
+      {
+        question: "Should one economist handle several terminated units together?",
+        answer:
+          "It is usually efficient, provided each unit has its own schedule. Rent, labor, and competition differ by location, and a ruling may affect one termination notice and not another. Costs that served all units, such as an area manager, need one consistent allocation so they are neither dropped nor counted twice. A combined total can then be built from any set of units left in the case.",
+      },
+    ],
+    sources: refsToSources(["FTC_FRANCHISE_436_5", "MAY_MARINE", "FRCP_26"]),
+  },
   // ── Preparing for Deposition ──────────────────────────────────
   {
     stage: "preparing-deposition",
@@ -3259,6 +3353,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["CAVALIER_HARNETT", "LAWSON_MARDON", "FRE_702"]),
   },
+  {
+    stage: "preparing-deposition",
+    caseTypeSlug: "franchise-and-dealership-termination",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "Expect the examination to follow the projection year by year. Early years invite questions about growth the unit had not shown before; later years invite questions about renewal, remodeling the brand would have required, and new competition. Costs come next, and the usual target is an expense left out of the avoided list, such as a scheduled equipment replacement. The economist should know the unit's worst recent year as well as its best, be able to explain any departure from history, and be ready to state what changes if the loss ends sooner. On replacement income, the witness should separate what the operator did from what the operator could have done, and leave the reasonableness of the choice to the court.",
+    checklist: [
+      "Compare each projected year with the best, worst, and average actual year",
+      "List required remodels, technology fees, and equipment replacement over the projected term",
+      "Tie the owner's replacement wage to a published source and to the duties performed",
+      "Rerun the loss without renewal and with an earlier end date",
+      "Review the operator's loan applications and listings for statements about value or prospects",
+    ],
+    questionsToAsk: [
+      "Why should this unit have grown when its recent sales were flat?",
+      "Did you include the remodel the agreement would have required?",
+      "How did you choose the comparable units, and which did you reject?",
+      "What replacement income did you assume, and where did the figure come from?",
+    ],
+    timeline: "Two preparation sessions within the last two weeks: one on the year-by-year projection, and one on costs, replacement income, and prior statements by the operator.",
+    requiredDocuments: [
+      "The report, the projection model, and the unit's monthly statements",
+      "Royalty reports, tax returns, and loan applications, reconciled to each other",
+      "Evidence on comparable units, with the selection criteria",
+      "Records of the search for a replacement brand, tenant, or job",
+    ],
+    pitfalls: [
+      "Citing a sales figure given to a lender that does not match the royalty reports",
+      "Deducting royalties but forgetting the advertising fund and technology charges",
+      "Adding the sale value of the unit to profits that run past the sale date",
+    ],
+    faqs: [
+      {
+        question: "How does the economist answer when sales reports and tax returns disagree?",
+        answer:
+          "By having reconciled them before testifying. Differences may come from timing, sales tax, discounts, or revenue outside the royalty base. If an unexplained gap remains, the economist should say which record was used and why, and show the loss under the other. If sales were underreported to the franchisor, the unpaid royalties reduce the operator's true profit, and counsel should know about the issue long before the deposition.",
+      },
+      {
+        question: "What if the operator turned down a replacement brand?",
+        answer:
+          "The economist gives the figures and does not judge the decision. The report can show what the offer would have earned after conversion costs, fees, and a slower start, and what the loss would be if it had been accepted. Whether the refusal was reasonable is often left to the jury. The witness should know the terms of every offer, including any offer to reinstate the operator.",
+      },
+    ],
+    sources: refsToSources(["FRIEBURG_VAN_DALE", "MAY_MARINE", "FRE_702"]),
+  },
   // ── Trial Testimony ───────────────────────────────────────────
   {
     stage: "trial",
@@ -4326,6 +4467,53 @@ export const journeys: JourneyStage[] = [
       },
     ],
     sources: refsToSources(["BALSAMIDES", "FRIEDMAN_BEWAY", "NIXON_BLACKWELL"]),
+  },
+  {
+    stage: "trial",
+    caseTypeSlug: "franchise-and-dealership-termination",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "Jurors know what a franchise looks like from the outside. The task at trial is to show them the inside: what is left from a sale after goods, wages, rent, royalties, and the owner's pay. One typical month, taken from the unit's own books, does that better than a chart of system averages. The economist then sets out the years at issue as separate columns, so the fact finder can stop at the end of the term, at a renewal date, or on the day a replacement business caught up. If the claim is for the value of the business, the presentation turns to a single date and what a buyer would have paid, and the years that follow are left off the board.",
+    checklist: [
+      "Prepare a one-month exhibit that follows a sale down to the owner's profit",
+      "Show projected years in separate columns, each with its own subtotal",
+      "Confirm that the verdict form does not invite both full business value and later profits",
+      "Bring a timeline of the notice, the closing, the search for a replacement, and any reopening",
+      "Prepare the defense alternative on the same page layout, for direct comparison",
+    ],
+    questionsToAsk: [
+      "How will you explain why royalties and rent are subtracted?",
+      "Where on your exhibit would the loss end if the jury rejects renewal?",
+      "Can you show the replacement income without arguing that it was enough?",
+      "Which measure are you presenting, and why is the other one not added to it?",
+    ],
+    timeline: "One to two weeks before trial, after counsel has settled which measure goes to the jury and which end dates the evidence will support.",
+    requiredDocuments: [
+      "The annual loss schedule with a subtotal for every end date in evidence",
+      "The unit's monthly statements and royalty reports as admitted",
+      "Rulings on renewal, dealer protection claims, and the available remedies",
+      "Records of the replacement business through the most recent month",
+    ],
+    pitfalls: [
+      "Presenting gross sales first and leaving jurors to remember that number",
+      "Relying on the brand's national growth when the local unit's own history is in evidence",
+      "Offering lost profits, business value, and unrecovered investment as if they could be totaled",
+    ],
+    faqs: [
+      {
+        question: "How is double counting explained to a jury in a franchise case?",
+        answer:
+          "With an everyday comparison. Someone who sells a rental house gets a price that already reflects the rent a new owner will collect, and cannot also keep collecting the rent. A business works the same way: its value on the termination date includes the profits expected afterward. The economist can present one measure, or show profits up to a date and value on that date, with nothing repeated.",
+      },
+      {
+        question: "Can the damages be updated if the replacement business improves before trial?",
+        answer:
+          "Yes, if the court's schedule allows a supplement. More recent results replace the estimate of what the new business would earn, which can lower or raise the loss. The economist should keep the method unchanged, substitute the actual figures, and disclose the revision promptly through counsel. A claim based on business value at the termination date may need less revision, because later events have a more limited role.",
+      },
+    ],
+    sources: refsToSources(["PROTECTORS_USFG", "SCHONFELD_HILLIARD", "MEINEKE_RLB"]),
   },
 ];
 

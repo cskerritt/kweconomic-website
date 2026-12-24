@@ -903,6 +903,7 @@ export const caseTypes: CaseType[] = [
       { title: "Business Interruption", href: "/case-types/business-interruption", description: "income lost during a shutdown, under a policy or a claim against the party that caused it" },
       { title: "Trade Secret and Unfair Competition", href: "/case-types/trade-secret-and-unfair-competition", description: "customers and sales lost to a departing employee or a competitor" },
       { title: "Acquisition and Earn-Out Dispute", href: "/case-types/post-acquisition-and-earn-out-dispute", description: "price adjustments, earn-outs, and warranty claims after a business is sold" },
+      { title: "Franchise and Dealer Termination", href: "/case-types/franchise-and-dealership-termination", description: "lost profits or lost business value when a franchise or dealership is ended early" },
     ],
     sources: refsToSources(["TREASURY_YIELD", "NAFE_JFE", "AAEFE", "FRE_702", "FRCP_26"]),
   },
@@ -2143,6 +2144,136 @@ export const caseTypes: CaseType[] = [
       { title: "Business Valuation in Litigation", href: "/guides/business-valuation-in-litigation" },
     ],
     sources: refsToSources(["CAVALIER_HARNETT", "NIXON_BLACKWELL", "DGCL_262", "BALSAMIDES", "LAWSON_MARDON", "FRIEDMAN_BEWAY", "AICPA_SSVS1", "NACVA_STANDARDS"]),
+  },
+  {
+    slug: "franchise-and-dealership-termination",
+    // "Dealership" would take the title stem one character past its
+    // 45-character budget; the copy uses both words.
+    name: "Franchise and Dealer Termination",
+    shortName: "Franchise Dispute",
+    journeyTrialFocus: "explaining the lost years",
+    category: "commercial",
+    nationalOnly: true,
+    hubDescription:
+      "Franchise and dealership termination damages: lost profits or lost business value, term remaining, avoided costs, and mitigation. Plaintiff and defense.",
+    titleBase: "Franchise and Dealer Termination Economist",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    summaryShort:
+      "When a franchise or dealership is ended early, the loss is measured either as the profits the operator would have earned over the time the law recognizes or as the value of the business that was lost. The two overlap, so a claim that uses both has to keep them apart.",
+    inShort: [
+      "The operator's loss is future profit over a defined period or the value of the business at termination, less the costs that ended and the income a replacement business did or could produce.",
+      "Unit-level financial statements, point-of-sale data, the agreement and its renewal terms, and records of the replacement business drive the number.",
+      "The end date of the loss, any right to renew, and the remedies a dealer protection law allows are inputs from counsel, and the schedule shows the result under each.",
+    ],
+    steps: [
+      "Take from counsel the breach or statutory violation to assume, the remaining term, any renewal period to model, and the remedies in play.",
+      "Establish what the unit earned before the dispute, after royalties, advertising contributions, rent, and fair pay for the owner's own work.",
+      "Project the profit over the assumed period or value the unit at termination, removing the costs that ended when the relationship did.",
+      "Subtract actual and reasonably available replacement income, discount future amounts, and show the result at each end date the court might accept.",
+    ],
+    summary:
+      "The damages for a terminated franchise or dealership are the profits lost because the relationship ended, or the value of the business if the termination destroyed it. The first measure fits an operator who survives in some form, such as a dealer that loses one of several product lines. The second fits an operator that had nothing left to run or sell. A business is worth what it can be expected to earn, so awarding its full value and its profits for later years pays for the same earnings twice, and courts have reversed awards that did so. The claim can also run the other way, when a franchisor says an operator who closed early owes the royalties that would have followed. Whether the termination was lawful, and which measure the forum allows, are questions for counsel and the court.",
+    lossComponents:
+      "For the operator, the main component is net profit from the unit after the costs of earning it: goods, labor, royalties, advertising fund contributions, rent, and a market wage for the owner's work. Related income is included where records tie it to the relationship, such as parts and service that followed equipment sales. There may also be costs caused by the ending itself, including inventory that can no longer be sold as authorized stock, signs and equipment built for the brand, and a lease with years left to run. An operator that had not yet opened, or had just opened, may instead claim what it spent, if counsel confirms that measure is available. For the franchisor, the component is the royalty and fee income the unit would have paid, less what it would have cost to support the unit and less income from a replacement operator in the same territory.",
+    damagesExposure:
+      "Time is usually the largest variable. An agreement with two years left, one with ten, and one the operator had a conditional right to renew can produce very different totals from the same annual profit. Whether renewal may be assumed is a legal question that turns on the agreement and on any statute that limits nonrenewal, so it is modeled as an alternative rather than built into the base case. Mitigation comes next. An experienced dealer in a market with competing brands may replace the lost line quickly, while an operator bound by a covenant not to compete may be unable to use the location at all. Then comes the quality of the projection: a unit with a steady record supports a forecast from its own results, and a new unit needs evidence from comparable ones. Federal law gives automobile dealers and motor fuel franchisees claims of their own, and some states protect dealers more generally. Wisconsin's dealership statute, for example, allows damages and injunctive relief. The remedy differs from one to the next.",
+    comparison: {
+      heading: "Lost profits, lost business value, and the other measures",
+      caption: "Four damages measures in franchise and dealership termination cases, with what each counts, the time it covers, what comes out, and the usual dispute",
+      columns: ["Measure", "What it counts", "The time it covers", "What comes out of it", "What is usually disputed"],
+      rows: [
+        {
+          label: "Operator's lost future profits",
+          cells: [
+            "Net profit the unit would have earned",
+            "Termination to the end date counsel identifies, such as the end of the term",
+            "Avoided costs, owner's replacement pay, and mitigation income",
+            "Growth, renewal, and how quickly the loss could have been replaced",
+          ],
+        },
+        {
+          label: "Operator's lost business value",
+          cells: [
+            "What a buyer would have paid for the business before the termination, less what remains",
+            "One date, with later years already reflected in the price",
+            "Sale proceeds, salvage, and any value the operator kept",
+            "The buyer's assumptions about renewal, transfer approval, and risk",
+          ],
+        },
+        {
+          label: "Unrecovered investment",
+          cells: [
+            "Build-out, equipment, fees, and opening losses the operator had not earned back",
+            "Money spent up to the termination",
+            "Resale value, assets reused elsewhere, and spending recovered through past profit",
+            "Whether the measure is available, and whether the unit would have earned the money back",
+          ],
+        },
+        {
+          label: "Franchisor's lost royalties",
+          cells: [
+            "Royalties and fees the unit would have paid",
+            "Early closing to the date the term or a replacement unit fills the gap",
+            "Support costs saved and fees from a new operator",
+            "Whether the operator's breach, or the franchisor's own termination, caused the loss",
+          ],
+        },
+      ],
+    },
+    records: [
+      "The franchise or dealer agreement, renewals, guaranties, development agreements, and default and termination notices",
+      "Unit-level profit and loss statements, tax returns, and royalty reports for at least three to five years",
+      "Point-of-sale data, unit counts by product line, and service and parts records",
+      "The franchise disclosure document, including any financial performance representation, and system-wide averages",
+      "The lease, equipment loans, inventory counts, and any repurchase offer",
+      "Applications to other brands, listings of the location, and financial statements for the replacement business",
+      "Purchase offers and transfer requests for the unit or for similar units nearby",
+    ],
+    economicImpact:
+      "The analysis starts at the unit, not the owner's combined tax return. Sales are taken from the point-of-sale system and reconciled to royalty reports, since both sides have relied on those figures at some time for their own purposes. Costs are sorted into those that ended with the brand, those that continued, and those shared with other stores or product lines, and only the profit that would have been added is counted. Growth is drawn from the unit's own record and tested against system averages and local demand. The owner's hours are then priced, because an owner who took no salary has been reporting pay as profit. Where the loss is future profit, it is projected by year, offset by the replacement income shown in the record, and discounted for risk. Where the loss is the business, it is valued at the termination date on what a buyer would have known, including the time left on the agreement and the franchisor's right to approve a transfer. If both a period of reduced operation and a final closing are involved, the two amounts meet at one date and do not overlap.",
+    relevantServices: ["lost-profits-and-commercial-damages", "business-valuation", "expert-rebuttal-and-report-review"],
+    relevantCredentials: ["Forensic Economist", "MBA", "PhD"],
+    faqs: [
+      {
+        question: "How many years of future profit can a terminated franchisee claim?",
+        answer:
+          "Counsel supplies the period, because it depends on the agreement, any statute that restricts termination or nonrenewal, and the law on reasonable certainty. The remaining term is a common reference point, but a court may accept a shorter period, especially where a replacement line was within reach. The economist can test whether the unit was likely to last that long, using its debt, its lease expiration, and closures among comparable units, and can report the loss for each year separately.",
+      },
+      {
+        question: "What if the dealer lost one product line but kept the business?",
+        answer:
+          "Then the loss is the profit that line contributed, not the average profit of the store. Sales of the line are traced along with accessories, financing, and service work that came with them. Shared rent and management usually stay in place, so the lost contribution can be larger than the line's reported net income. Customers who bought a different brand from the same dealer reduce the loss.",
+      },
+      {
+        question: "How is the owner's own work treated in the calculation?",
+        answer:
+          "It is priced at what the work would cost to hire out. If the owner managed the store full time without a salary, part of the reported profit was pay for that job. After the termination the owner is free to earn pay elsewhere, so counting the whole amount as lost profit would overstate the claim. The report shows the market wage used, its source, and the profit left for the investment.",
+      },
+      {
+        question: "Can a franchisor recover royalties for the rest of the term?",
+        answer:
+          "Courts have reached different results. A California appellate court refused them where the franchisor chose to terminate over late payments, reasoning that its own decision ended the royalties. A federal appeals court applying North Carolina law, in an unpublished opinion, let a similar claim go forward where the operator had closed its locations. Contract wording matters too. The economist computes the stream net of saved support costs and leaves entitlement to counsel.",
+      },
+      {
+        question: "How are inventory, equipment, and the lease handled after a termination?",
+        answer:
+          "As separate items, valued at what they brought or could reasonably have brought. Branded stock may be worth little to an operator who is no longer authorized to sell it, unless the agreement or a statute requires a repurchase. General equipment can be reused or sold. Lease payments count only for the time the space could not be put to other use, and not if rent has already been deducted in computing the lost profit.",
+      },
+      {
+        question: "Does reopening under another name reduce the loss?",
+        answer:
+          "Usually, by what the new business earns or reasonably should earn. The comparison has to be fair to both sides: conversion costs, a slower start, and lost brand recognition belong in it, and so do royalties no longer paid. If a covenant prevents the operator from using the site or the trade, counsel should say whether the economist is to assume that it is enforceable, since that decides what replacement income was possible.",
+      },
+    ],
+    relatedReading: [
+      { title: "Lost Profits vs. Lost Business Value", href: "/guides/lost-profits-vs-lost-business-value", description: "choosing between the measures and drawing the line between them" },
+      { title: "Lost Profits for a New Business", href: "/guides/lost-profits-for-a-new-business", description: "when the unit had little or no operating history" },
+      { title: "Mitigation and Offsets", href: "/methods/mitigation-and-offsets" },
+      { title: "Yardstick and Before-and-After Methods", href: "/methods/yardstick-and-before-and-after-methods", description: "using the unit's own record or comparable units" },
+      { title: "Commercial Contract Dispute", href: "/case-types/commercial-contract-dispute", description: "breach of a supply, license, or service agreement" },
+    ],
+    sources: refsToSources(["MAY_MARINE", "PROTECTORS_USFG", "FRIEBURG_VAN_DALE", "POSTAL_INSTANT_PRESS", "MEINEKE_RLB", "SCHONFELD_HILLIARD", "WISCONSIN_DEALERSHIP_135", "DEALER_SUITS_1222", "PMPA_2805", "FTC_FRANCHISE_436_5", "FRE_702"]),
   },
 ];
 
