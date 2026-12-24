@@ -112,7 +112,7 @@ const rows: JurisdictionRow[] = [
     "Set each year by the state treasurer: the 26-week Treasury bill discount rate plus 2 points.",
     code("N.H. Rev. Stat. sec. 524:1-b", "https://gc.nh.gov/rsa/html/LIII/524/524-1-b.htm"),
     code("N.H. Rev. Stat. sec. 336:1", "https://gc.nh.gov/rsa/html/XXXI/336/336-1.htm")),
-  row("new-jersey", "Court rule 4:42-11(b) governs tort actions and provides for interest except in exceptional cases. On contract and equitable claims the award rests on equitable principles and is within the trial court's discretion.",
+  row("new-jersey", "Court rule 4:42-11(b) governs tort actions and provides for interest except in exceptional cases, but not on any recovery for future economic losses, an exclusion added after the cited 1987 decision. On contract and equitable claims the award rests on equitable principles and is within the trial court's discretion.",
     "On contract claims, also within the court's discretion; the cited decision upheld use of the tort rule's rate without its 2 percent addition for larger judgments. Tort actions take the rate in the court rule.",
     cap("nj/200/html/0372", "Litton Industries, Inc. v. IMO Industries, Inc., 200 N.J. 372 (2009)"),
     cap("nj/105/html/0233", "Ruff v. Weintraub, 105 N.J. 233 (1987)")),
