@@ -196,18 +196,4 @@ export const michiganCities: City[] = [
     msaCode: "19820",
     msaName: "Detroit-Warren-Dearborn, MI",
   },
-  {
-    slug: "bay-city",
-    name: "Bay City",
-    stateSlug: "michigan",
-    stateAbbreviation: "MI",
-    county: "Bay County",
-    population: 31868,
-    latitude: 43.5901,
-    longitude: -83.8884,
-    isStateCapital: false,
-    msaCode: "13020",
-    msaName: "Bay City, MI",
-    locationOnly: true,
-  },
 ];

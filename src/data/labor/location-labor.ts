@@ -36,54 +36,6 @@ export const locationLabor: LocationLabor[] = [
     ]
   },
   {
-    "msaCode": "12260",
-    "msaName": "Augusta-Richmond County, GA-SC",
-    "unemploymentRate": 4.1,
-    "medianHourlyWage": 22.11,
-    "concentrated": [
-      {
-        "label": "architecture and engineering",
-        "quotient": 1.74
-      },
-      {
-        "label": "production",
-        "quotient": 1.36
-      },
-      {
-        "label": "protective service",
-        "quotient": 1.31
-      },
-      {
-        "label": "healthcare practitioners and technical",
-        "quotient": 1.25
-      }
-    ]
-  },
-  {
-    "msaCode": "13020",
-    "msaName": "Bay City, MI",
-    "unemploymentRate": 6.1,
-    "medianHourlyWage": 21.93,
-    "concentrated": [
-      {
-        "label": "community and social service",
-        "quotient": 1.79
-      },
-      {
-        "label": "life, physical, and social science",
-        "quotient": 1.78
-      },
-      {
-        "label": "production",
-        "quotient": 1.41
-      },
-      {
-        "label": "building and grounds cleaning and maintenance",
-        "quotient": 1.32
-      }
-    ]
-  },
-  {
     "msaCode": "13140",
     "msaName": "Beaumont-Port Arthur, TX",
     "unemploymentRate": 5.3,
@@ -108,54 +60,6 @@ export const locationLabor: LocationLabor[] = [
     ]
   },
   {
-    "msaCode": "15260",
-    "msaName": "Brunswick-St. Simons, GA",
-    "unemploymentRate": 3,
-    "medianHourlyWage": 20.16,
-    "concentrated": [
-      {
-        "label": "building and grounds cleaning and maintenance",
-        "quotient": 1.61
-      },
-      {
-        "label": "food preparation and serving",
-        "quotient": 1.57
-      },
-      {
-        "label": "protective service",
-        "quotient": 1.24
-      },
-      {
-        "label": "personal care and service",
-        "quotient": 1.18
-      }
-    ]
-  },
-  {
-    "msaCode": "15500",
-    "msaName": "Burlington, NC",
-    "unemploymentRate": 3.9,
-    "medianHourlyWage": 21.16,
-    "concentrated": [
-      {
-        "label": "production",
-        "quotient": 1.51
-      },
-      {
-        "label": "transportation and material moving",
-        "quotient": 1.43
-      },
-      {
-        "label": "sales",
-        "quotient": 1.26
-      },
-      {
-        "label": "food preparation and serving",
-        "quotient": 1.23
-      }
-    ]
-  },
-  {
     "msaCode": "15980",
     "msaName": "Cape Coral-Fort Myers, FL",
     "unemploymentRate": 4.3,
@@ -176,46 +80,6 @@ export const locationLabor: LocationLabor[] = [
       {
         "label": "food preparation and serving",
         "quotient": 1.28
-      }
-    ]
-  },
-  {
-    "msaCode": "16580",
-    "msaName": "Champaign-Urbana, IL",
-    "unemploymentRate": 4.1,
-    "medianHourlyWage": 24.38,
-    "concentrated": [
-      {
-        "label": "educational instruction and library",
-        "quotient": 1.93
-      },
-      {
-        "label": "life, physical, and social science",
-        "quotient": 1.91
-      },
-      {
-        "label": "healthcare practitioners and technical",
-        "quotient": 1.36
-      },
-      {
-        "label": "community and social service",
-        "quotient": 1.23
-      }
-    ]
-  },
-  {
-    "msaCode": "18020",
-    "msaName": "Columbus, IN",
-    "unemploymentRate": 3.6,
-    "medianHourlyWage": 23.3,
-    "concentrated": [
-      {
-        "label": "production",
-        "quotient": 4.24
-      },
-      {
-        "label": "architecture and engineering",
-        "quotient": 3.08
       }
     ]
   },
@@ -292,46 +156,6 @@ export const locationLabor: LocationLabor[] = [
     ]
   },
   {
-    "msaCode": "19820",
-    "msaName": "Detroit-Warren-Dearborn, MI",
-    "unemploymentRate": 5,
-    "medianHourlyWage": 25.04,
-    "concentrated": [
-      {
-        "label": "architecture and engineering",
-        "quotient": 2.37
-      },
-      {
-        "label": "production",
-        "quotient": 1.6
-      }
-    ]
-  },
-  {
-    "msaCode": "24300",
-    "msaName": "Grand Junction, CO",
-    "unemploymentRate": 4.2,
-    "medianHourlyWage": 23.32,
-    "concentrated": [
-      {
-        "label": "construction and extraction",
-        "quotient": 1.54
-      },
-      {
-        "label": "community and social service",
-        "quotient": 1.48
-      },
-      {
-        "label": "installation, maintenance, and repair",
-        "quotient": 1.29
-      },
-      {
-        "label": "healthcare practitioners and technical",
-        "quotient": 1.28
-      }
-    ]
-  },
-  {
     "msaCode": "24780",
     "msaName": "Greenville, NC",
     "unemploymentRate": 4.1,
@@ -400,30 +224,6 @@ export const locationLabor: LocationLabor[] = [
     ]
   },
   {
-    "msaCode": "27780",
-    "msaName": "Johnstown, PA",
-    "unemploymentRate": 5,
-    "medianHourlyWage": 21.21,
-    "concentrated": [
-      {
-        "label": "community and social service",
-        "quotient": 1.96
-      },
-      {
-        "label": "healthcare practitioners and technical",
-        "quotient": 1.34
-      },
-      {
-        "label": "installation, maintenance, and repair",
-        "quotient": 1.18
-      },
-      {
-        "label": "educational instruction and library",
-        "quotient": 1.13
-      }
-    ]
-  },
-  {
     "msaCode": "28420",
     "msaName": "Kennewick-Richland, WA",
     "unemploymentRate": 4.9,
@@ -472,30 +272,6 @@ export const locationLabor: LocationLabor[] = [
     ]
   },
   {
-    "msaCode": "29020",
-    "msaName": "Kokomo, IN",
-    "unemploymentRate": 6.2,
-    "medianHourlyWage": 23.55,
-    "concentrated": [
-      {
-        "label": "production",
-        "quotient": 2.98
-      },
-      {
-        "label": "architecture and engineering",
-        "quotient": 1.42
-      },
-      {
-        "label": "construction and extraction",
-        "quotient": 1.34
-      },
-      {
-        "label": "installation, maintenance, and repair",
-        "quotient": 1.31
-      }
-    ]
-  },
-  {
     "msaCode": "29460",
     "msaName": "Lakeland-Winter Haven, FL",
     "unemploymentRate": 4.8,
@@ -540,30 +316,6 @@ export const locationLabor: LocationLabor[] = [
       {
         "label": "legal",
         "quotient": 1.31
-      }
-    ]
-  },
-  {
-    "msaCode": "31900",
-    "msaName": "Mansfield, OH",
-    "unemploymentRate": 5.3,
-    "medianHourlyWage": 21.49,
-    "concentrated": [
-      {
-        "label": "production",
-        "quotient": 2.24
-      },
-      {
-        "label": "protective service",
-        "quotient": 1.31
-      },
-      {
-        "label": "community and social service",
-        "quotient": 1.23
-      },
-      {
-        "label": "food preparation and serving",
-        "quotient": 1.17
       }
     ]
   },
@@ -760,30 +512,6 @@ export const locationLabor: LocationLabor[] = [
     ]
   },
   {
-    "msaCode": "38940",
-    "msaName": "Port St. Lucie, FL",
-    "unemploymentRate": 4.4,
-    "medianHourlyWage": 22.35,
-    "concentrated": [
-      {
-        "label": "construction and extraction",
-        "quotient": 1.59
-      },
-      {
-        "label": "healthcare practitioners and technical",
-        "quotient": 1.35
-      },
-      {
-        "label": "building and grounds cleaning and maintenance",
-        "quotient": 1.35
-      },
-      {
-        "label": "food preparation and serving",
-        "quotient": 1.29
-      }
-    ]
-  },
-  {
     "msaCode": "39820",
     "msaName": "Redding, CA",
     "unemploymentRate": 5.5,
@@ -856,30 +584,6 @@ export const locationLabor: LocationLabor[] = [
     ]
   },
   {
-    "msaCode": "41540",
-    "msaName": "Salisbury, MD",
-    "unemploymentRate": 4.4,
-    "medianHourlyWage": 23.42,
-    "concentrated": [
-      {
-        "label": "farming, fishing, and forestry",
-        "quotient": 1.73
-      },
-      {
-        "label": "community and social service",
-        "quotient": 1.33
-      },
-      {
-        "label": "educational instruction and library",
-        "quotient": 1.3
-      },
-      {
-        "label": "healthcare practitioners and technical",
-        "quotient": 1.3
-      }
-    ]
-  },
-  {
     "msaCode": "41660",
     "msaName": "San Angelo, TX",
     "unemploymentRate": 3.3,
@@ -900,30 +604,6 @@ export const locationLabor: LocationLabor[] = [
       {
         "label": "food preparation and serving",
         "quotient": 1.27
-      }
-    ]
-  },
-  {
-    "msaCode": "41780",
-    "msaName": "Sandusky, OH",
-    "unemploymentRate": 5.8,
-    "medianHourlyWage": 21.62,
-    "concentrated": [
-      {
-        "label": "food preparation and serving",
-        "quotient": 1.73
-      },
-      {
-        "label": "production",
-        "quotient": 1.72
-      },
-      {
-        "label": "personal care and service",
-        "quotient": 1.53
-      },
-      {
-        "label": "building and grounds cleaning and maintenance",
-        "quotient": 1.3
       }
     ]
   },
@@ -996,30 +676,6 @@ export const locationLabor: LocationLabor[] = [
       {
         "label": "educational instruction and library",
         "quotient": 1.31
-      }
-    ]
-  },
-  {
-    "msaCode": "44420",
-    "msaName": "Staunton-Stuarts Draft, VA",
-    "unemploymentRate": 2.9,
-    "medianHourlyWage": 23.1,
-    "concentrated": [
-      {
-        "label": "production",
-        "quotient": 2.02
-      },
-      {
-        "label": "transportation and material moving",
-        "quotient": 1.47
-      },
-      {
-        "label": "installation, maintenance, and repair",
-        "quotient": 1.25
-      },
-      {
-        "label": "healthcare practitioners and technical",
-        "quotient": 1.18
       }
     ]
   },
@@ -1144,78 +800,6 @@ export const locationLabor: LocationLabor[] = [
     ]
   },
   {
-    "msaCode": "47900",
-    "msaName": "Washington-Arlington-Alexandria, DC-VA-MD-WV",
-    "unemploymentRate": 3.8,
-    "medianHourlyWage": 34.16,
-    "concentrated": [
-      {
-        "label": "legal",
-        "quotient": 2.59
-      },
-      {
-        "label": "computer and mathematical",
-        "quotient": 2.2
-      },
-      {
-        "label": "life, physical, and social science",
-        "quotient": 1.98
-      },
-      {
-        "label": "business and financial operations",
-        "quotient": 1.74
-      }
-    ]
-  },
-  {
-    "msaCode": "48140",
-    "msaName": "Wausau, WI",
-    "unemploymentRate": 2.8,
-    "medianHourlyWage": 23.46,
-    "concentrated": [
-      {
-        "label": "production",
-        "quotient": 2.88
-      },
-      {
-        "label": "installation, maintenance, and repair",
-        "quotient": 1.22
-      },
-      {
-        "label": "transportation and material moving",
-        "quotient": 1.12
-      },
-      {
-        "label": "healthcare practitioners and technical",
-        "quotient": 1.11
-      }
-    ]
-  },
-  {
-    "msaCode": "48260",
-    "msaName": "Weirton-Steubenville, WV-OH",
-    "unemploymentRate": 5.5,
-    "medianHourlyWage": 22.04,
-    "concentrated": [
-      {
-        "label": "healthcare practitioners and technical",
-        "quotient": 1.46
-      },
-      {
-        "label": "production",
-        "quotient": 1.28
-      },
-      {
-        "label": "educational instruction and library",
-        "quotient": 1.23
-      },
-      {
-        "label": "transportation and material moving",
-        "quotient": 1.2
-      }
-    ]
-  },
-  {
     "msaCode": "48660",
     "msaName": "Wichita Falls, TX",
     "unemploymentRate": 3.8,
@@ -1236,54 +820,6 @@ export const locationLabor: LocationLabor[] = [
       {
         "label": "food preparation and serving",
         "quotient": 1.25
-      }
-    ]
-  },
-  {
-    "msaCode": "48700",
-    "msaName": "Williamsport, PA",
-    "unemploymentRate": 4.7,
-    "medianHourlyWage": 22.14,
-    "concentrated": [
-      {
-        "label": "production",
-        "quotient": 1.74
-      },
-      {
-        "label": "community and social service",
-        "quotient": 1.26
-      },
-      {
-        "label": "healthcare support",
-        "quotient": 1.23
-      },
-      {
-        "label": "healthcare practitioners and technical",
-        "quotient": 1.22
-      }
-    ]
-  },
-  {
-    "msaCode": "49020",
-    "msaName": "Winchester, VA-WV",
-    "unemploymentRate": 3.2,
-    "medianHourlyWage": 22.63,
-    "concentrated": [
-      {
-        "label": "transportation and material moving",
-        "quotient": 1.46
-      },
-      {
-        "label": "production",
-        "quotient": 1.21
-      },
-      {
-        "label": "sales",
-        "quotient": 1.17
-      },
-      {
-        "label": "healthcare practitioners and technical",
-        "quotient": 1.12
       }
     ]
   }

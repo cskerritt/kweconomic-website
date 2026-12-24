@@ -224,18 +224,4 @@ export const northCarolinaCities: City[] = [
     msaName: "Hickory-Lenoir-Morganton, NC",
     locationOnly: true,
   },
-  {
-    slug: "burlington",
-    name: "Burlington",
-    stateSlug: "north-carolina",
-    stateAbbreviation: "NC",
-    county: "Alamance County",
-    population: 61496,
-    latitude: 36.0761,
-    longitude: -79.4683,
-    isStateCapital: false,
-    msaCode: "15500",
-    msaName: "Burlington, NC",
-    locationOnly: true,
-  },
 ];

@@ -333,18 +333,4 @@ export const floridaCities: City[] = [
     msaName: "Panama City-Panama City Beach, FL",
     locationOnly: true,
   },
-  {
-    slug: "fort-pierce",
-    name: "Fort Pierce",
-    stateSlug: "florida",
-    stateAbbreviation: "FL",
-    county: "St. Lucie County",
-    population: 51737,
-    latitude: 27.4261,
-    longitude: -80.3425,
-    isStateCapital: false,
-    msaCode: "38940",
-    msaName: "Port St. Lucie, FL",
-    locationOnly: true,
-  },
 ];

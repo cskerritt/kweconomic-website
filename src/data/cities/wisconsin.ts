@@ -196,18 +196,4 @@ export const wisconsinCities: City[] = [
     msaCode: "33340",
     msaName: "Milwaukee-Waukesha, WI",
   },
-  {
-    slug: "wausau",
-    name: "Wausau",
-    stateSlug: "wisconsin",
-    stateAbbreviation: "WI",
-    county: "Marathon County",
-    population: 40188,
-    latitude: 44.9618,
-    longitude: -89.6465,
-    isStateCapital: false,
-    msaCode: "48140",
-    msaName: "Wausau, WI",
-    locationOnly: true,
-  },
 ];

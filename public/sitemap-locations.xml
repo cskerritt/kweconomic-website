@@ -223,7 +223,6 @@
   <url><loc>https://kweconomics.com/locations/colorado/colorado-springs</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/colorado/denver</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/colorado/fort-collins</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/colorado/grand-junction</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/colorado/greeley</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/colorado/highlands-ranch</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/colorado/lakewood</loc><changefreq>monthly</changefreq></url>
@@ -273,7 +272,6 @@
   <url><loc>https://kweconomics.com/locations/florida/daytona-beach</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/fort-lauderdale</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/fort-myers</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/florida/fort-pierce</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/gainesville</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/hialeah</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/florida/hollywood</loc><changefreq>monthly</changefreq></url>
@@ -368,14 +366,12 @@
   <url><loc>https://kweconomics.com/locations/indiana/anderson</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/indiana/bloomington</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/indiana/carmel</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/indiana/columbus</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/indiana/evansville</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/indiana/fishers</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/indiana/fort-wayne</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/indiana/gary</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/indiana/hammond</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/indiana/indianapolis</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/indiana/kokomo</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/indiana/lafayette</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/indiana/mishawaka</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/indiana/muncie</loc><changefreq>monthly</changefreq></url>
@@ -473,10 +469,8 @@
   <url><loc>https://kweconomics.com/locations/maryland/gaithersburg</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/maryland/germantown</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/maryland/glen-burnie</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/maryland/greenbelt</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/maryland/hagerstown</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/maryland/rockville</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/maryland/salisbury</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/maryland/silver-spring</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/maryland/towson</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/maryland/waldorf</loc><changefreq>monthly</changefreq></url>
@@ -498,7 +492,6 @@
   <url><loc>https://kweconomics.com/locations/massachusetts/worcester</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/michigan</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/michigan/ann-arbor</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/michigan/bay-city</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/michigan/dearborn</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/michigan/detroit</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/michigan/farmington-hills</loc><changefreq>monthly</changefreq></url>
@@ -685,7 +678,6 @@
   <url><loc>https://kweconomics.com/locations/new-york/yonkers</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/north-carolina</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/north-carolina/asheville</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/north-carolina/burlington</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/north-carolina/cary</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/north-carolina/chapel-hill</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/north-carolina/charlotte</loc><changefreq>monthly</changefreq></url>
@@ -734,11 +726,8 @@
   <url><loc>https://kweconomics.com/locations/ohio/kettering</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/ohio/lakewood</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/ohio/lorain</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/ohio/mansfield</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/ohio/parma</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/ohio/sandusky</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/ohio/springfield</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/ohio/steubenville</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/ohio/toledo</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/ohio/youngstown</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/oklahoma</loc><changefreq>monthly</changefreq></url>
@@ -780,7 +769,6 @@
   <url><loc>https://kweconomics.com/locations/pennsylvania/chester</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/pennsylvania/erie</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/pennsylvania/harrisburg</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/pennsylvania/johnstown</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/pennsylvania/lancaster</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/pennsylvania/levittown</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/pennsylvania/norristown</loc><changefreq>monthly</changefreq></url>
@@ -789,7 +777,6 @@
   <url><loc>https://kweconomics.com/locations/pennsylvania/reading</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/pennsylvania/scranton</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/pennsylvania/wilkes-barre</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/pennsylvania/williamsport</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/pennsylvania/york</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/puerto-rico</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/puerto-rico/aguadilla</loc><changefreq>monthly</changefreq></url>
@@ -1007,7 +994,6 @@
   <url><loc>https://kweconomics.com/locations/wisconsin/racine</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/wisconsin/sheboygan</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/wisconsin/waukesha</loc><changefreq>monthly</changefreq></url>
-  <url><loc>https://kweconomics.com/locations/wisconsin/wausau</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/wisconsin/wauwatosa</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/wyoming</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/locations/wyoming/casper</loc><changefreq>monthly</changefreq></url>
