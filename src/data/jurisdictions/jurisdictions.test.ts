@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { ORG_NAME } from "@/lib/brand";
 import { jurisdictionTables, tableStates, unconfirmedSentence, unconfirmedStates } from "./index";
+import { caseTypes } from "../caseTypes";
 import { guides } from "../guides";
 import { methods } from "../methods";
 import { comparisons } from "../comparisons";
@@ -71,4 +72,16 @@ describe.each(jurisdictionTables.map((t) => [t.slug, t] as const))("state table 
     const linked = guides.filter((g) => JSON.stringify(g).includes(`/jurisdictions/${table.slug}`)).map((g) => `/guides/${g.slug}`);
     expect(linked.some((href) => JSON.stringify(table).includes(href))).toBe(true);
   });
+});
+
+it("links the fair value buyout table both ways with the oppression hub and the comparison page", () => {
+  const href = "/jurisdictions/fair-value-buyout-standards";
+  const table = JSON.stringify(jurisdictionTables.find((t) => `/jurisdictions/${t.slug}` === href));
+  for (const page of [
+    { path: "/case-types/shareholder-oppression", entry: caseTypes.find((c) => c.slug === "shareholder-oppression") },
+    { path: "/compare/fair-value-vs-fair-market-value-in-shareholder-disputes", entry: comparisons.find((c) => c.slug === "fair-value-vs-fair-market-value-in-shareholder-disputes") },
+  ]) {
+    expect(JSON.stringify(page.entry)).toContain(href);
+    expect(table).toContain(page.path);
+  }
 });

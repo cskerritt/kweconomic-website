@@ -7,6 +7,7 @@ import { guides } from "./guides";
 import { methods } from "./methods";
 import { comparisons } from "./comparisons";
 import { insightPosts } from "./insights";
+import { jurisdictionTables } from "./jurisdictions";
 import { knowledgeGuides } from "./knowledge";
 import { pillarServices, services } from "./services";
 import { credentials } from "./credentials";
@@ -73,6 +74,7 @@ describe("national case-type hubs", () => {
       ...methods.map((m) => `/methods/${m.slug}`),
       ...comparisons.map((c) => `/compare/${c.slug}`),
       ...insightPosts.map((p) => `/insights/${p.slug}`),
+      ...jurisdictionTables.map((t) => `/jurisdictions/${t.slug}`),
     ]);
     for (const c of national) {
       expect(c.comparison!.rows.length, c.slug).toBeGreaterThanOrEqual(4);
