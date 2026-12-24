@@ -198,12 +198,19 @@ const cityFiles = readdirSync(join(SRC_DATA, "cities")).filter(
   (f) => f.endsWith(".ts") && f !== "index.ts",
 );
 const citiesByState = {};
+const locationOnlyByState = {};
 for (const file of cityFiles) {
   const content = readFileSync(join(SRC_DATA, "cities", file), "utf-8");
   const stateSlug = file.replace(".ts", "");
-  citiesByState[stateSlug] = [
-    ...content.matchAll(/slug:\s*"([^"]+)"/g),
-  ].map((m) => m[1]);
+  const slugMatches = [...content.matchAll(/slug:\s*"([^"]+)"/g)];
+  citiesByState[stateSlug] = slugMatches.map((m) => m[1]);
+  // A locationOnly city has a /locations page and no service x city page. The
+  // flag is read from the city's own block: its slug up to the next slug.
+  locationOnlyByState[stateSlug] = new Set(
+    slugMatches
+      .filter((m, i) => /locationOnly:\s*true/.test(content.slice(m.index, slugMatches[i + 1]?.index)))
+      .map((m) => m[1]),
+  );
 }
 states.forEach((st) => {
   urls.add(`/locations/${st}`);
@@ -214,7 +221,7 @@ states.forEach((st) => {
     // contentReadiness sitemap-ready subset is advertised (crawl-budget
     // concentration); the rest of the prerendered top cities stay live and
     // linked from the Service x State page, just not in the sitemap.
-    sitemapReadyCitySlugs(st, citiesByState[st] || []).forEach((c) =>
+    sitemapReadyCitySlugs(st, citiesByState[st] || [], locationOnlyByState[st]).forEach((c) =>
       urls.add(`/services/${s}/${st}/${c}`),
     );
   });

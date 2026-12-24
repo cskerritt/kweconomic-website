@@ -119,7 +119,8 @@ vi.mock("@/hooks/use-page-meta", () => ({ usePageMeta: vi.fn() }));
 vi.mock("@/hooks/use-state-cities", async () => {
   const { newJerseyCities } = await import("@/data/cities/new-jersey");
   const { districtOfColumbiaCities } = await import("@/data/cities/district-of-columbia");
-  const BY_STATE = { "new-jersey": newJerseyCities, "district-of-columbia": districtOfColumbiaCities };
+  const { texasCities } = await import("@/data/cities/texas");
+  const BY_STATE = { texas: texasCities, "new-jersey": newJerseyCities, "district-of-columbia": districtOfColumbiaCities };
   return {
     useStateCities: (stateSlug) => ({ cities: (stateSlug && BY_STATE[stateSlug]) || [], loading: false }),
   };
@@ -208,6 +209,7 @@ const ROUTES = [
   { route: "/locations/new-jersey", pattern: "/locations/:stateSlug", Page: StateHub },
   { route: "/locations/district-of-columbia", pattern: "/locations/:stateSlug", Page: StateHub },
   { route: "/locations/new-jersey/hackensack", pattern: "/locations/:stateSlug/:citySlug", Page: CityPage },
+  { route: "/locations/texas/galveston", pattern: "/locations/:stateSlug/:citySlug", Page: CityPage },
   { route: "/services/lost-earnings-and-earning-capacity/new-jersey", pattern: "/services/:serviceSlug/:stateSlug", Page: ServiceState },
   { route: "/services/lost-earnings-and-earning-capacity/new-jersey/hackensack", pattern: "/services/:serviceSlug/:stateSlug/:citySlug", Page: ServiceStateCity },
   { route: "/case-types/wrongful-death", pattern: "/case-types/:slug", Page: CaseTypeHub },

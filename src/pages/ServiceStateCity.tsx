@@ -4,6 +4,8 @@ import { getCaseType } from "@/data/caseTypes";
 import { getStateBySlug } from "@/data/states";
 import { useStateCities } from "@/hooks/use-state-cities";
 import Loading from "@/components/Loading";
+import NotFound from "@/pages/NotFound";
+import { hasServiceCityPages } from "@/lib/geo-links";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { truncateAtWord } from "@/lib/text";
 import SchemaOrg from "@/components/SchemaOrg";
@@ -51,7 +53,11 @@ export default function ServiceStateCity() {
   const service = serviceSlug ? getServiceBySlug(serviceSlug) : undefined;
   const state = stateSlug ? getStateBySlug(stateSlug) : undefined;
   const { cities, loading } = useStateCities(stateSlug);
-  const city = citySlug ? cities.find((c) => c.slug === citySlug) : undefined;
+  const listedCity = citySlug ? cities.find((c) => c.slug === citySlug) : undefined;
+  // Only the cities the prerender writes for this tier have a page here; the
+  // server answers 404 for any other city, so the app shows the same page.
+  const hasPage = !!listedCity && hasServiceCityPages(cities, listedCity.slug);
+  const city = hasPage ? listedCity : undefined;
 
   const url =
     service && state && city
@@ -85,6 +91,7 @@ export default function ServiceStateCity() {
   if (!service.pillar) return <Navigate to={`/services/${service.slug}`} replace />;
   if (!state) return <Navigate to={`/services/${service.slug}`} replace />;
   if (loading) return <Loading />;
+  if (listedCity && !hasPage) return <NotFound />;
   if (!city) return <Navigate to={`/services/${service.slug}/${state.slug}`} replace />;
 
   const narrative = getCityNarrative(state, city.name, city.slug, city.county, { msaName: city.msaName });

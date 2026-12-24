@@ -33,6 +33,14 @@ describe("sitemapReadyCitySlugs", () => {
     expect(sitemapReadyCitySlugs("new-jersey", ordered)).not.toContain("hackensack");
   });
 
+  it("skips a flagged location-only city wherever it sits, and gives its rank to the next city", () => {
+    const flagged = new Set(["c0", "hackensack"]);
+    const ordered = ["c0", "hackensack", ...plain.slice(1)];
+    const ready = sitemapReadyCitySlugs("new-jersey", ordered, flagged);
+    expect(ready).toEqual(plain.slice(1, 1 + SERVICE_CITY_SITEMAP_TOP));
+    expect(isServiceCitySitemapReady("new-jersey", "hackensack", ordered, flagged)).toBe(false);
+  });
+
   it("does not keep a non-metro city ranked past the top slice", () => {
     expect(sitemapReadyCitySlugs("alabama", plain)).not.toContain(
       plain[SERVICE_CITY_SITEMAP_TOP],

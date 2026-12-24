@@ -21,7 +21,10 @@ describe("location-only cities", () => {
     for (const state of getStatesWithCities()) {
       const cities = await loadStateCities(state);
       const first = cities.findIndex((c) => c.locationOnly);
-      if (first >= 0) expect(cities.slice(first).every((c) => c.locationOnly)).toBe(true);
+      if (first >= 0) {
+        expect(first, `${state}: unflagged cities before the first flagged one`).toBeGreaterThanOrEqual(10);
+        expect(cities.slice(first).every((c) => c.locationOnly)).toBe(true);
+      }
       expect(serviceCityCities(cities).some((c) => c.locationOnly)).toBe(false);
       flagged.push(...cities.filter((c) => c.locationOnly).map((c) => `${state}/${c.slug}`));
     }
@@ -58,7 +61,7 @@ describe("location-only cities", () => {
     expect(new Set(reasons).size).toBe(reasons.length);
   });
 
-  it("no two pages share 0.40 of their text", () => {
+  it("no two pages share 0.25 of their text", () => {
     const pages = locationPages.map((p) => ({ id: id(p), set: shingles(text(p)) }));
     let worst = { score: 0, pair: "" };
     for (let i = 0; i < pages.length; i++)
@@ -67,6 +70,6 @@ describe("location-only cities", () => {
         const score = shared / (pages[i].set.size + pages[j].set.size - shared);
         if (score > worst.score) worst = { score, pair: `${pages[i].id} ~ ${pages[j].id}` };
       }
-    expect(worst.score, worst.pair).toBeLessThan(0.4);
+    expect(worst.score, worst.pair).toBeLessThan(0.25);
   });
 });

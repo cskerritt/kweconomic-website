@@ -60,13 +60,17 @@ export const SERVICE_CITY_SITEMAP_TOP = 5;
 /**
  * The sitemap-ready subset of a state's cities for Service x State x City
  * combo pages, in file order. `orderedCitySlugs` is the state's full city
- * slug list in src/data/cities/<state>.ts file order.
+ * slug list in src/data/cities/<state>.ts file order; `locationOnlySlugs` are
+ * its locationOnly cities, which have no combo page and never take a rank
+ * (the same rule as serviceCityCities in src/lib/geo-links.ts).
  */
 export function sitemapReadyCitySlugs(
   stateSlug: string,
   orderedCitySlugs: readonly string[],
+  locationOnlySlugs: ReadonlySet<string> = new Set(),
 ): string[] {
   return orderedCitySlugs
+    .filter((citySlug) => !locationOnlySlugs.has(citySlug))
     .slice(0, SERVICE_CITY_PRERENDER_TOP)
     .filter(
       (citySlug, rank) =>
@@ -80,6 +84,7 @@ export function isServiceCitySitemapReady(
   stateSlug: string,
   citySlug: string,
   orderedCitySlugs: readonly string[],
+  locationOnlySlugs?: ReadonlySet<string>,
 ): boolean {
-  return sitemapReadyCitySlugs(stateSlug, orderedCitySlugs).includes(citySlug);
+  return sitemapReadyCitySlugs(stateSlug, orderedCitySlugs, locationOnlySlugs).includes(citySlug);
 }
