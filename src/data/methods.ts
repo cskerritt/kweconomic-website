@@ -417,16 +417,17 @@ export const methods: Methodology[] = [
     name: "Mitigation and Offsets",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
-    metaDescription: "Offsets turn a gross loss into a net loss: post-event earnings, personal consumption in a death claim, collateral payments, and taxes, each on its own schedule.",
+    dateModified: "2026-12-24",
+    metaDescription:
+      "How do replacement earnings and benefits affect back pay and front pay? Follow a six-month employment loss through reemployment and a future projection.",
     summary:
       "Mitigation and offsets are the deductions that turn a gross loss into a net loss: the earnings the person has earned or can reasonably earn after the event, the profits a business recovered, and, where the governing framework directs, collateral payments such as disability benefits, personal consumption in a death claim, or income taxes. The economist applies each deduction explicitly and separately so counsel can include or exclude it as the law requires.",
     whenUsed:
-      "Every damages calculation involves at least one offset. Post-event earnings are netted in [[/services/lost-earnings-and-earning-capacity|lost earnings]] and [[/services/employment-and-wage-loss-damages|employment]] matters; personal consumption is deducted in [[/services/wrongful-death-economic-loss|wrongful death]] claims; replacement business is netted in [[/services/lost-profits-and-commercial-damages|lost profits]]; and the treatment of insurance, benefits, and taxes follows the venue's collateral source and tax rules as the [[/guides/collateral-source-rule-explained|collateral source guide]] explains.",
+      "The first question is which amounts, if any, reduce the projected loss. Post-event earnings are netted in [[/services/lost-earnings-and-earning-capacity|lost earnings]] and [[/services/employment-and-wage-loss-damages|employment]] matters; counsel may specify a personal expense deduction in [[/services/wrongful-death-economic-loss|wrongful death]] claims; replacement business is netted in [[/services/lost-profits-and-commercial-damages|lost profits]]; and the treatment of insurance, benefits, and taxes follows the venue's collateral source and tax rules as the [[/guides/collateral-source-rule-explained|collateral source guide]] explains.",
     steps: [
       "Identify post-event earnings from tax returns and pay records and, where the person is not yet working, the earnings the vocational and medical evidence supports over the post-event horizon",
       "Project post-event earnings and benefits on the same basis as but-for earnings, with the same growth assumptions and the same worklife horizon, and net the two streams year by year",
-      "In a death claim, apply a personal consumption deduction derived from household expenditure data for a household of the same size and income, and state the percentage and its source",
+      "In a death claim, check which expenses counsel directs the economist to deduct. Where a table is appropriate, match household size and income to the [[/methods/personal-consumption-tables|personal consumption table]] and state the percentage and its source",
       "Catalog collateral payments in the record, such as disability benefits, workers' compensation, and insurance, and present them separately so counsel can apply the venue's collateral source rule",
       "Where the venue requires after-tax damages, compute the tax on but-for and post-event earnings using the person's filing status and the applicable rates, and present both gross and net figures",
       "Document each offset in its own schedule so the trier of fact can see the gross loss, each deduction, and the net result",
@@ -437,6 +438,21 @@ export const methods: Methodology[] = [
       "Disability, workers' compensation, and insurance benefit records in the file",
       "Federal and state tax rate schedules for after-tax presentations where required",
     ],
+    workedExample: {
+      heading: "What changes when a replacement job starts during the back pay period?",
+      assumptions:
+        "Assume the original job paid $5,000 a month plus $500 in employer contributions. After two months without work, the employee started a job paying $4,000 plus $400 in monthly contributions. The valuation date falls at the end of month six. Counsel requests a separate six-month front pay scenario at unchanged rates.",
+      caption: "Pay and benefit differences before and after the valuation date",
+      columns: ["Period", "Calculation", "Difference before tax"],
+      rows: [
+        { label: "Months 1 and 2 without work", cells: ["2 × ($5,000 + $500)", "$11,000"] },
+        { label: "Months 3 through 6 with replacement work", cells: ["4 × ($5,500 − $4,400)", "$4,400"] },
+        { label: "Back pay and benefits through month 6", cells: ["$11,000 + $4,400", "$15,400"] },
+        { label: "Months 7 through 12, projected front pay and benefits", cells: ["6 × ($5,500 − $4,400)", "$6,600 before discounting"] },
+      ],
+      check:
+        "Check the termination date, the first day at the replacement job and the effective date of each benefit against payroll and plan records. One month without the replacement contribution would increase the past shortfall by $400. The projection assumes the gap continues. If pay and benefits catch up earlier, shorten the schedule and discount only the future differences.",
+    },
     limitations:
       "Mitigation is a legal concept as well as an economic one: whether a person was required to accept particular work, or a business to take particular steps, is for counsel and the trier of fact, and the economist's role is to quantify the alternatives. Personal consumption percentages vary by method and data source, and the report should show the result under the alternatives when the deduction is contested. Collateral source and tax treatment differ by venue, so the report presents each offset separately rather than folding it into a single number.",
     admissibilityHistory:
@@ -464,19 +480,20 @@ export const methods: Methodology[] = [
           "Where the venue requires after-tax figures, the economist computes tax on both the but-for and post-event streams from the person's filing status and presents gross and net figures side by side so the effect of the adjustment is visible. Where the venue prohibits tax evidence, gross figures are presented alone.",
       },
     ],
-    sources: refsToSources(["BLS_CEX", "RESTATEMENT_TORTS_920A", "BLS_CPS"]),
+    sources: refsToSources(["BLS_CEX", "RESTATEMENT_TORTS_920A", "BLS_CPS", "BLS_ECEC"]),
   },
   {
     slug: "personal-consumption-tables",
     name: "Personal Consumption Deduction",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-07",
-    dateModified: "2026-09-07",
-    metaDescription: "The personal consumption deduction removes the share of income a decedent would have spent on personal needs, read from expenditure tables by household size.",
+    dateModified: "2026-12-24",
+    metaDescription:
+      "How does a personal maintenance deduction change a wrongful death calculation? Compare two expense definitions applied to the same household income.",
     summary:
       "A decedent would have spent part of the household's income on personal needs, and the survivors' loss of support excludes that share. The personal consumption deduction is the percentage of income the decedent would have consumed personally, read from published tables built on household expenditure data and stratified by household size and income, applied to the projected earnings in a wrongful death claim, and stated with its source so the percentage can be tested.",
     whenUsed:
-      "The deduction is taken whenever a claim measures the support survivors lost rather than the decedent's own earnings: the earnings component of a [[/services/wrongful-death-economic-loss|wrongful death economic loss]] analysis, the lost financial support in a [[/case-types/wrongful-death|wrongful death]] case whatever its cause, and the survivors' share of a self-employed decedent's income once the owner's labor has been separated from the return on the business. A survival claim that measures the decedent's own lost earnings between injury and death may not take it, and the [[/guides/wrongful-death-damages-explained|wrongful death guide]] explains which components each framework recovers.",
+      "When counsel requests a support calculation, the economist identifies the personal expenses to deduct under the supplied instructions. The calculation can cover the earnings component of a [[/services/wrongful-death-economic-loss|wrongful death economic loss]] analysis, the lost financial support in a [[/case-types/wrongful-death|wrongful death]] case whatever its cause, and the survivors' share of a self-employed decedent's income once the owner's labor has been separated from the return on the business. Keep the decedent's own earnings between injury and death separate from future support. The [[/guides/wrongful-death-damages-explained|wrongful death guide]] explains the two measures.",
     steps: [
       "Establish the household on the date of death: the number of members, their ages, and the household's total income from all earners, from the tax returns and the family's account",
       "Select the published personal consumption table that matches the decedent's role, and read the percentage for a household of that size at that income level; the tables report consumption as a share of the decedent's own income or of household income, and the report says which basis it used",
@@ -491,10 +508,23 @@ export const methods: Methodology[] = [
       "The family's account of household composition on the date of death and the ages of dependents",
       "Current United States life tables, for the horizon over which support to a spouse runs",
     ],
+    workedExample: {
+      heading: "How do personal maintenance and personal consumption change the result?",
+      assumptions:
+        "Assume a sole earner would have brought home $72,000 over one year. Counsel asks for two alternatives. The first counts $12,000 of the earner's own necessary expenses as personal maintenance. The second also counts $6,000 of discretionary personal spending. These are assumed categories for this household, not legal definitions or published averages.",
+      caption: "Annual support under two instructions for the same sole earner",
+      columns: ["Instruction", "Personal spending deducted", "Income left for support"],
+      rows: [
+        { label: "Maintenance only", cells: ["$12,000", "$72,000 − $12,000 = $60,000"] },
+        { label: "Broader personal consumption", cells: ["$12,000 + $6,000 = $18,000", "$72,000 − $18,000 = $54,000"] },
+      ],
+      check:
+        "The $6,000 difference comes entirely from the disputed purchases. Trace those items to the household budget and check who benefited from them. If a dependent leaves home, revisit shared expenses for that year. Before using a published percentage, match the table's income definition to the earnings figure. Keep unpaid household work on a separate schedule.",
+    },
     limitations:
       "The tables describe how an average household of a given size and income divides its spending, not how this household did. A decedent with unusual personal expenses, or one who spent very little on personal needs, is an argument from the record, and the report presents the table figure and explains any departure rather than substituting an undocumented percentage. The percentage also depends on the basis: a share of the decedent's own income and a share of the household's combined income are different numbers, and applying one basis's percentage to the other basis's income is the most common error in the deduction. Because the percentage scales the entire earnings figure, a difference of a few points moves the total materially, so the [[/methods/present-value-and-discounting|present value]] schedule should show the result under the contested alternatives.",
     admissibilityHistory:
-      "Courts have long recognized that the survivors' loss of support is the decedent's income less what the decedent would have consumed, and a wrongful death projection with no deduction is a recurring ground for challenge. Disputes concern the size of the percentage, the table and edition used, whether the basis matched the income it was applied to, and whether household services were wrongly reduced along with earnings. A report that names the table, states the household size and income it read, and shows the alternative percentage is positioned to be examined on the merits, and the [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] lists the questions an opposing economist will ask.",
+      "The report should distinguish the income available to the household from the part that would have supported the survivors. Counsel supplies the applicable measure and any instructions on personal expenses. Disputes concern the size of the percentage, the table and edition used, whether the basis matched the income it was applied to, and whether household services were wrongly reduced along with earnings. A report that names the table, states the household size and income it read, and shows the alternative percentage is positioned to be examined on the merits, and the [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] lists the questions an opposing economist will ask.",
     relevantServices: ["wrongful-death-economic-loss", "lost-earnings-and-earning-capacity", "expert-rebuttal-and-report-review"],
     faqs: [
       {
@@ -783,8 +813,9 @@ export const methods: Methodology[] = [
     name: "Reasonable Royalty Methodology",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-06",
-    dateModified: "2026-10-06",
-    metaDescription: "A reasonable royalty rebuilds the license willing parties would have signed when infringement began, from comparable licenses, profits, and alternatives.",
+    dateModified: "2026-12-24",
+    metaDescription:
+      "Compare patent lost profits with a reasonable royalty on separate sales. See how apportionment and accessories affect the analysis in a worked example.",
     summary:
       "A reasonable royalty is the license fee a willing licensor and a willing licensee would have agreed to for the use the infringer made of a patent or a trade secret, negotiated hypothetically as of the date the infringement or misappropriation began. The economist builds it from three kinds of evidence: the market, in the form of comparable licenses; the income the protected invention or information made possible for the user, apportioned to the protected feature; and the cost of the user's next-best alternative, which bounds what it would have paid. The royalty is expressed as a running rate on a defined royalty base or as a lump sum, and every input is tied to the facts of the case rather than to a rule of thumb.",
     whenUsed:
@@ -807,6 +838,19 @@ export const methods: Methodology[] = [
       "Consumer survey or conjoint evidence, where a survey expert has measured the value buyers place on the patented feature",
       "Licensing databases and public filings that disclose royalty terms between unrelated parties, read in full rather than as database summaries",
     ],
+    workedExample: {
+      heading: "Which units belong in lost profits and which carry a royalty?",
+      assumptions:
+        "Assume 1,000 sales of a product containing a patented feature. The patent owner says it could have made 300 of those sales. A second analysis finds that a competing substitute would have captured 120 of those 300 orders. Here each order is for one unit. Both analyses assign the remaining units to a reasonable royalty.",
+      caption: "Alternative allocations of the same disputed sales, with each unit counted once",
+      columns: ["Sales assumption", "Units for lost profits", "Units for the royalty"],
+      rows: [
+        { label: "All 300 orders go to the owner", cells: ["300", "1,000 − 300 = 700"] },
+        { label: "A substitute captures 120 orders", cells: ["300 − 120 = 180", "1,000 − 180 = 820"] },
+      ],
+      check:
+        "Check order histories, capacity and substitute availability before multiplying the lost units by incremental profit per unit. For the other units, explain how the royalty base and rate isolate the patented feature's value. Avoid adjusting twice for the same apportionment. Suppose 60 orders also included an unpatented accessory. Keep those potential convoyed sales separate and ask what evidence shows the products function together and which accessory orders the owner would have won.",
+    },
     limitations:
       "Every input is a reconstruction. Comparable licenses differ from the hypothetical license in scope, timing, and circumstances, and each adjustment that bridges a difference adds an assumption; a lump-sum license converted to a running rate depends on what the parties expected the licensee to sell, which the license rarely states. The income approach depends on separating the profit attributable to the protected feature from the profit that the rest of the product, the user's brand and distribution, and its other technology earn, and survey evidence of feature value carries the design choices of the survey. The bargaining range can be wide, and the point within it is a judgment the evidence narrows but seldom fixes, which is why the Federal Circuit rejected the 25 percent rule of thumb as a starting point. The cost of an alternative caps the royalty only if the alternative was actually available and acceptable at the time, a question the technical evidence answers. And outside the patent and trade secret statutes the royalty is no statutory measure: in a license dispute the agreement governs, and in a trademark case a reasonable royalty can measure the owner's damages or set the baseline for an award, but nothing makes it a floor.",
     admissibilityHistory:
@@ -831,6 +875,9 @@ export const methods: Methodology[] = [
     ],
     sources: refsToSources([
       "PATENT_284",
+      "PANDUIT",
+      "STATE_INDUSTRIES_MOR_FLO",
+      "RITE_HITE",
       "GEORGIA_PACIFIC",
       "LUCENT_GATEWAY",
       "LASERDYNAMICS",
@@ -1018,15 +1065,16 @@ export const methods: Methodology[] = [
     name: "Net Discount Rate Sensitivity",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-11-30",
-    dateModified: "2026-11-30",
-    metaDescription: "A net discount rate sensitivity table recomputes a present value across the range of rates the evidence supports, so the court sees what each rate choice does.",
+    dateModified: "2026-12-24",
+    metaDescription:
+      "See how medical cost growth and discount rates change the present value of a future care expense. Compare four assumptions for the same payment.",
     summary:
-      "The net discount rate is the difference between the rate at which a future loss stream is discounted and the rate at which it grows, and it is the one number that decides how much a long projection is worth today. A net discount rate sensitivity analysis recomputes the present value of the loss across a range of net rates, from the total offset convention at the low end, where the two rates cancel, through the historical real rates the published series support, to the highest net rate either side can defend, and presents the results in a table beside the report's primary figure. The table does not replace the economist's choice of rate; it shows the court and the parties how far the present value moves when that choice moves, which on a projection of several decades is the largest single sensitivity in the report.",
+      "The net discount rate combines the discount rate and the growth rate for a future cost or loss. With annual compounding and rates expressed as decimals, the exact net rate is (1 + discount rate) ÷ (1 + growth rate) − 1. Subtracting the growth rate from the discount rate gives an approximation. A sensitivity table shows the value today under different assumptions while holding the payment dates and starting amounts fixed.",
     whenUsed:
-      "The analysis accompanies every present value of a long future stream: the earnings in a [[/services/lost-earnings-and-earning-capacity|lost earnings and earning capacity]] claim, the support and services in a [[/services/wrongful-death-economic-loss|wrongful death]] claim, the care costs and household services in a [[/services/personal-injury-economic-damages|personal injury]] claim, and the front pay horizon in an [[/services/employment-and-wage-loss-damages|employment]] matter. It matters most where the horizon is long, as it is for a young plaintiff or a minor, and where the venue leaves the rate to the evidence, since the parties will then argue different rates and the table shows what the difference is worth. The [[/methods/present-value-and-discounting|present value method]] describes the discounting mechanic the table varies, and the [[/compare/present-value-vs-total-offset|present value versus total offset]] comparison places the two conventions the table brackets. In a [[/case-types/personal-injury/pennsylvania|personal injury matter venued in Pennsylvania]], where the total offset is directed for lost earnings, the table serves the other direction, showing what the directed convention assumes against the market rates, and anywhere else it is the schedule that lets the fact finder adopt either side's rate without a new calculation.",
+      "Counsel can use a sensitivity table to test [[/services/lost-earnings-and-earning-capacity|lost earnings]], [[/services/wrongful-death-economic-loss|lost support]], [[/services/life-care-plan-cost-projection|future medical costs]] in a [[/services/personal-injury-economic-damages|personal injury]] claim, or [[/services/employment-and-wage-loss-damages|front pay]]. Compounding magnifies small rate differences over a long horizon. The [[/methods/present-value-and-discounting|present value method]] explains the discount calculation. The [[/compare/present-value-vs-total-offset|present value and total offset comparison]] illustrates what changes when growth and discounting cancel. Where counsel directs a particular convention, as in some [[/case-types/personal-injury/pennsylvania|Pennsylvania injury matters]], identify the requested result separately from any alternatives.",
     steps: [
       "State the report's primary discount rate and growth rate, the series each was read from, and the historical window used, so the net rate the primary figure rests on is explicit before any alternative is shown",
-      "Fix the range of net rates the evidence supports: the total offset at the low end, the real rate implied by the long-run relationship between the published safe yields and the published wage series through the middle, and the highest net rate the opposing side is likely to argue at the top",
+      "Select a range based on the evidence for each stream. Include a negative net rate where supported growth exceeds the discount rate and identify the point at which growth and discounting offset each other",
       "Hold every other input constant, the earnings base, the horizon, the fringe benefit rate, the consumption deduction in a death claim, so that the table isolates the net rate and attributes no movement to anything else",
       "Recompute the present value of each future stream at each net rate in the range, in steps small enough that the fact finder can interpolate to a rate the table does not list, and keep the past loss, which is not discounted, on a separate line",
       "Present the results as a table beside the primary figure, with the total offset and the primary rate marked, and state in the text which inputs the table does not vary and where those are shown",
@@ -1039,16 +1087,31 @@ export const methods: Methodology[] = [
       "Yields on inflation-protected government securities, for a direct reading of the real rate at the low end of the range",
       "The decisions and conventions of the venue, where a rate or an offset is directed, for the point on the scale the venue has fixed",
     ],
+    workedExample: {
+      heading: "What is a medical expense due in ten years worth today?",
+      assumptions:
+        "Assume one item in a care plan costs $10,000 today and will be purchased once at the end of year ten. Apply ten years of price growth and ten years of discounting. Each row uses illustrative annual nominal rates and rounds the final present value to the nearest dollar.",
+      caption: "Present value of a single future purchase under four growth and discount assumptions",
+      columns: ["Medical cost growth", "Discount rate", "Present value today"],
+      rows: [
+        { label: "3% growth", cells: ["4%", "$10,000 × (1.03 ÷ 1.04)¹⁰ = $9,079"] },
+        { label: "4% growth", cells: ["4%", "$10,000 × (1.04 ÷ 1.04)¹⁰ = $10,000"] },
+        { label: "5% growth", cells: ["4%", "$10,000 × (1.05 ÷ 1.04)¹⁰ = $11,004"] },
+        { label: "3% growth with a higher discount rate", cells: ["5%", "$10,000 × (1.03 ÷ 1.05)¹⁰ = $8,250"] },
+      ],
+      check:
+        "The first three rows isolate growth. Compare the first and last rows to isolate the discount rate. Confirm the quote date, purchase year and service category before selecting a price index. For example, hospital services and physician services have distinct price indexes. An index tracks past prices and does not establish a future growth rate.",
+    },
     limitations:
       "The table isolates one input, and a reader who sees only the spread of present values can mistake the net rate for the only contested assumption, when the horizon, the base, and the growth path often matter as much; the report presents the other sensitivities separately and says so. A range chosen too wide, running to rates no published series has produced, makes every figure in it look uncertain and invites the fact finder to split the difference between an extreme and the evidence, and a range chosen too narrow hides the position the other side will take. The net rate also assumes that the growth rate and the discount rate share an inflation basis, as the nominal and real comparison explains, and a table built on a mismatched pair is a precise presentation of a wrong number. Where the stream has components that grow at different rates, wages, replacement services, and medical costs, one net rate does not describe the whole, and the table has to vary each component's net rate or state which it varied. The analysis is a presentation of the arithmetic, and it cannot say which rate is right; that is the economist's judgment, stated with its basis, and the table shows what the judgment is worth.",
     admissibilityHistory:
-      "The sensitivity table is a presentation of the calculation rather than a method of its own, and no court has excluded testimony for showing the result at more than one rate; the practice is recommended in the profession's own guidance on reports. The rate question beneath it has been left to the evidence in federal practice, where the Supreme Court declined to fix a discount rate for maritime injury claims, described the choice among the market rate, a real rate, and the total offset as one the fact finder may make on the evidence, and warned against false precision, and in most state courts. A few venues have fixed the point on the scale by decision or statute, directing the total offset for lost earnings as Pennsylvania has, and in those venues the table shows the directed convention against the alternatives rather than replacing it. Challenges reach the rate itself: a discount rate read from securities of the wrong maturity or a single day's yield, a growth rate from a window chosen for its result, a nominal rate paired with a real one, or a net rate asserted without the series behind it. A report that states its rate and its basis and shows the present value across the range the evidence supports has generally been examined on cross rather than excluded, and the [[/compare/net-vs-gross-discount-rate|net versus gross discount rate]] comparison explains the related choice of whether to show the two rates separately or only their difference.",
+      "A sensitivity table explains the effect of the rate assumptions. Its usefulness depends on the evidence behind those assumptions. Compare the term of the selected security with the payment schedule, identify the historical window and check that both rates use the same inflation basis. If counsel supplies a required convention, label that calculation separately from any alternatives. The [[/compare/net-vs-gross-discount-rate|net versus gross discount rate]] comparison explains how to present the rates separately.",
     relevantServices: ["lost-earnings-and-earning-capacity","wrongful-death-economic-loss","personal-injury-economic-damages","employment-and-wage-loss-damages"],
     faqs: [
       {
         question: "What range of net discount rates should a sensitivity table cover?",
         answer:
-          "The range the evidence supports and no wider: the total offset at the low end, where the discount and growth rates cancel, the real rates the long-run relationship between safe yields and wage growth has produced through the middle, and at the top the highest net rate the opposing side can defend from the same series. A table that runs past that range makes every figure in it look uncertain, and one that stops short of the other side's position leaves the fact finder without the figure it will be asked to adopt.",
+          "Use the rates supported by the evidence for the particular stream. Zero marks the point where annual growth and discounting cancel over equal periods. For a cost projected to rise faster than the discount rate, the net rate is negative and the present value can exceed the price of that item today.",
       },
       {
         question: "Does a sensitivity table mean the economist is unsure of the discount rate?",
@@ -1061,7 +1124,7 @@ export const methods: Methodology[] = [
           "Because the net rate compounds over every year of the horizon, so a small difference in the rate becomes a large difference in the weight given to the distant years. On a stream of a few years the discounting barely moves the total; on a stream of several decades the last years are worth a fraction of their face amount at one net rate and a much larger fraction at a rate only slightly lower. The table makes that compounding visible instead of leaving it inside a single present value.",
       },
     ],
-    sources: refsToSources(["TREASURY_YIELD","BLS_ECI","BLS_CPI","JONES_LAUGHLIN_PFEIFER","KACZKOWSKI_V_BOLUBASZ"]),
+    sources: refsToSources(["TREASURY_YIELD", "BLS_ECI", "BLS_CPI", "BLS_CPI_MEDICAL", "JONES_LAUGHLIN_PFEIFER", "KACZKOWSKI_V_BOLUBASZ"]),
   },
   // Wave 10 (2026-12-07), editorial batch 10: the published table the life
   // expectancy horizon is read from, how it is built, which edition and row
@@ -1241,7 +1304,7 @@ export const methods: Methodology[] = [
     datePublished: "2026-12-24",
     dateModified: "2026-12-24",
     metaDescription:
-      "Period of restoration analysis sets the dates a business interruption loss runs between and prices each week, so any repair schedule can be applied to it.",
+      "What does a partial reopening do to business interruption losses? Compare two restoration dates using weekly sales, avoided costs and temporary rent.",
     summary:
       "Period of restoration analysis separates two questions in a business interruption claim: how long recovery should have taken, and what each day of that time was worth. The first is answered from repair or system evidence under the policy wording counsel supplies. The second is answered by the economist with a schedule of lost income by day or week, so the loss can be read at any end date the evidence supports.",
     whenUsed:
@@ -1310,6 +1373,20 @@ export const methods: Methodology[] = [
           ],
         },
       ],
+    },
+    workedExample: {
+      heading: "How much does a second week of partial interruption add?",
+      assumptions:
+        "Assume expected sales of $20,000 per week. The business closed for week one and earned $12,000 in sales at a temporary site in week two. Each dollar of missed sales saved 40 cents in materials and shipping. Regular rent continued unchanged. Counsel asks to see temporary rent separately.",
+      caption: "Weekly shortfalls and the effect of two possible restoration dates",
+      columns: ["Period", "Missed sales less avoided expenses", "Income shortfall"],
+      rows: [
+        { label: "Week 1, closed", cells: ["$20,000 − $8,000", "$12,000"] },
+        { label: "Week 2, partially open", cells: ["($20,000 − $12,000) − $3,200", "$4,800"] },
+        { label: "Through week 2", cells: ["$12,000 + $4,800", "$16,800"] },
+      ],
+      check:
+        "Ending the calculation after week one leaves $12,000. Including week two raises the shortfall to $16,800. If counsel includes a separate $1,000 temporary rent invoice, the combined amount becomes $17,800. Reconcile the sales to receipts and the saved costs to purchasing records. Adding ordinary rent again would count it twice because the comparison already leaves that cost in place.",
     },
     limitations:
       "The economist can price time but cannot say how long concrete takes to cure or how fast a server can be rebuilt. Without a witness who can, the end date is an assumption, and the report should call it one. A theoretical period also asks for evidence about something that did not happen, so the reasonable schedule needs the same detail as a real one. The daily loss is not constant either. A claim that multiplies an average week by the number of weeks closed will misstate a seasonal business, and a restaurant's weeks in December are not its weeks in February. Finally, a loss has to be a loss: where a business stopped paying rent and salaries after a fire and never reopened, a Texas appellate court allowed nothing for those expenses.",
