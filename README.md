@@ -92,15 +92,15 @@ Railway service creation and the DNS cutover are separate follow-ups on Chris's 
 
 ## Page inventory
 
-From `npm run build` at this commit (14,049 prerendered `index.html` pages):
+From `npm run build` at this commit (14,056 prerendered `index.html` pages):
 
 | Family | Pages |
 |---|---|
-| Core pages (fixed routes, hubs, case-type and credential hubs, methods, team profiles) | 70 |
+| Core pages (fixed routes, hubs, case-type and credential hubs, methods, team profiles) | 74 |
 | Service pillar pages | 13 |
 | Knowledge guides | 2 |
 | Insight posts | 14 |
-| Guide pages | 37 |
+| Guide pages | 38 |
 | Comparison pages | 20 |
 | State pages | 56 |
 | City pages | 802 |
@@ -109,21 +109,22 @@ From `npm run build` at this commit (14,049 prerendered `index.html` pages):
 | Case-type x State (16 case types x 56; the seven `nationalOnly` case types have none) | 896 |
 | Credential x State | 224 |
 | Federal district court pages (`/jurisdictions/federal/<district>`) | 94 |
+| State reference tables (`/jurisdictions/<table>`) | 2 |
 | Service variant (cost/process/timeline) | 39 |
 | Service x Case-type (declared pairs only) | 72 |
 | Service x Case-type x State (`/services/<pillar>/case/<case-type>/<state>`, declared pairs x released state batches) | 4,032 |
 | Attorney journey (4 stage indexes + 4 x 23) | 96 |
 | White paper (hub + 2) | 3 |
-| **Total** | **14,049** |
+| **Total** | **14,056** |
 
 Sitemap index `public/sitemap.xml` (6 children + image sitemap; `news-sitemap.xml` is generated, listed in the index, and declared in robots.txt only while an insight post is inside the two-day Google News window), `<loc>` counts:
 
 | File | URLs |
 |---|---|
-| `sitemap-core.xml` | 210 |
+| `sitemap-core.xml` | 215 |
 | `sitemap-services.xml` | 4,428 (hub 1 + 13 pillars + 39 variants + 72 declared service x case pairs + 728 service x state + 3,575 gated city combos; the test ceiling is 4,450, see build notes) |
 | `sitemap-service-case-types.xml` | 4,032 (72 declared service x case-type pairs x all 56 states and territories, batches A to D released; `src/data/serviceCaseTypeStates.ts`; the test ceiling is 4,072) |
-| `sitemap-locations.xml` | 954 (the `/locations` subtree plus the `/jurisdictions` hub and the 94 federal district pages) |
+| `sitemap-locations.xml` | 956 (the `/locations` subtree plus the `/jurisdictions` hub, the 94 federal district pages, and the 2 state reference tables) |
 | `sitemap-case-types.xml` | 920 |
 | `sitemap-credentials.xml` | 229 |
 | `image-sitemap.xml` | 8 |
@@ -146,16 +147,17 @@ Service x State x City pages are prerendered for the top slice of each state's c
 | `local-content.ts` | 10 hand-written local essays for first-hand markets: the New York, Virginia, and Massachusetts state pages plus New York City, Brooklyn, Newark, Hackensack, Jersey City, Los Angeles, and Houston |
 | `geo-prose.mjs` | Templated state/city prose (wage levels, cost of living, local labor markets, venue) shared by the React pages and `scripts/prerender.mjs`; `geo-prose.d.mts` types it |
 | `geographicFaqs.ts`, `narratives.ts` | Thin React wrappers over `geo-prose.mjs`; `narratives.parity.test.mjs` pins the two sides |
-| `methods.ts` | 20 methodology explainers (present value, worklife expectancy, wage growth, fringe benefits, household services, valuation approaches, lost profits but-for analysis, mitigation and offsets, personal consumption deduction, earnings growth rate selection, total offset discounting, below-market discount rate, age-earnings profile, transfer pricing methodology, reasonable royalty methodology, capitalization of earnings, discounted cash flow, yardstick and before-and-after methods, net discount rate sensitivity, life expectancy tables) |
-| `guides.ts` | 37 attorney guides (including transfer pricing disputes and intercompany royalty rates, added 2026-10-05, patent damages and trade secret damages, added 2026-10-06, how to read an opposing economist's report and what an economic damages report costs, added in wave 6, 2026-10-12, when to retain an economist in a medical malpractice case and economic damages for a minor plaintiff, added in wave 7, 2026-10-19, economic damages for an undocumented worker and for a self-employed plaintiff, added in wave 8, 2026-10-26, and life expectancy adjustments after injury and why hedonic damages are not an economic calculation, added in wave 9, 2026-11-30, and prejudgment interest in a damages claim and taxes in a lost earnings claim, added in wave 10, 2026-12-07) |
+| `methods.ts` | 24 methodology explainers (including head start damages, period of restoration, extended home office overhead, and time records models, added 2026-12-24; present value, worklife expectancy, wage growth, fringe benefits, household services, valuation approaches, lost profits but-for analysis, mitigation and offsets, personal consumption deduction, earnings growth rate selection, total offset discounting, below-market discount rate, age-earnings profile, transfer pricing methodology, reasonable royalty methodology, capitalization of earnings, discounted cash flow, yardstick and before-and-after methods, net discount rate sensitivity, life expectancy tables) |
+| `guides.ts` | 38 attorney guides (including transfer pricing disputes and intercompany royalty rates, added 2026-10-05, patent damages and trade secret damages, added 2026-10-06, how to read an opposing economist's report and what an economic damages report costs, added in wave 6, 2026-10-12, when to retain an economist in a medical malpractice case and economic damages for a minor plaintiff, added in wave 7, 2026-10-19, economic damages for an undocumented worker and for a self-employed plaintiff, added in wave 8, 2026-10-26, and life expectancy adjustments after injury and why hedonic damages are not an economic calculation, added in wave 9, 2026-11-30, and prejudgment interest in a damages claim and taxes in a lost earnings claim, added in wave 10, 2026-12-07) |
 | `comparisons.ts` | 20 side-by-side comparisons (including economist vs. forensic accountant, vs. vocational expert, vs. life care planner, back pay vs. front pay, lost earnings vs. earning capacity in workers' compensation, lost profits vs. diminished business value, fair value vs. fair market value in shareholder disputes, economist vs. forensic accountant on lost profits, transfer pricing documentation vs. expert report, lost profits vs. reasonable royalty, gross vs. net earnings, present value discounting vs. total offset, nominal vs. real discount rates, wrongful death vs. survival damages, income approach vs. market approach) |
 | `knowledge.ts`, `insights.ts`, `whitePapers.ts` | 2 knowledge guides, 14 insight posts (Legal, Economics, Records; the sixth Records post covers intercompany agreements in a transfer pricing dispute, the seventh license agreements in an intellectual property damages claim, the eighth the business tax return in a lost profits claim, the ninth the general ledger in a lost profits claim, the tenth bank statements across the earnings, lost profits, tracing, and divorce claims, the eleventh the QuickBooks export in a lost profits claim, the twelfth the personnel file in an employment damages claim), 2 email-gated white papers |
 | `journeys.ts` | 92 attorney journey stages (considering, retaining, preparing-deposition, trial x 23 case types) |
 | `faqs.ts`, `home-faqs.mjs` | 18-question site FAQ and the 6-question homepage FAQ (shared with the prerender and the FAQPage JSON-LD) |
-| `references.ts` | 150-entry citation registry (NAFE ethics statement, Journal of Forensic Economics, BLS series, worklife tables, Treasury yields, AICPA SSVS No. 1, NACVA, federal rules, the transfer pricing primary sources: section 482 and its Treasury regulations on eCFR, Tax Court Rule 143(g), the OECD Transfer Pricing Guidelines, and the IRS examination, documentation, MAP, competent authority (Rev. Proc. 2015-40, added in the review fixes), and APMA publications, and the intellectual property damages primary sources added 2026-10-06: the patent, Lanham Act, copyright, trade secret, and jurisdiction statutes on LII, the Uniform Trade Secrets Act, two USPTO pages, and fourteen decisions, from Georgia-Pacific and Panduit to the 2025 en banc EcoFactor opinion, linked to LII, the Caselaw Access Project, and the Federal Circuit, plus, with the pillar, Big O Tires on corrective advertising, read on the Caselaw Access Project, and, with the pillar's review fixes, 28 U.S.C. 1332, 1367, 1400, and 1498 and 17 U.S.C. 412 and 1502 on LII, Texas's trade secret damages section on the Legislature's site, CSIRO, Exmark, and Sands, Taylor & Wood on the Caselaw Access Project, and the Second, Seventh, and Fifth Circuit avoided-cost opinions on govinfo.gov, and the 23 sources behind the national case types, added 2026-12-23: false advertising, the federal wage statute and regulations, and the class action rule on LII, three Supreme Court opinions on LII, nine court of appeals, district court, and state opinions on the Caselaw Access Project, and the CISA ransomware guide); the only path for sources |
+| `references.ts` | 167-entry citation registry (NAFE ethics statement, Journal of Forensic Economics, BLS series, worklife tables, Treasury yields, AICPA SSVS No. 1, NACVA, federal rules, the transfer pricing primary sources: section 482 and its Treasury regulations on eCFR, Tax Court Rule 143(g), the OECD Transfer Pricing Guidelines, and the IRS examination, documentation, MAP, competent authority (Rev. Proc. 2015-40, added in the review fixes), and APMA publications, and the intellectual property damages primary sources added 2026-10-06: the patent, Lanham Act, copyright, trade secret, and jurisdiction statutes on LII, the Uniform Trade Secrets Act, two USPTO pages, and fourteen decisions, from Georgia-Pacific and Panduit to the 2025 en banc EcoFactor opinion, linked to LII, the Caselaw Access Project, and the Federal Circuit, plus, with the pillar, Big O Tires on corrective advertising, read on the Caselaw Access Project, and, with the pillar's review fixes, 28 U.S.C. 1332, 1367, 1400, and 1498 and 17 U.S.C. 412 and 1502 on LII, Texas's trade secret damages section on the Legislature's site, CSIRO, Exmark, and Sands, Taylor & Wood on the Caselaw Access Project, and the Second, Seventh, and Fifth Circuit avoided-cost opinions on govinfo.gov, and the 23 sources behind the national case types, added 2026-12-23: false advertising, the federal wage statute and regulations, and the class action rule on LII, three Supreme Court opinions on LII, nine court of appeals, district court, and state opinions on the Caselaw Access Project, and the CISA ransomware guide); the only path for sources |
 | `regulations/state-regs.ts`, `courts/state-courts.ts` | Per-state expert-testimony rules and court systems |
 | `serviceCaseTypeStates.ts` | The release plan for the service x case type x state family (`STATE_BATCHES`, four batches of 14 states in crawl-priority order, `released` flipped one batch per wave and all four released as of wave 5; `releasedStates()`, `declaredPairs()`, `isReleased()`, `serviceCaseStatePath()`); `ServiceCaseTypeState.tsx` renders `/services/<pillar>/case/<case-type>/<state>` for any declared pair in any state, and the prerender, the sitemap child `sitemap-service-case-types.xml`, and the "by state" grids on the pair and case-type x state pages follow the released set. Title from `serviceCaseStateTitle` (`page-titles.mjs`), description from `serviceCaseStateDescription` (`service-prose.mjs`) |
 | `courts/federal-districts.ts` | The 94 federal district courts derived from `state-courts.ts` (slug, reporter abbreviation, state, circuit); `FederalDistrict.tsx` renders one page each under `/jurisdictions/federal/`, the jurisdictions hub groups them by circuit, and the prerender and sitemap load the same module; `FEDERAL_SERVICE_SLUGS` names the pillars every district page lists as most often retained in federal matters (intellectual property damages added 2026-10-06; transfer pricing left off) |
+| `jurisdictions/*.ts` | The state-by-state reference tables (`new-business-rule`, `prejudgment-interest`): one row per state confirmed against an official page or published opinion, each with its source links and the date read. `index.ts` derives the sentence naming the states left out; `JurisdictionReference.tsx` renders them; `jurisdictions.test.ts` fails on a row with no source or read date |
 | `labor/*.ts` | State and metro labor context (never rendered as rates or wage figures in prose) |
 | `types.ts` | Shared TS types |
 

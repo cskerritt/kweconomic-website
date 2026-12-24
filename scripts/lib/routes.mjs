@@ -113,6 +113,7 @@ export async function loadRouteData(server) {
     load("/src/data/methods.ts"), load("/src/data/comparisons.ts"), load("/src/data/whitePapers.ts"),
     load("/src/lib/attorney-stages.ts"), load("/src/data/cities/index.ts"), load("/src/lib/geo-links.ts"),
     load("/src/data/courts/federal-districts.ts"), load("/src/data/serviceCaseTypeStates.ts"),
+    load("/src/data/jurisdictions/index.ts"),
   ]);
   const citiesByState = {};
   for (const st of states) citiesByState[st.slug] = await cityIndex.loadStateCities(st.slug);
