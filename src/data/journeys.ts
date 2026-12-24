@@ -1122,7 +1122,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-12-24",
     dateModified: "2026-12-24",
     intro:
-      "The early question is what the operator stands to lose and whether money can replace it. If the store is still open, counsel may be weighing an injunction, and an economist can describe the effect of a shutdown on sales, debt, and staff while the brand is still on the building. If the store has closed, the question becomes whether it was making money after a fair wage for the owner. Many disputes shrink at that step, and others grow when shared overhead is treated correctly. Move quickly on data in either case, because access to the franchisor's reporting system may end on the termination date.",
+      "The early question is what the operator stands to lose and whether money can replace it. If the store is still open, counsel may be weighing an injunction, and an economist can describe the effect of a shutdown on sales, debt, and staff while the brand is still on the building. If the store has closed, the question becomes whether it was making money after a fair wage for the owner. The claim can shrink at that step, or grow when shared overhead is treated correctly. Move quickly on data in either case, because access to the franchisor's reporting system may end on the termination date.",
     checklist: [
       "Export point-of-sale, royalty, and customer data before system access is cut off",
       "Read the notice for its effective date, cure period, and repurchase terms with counsel",
@@ -3407,7 +3407,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-12-24",
     dateModified: "2026-12-24",
     intro:
-      "The deposition will look for a legal conclusion hidden in a valuation. An economist who says that a discount does not apply, that a date is unfair, or that the owners behaved oppressively has stepped outside the assignment; one who says what counsel instructed, and what the price would be otherwise, has not. The second line of questions concerns restated earnings. Every adjustment for salary, rent, or personal expense should trace to a record and a market benchmark, and adjustments that lower the value should appear beside those that raise it. Review the subsequent events too, because the questioner will ask what the economist knew about them and whether they were used.",
+      "The deposition will look for a legal conclusion hidden in a valuation. An economist who says that the law does not permit a discount, that a date is unfair, or that the owners behaved oppressively has stepped outside the assignment; one who says what counsel instructed, and what the price would be otherwise, has not. The second line of questions concerns restated earnings. Every adjustment for salary, rent, or personal expense should trace to a record and a market benchmark, and adjustments that lower the value should appear beside those that raise it. Review the subsequent events too, because the questioner will ask what the economist knew about them and whether they were used.",
     checklist: [
       "Assemble support for each normalizing adjustment, including the ones that reduced value",
       "Reconcile the valuation to the company's tax returns and to any price stated in an offer or loan application",

@@ -96,13 +96,19 @@ import type { Source, SourceType } from "./types";
  * court, and decision date. The CISA guide was read on cisa.gov.
  *
  * LIVE-CHECK NOTES (2026-12-24, second group of national case-type sources):
- * every URL in the group returned HTTP 200 with curl and the cited text was
- * read on the page. The opinions link to the Caselaw Access Project, whose
- * metadata confirmed each reporter, first page, court, and decision date; the
- * statutes and the acquisition regulation link to the publishers named in
- * their URLs. nysenate.gov, njcourts.gov, and leginfo.legislature.ca.gov
- * refused curl that day, so New York's and New Jersey's buyout statutes are
- * described only as far as the cited opinions quote or apply them.
+ * the text was fetched that day with curl sending a browser user agent, and the
+ * passages relied on were read in the fetched text, not every opinion from end
+ * to end. Every URL in the group was requested again that day with curl's own
+ * user agent and returned HTTP 200. The opinions link to the Caselaw Access
+ * Project, whose metadata confirmed each reporter, first page, court, and
+ * decision date, except Sipko v. Koger: the Court's opinion was read in full,
+ * and because njcourts.gov returns HTTP 403 to curl the entry links to the
+ * copy kept by the Rutgers Law School library, where the syllabus and the
+ * marketability passages were checked. The statutes and the acquisition
+ * regulation link to the publishers named in their URLs. nysenate.gov and
+ * leginfo.legislature.ca.gov also refused curl, so New York's and New Jersey's
+ * buyout statutes are described only as far as the cited opinions quote or
+ * apply them.
  */
 
 export type ReferenceTier = "verified" | "anchor" | "live-verified";
@@ -1222,7 +1228,7 @@ export const REFERENCES: Record<string, Reference> = {
     "live-verified",
     "case-law",
     "Sipko v. Koger, Inc., 251 N.J. 162 (2022).",
-    "https://www.njcourts.gov/system/files/court-opinions/2022/a_74_20.pdf",
+    "https://njlaw.rutgers.edu/courts/supreme/a-74-20.opn.pdf",
   ),
   // New York: no minority discount in an appraisal or an elected buyout; a
   // discount for unmarketability may be applied; fault is not a fair value input.
@@ -1527,7 +1533,8 @@ export const REFERENCES: Record<string, Reference> = {
     "Eleven Line, Inc. v. North Texas State Soccer Ass'n, 213 F.3d 198 (5th Cir. 2000).",
     "https://static.case.law/f3d/213/html/0198-01.html",
   ),
-  // A before-and-after model that gave the whole difference to one cause was excluded.
+  // A comparison of price declines in two markets, before and after one event (the plaintiffs called it a
+  // before-and-after model), gave the whole difference to that event and was excluded.
   BLUE_DANE: R(
     "BLUE_DANE",
     "live-verified",

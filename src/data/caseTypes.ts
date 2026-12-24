@@ -903,9 +903,13 @@ export const caseTypes: CaseType[] = [
     name: "Partnership and Shareholder Dispute",
     shortName: "Shareholder Dispute",
     category: "commercial",
+    // Oppression buyouts have their own hub (shareholder-oppression); this one
+    // covers agreements, partner exits, and diverted profits.
+    hubDescription:
+      "Partnership and shareholder disputes: buyout formulas, partner exits, and diverted profits, with the records behind each figure. Plaintiff and defense.",
     titleBase: "Partnership and Shareholder Dispute Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-24",
     summaryShort:
       "A partnership or shareholder dispute turns on what an ownership interest is worth under the standard of value that applies and whether the business's earnings have been fairly shared, both answered from the agreements and the financial records.",
     inShort: [
@@ -933,7 +937,7 @@ export const caseTypes: CaseType[] = [
       {
         question: "Which standard of value applies to a shareholder dispute?",
         answer:
-          "It depends on the claim and the governing framework counsel identifies. Buyout and oppression claims often use a fair value standard, while agreements may specify fair market value or a formula. The economist values the interest under the standard counsel identifies and can show the result under alternatives.",
+          "It depends on the claim and the governing framework counsel identifies. An agreement may specify fair market value, fair value, or a formula, and a statute may set the standard where the agreement does not. The economist values the interest under the standard counsel identifies and can show the result under alternatives.",
       },
       {
         question: "How are owner compensation and perquisites handled?",
@@ -952,7 +956,7 @@ export const caseTypes: CaseType[] = [
       },
     ],
     relatedReading: [
-      { title: "Shareholder Oppression", href: "/case-types/shareholder-oppression", description: "fair value, discounts, and the valuation date when a minority owner is bought out" },
+      { title: "Shareholder Oppression", href: "/case-types/shareholder-oppression", description: "the page for oppression claims: fair value, discounts, and the valuation date when a minority owner is bought out" },
     ],
     sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS", "TREASURY_YIELD", "FRE_702"]),
   },
@@ -2067,7 +2071,7 @@ export const caseTypes: CaseType[] = [
         {
           label: "Discount for lack of marketability",
           cells: [
-            "Not required at the shareholder level in an appraisal",
+            "Rejected at the shareholder level in an appraisal, where the owner receives a proportionate share of the going concern",
             "Not applied in an appraisal; applied in a buyout where the oppressing owner was the one selling; refused in 2022 where the controlling owners' conduct made it inequitable. Fairness between the parties guides the choice",
             "Can be applied, but it has to be measured without a hidden minority discount",
           ],
@@ -2242,7 +2246,7 @@ export const caseTypes: CaseType[] = [
       {
         question: "How is the owner's own work treated in the calculation?",
         answer:
-          "It is priced at what the work would cost to hire out. If the owner managed the store full time without a salary, part of the reported profit was pay for that job. After the termination the owner is free to earn pay elsewhere, so counting the whole amount as lost profit would overstate the claim. The report shows the market wage used, its source, and the profit left for the investment.",
+          "It is priced at what the work would cost to hire out. If the owner managed the store full time without a salary, part of the reported profit was pay for that job. After the termination the owner is free to earn pay elsewhere, so counting the whole amount as lost profit can overstate it to the extent the owner can earn pay elsewhere, a mitigation question for counsel. The report shows the market wage used, its source, and the profit left for the investment.",
       },
       {
         question: "Can a franchisor recover royalties for the rest of the term?",
@@ -2252,7 +2256,7 @@ export const caseTypes: CaseType[] = [
       {
         question: "How are inventory, equipment, and the lease handled after a termination?",
         answer:
-          "As separate items, valued at what they brought or could reasonably have brought. Branded stock may be worth little to an operator who is no longer authorized to sell it, unless the agreement or a statute requires a repurchase. General equipment can be reused or sold. Lease payments count only for the time the space could not be put to other use, and not if rent has already been deducted in computing the lost profit.",
+          "As separate items, valued at what they brought or could reasonably have brought. Branded stock may be worth little to an operator who is no longer authorized to sell it, unless the agreement or a statute requires a repurchase. General equipment can be reused or sold. Lease payments count only for the time the space could not be put to other use. They are counted once: if the lost profit was computed without deducting rent because the rent continued, the lease is already covered.",
       },
       {
         question: "Does reopening under another name reduce the loss?",
@@ -2299,7 +2303,7 @@ export const caseTypes: CaseType[] = [
     lossComponents:
       "Field overhead is the most direct part of a delay claim: supervision, trailers, utilities, site equipment, and similar costs that continue for each added day. Home office overhead is less direct. The company's executives, accounting, and rent support every job, and a job that stops producing revenue no longer carries its planned share, which is why the claim is often described as unabsorbed overhead. Escalation covers wages and materials that rose because work moved to a later period. Disruption is measured in labor hours, comparing the hours used with the hours the same work should have taken, and then priced at actual rates. Idle or inefficient equipment follows the same logic. Subcontractor claims may pass through to the prime contractor and need the same tests. Profit on delay costs is a contract question: the standard suspension of work clause in federal contracts, for example, allows the added cost of performance but excludes profit.",
     damagesExposure:
-      "The home office item draws the hardest questions. In federal contract cases the usual measure is the Eichleay formula, which assigns a daily share of company overhead to the delayed contract. The appeals court for those cases permits it only when strict conditions are met, including a government-caused delay of uncertain length and a contractor held on standby and unable to take replacement work. When they are met, the court treats the formula as the exclusive method. State courts are not bound to follow. New York's high court rejected the formula in a case where nothing showed that the delay had increased office costs at all. The productivity item is usually larger and depends on finding a fair baseline. Concurrent delay can reduce either one. Under federal decisions, a contractor recovers for a period both sides delayed only if the delay and its cost can be clearly apportioned.",
+      "The home office item draws the hardest questions. In federal contract cases the usual measure is the Eichleay formula, which assigns a daily share of company overhead to the delayed contract. The appeals court for those cases permits it only when strict conditions are met, including a government-caused delay of uncertain length and a contractor held on standby and unable to take replacement work. When they are met, the court treats the formula as the exclusive method. State courts are not bound to follow. New York's high court rejected the formula in a case where nothing showed that the delay had increased office costs at all. The productivity item can be the larger one, and it depends on finding a fair baseline. Concurrent delay can reduce either one. Under federal decisions, a contractor recovers for a period both sides delayed only if the delay and its cost can be clearly apportioned.",
     comparison: {
       heading: "What each cost category needs to prove it",
       caption: "Construction delay and disruption cost categories compared by what each measures, the evidence it rests on, how it is priced, and its usual limit",
@@ -2385,7 +2389,7 @@ export const caseTypes: CaseType[] = [
       {
         question: "Can a contractor that finished on time still have a damages claim?",
         answer:
-          "Yes, for the cost of getting there. If the contractor added crews, worked overtime, or stacked trades to hold a date that should have been extended, the loss is in labor and equipment rather than in added days. Another possibility is a contractor that planned to finish early and was kept from doing so. That claim needs good evidence that the early plan was real, usually from the estimate and the schedule made at the start.",
+          "It can, if counsel confirms the claim is available. If the contractor added crews, worked overtime, or stacked trades to hold a date that should have been extended, the loss is in labor and equipment rather than in added days. Another possibility is a contractor that planned to finish early and was kept from doing so. That claim needs good evidence that the early plan was real, usually from the estimate and the schedule made at the start.",
       },
       {
         question: "How are the costs of change orders kept out of a delay claim?",

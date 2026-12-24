@@ -516,7 +516,7 @@ export const guides: Guide[] = [
       {
         question: "Is an economist's discount rate a methodology question or a fact question?",
         answer:
-          "Usually a question of weight for the trier of fact, provided the economist explains the basis. It becomes an admissibility question when the rate has no stated source or is inconsistent with the growth assumption.",
+          "It can be either. Under Rule 702, as amended in 2023, the proponent has to show that it is more likely than not that the opinion rests on sufficient facts and reflects a reliable application of the method, so a court may examine the basis for the rate before the testimony is heard. Once that showing is made, disagreement over the rate goes to weight. A rate with no stated source, or one inconsistent with the growth assumption, is exposed at the first stage.",
       },
     ],
     sources: refsToSources(["DAUBERT", "KUMHO_TIRE", "GE_JOINER", "FRYE", "FRE_702"]),
@@ -839,7 +839,7 @@ export const guides: Guide[] = [
         id: "proof",
         heading: "Proof and reasonable certainty",
         bodyHtml:
-          "<p>Most jurisdictions require the fact of a lost profits loss to be proved with reasonable certainty, with more latitude on the amount once the fact is shown. An established business proves the fact from its history; a new business faces a higher bar and proves it from signed contracts, comparable businesses, or pre-dispute performance. A valuation is proved by following the professional standards and grounding the projections in the company's history and market, as the <a href=\"/guides/business-valuation-in-litigation\">business valuation in litigation</a> guide describes. In both cases the report shows the basis for each projection so the trier of fact can weigh it.</p>",
+          "<p>Most jurisdictions require the fact of a lost profits loss to be proved with reasonable certainty, with more latitude on the amount once the fact is shown. An established business proves the fact from its history; a new business has no history to rely on and proves it from signed contracts, comparable businesses, or pre-dispute performance. A valuation is proved by following the professional standards and grounding the projections in the company's history and market, as the <a href=\"/guides/business-valuation-in-litigation\">business valuation in litigation</a> guide describes. In both cases the report shows the basis for each projection so the trier of fact can weigh it.</p>",
       },
       {
         id: "discounting-differences",
@@ -1628,7 +1628,7 @@ export const guides: Guide[] = [
       "A discount for lack of marketability reduces the indicated value of an ownership interest to reflect that it cannot be converted to cash quickly, at a known price, through an established market. Shares of a closely held company have no exchange to sell on, often carry transfer restrictions, and may wait years for a buyer, and a hypothetical purchaser pays less for them than for an otherwise identical interest that could be sold tomorrow. This guide explains what the discount measures and what it does not, which standards of value permit it and which exclude it, the evidence the economist draws on to size it for the specific interest, how it is kept separate from the discount for lack of control, how it is handled in divorce, shareholder, and damages matters, and where opposing valuations go wrong when they apply it.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "what-the-discount-measures",
@@ -1640,7 +1640,7 @@ export const guides: Guide[] = [
         id: "where-the-standard-of-value-allows-it",
         heading: "Where the standard of value allows it and where it does not",
         bodyHtml:
-          "<p>Whether the discount belongs in the valuation at all depends on the standard of value the law or the agreement imposes, and that is a legal question the <a href=\"/services/business-valuation\">business valuation</a> report takes from counsel rather than decides. Under fair market value, the price a hypothetical willing buyer would pay a hypothetical willing seller, the discount is ordinarily considered, because a real buyer of an illiquid interest would demand it. Under the fair value standard most states apply to dissenting shareholder appraisals and oppression buyouts, the discount is usually excluded, because the departing owner is not a willing seller to an outsider and the remaining owners are not buying a block they cannot sell. The <a href=\"/compare/fair-value-vs-fair-market-value-in-shareholder-disputes\">fair value versus fair market value</a> comparison sets out the two standards in the shareholder setting.</p><p>Divorce courts split. Some treat the marital interest at fair market value and allow the discount; others reason that the owner spouse is keeping the business, not selling it, and exclude a discount for a sale that will not happen; a third group allows it only where a sale is actually contemplated or the restrictions are real. The <a href=\"/compare/fair-market-value-vs-fair-value\">general comparison of the two standards</a> covers the definitions. Where the governing standard is unsettled, the report shows the value with and without the discount, so that the court can apply whichever rule it adopts to a number built for that rule rather than argue the law from a figure built for the other one.</p>",
+          "<p>Whether the discount belongs in the valuation at all depends on the standard of value the law or the agreement imposes, and that is a legal question the <a href=\"/services/business-valuation\">business valuation</a> report takes from counsel rather than decides. Under fair market value, the price a hypothetical willing buyer would pay a hypothetical willing seller, the discount is ordinarily considered, because a real buyer of an illiquid interest would demand it. Under the fair value standard that many statutes set for dissenting shareholder appraisals and oppression buyouts, courts differ. Delaware rejects the discount at the shareholder level in an appraisal, New York can apply it, and New Jersey decides by fairness between the parties, as the <a href=\"/case-types/shareholder-oppression\">shareholder oppression</a> page sets out. The <a href=\"/compare/fair-value-vs-fair-market-value-in-shareholder-disputes\">fair value versus fair market value</a> comparison sets out the two standards in the shareholder setting.</p><p>Divorce courts split. Some treat the marital interest at fair market value and allow the discount; others reason that the owner spouse is keeping the business, not selling it, and exclude a discount for a sale that will not happen; a third group allows it only where a sale is actually contemplated or the restrictions are real. The <a href=\"/compare/fair-market-value-vs-fair-value\">general comparison of the two standards</a> covers the definitions. Where the governing standard is unsettled, the report shows the value with and without the discount, so that the court can apply whichever rule it adopts to a number built for that rule rather than argue the law from a figure built for the other one.</p>",
       },
       {
         id: "the-evidence-that-sizes-it",
@@ -1658,7 +1658,7 @@ export const guides: Guide[] = [
         id: "the-settings",
         heading: "Divorce, shareholder, and damages settings",
         bodyHtml:
-          "<p>In a <a href=\"/case-types/divorce-and-marital-dissolution\">divorce</a>, the discount is contested because it moves the marital estate directly and because the sale it assumes will usually not occur. The economist states the standard the venue applies, values the interest with and without the discount, and ties the factors to the agreement and the distribution history in the record. Where the business carries personal goodwill, the <a href=\"/guides/goodwill-in-a-divorce-valuation\">goodwill allocation</a> is made before any discount is considered, so that the same illiquidity is not removed twice, once as goodwill that leaves with the owner and once as a discount on what remains.</p><p>In a shareholder dispute venued in a <a href=\"/case-types/partnership-and-shareholder-dispute/new-jersey\">New Jersey</a> court, or in any venue, the fair value standard usually governs and the discount is usually excluded, but a buy-sell agreement that fixed fair market value as its measure can bring it back, and the report presents both figures. In a damages matter, where an owner's interest was destroyed or impaired, the discount enters only if the measure of loss is the value of the interest rather than a stream of lost profits, and the <a href=\"/guides/lost-profits-vs-lost-business-value\">lost profits versus lost business value</a> guide explains how that choice is made. An estate or gift tax valuation applies fair market value by definition and nearly always carries the discount, but that setting lies outside litigation and is noted here only because its case law is the source of much of the evidence the litigation reports rely on.</p>",
+          "<p>In a <a href=\"/case-types/divorce-and-marital-dissolution\">divorce</a>, the discount is contested because it moves the marital estate directly and because the sale it assumes will usually not occur. The economist states the standard the venue applies, values the interest with and without the discount, and ties the factors to the agreement and the distribution history in the record. Where the business carries personal goodwill, the <a href=\"/guides/goodwill-in-a-divorce-valuation\">goodwill allocation</a> is made before any discount is considered, so that the same illiquidity is not removed twice, once as goodwill that leaves with the owner and once as a discount on what remains.</p><p>In a shareholder dispute venued in a <a href=\"/case-types/partnership-and-shareholder-dispute/new-jersey\">New Jersey</a> court, or in any venue, counsel identifies whether fair value governs and whether the discount applies under it. A buy-sell agreement that fixed fair market value as its measure can change the answer, and the report presents both figures. In a damages matter, where an owner's interest was destroyed or impaired, the discount enters only if the measure of loss is the value of the interest rather than a stream of lost profits, and the <a href=\"/guides/lost-profits-vs-lost-business-value\">lost profits versus lost business value</a> guide explains how that choice is made. An estate or gift tax valuation applies fair market value by definition and nearly always carries the discount, but that setting lies outside litigation and is noted here only because its case law is the source of much of the evidence the litigation reports rely on.</p>",
       },
       {
         id: "where-reports-go-wrong",
@@ -1684,7 +1684,7 @@ export const guides: Guide[] = [
           "Usually, because a right of first refusal, a consent requirement, or a bar on transfer to outsiders narrows the pool of buyers and lengthens the wait. A restriction paired with a put right or a buy-sell formula can cut the other way, since it creates a buyer at a stated price, and the report reads the agreement for both effects before sizing the discount.",
       },
     ],
-    sources: refsToSources(["AICPA_SSVS1","NACVA_STANDARDS"]),
+    sources: refsToSources(["AICPA_SSVS1","NACVA_STANDARDS","CAVALIER_HARNETT","SIPKO_KOGER","FRIEDMAN_BEWAY"]),
     related: [
       { title: "Business Valuation", href: "/services/business-valuation" },
       { title: "Fair Value vs. Fair Market Value in Shareholder Disputes", href: "/compare/fair-value-vs-fair-market-value-in-shareholder-disputes" },
@@ -2978,11 +2978,11 @@ export const guides: Guide[] = [
         id: "checklist",
         heading: "The checklist, requirement by requirement",
         bodyHtml:
-          "<p>Each row takes one requirement of the rule and asks how a <a href=\"/services/lost-profits-and-commercial-damages\">lost profits</a> model and a <a href=\"/services/business-valuation\">business valuation</a> meet it. The last column says where a reader should be able to find the answer. If the answer is only in the expert's head, or appears for the first time at the hearing, treat the item as open.</p>",
+          "<p>Each row takes one requirement of the rule and asks how a <a href=\"/services/lost-profits-and-commercial-damages\">lost profits</a> model and a <a href=\"/services/business-valuation\">business valuation</a> meet it. The last column says where a reader can look for the answer. Not every item applies to every engagement. If the answer is only in the expert's head, or appears for the first time at the hearing, treat the item as open.</p>",
         table: {
           heading: "Rule 702 checklist for lost profits and valuation opinions",
-          caption: "Each Rule 702 requirement applied to a lost profits model and to a business valuation, with what the report should show",
-          columns: ["Requirement and question", "In a lost profits model", "In a business valuation", "What the report should show"],
+          caption: "Each Rule 702 requirement applied to a lost profits model and to a business valuation, with where a reader can look",
+          columns: ["Requirement and question", "In a lost profits model", "In a business valuation", "Where a reader can look"],
           rows: [
             {
               label: "Qualified: is this the witness's field?",
