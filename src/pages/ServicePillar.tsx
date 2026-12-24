@@ -64,6 +64,32 @@ const NON_PILLAR_RELATED: Record<string, { href: string; label: string }> = {
 const CREDENTIAL_LINK_CLASS =
   "kw-link text-sm";
 
+// National service pages only. Other services keep their existing consultation copy.
+const CONSULTATION_NOTES: Partial<Record<string, {
+  heading: string;
+  example: string;
+  intake: string;
+  cta: string;
+  link?: { to: string; label: string };
+}>> = {
+  "lost-earnings-and-earning-capacity": {
+    heading: "What changed when the worker returned to work?",
+    example: "A worker may return at the same hourly rate but work fewer shifts. Compare hours, overtime, bonuses and benefits before and after the change. Identify when each change began and whether it was temporary.",
+    intake: "For the first call, note which payroll records, benefit statements and vocational opinions are available. Identify any disputed dates or work restrictions and ask how to share the records securely.",
+    cta: "Discuss a Lost Earnings Analysis",
+    link: {
+      to: "/compare/forensic-economist-vs-vocational-expert",
+      label: "Compare economic and vocational evidence in a lost earnings claim",
+    },
+  },
+  "expert-rebuttal-and-report-review": {
+    heading: "Which assumption changes the damages estimate?",
+    example: "Choose one figure in the opposing report and trace it to its source. For example, if the report projects overtime every year, compare that assumption with the payroll history and identify any unusual periods.",
+    intake: "For the first call, note the disputed schedule, the supporting records available and the rebuttal deadline. Identify any alternative assumption you want tested and ask how to share the report securely.",
+    cta: "Discuss a Damages Report Review",
+  },
+};
+
 export default function ServicePillar() {
   const { serviceSlug } = useParams<{ serviceSlug: string }>();
   const entry = serviceSlug ? getServiceBySlug(serviceSlug) : undefined;
@@ -93,6 +119,7 @@ export default function ServicePillar() {
     return <NonPillarCard service={entry} />;
   }
 
+  const notes = CONSULTATION_NOTES[service.slug];
   const serviceUrl = `${ORG_URL}/services/${service.slug}`;
   const work = workPhrase(service.shortName);
   const name = proseName(service.shortName);
@@ -166,7 +193,7 @@ export default function ServicePillar() {
               to="/contact"
               className="kw-press min-h-11 inline-flex items-center gap-2 bg-amber-dark hover:bg-amber-darker active:bg-amber-darker text-white font-semibold px-6 py-3 rounded-lg"
             >
-              Request a Consultation <ArrowRight className="w-4 h-4" />
+              {notes?.cta ?? "Request a Consultation"} <ArrowRight className="w-4 h-4" />
             </Link>
             {service.externalUrl && (
               <a
@@ -190,6 +217,19 @@ export default function ServicePillar() {
           {/* Main content - 2/3. A div, not a nested main element: the
               layout's main landmark (id="main-content") is the page's one. */}
           <div className="lg:col-span-2 space-y-10">
+
+            {notes && (
+              <section>
+                <h2 className="font-serif text-2xl font-bold text-navy mb-4">{notes.heading}</h2>
+                <p className="text-neutral-700 mb-4">{notes.example}</p>
+                <p className="text-neutral-700 mb-4">{notes.intake}</p>
+                {notes.link && (
+                  <Link to={notes.link.to} className="font-semibold kw-link">
+                    {notes.link.label}
+                  </Link>
+                )}
+              </section>
+            )}
 
             {/* Case Types */}
             <section>

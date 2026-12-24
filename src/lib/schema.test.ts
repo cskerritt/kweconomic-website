@@ -248,14 +248,26 @@ describe("serviceSchema with offers and dateModified", () => {
     expect(s["offers"]).toBeDefined();
   });
 
-  it("includes dateModified when provided", () => {
+  it("puts the modification date on the canonical WebPage and leaves the Service undated", () => {
     const s = serviceSchema({
       url: `${ORG_URL}/services/pre-litigation`,
       name: "Pre-Litigation Services",
       description: "x",
       dateModified: "2026-05-02",
     });
-    expect(s["dateModified"]).toBe("2026-05-02");
+    expect(s.dateModified).toBeUndefined();
+    expect(s.mainEntityOfPage).toEqual({
+      "@type": "WebPage",
+      "@id": `${s.url}#webpage`,
+      url: s.url,
+      dateModified: "2026-05-02",
+    });
+  });
+
+  it("does not create a page date when the caller supplies none", () => {
+    const s = serviceSchema({ url: `${ORG_URL}/locations/new-jersey`, name: "X", description: "y" });
+    expect(s.mainEntityOfPage).toBeUndefined();
+    expect(s.dateModified).toBeUndefined();
   });
 
   it("omits offers when not provided (no regression)", () => {

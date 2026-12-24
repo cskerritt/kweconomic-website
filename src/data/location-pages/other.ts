@@ -52,7 +52,7 @@ export const otherPages: LocationPage[] = [
     links: [
       { title: "Illinois state page", href: "/locations/illinois", description: "For the Illinois half of the Quad Cities" },
       { title: "Central District of Illinois", href: "/jurisdictions/federal/central-district-of-illinois", description: "Lists Rock Island as a court location" },
-      { title: "Commercial contract disputes", href: "/case-types/commercial-contract-dispute", description: "For equipment dealers and distributors" },
+      { title: "Franchise and dealership termination", href: "/case-types/franchise-and-dealership-termination", description: "For equipment dealers and distributors" },
       { title: "Product liability", href: "/case-types/product-liability", description: "For machinery made or used in the area" },
       { title: "Mitigation and offsets", href: "/methods/mitigation-and-offsets", description: "For layoff, recall and replacement work" },
     ],

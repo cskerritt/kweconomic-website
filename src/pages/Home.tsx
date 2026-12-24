@@ -60,12 +60,12 @@ const REPORT_STATES = [
 // (the static shell carries no duplicate either).
 function ReportContentsCard() {
   return (
-    <div className="bg-white text-navy rounded-lg shadow-2xl relative p-5 lg:p-8">
+    <div className="bg-white text-navy p-5 lg:px-8 lg:py-6">
       <p className="kw-eyebrow text-amber-dark">Built to be examined</p>
       <h2 className="font-serif font-bold leading-snug mb-4 text-xl lg:text-2xl">
         What Every Report States
       </h2>
-      <ul className="space-y-3 text-sm lg:text-base">
+      <ul className="space-y-3 text-sm lg:leading-relaxed">
         {REPORT_STATES.map((item) => (
           <li key={item.label} className="flex gap-3">
             <Check className="w-5 h-5 text-amber shrink-0 mt-0.5" aria-hidden="true" />
@@ -110,8 +110,8 @@ export default function Home() {
       />
 
       {/* Hero */}
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-16 md:py-24">
-        <div className="kw-aurora" aria-hidden="true" />
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-12 md:py-16">
+        <div className="kw-aurora kw-aurora--soft" aria-hidden="true" />
         <div className="kw-grid" aria-hidden="true" />
         <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <div className="grid lg:grid-cols-2 gap-10 lg:gap-14 items-center">
@@ -155,7 +155,10 @@ export default function Home() {
 
             {/* Report contents card: follows the hero copy on small screens,
                 fills the right column at lg+. */}
-            <div>
+            <div className="kw-exhibit">
+              <div className="kw-exhibit-art" aria-hidden="true">
+                <img src="/illustrations/projection.svg" width="600" height="126" alt="" decoding="async" loading="lazy" fetchPriority="low" />
+              </div>
               <ReportContentsCard />
             </div>
           </div>

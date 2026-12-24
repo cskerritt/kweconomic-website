@@ -128,7 +128,7 @@ describe("CaseTypeHub /case-types/wrongful-death", () => {
   });
 });
 
-describe("CaseTypeHub across all 20 case types", () => {
+describe("CaseTypeHub across all 23 case types", () => {
   for (const ct of caseTypes) {
     it(`/case-types/${ct.slug} names the same retainable economist and fits the SERP`, () => {
       const { html, title, description } = render(`/case-types/${ct.slug}`, HUB_ROUTE, CaseTypeHub);
@@ -235,7 +235,15 @@ describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
     const service = node(html, "Service")!;
     expect(service["@id"]).toBe(`${url}#service`);
     expect(service.url).toBe(url);
-    expect(service.dateModified).toBe("2026-09-02");
+    expect(service.dateModified).toBeUndefined();
+    expect(service).toMatchObject({
+      mainEntityOfPage: {
+        "@type": "WebPage",
+        "@id": `${url}#webpage`,
+        url,
+        dateModified: "2026-09-02",
+      },
+    });
     expect(service.areaServed).toEqual({ "@type": "State", name: "New Jersey" });
     expect(html).not.toContain("/services/wrongful-death/new-jersey");
   });
