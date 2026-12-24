@@ -444,7 +444,7 @@ async function main() {
     if (c.comparison) {
       full.push(`${c.comparison.heading}:`);
       for (const row of c.comparison.rows) {
-        li(`${row.label} - ${row.cells.map((cell, i) => `${c.comparison.columns[i + 1]}: ${cell}`).join(" ")}`);
+        li(`${row.label} - ${row.cells.map((cell, i) => `${c.comparison.columns[i + 1]}: ${cell}`).join("; ")}`);
       }
       full.push("");
     }

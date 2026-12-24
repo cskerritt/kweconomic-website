@@ -317,7 +317,7 @@ export interface CaseType {
   /** The records the analysis is built from, one line each, rendered as a list on the hub. */
   records?: string[];
   /** Guides, methods, comparisons, and neighboring case types the hub links
-   * (hrefs must resolve to existing pages; caseTypes.national.test.ts). */
+   * (hrefs must resolve to existing pages; national-case-types.test.ts). */
   relatedReading?: RelatedItem[];
   /** Set only where the shared economic-damages framing misdescribes the
    * matter (family law, tax and transfer pricing); entries without it keep
@@ -1506,16 +1506,16 @@ export const caseTypes: CaseType[] = [
     inShort: [
       "The claims usually plead several wrongs over the same customers, so the first task is a schedule that assigns each lost sale to one measure and one theory.",
       "Customer-level sales, margins, the covenants themselves, and the timeline of the departure, the launch, and any public disclosure drive the number.",
-      "The head start, or the term of the covenant, sets where the damages stop, and the result is shown for each claim the fact finder might accept or reject.",
+      "The head start, the term of the covenant, and the governing law frame how long the damages run, and the result is shown for each claim the fact finder might accept or reject.",
     ],
     steps: [
       "Set out each claim beside the conduct it targets, the period it reaches, and the measures the governing law allows for it, with counsel supplying the legal inputs.",
       "Trace the customers, bids, and accounts that moved, and test each move against price, service, relationships, and other reasons a customer changes suppliers.",
       "Compute the incremental profit on the business that moved because of the conduct, the defendant's gain attributable to it, and a royalty in the alternative where the law allows one.",
-      "End each measure at the close of the head start or the covenant, remove the overlap between claims, and present the total under each combination of findings.",
+      "Run each measure over the period counsel identifies for it, usually framed by the head start or the covenant's term, remove the overlap between claims, and present the total under each combination of findings.",
     ],
     summary:
-      "The damages in a trade secret and unfair competition case are the profits the owner lost because of the misconduct, plus any gain to the defendant that those lost profits do not already count, limited to the time the misconduct gave the defendant an advantage. Where neither can be proved, a reasonable royalty may stand in their place. The case often begins with people rather than products: an employee or a sales team leaves, customers follow, and the complaint joins misappropriation, breach of a non-compete or non-solicitation covenant, and unfair competition. The economist's work is to separate the business that moved because of the wrong from the business that would have moved anyway, and to keep several legal theories from paying for the same loss.",
+      "The damages in a trade secret and unfair competition case are the profits the owner lost because of the misconduct, plus any gain to the defendant that those lost profits do not already count, limited to the time the misconduct gave the defendant an advantage. A reasonable royalty is the alternative measure, and some states allow it only where neither can be proved. The case often begins with people rather than products: an employee or a sales team leaves, customers follow, and the complaint joins misappropriation, breach of a non-compete or non-solicitation covenant, and unfair competition. The economist's work is to separate the business that moved because of the wrong from the business that would have moved anyway, and to keep several legal theories from paying for the same loss.",
     lossComponents:
       "The owner's loss is usually lost profit on diverted customers: the revenue each account would have continued to produce, less the costs avoided by not serving it, for as long as the account would have stayed. Price concessions made to hold the remaining customers and the cost of repairing the damage can be added where the record ties them to the conduct. The defendant's side of the ledger is unjust enrichment, meaning the profit or the saved development cost attributable to the information and not already counted as the owner's loss. A reasonable royalty is the alternative measure, and the states differ on when it is open: some allow it in place of the other two, while others reserve it for cases in which neither loss nor gain can be proved. A breached covenant adds a contract measure, the profit the owner would have kept had the promise been performed, or a liquidated sum if the agreement sets one that the court will enforce. A deceptive marketing claim turns on sales lost because customers were misled, and in some cases on the defendant's profits.",
     damagesExposure:
@@ -1553,7 +1553,7 @@ export const caseTypes: CaseType[] = [
           label: "Breach of a non-compete or non-solicitation covenant",
           cells: [
             "Profit the owner would have kept had the promise been performed",
-            "The covenant's own term, unless the court extends it",
+            "Often the covenant's term; whether profits on accounts diverted during the term may run past it varies by state",
             "Enforceability under state law, and sales the employee could have made lawfully",
           ],
         },
@@ -1586,14 +1586,14 @@ export const caseTypes: CaseType[] = [
           "By rebuilding each account. The economist compares what the customer bought before the departure with what it bought afterward, removes the attrition the owner would have expected in any event, and asks what the documents show about why the customer left. The remaining lost revenue is reduced by the costs the owner no longer had to bear, and the claim runs only as long as the misconduct, rather than ordinary competition, explains the loss.",
       },
       {
-        question: "What is head-start damages analysis?",
+        question: "How does a head start differ from the term of a covenant?",
         answer:
-          "It limits the recovery to the time the defendant saved. If an honest competitor could have reached the same point through its own work, the advantage from the misappropriation lasts only until that date, and sales after it would have been lost to fair competition. The length comes from technical evidence, development histories, and market timing, so the economist usually shows the damages at more than one length and explains what each assumes.",
+          "A head start is a finding about time saved: how long an honest competitor would have needed to reach the same point. A covenant's term is a promise the parties wrote down. The two can end on different dates for the same customer, so the economist keeps them apart, applies each only to the claim it belongs to, and shows what the total becomes if the fact finder accepts one period and not the other.",
       },
       {
-        question: "Can an owner recover its lost profits and the defendant's profits on the same sale?",
+        question: "Can contract damages be added to trade secret damages for the same customer?",
         answer:
-          "Not for the same sale. The federal statute and the uniform act on which most state laws are modeled allow unjust enrichment only to the extent it is not already counted in the actual loss. The two can stand together when they cover different things, such as profits lost on customers who moved and development cost the defendant saved, if the governing law allows the second. The report shows the overlap and removes it in a separate step.",
+          "Not for the same loss. If a customer left because a former employee broke a non-solicitation promise and used protected pricing to do it, the profit on that account is one loss, whichever claim carries it. The claims may still reach different customers or different periods. The economist assigns each account to the claims that could support it and counts it once in the total.",
       },
       {
         question: "Does an unenforceable non-compete end the damages claim?",
@@ -1608,7 +1608,7 @@ export const caseTypes: CaseType[] = [
       {
         question: "What does the defense economist look for in a customer-diversion claim?",
         answer:
-          "Reasons other than the alleged misconduct. The defense analysis tests whether the accounts were already declining, whether prices or service had changed, whether the customer asked to follow a particular person, and whether the projected retention is better than the owner's own history. It also checks that the claimed margin deducts selling and delivery costs and that the period does not outlast the covenant or the head start.",
+          "Reasons other than the alleged misconduct. The defense analysis tests whether the accounts were already declining, whether prices or service had changed, whether the customer asked to follow a particular person, and whether the projected retention is better than the owner's own history. It also checks that the claimed margin deducts selling and delivery costs and that any loss claimed past the covenant's term or the head start has a legal and factual basis.",
       },
     ],
     relatedReading: [
@@ -1637,7 +1637,7 @@ export const caseTypes: CaseType[] = [
     datePublished: "2026-12-23",
     dateModified: "2026-12-23",
     summaryShort:
-      "A business interruption claim measures the income a business would have earned during a shutdown or slowdown, less what it earned and the expenses it saved, plus the reasonable extra cost of keeping going. The policy or the liability claim sets the period and the terms, and the economist measures the loss within them.",
+      "A business interruption claim measures the sales a business would have made during a shutdown or slowdown, less the sales it made and the expenses it saved, plus the reasonable extra cost of keeping going. The policy or the liability claim sets the period and the terms, and the economist measures the loss within them.",
     inShort: [
       "The loss is the sales the business would have made, less the sales it made and the expenses that stopped, together with the extra expense of limiting the shutdown.",
       "Monthly or daily sales, the expense ledger, production and system logs, and the repair or restoration timeline drive the number.",
@@ -1647,10 +1647,10 @@ export const caseTypes: CaseType[] = [
       "Take from counsel the event, the coverage or liability theory, the waiting period, the limits, and the start and end dates the analysis should assume.",
       "Project the sales the business would have made without the event from its own history, seasonality, orders, and market conditions, and compare them with actual sales.",
       "Sort every expense into continuing and saved, account by account, so that the claim reflects the income and continuing costs actually lost.",
-      "Add the extra expense that reduced the loss, credit make-up sales where the governing terms call for it, and show the result under each disputed date and term.",
+      "Add the extra expense the governing terms allow, show what income it preserved, credit make-up sales where the governing terms call for it, and show the result under each disputed date and term.",
     ],
     summary:
-      "A business interruption loss is the difference between what the business would have earned had the event not happened and what it did earn, over the time it should reasonably have taken to recover, with saved expenses deducted and necessary extra expense added. The event may be a fire or storm at the insured's own premises, damage at a supplier or customer, or a cyber attack that takes systems offline. Whether a policy covers the event, and on what terms, is a legal question for counsel and the court. The economist does not interpret the policy or give an opinion on coverage. The economist measures the loss on the terms counsel supplies, for the policyholder, the insurer, or the parties to a claim against whoever caused the shutdown.",
+      "A business interruption loss is the difference between the sales the business would have made had the event not happened and the sales it did make, over the time it should reasonably have taken to recover, with saved expenses deducted and necessary extra expense added. The event may be a fire or storm at the insured's own premises, damage at a supplier or customer, or a cyber attack that takes systems offline. Whether a policy covers the event, and on what terms, is a legal question for counsel and the court. The economist does not interpret the policy or give an opinion on coverage. The economist measures the loss on the terms counsel supplies, for the policyholder, the insurer, or the parties to a claim against whoever caused the shutdown.",
     lossComponents:
       "Most claims have three parts. The first is lost business income, which many policies define as the net income the business would have earned plus the normal operating expenses that continued while it was down. The second is extra expense: the temporary premises, rented equipment, overtime, expedited freight, or outside technicians that let the business reopen sooner or keep serving customers. The third, where the policy provides for it, is the income lost after operations resume while customers return. A supply-chain claim, often called contingent business interruption, has the same arithmetic but starts from damage at someone else's property, so the analysis also has to show how the missing supplier or customer reduced the claimant's own sales. A cyber or ransomware claim replaces the damaged building with unavailable systems, and the loss is often a partial slowdown rather than a full stop. A claim against a contractor, utility, or vendor outside any policy uses the same measurement under the damages rules of tort or contract.",
     damagesExposure:
@@ -1784,7 +1784,7 @@ export const caseTypes: CaseType[] = [
       "Report the class total with its margin of error, the result under narrower class and violation assumptions, and interest and penalties as separate steps.",
     ],
     summary:
-      "Damages in a wage and hour class action are the unpaid hours the class worked, priced at the rate the law requires, less what the employer already paid for them. The arithmetic for one employee in one week is simple. The difficulty is doing it for hundreds or thousands of people over several years, from records that were kept for payroll rather than for litigation and that may omit the very time in dispute. The economist joins the data, rebuilds the hours, tests whether they can be measured in common for the class or only one person at a time, and shows how the total moves with each assumption about violations. Whether employees were exempt, whether time was compensable, and whether a class should be certified are for the court and the fact finder.",
+      "Damages in a wage and hour class action are the unpaid hours the class worked, priced at the rate the law requires, less what the employer already paid for them. The arithmetic for one employee in one week is simple. The difficulty is doing it for hundreds or thousands of people over several years, from records that were kept for payroll rather than for litigation and that may omit the very time in dispute. The economist joins the data, rebuilds the hours, tests whether they can be measured in common for the class or only one person at a time, and shows how the total moves with each assumption about violations. Whether employees were exempt, whether time was compensable, and whether a class should be certified are for the court and the fact finder. The kind of case matters to the model as well: in a federal overtime collective action employees join by written consent, and the limitation period generally runs back from each person's consent, while a class action under the class action rule or a state counterpart generally covers members who do not opt out, so counsel states which population and period each claim uses.",
     lossComponents:
       "Overtime claims price the hours above the threshold the law sets at the premium it requires, using the regular rate, which is generally all pay for the week divided by the hours worked, not only the posted hourly wage, so nondiscretionary bonuses, commissions, and shift differentials can raise it. A misclassification claim begins with people paid a salary or treated as contractors, for whom no hours may have been recorded, and has to estimate them before it can price them. An off-the-clock claim looks for work outside the recorded shift: logging in before punching in, security lines, closing duties, messages answered at home, or automatic meal deductions for meals that were interrupted. Meal and rest break claims depend most on state law. Some states prescribe breaks and attach extra pay to a missed one, others do not, and the count of violations, not the length of the break, may set the amount. Interest, liquidated damages, and statutory penalties are added on counsel's instructions.",
     damagesExposure:

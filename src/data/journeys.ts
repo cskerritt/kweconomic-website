@@ -910,7 +910,7 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Counting every account that left after a resignation as an account that was taken",
-      "Pleading a loss period that runs past the covenant or past the time an honest competitor would have needed",
+      "Pleading a loss period that runs past the covenant, or past the time an honest competitor would have needed, without a legal and factual basis for the longer period",
       "Waiting to preserve customer relationship data until after the departing employee's records are overwritten",
     ],
     faqs: [
@@ -2902,7 +2902,7 @@ export const journeys: JourneyStage[] = [
       "Why did you choose this base period, and what does the loss look like with another?",
       "How did you allow for a market that the same event had changed?",
       "Which expenses did you treat as partly variable, and on what evidence?",
-      "Did the claimed extra expense reduce the income loss, and by how much?",
+      "Was the claimed extra expense necessary under the governing terms, and what income did it preserve?",
     ],
     timeline: "One session to rebuild the calculation from source records and a second for likely questions, both in the two weeks before testimony.",
     requiredDocuments: [
@@ -3928,7 +3928,7 @@ export const journeys: JourneyStage[] = [
     timeline: "Two weeks before testimony, once the trial plan, the final class list, and the court's rulings on representative proof are known.",
     requiredDocuments: [
       "The trial plan and the orders on representative evidence and class membership",
-      "Final class data with exclusions, opt-outs, and releases applied",
+      "Final data for the class or collective, with exclusions, opt-ins or opt-outs, and releases applied",
       "Schedules by claim, subclass, and violation rate",
       "The opposing expert's model and its rate assumptions",
     ],
