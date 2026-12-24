@@ -1429,6 +1429,88 @@ export const REFERENCES: Record<string, Reference> = {
     "FAR 52.242-14, Suspension of Work.",
     "https://www.acquisition.gov/far/52.242-14",
   ),
+  // Head start damages (live-verified 2026-12-24). Damages stop when the defendant
+  // would have discovered the secret without the misappropriation.
+  SOKOL_DSC: R(
+    "SOKOL_DSC",
+    "live-verified",
+    "case-law",
+    "Sokol Crystal Products, Inc. v. DSC Communications Corp., 15 F.3d 1427 (7th Cir. 1994).",
+    "https://static.case.law/f3d/15/html/1427-01.html",
+  ),
+  // The award was vacated because the evidence did not limit the covered sales to
+  // a head start period (Texas law).
+  TAOS_RENESAS: R(
+    "TAOS_RENESAS",
+    "live-verified",
+    "case-law",
+    "Texas Advanced Optoelectronic Solutions, Inc. v. Renesas Electronics America, Inc., 895 F.3d 1304 (Fed. Cir. 2018).",
+    "https://static.case.law/f3d/895/html/1304-01.html",
+  ),
+  // Injunction for the time legitimate development would have taken, by reverse
+  // engineering or independent development.
+  K2_HEAD: R(
+    "K2_HEAD",
+    "live-verified",
+    "case-law",
+    "K-2 Ski Co. v. Head Ski Co., 506 F.2d 471 (9th Cir. 1974).",
+    "https://static.case.law/f2d/506/html/0471-01.html",
+  ),
+  WINSTON_3M: R(
+    "WINSTON_3M",
+    "live-verified",
+    "case-law",
+    "Winston Research Corp. v. Minnesota Mining & Manufacturing Co., 350 F.2d 134 (9th Cir. 1965).",
+    "https://static.case.law/f2d/350/html/0134-01.html",
+  ),
+  // Period of restoration (live-verified 2026-12-24). A theoretical, not an actual,
+  // replacement time where the policy says so.
+  BEAUTYTUFT: R(
+    "BEAUTYTUFT",
+    "live-verified",
+    "case-law",
+    "Beautytuft, Inc. v. Factory Insurance Ass'n, 431 F.2d 1122 (6th Cir. 1970).",
+    "https://static.case.law/f2d/431/html/1122-01.html",
+  ),
+  // Quotes a policy computed on the time of actual interruption, capped by the time
+  // diligent repair would take.
+  OMAHA_PAPER: R(
+    "OMAHA_PAPER",
+    "live-verified",
+    "case-law",
+    "Omaha Paper Stock Co. v. Harbor Insurance Co., 596 F.2d 283 (8th Cir. 1979).",
+    "https://static.case.law/f2d/596/html/0283-01.html",
+  ),
+  // No business interruption award for rent and salaries never paid after the fire.
+  LITTLE_JOES: R(
+    "LITTLE_JOES",
+    "live-verified",
+    "case-law",
+    "Royal Indemnity Co. v. Little Joe's Catfish Inn, Inc., 636 S.W.2d 530 (Tex. App. 1982).",
+    "https://static.case.law/sw2d/636/html/0530-01.html",
+  ),
+  // Home office overhead: standby and replacement work.
+  MELKA_MARINE: R(
+    "MELKA_MARINE",
+    "live-verified",
+    "case-law",
+    "Melka Marine, Inc. v. United States, 187 F.3d 1370 (Fed. Cir. 1999).",
+    "https://static.case.law/f3d/187/html/1370-01.html",
+  ),
+  SATELLITE_DALTON: R(
+    "SATELLITE_DALTON",
+    "live-verified",
+    "case-law",
+    "Satellite Electric Co. v. Dalton, 105 F.3d 1418 (Fed. Cir. 1997).",
+    "https://static.case.law/f3d/105/html/1418-01.html",
+  ),
+  FRE_1006: R(
+    "FRE_1006",
+    "live-verified",
+    "case-law",
+    "Fed. R. Evid. 1006 (summaries to prove content).",
+    "https://www.law.cornell.edu/rules/fre/rule_1006",
+  ),
 };
 
 /**

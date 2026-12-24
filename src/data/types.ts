@@ -20,3 +20,13 @@ export interface Faq {
   /** Optional registry-backed references for this answer (see refsToSources). */
   sources?: Source[];
 }
+
+/** A table rendered by src/components/DataTable.tsx. `columns[0]` heads the row
+ * labels, so each row carries `columns.length - 1` cells. */
+export interface TableData {
+  heading: string;
+  /** Visually hidden table caption: what the table compares, in one phrase. */
+  caption: string;
+  columns: string[];
+  rows: { label: string; cells: string[] }[];
+}

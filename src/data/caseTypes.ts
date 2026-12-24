@@ -1,4 +1,4 @@
-import type { Faq, Source } from "./types";
+import type { Faq, Source, TableData } from "./types";
 import type { RelatedItem } from "@/components/RelatedContent";
 import { refsToSources } from "./references";
 import { expertInquiryOf } from "./regulations/state-regs";
@@ -235,16 +235,6 @@ export interface CaseTypeVenueFraming {
   exposureSources: Source[];
 }
 
-/** A comparison table on a case-type hub (CaseTypeHub.tsx). `columns[0]` heads
- * the row labels, so each row carries one cell fewer than there are columns. */
-export interface CaseTypeComparison {
-  heading: string;
-  /** Table caption, read by assistive technology. */
-  caption: string;
-  columns: string[];
-  rows: { label: string; cells: string[] }[];
-}
-
 export interface CaseType {
   slug: string;
   name: string;
@@ -313,7 +303,7 @@ export interface CaseType {
   faqs: Faq[];
   sources: Source[];
   /** Structured comparison the hub renders as an HTML table under the exposure section. */
-  comparison?: CaseTypeComparison;
+  comparison?: TableData;
   /** The records the analysis is built from, one line each, rendered as a list on the hub. */
   records?: string[];
   /** Guides, methods, comparisons, and neighboring case types the hub links
@@ -1506,7 +1496,7 @@ export const caseTypes: CaseType[] = [
       "Trade secret and unfair competition damages: diverted customers, unjust enrichment, the head start, and overlap between claims. Plaintiff and defense.",
     titleBase: "Trade Secret and Unfair Competition Economist",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-24",
     summaryShort:
       "A trade secret and unfair competition case measures what a business lost, and what a competitor or departing employee gained, through misused information, broken restrictive covenants, or deceptive marketing. Each dollar is counted once, whichever claim supports it, and only for the period the wrong affected.",
     inShort: [
@@ -1618,6 +1608,7 @@ export const caseTypes: CaseType[] = [
       },
     ],
     relatedReading: [
+      { title: "Head Start Damages", href: "/methods/head-start-damages", description: "how the damages window is dated and applied to sales" },
       { title: "Trade Secret Damages Explained", href: "/guides/trade-secret-damages-explained", description: "how the statutory measures are built, step by step" },
       { title: "Intellectual Property Infringement", href: "/case-types/intellectual-property-infringement", description: "patent, trademark, and copyright claims in the federal courts" },
       { title: "Commercial Contract Dispute", href: "/case-types/commercial-contract-dispute", description: "lost profits from a breached supply, license, or service agreement" },
@@ -1641,7 +1632,7 @@ export const caseTypes: CaseType[] = [
       "Business interruption losses: but-for sales, saved and continuing expenses, extra expense, and the period of restoration. Plaintiff and defense.",
     titleBase: "Business Interruption Economist",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-24",
     summaryShort:
       "A business interruption claim measures the sales a business would have made during a shutdown or slowdown, less the sales it made and the expenses it saved, plus the reasonable extra cost of keeping going. The policy or the liability claim sets the period and the terms, and the economist measures the loss within them.",
     inShort: [
@@ -1756,6 +1747,7 @@ export const caseTypes: CaseType[] = [
       },
     ],
     relatedReading: [
+      { title: "Period of Restoration Analysis", href: "/methods/period-of-restoration-analysis", description: "pricing each week so any end date can be read" },
       { title: "Lost Profits But-For Analysis", href: "/methods/lost-profits-but-for-analysis", description: "how the sales that would have been made are projected" },
       { title: "Yardstick and Before-and-After Methods", href: "/methods/yardstick-and-before-and-after-methods" },
       { title: "Lost Profits for a New Business", href: "/guides/lost-profits-for-a-new-business", description: "when the history is too short to project from" },
@@ -1775,7 +1767,7 @@ export const caseTypes: CaseType[] = [
       "Wage and hour class action damages: overtime, misclassification, off-the-clock and break exposure, and sampling. Plaintiff and defense.",
     titleBase: "Wage and Hour Class Action Economist",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-24",
     summaryShort:
       "A wage and hour class action measures pay a group of employees earned but did not receive, by rebuilding the hours each worked and applying the pay rule that governs them. The economist supplies the exposure model and the statistics, and counsel supplies the legal rules, the class definition, and the penalties.",
     inShort: [
@@ -1880,6 +1872,7 @@ export const caseTypes: CaseType[] = [
       },
     ],
     relatedReading: [
+      { title: "Time Records Damages Model", href: "/methods/time-records-damages-model", description: "from punches and payroll to unpaid hours by workweek" },
       { title: "Employment Discrimination", href: "/case-types/employment-discrimination", description: "one employee's back pay and front pay, rather than unpaid hours across a class" },
       { title: "Wrongful Termination", href: "/case-types/wrongful-termination", description: "earnings lost after the job ended" },
       { title: "What Personnel Files Add to an Employment Damages Claim", href: "/insights/what-personnel-files-add-to-an-employment-damages-claim" },
@@ -2406,6 +2399,7 @@ export const caseTypes: CaseType[] = [
       },
     ],
     relatedReading: [
+      { title: "Extended Home Office Overhead", href: "/methods/extended-home-office-overhead", description: "the Eichleay steps, conditions, and overhead pool" },
       { title: "Commercial Contract Dispute", href: "/case-types/commercial-contract-dispute", description: "breach claims where the loss is profit rather than added cost" },
       { title: "Business Interruption", href: "/case-types/business-interruption", description: "income lost while a damaged building is repaired" },
       { title: "How to Rebut an Economic Damages Report", href: "/guides/how-to-rebut-an-economic-damages-report" },

@@ -127,7 +127,7 @@ function allTitles(): Map<string, string> {
   // (src/pages/editorial.render.test.tsx pins the expressions to the source).
   for (const g of guides) add(`/guides/${g.slug}`, `${g.metaTitle ?? g.title}${SUFFIX}`);
   for (const c of comparisons) add(`/compare/${c.slug}`, `${c.metaTitle ?? c.title}${SUFFIX}`);
-  for (const m of methods) add(`/methods/${m.slug}`, `${m.name.endsWith("Methodology") ? m.name : `${m.name} Method`}${SUFFIX}`);
+  for (const m of methods) add(`/methods/${m.slug}`, `${/(Methodology|Model)$/.test(m.name) ? m.name : `${m.name} Method`}${SUFFIX}`);
   for (const k of knowledgeGuides) add(`/knowledge/${k.slug}`, `${k.metaTitle ?? k.title}${SUFFIX}`);
   for (const p of insightPosts) add(`/insights/${p.slug}`, `${p.metaTitle ?? p.title}${SUFFIX}`);
   for (const w of whitePapers) add(`/white-papers/${w.slug}`, `${w.metaTitle ?? w.title} | White Paper${SUFFIX}`);

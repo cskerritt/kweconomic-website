@@ -1,4 +1,4 @@
-import type { Faq, Source } from "./types";
+import type { Faq, Source, TableData } from "./types";
 import type { RelatedItem } from "@/components/RelatedContent";
 import { refsToSources } from "./references";
 
@@ -6,6 +6,8 @@ export interface GuideSection {
   id: string;
   heading: string;
   bodyHtml: string;
+  /** A table rendered under the body, with the section heading above both. */
+  table?: TableData;
 }
 
 export interface Guide {
@@ -1989,7 +1991,7 @@ export const guides: Guide[] = [
       "Trade secret damages compensate the owner of confidential business information that was acquired, used, or disclosed by improper means. Under the federal Defend Trade Secrets Act and the state statutes modeled on the Uniform Trade Secrets Act, the owner can recover its actual loss and the misappropriator's unjust enrichment to the extent the two do not overlap, or, in place of both, a reasonable royalty for the unauthorized use or disclosure, and exemplary damages of up to twice that award can be added where the misappropriation was willful and malicious. Every measure shares one limit: it runs only for the period the information deserved protection, plus any head start the misappropriator kept over competitors who did the work honestly. This guide explains where trade secret claims are heard, how each measure is built, how the period is set, what a trade secret damages expert does for the owner or the accused party, and where the analysis is contested.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-06",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "what-a-trade-secret-is",
@@ -2078,6 +2080,7 @@ export const guides: Guide[] = [
       "DIVERSITY_1332",
     ]),
     related: [
+      { title: "Head Start Damages", href: "/methods/head-start-damages" },
       { title: "Reasonable Royalty Methodology", href: "/methods/reasonable-royalty-analysis" },
       { title: "Patent Damages Explained", href: "/guides/patent-damages-reasonable-royalty-explained" },
       { title: "Lost Profits vs. Reasonable Royalty", href: "/compare/lost-profits-vs-reasonable-royalty" },
