@@ -1,6 +1,6 @@
 import { Link } from "react-router-dom";
 import { usePageMeta } from "@/hooks/use-page-meta";
-import { ORG_NAME, ORG_SHORT, ORG_LEGAL, ORG_EMAIL, SITE_URL, VOC_SITE_URL, LCP_SITE_URL } from "@/lib/brand";
+import { OFFICE_LIST, ORG_NAME, ORG_SHORT, ORG_LEGAL, ORG_EMAIL, SITE_URL, VOC_SITE_URL, LCP_SITE_URL } from "@/lib/brand";
 import { FAMILY_SECTION } from "@/data/intake";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import ContactCTA from "@/components/ContactCTA";
@@ -121,8 +121,8 @@ export default function About() {
                   evidence.
                 </p>
                 <p>
-                  With offices in Hackensack, NJ, Richmond, VA and Smithfield, RI, {ORG_SHORT} accepts engagements
-                  in all 50 states, the District of Columbia, and U.S. territories.
+                  {ORG_SHORT} has offices in {OFFICE_LIST}, and accepts engagements in
+                  all 50 states, the District of Columbia, and U.S. territories.
                 </p>
                 <p>
                   The{" "}

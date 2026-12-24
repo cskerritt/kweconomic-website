@@ -3,7 +3,7 @@ import { ArrowRight, Shield, Phone, FileCheck, Scale, MapPin, Check } from "luci
 import { pillarServices } from "@/data/services";
 import { homepageFaqs } from "@/data/home-faqs.mjs";
 import { usePageMeta } from "@/hooks/use-page-meta";
-import { ORG_NAME, ORG_SHORT, ORG_PHONE, ORG_PHONE_DISPLAY, SITE_URL, telHref } from "@/lib/brand";
+import { OFFICE_PLACES_SHORT, ORG_NAME, ORG_SHORT, ORG_PHONE, ORG_PHONE_DISPLAY, SITE_URL, telHref } from "@/lib/brand";
 import ServiceCard from "@/components/ServiceCard";
 import Reveal from "@/components/Reveal";
 import UsStateMap from "@/components/UsStateMap";
@@ -171,7 +171,7 @@ export default function Home() {
           </span>
           <span className="text-neutral-600">All 50 states + DC + U.S. territories</span>
           <span className="text-neutral-600">Reports built for deposition and trial</span>
-          <span className="text-neutral-600">Hackensack, NJ - Richmond, VA - Smithfield, RI</span>
+          <span className="text-neutral-600">{OFFICE_PLACES_SHORT.join(" - ")}</span>
         </div>
       </section>
 

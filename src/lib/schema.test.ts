@@ -21,7 +21,7 @@ import {
   publisherNode,
   stripLinkMarkers,
 } from "./schema";
-import { DEFAULT_OG_IMAGE } from "@/lib/brand";
+import { DEFAULT_OG_IMAGE, ORG_AFFILIATION, SAME_AS } from "@/lib/brand";
 import { team } from "@/data/team";
 
 type Node = Record<string, unknown>;
@@ -71,6 +71,20 @@ describe("schema builders", () => {
     const g = graphSchema([organizationSchema()]);
     expect(g["@context"]).toBe("https://schema.org");
     expect(Array.isArray(g["@graph"])).toBe(true);
+  });
+});
+
+describe("organizationSchema states the affiliation without a structural claim", () => {
+  const org = organizationSchema();
+  it("names both sister practices as affiliated and keeps sameAs", () => {
+    expect(org.description).toBe(ORG_AFFILIATION);
+    expect(org.description).toContain("affiliated with");
+    for (const url of SAME_AS) expect(org.description).toContain(url);
+    expect(org.sameAs).toEqual([...SAME_AS]);
+  });
+  it("uses no property that asserts ownership or a parent, and no Person-only property", () => {
+    for (const key of ["affiliation", "parentOrganization", "subOrganization", "department", "ownershipFundingInfo", "memberOf"]) expect(org[key], key).toBeUndefined();
+    expect(org.description).not.toMatch(/owned|subsidiary|parent|division/i);
   });
 });
 

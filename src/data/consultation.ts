@@ -1,6 +1,6 @@
 import { caseTypes } from "./caseTypes";
 import { INTAKE_DISCLOSURE } from "./intake";
-import { ORG_EMAIL, ORG_PHONE, ORG_PHONE_DISPLAY, ORG_PHONE_VA, ORG_PHONE_VA_DISPLAY } from "@/lib/brand";
+import { OFFICES, ORG_EMAIL, formatPhone } from "@/lib/brand";
 
 /**
  * Copy of the consultation request page (src/pages/ScheduleConsultation.tsx),
@@ -103,22 +103,14 @@ export interface ConsultationOffice {
   email?: string;
 }
 
-/** "Our Offices". */
-export const consultationOffices: ConsultationOffice[] = [
-  {
-    heading: "New Jersey - Headquarters",
-    location: "Hackensack, New Jersey",
-    phone: ORG_PHONE,
-    phoneDisplay: ORG_PHONE_DISPLAY,
-    email: ORG_EMAIL,
-  },
-  {
-    heading: "Virginia - Richmond Office",
-    location: "Richmond, Virginia",
-    phone: ORG_PHONE_VA,
-    phoneDisplay: ORG_PHONE_VA_DISPLAY,
-  },
-];
+/** "Our Offices": one entry per OFFICES record, the headquarters first. */
+export const consultationOffices: ConsultationOffice[] = OFFICES.map((o, i) => ({
+  heading: i === 0 ? `${o.regionName} - Headquarters` : `${o.regionName} - ${o.addressLocality} Office`,
+  location: `${o.addressLocality}, ${o.regionName}`,
+  phone: o.telephone,
+  phoneDisplay: formatPhone(o.telephone),
+  ...(i === 0 ? { email: ORG_EMAIL } : {}),
+}));
 
 export interface OfficeHours {
   days: string;

@@ -39,8 +39,6 @@ const PUBLIC = join(ROOT, "public");
 const COMPANY = ORG_NAME;
 const PHONE = ORG_PHONE_DISPLAY;
 const SITE = SITE_URL;
-const HQ = "Hackensack, New Jersey";
-const SECONDARY_OFFICE = "Richmond, Virginia";
 // ORG_NAME and ORG_SHORT are the same string for this brand; only print the
 // parenthetical short form when it differs.
 const TITLE = ORG_SHORT && ORG_SHORT !== COMPANY ? `${COMPANY} (${ORG_SHORT})` : COMPANY;
@@ -159,6 +157,7 @@ async function main() {
     sharedServiceFaqs,
     { federalDistricts },
     { releasedStates },
+    { OFFICE_PLACES, OFFICE_LIST },
   ] = await Promise.all([
     load("/src/data/services.ts"),
     load("/src/data/team.ts"),
@@ -178,9 +177,12 @@ async function main() {
     loadOptional("/src/data/service-faqs.mjs"),
     load("/src/data/courts/federal-districts.ts"),
     load("/src/data/serviceCaseTypeStates.ts"),
+    load("/src/lib/brand.ts"),
   ]);
 
   await server.close();
+  // Every OFFICES record (brand.ts), headquarters first.
+  const [HQ, ...OTHER_OFFICES] = OFFICE_PLACES;
   // The service x case type x state tier (wave 2): released state batches only.
   const releasedStateSlugs = releasedStates();
 
@@ -268,7 +270,7 @@ async function main() {
   llms.push("## Office Locations");
   llms.push("");
   llms.push(`- Headquarters: ${HQ}`);
-  llms.push(`- Office: ${SECONDARY_OFFICE}`);
+  for (const place of OTHER_OFFICES) llms.push(`- Office: ${place}`);
   llms.push("");
   llms.push("## Contact");
   llms.push("");
@@ -326,14 +328,14 @@ async function main() {
   h2("Organization Overview");
   p(ABOUT);
   p(
-    `${COMPANY} operates from its New Jersey headquarters and a Virginia office and accepts engagements in all 50 states, the District of Columbia, and U.S. territories. Each analysis follows the sequence forensic economists use in injury, death, employment, and commercial matters: the earnings or profit base is established from the records in the case, projected with stated growth and duration assumptions drawn from published data, reduced by the offsets the facts support, and discounted to present value at a documented rate. Reports are written for attorneys, adjusters, mediators, and jurors, list the records relied on, and present the loss under alternative scenarios where the record supports more than one reading of the facts, so the calculation can be examined and reproduced by the other side.`
+    `${COMPANY} has offices in ${OFFICE_LIST}, and accepts engagements in all 50 states, the District of Columbia, and U.S. territories. Each analysis follows the sequence forensic economists use in injury, death, employment, and commercial matters: the earnings or profit base is established from the records in the case, projected with stated growth and duration assumptions drawn from published data, reduced by the offsets the facts support, and discounted to present value at a documented rate. Reports are written for attorneys, adjusters, mediators, and jurors, list the records relied on, and present the loss under alternative scenarios where the record supports more than one reading of the facts, so the calculation can be examined and reproduced by the other side.`
   );
   p(SISTER_NOTE);
   p(`Website: ${SITE}`);
   p(`About the practice: ${SITE}/about`);
   p(`Phone: ${PHONE}`);
   p(`Headquarters: ${HQ}`);
-  p(`Office: ${SECONDARY_OFFICE}`);
+  for (const place of OTHER_OFFICES) p(`Office: ${place}`);
 
   // Team, grouped by role. Memoriam members are excluded: this file is the
   // AI-facing "who can you hire" panel, and a deceased colleague must never
@@ -439,6 +441,14 @@ async function main() {
     if (c.lossComponents) p(`${headings.components}: ${c.lossComponents}`);
     if (c.damagesExposure) p(`${headings.concentration}: ${c.damagesExposure}`);
     if (c.economicImpact) p(`${headings.method}: ${c.economicImpact}`);
+    if (c.comparison) {
+      full.push(`${c.comparison.heading}:`);
+      for (const row of c.comparison.rows) {
+        li(`${row.label} - ${row.cells.map((cell, i) => `${c.comparison.columns[i + 1]}: ${cell}`).join(" ")}`);
+      }
+      full.push("");
+    }
+    if (c.records) p(`Records: ${c.records.join("; ")}`);
     faqBlock(c.faqs);
   }
 
@@ -562,7 +572,7 @@ async function main() {
 
   h2("Office Locations");
   li(`Headquarters: ${HQ}`);
-  li(`Office: ${SECONDARY_OFFICE}`);
+  for (const place of OTHER_OFFICES) li(`Office: ${place}`);
   full.push("");
 
   h2("Contact Information");

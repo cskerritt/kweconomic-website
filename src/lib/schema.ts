@@ -8,6 +8,7 @@ import {
   ORG_LOGO,
   DEFAULT_OG_IMAGE,
   OFFICES,
+  ORG_AFFILIATION,
   SAME_AS,
   KNOWS_ABOUT,
 } from "./brand";
@@ -46,6 +47,13 @@ export function organizationSchema(): JsonLd {
     "@type": "ProfessionalService",
     "@id": ORG_ID,
     name: ORG_NAME,
+    // The affiliation with the sister practices, in words. schema.org defines
+    // `affiliation` for a Person only, and `parentOrganization`,
+    // `subOrganization`, `department`, and `ownershipFundingInfo` each assert
+    // a structure or ownership nobody has confirmed, and `memberOf` would name
+    // an umbrella organization that is not itself an entity, so the statement is the
+    // Thing-level `description` and `sameAs` keeps the two addresses.
+    description: ORG_AFFILIATION,
     url: ORG_URL,
     telephone: ORG_PHONE,
     logo: ORG_LOGO,
@@ -116,7 +124,7 @@ export function serviceSchema(args: {
 }
 
 /**
- * One LocalBusiness node per physical office (Hackensack NJ + Richmond VA).
+ * One LocalBusiness node per physical office (every OFFICES record in brand.ts).
  * Use this on Home, Contact, About, and any page describing the firm.
  *
  * Do NOT use this on state/city pages where the firm has no physical presence.
@@ -160,7 +168,7 @@ export function officeSchemas(): JsonLd[] {
  * Single-office LocalBusiness emitter. Defaults to the NJ HQ. Pass the office
  * id (e.g. `${ORG_URL}/#office-va`) to emit the Richmond office instead.
  *
- * Prefer {@link officeSchemas} when emitting both offices on a page.
+ * Prefer {@link officeSchemas} when emitting every office on a page.
  */
 export function localBusinessSchema(officeId?: string): JsonLd {
   const office =
