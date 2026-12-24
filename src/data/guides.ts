@@ -112,7 +112,7 @@ export const guides: Guide[] = [
       "Lost earnings are the difference between two projected streams: the earnings and benefits a person would have received but for the event, and the earnings and benefits the person can now expect. Each stream starts from documented records, grows at a stated rate over a published worklife horizon, includes fringe benefits, and the future difference is reduced to present value. This guide walks through the calculation input by input.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "the-two-streams",
@@ -125,6 +125,20 @@ export const guides: Guide[] = [
         heading: "The earnings base",
         bodyHtml:
           "<p>The but-for stream starts from the earnings base: the person's actual compensation before the event, drawn from tax returns, W-2 and 1099 forms, pay stubs, and employer records over several years. The economist separates base wages from overtime, bonuses, and commissions, decides which components the record supports carrying forward, and addresses any unusual year. A self-employed person's returns mix labor income with the return on the business, and the economist separates the two before projecting. Where the history is short or the career had not started, the base is built from occupational earnings data for the work the person was trained for, as the <a href=\"/compare/lost-earnings-vs-lost-earning-capacity\">lost earnings versus earning capacity</a> comparison explains.</p>",
+        workedExample: {
+          heading: "How does a union wage increase change the earnings gap?",
+          assumptions:
+            "A collective bargaining agreement raises the hourly wage from $34 to $36 and the employer's benefit contribution from $7 to $8. Assume 800 eligible hours before the change and 1,000 afterward. The replacement job pays $60,000 in wages and $8,000 in employer benefits for the same year. Exclude overtime.",
+          caption: "One year of union compensation compared with pay and benefits in the replacement job",
+          columns: ["Compensation", "Contract calculation", "Annual difference"],
+          rows: [
+            { label: "Wages", cells: ["800 × $34 + 1,000 × $36", "$63,200 − $60,000 = $3,200"] },
+            { label: "Employer contributions", cells: ["800 × $7 + 1,000 × $8", "$13,600 − $8,000 = $5,600"] },
+            { label: "Total compensation", cells: ["$63,200 + $13,600", "$76,800 − $68,000 = $8,800"] },
+          ],
+          check:
+            "Match the worker's classification and the raise date to the signed wage schedule. Reconcile payroll hours with fund remittances. If a benefit applies only to certain hours, recalculate that line using the eligible hours. Check whether a quoted package rate already includes the contributions.",
+        },
       },
       {
         id: "growth-and-horizon",
@@ -980,7 +994,7 @@ export const guides: Guide[] = [
       "A rebuttal tests an opposing economic report input by input against the record: the records considered and the assumptions adopted, the earnings base and growth rate, the worklife and life expectancy horizons, the fringe benefits and offsets, the consumption deduction in a death claim, the discount rate and its consistency with growth, and, in a commercial report, the but-for revenue, avoided costs, and causation. The findings organize the rebuttal report, an alternative calculation, and the deposition of the opposing economist.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "what-a-rebuttal-is",
@@ -998,7 +1012,21 @@ export const guides: Guide[] = [
         id: "earnings-base-and-growth",
         heading: "Earnings base and growth",
         bodyHtml:
-          "<p>The earnings base is checked against the tax returns and pay records: which years were used, whether an unusual year was included or excluded without explanation, whether overtime and bonuses were carried forward at a level the history supports, and whether a self-employed claimant's return on capital was separated from labor income. The growth rate is checked for its series and period and for consistency with the discount rate. The <a href=\"/methods/wage-growth-and-earnings-projection\">earnings projection</a> page sets out the standard, and an undocumented promotion or career path is the most frequent finding.</p>",
+          "<p>The earnings base is checked against the tax returns and pay records: which years were used, whether an unusual year was included or excluded without explanation, whether overtime and bonuses were carried forward at a level the history supports, and whether a self-employed claimant's return on capital was separated from labor income. The growth rate is checked for its series and period and for consistency with the discount rate. The <a href=\"/methods/wage-growth-and-earnings-projection\">earnings projection</a> page explains how to test the growth assumption. Ask which records support any projected promotion or change in occupation.</p>",
+        workedExample: {
+          heading: "Which assumption explains the difference between two reports?",
+          assumptions:
+            "Both reports use $62,000 in annual base wages and $45 per overtime hour. The first assumes 200 overtime hours and $46,000 in replacement wages. A competing schedule uses 120 hours and $50,000 in replacement wages. Compare one past year of gross wages only.",
+          caption: "Effect of changing overtime hours and then replacement wages while holding base pay constant",
+          columns: ["Step", "Gross wage calculation", "Annual gap"],
+          rows: [
+            { label: "Reproduce the first report", cells: ["$62,000 + 200 × $45 − $46,000", "$25,000"] },
+            { label: "Change overtime hours only", cells: ["$62,000 + 120 × $45 − $46,000", "$21,400"] },
+            { label: "Then change replacement wages", cells: ["$62,000 + 120 × $45 − $50,000", "$17,400"] },
+          ],
+          check:
+            "The 80 disputed hours explain $3,600 of the $7,600 difference. The remaining $4,000 comes from replacement wages. Ask which time sheets support recurring overtime and whether the payroll records cover the same dates in both reports. The arithmetic alone cannot resolve those questions.",
+        },
       },
       {
         id: "horizons",
@@ -1146,19 +1174,32 @@ export const guides: Guide[] = [
       "Compensation is wages plus the benefits the employer pays for, and a lost earnings claim that stops at wages understates the loss. Fringe benefits are the employer's cost of health coverage, retirement contributions, legally required payroll contributions, and paid leave, valued from the person's own plan documents where they exist and from published employer cost data where they do not, added to both the but-for and the post-event streams, and carried over the worklife horizon. This guide explains what counts, where the value comes from, and the double-counting errors that show up in opposing reports.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-07",
-    dateModified: "2026-09-07",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "what-counts",
         heading: "What counts as a fringe benefit",
         bodyHtml:
-          "<p>A fringe benefit, for damages purposes, is compensation the employer pays for that does not arrive as wages. The categories are the employer's share of health, dental, and vision premiums; employer contributions to a retirement plan, whether a defined contribution match or the funding of a defined benefit pension; the employer's legally required contributions for Social Security, Medicare, unemployment insurance, and workers' compensation coverage; paid leave, where it is not already inside the wage figure; and, less often, employer-paid life and disability insurance. Bonuses, overtime, and commissions are wages and belong in the earnings base, not here. The <a href=\"/methods/fringe-benefits-valuation\">fringe benefits method</a> page sets out the valuation step by step.</p><p>The loss of a benefit is measured at the employer's cost, because that is what the person received and what a replacement would cost. A health plan is valued at the employer's premium share, not at the medical care the plan paid for, and a retirement match is valued at the contribution, not at the balance it would have grown into, since growth on the contribution is captured when the stream is discounted.</p>",
+          "<p>A fringe benefit, for damages purposes, is compensation the employer pays for that does not arrive as wages. The categories are the employer's share of health, dental, and vision premiums; employer contributions to a retirement plan, whether a defined contribution match or the funding of a defined benefit pension; the employer's legally required contributions for Social Security, Medicare, unemployment insurance, and workers' compensation coverage; paid leave, where it is not already inside the wage figure; and, less often, employer-paid life and disability insurance. Bonuses, overtime, and commissions are wages and belong in the earnings base, not here. The <a href=\"/methods/fringe-benefits-valuation\">fringe benefits method</a> page sets out the valuation step by step.</p><p>For health coverage, the employer's share of the premium measures the employer's cost. Medical bills paid by the plan answer a different question. For retirement, identify whether the analysis measures missed deposits or a reduction in future payments. Projecting account returns and discounting future payments are separate steps. Counting both a missed deposit and the balance it would have funded duplicates the loss.</p>",
       },
       {
         id: "where-the-value-comes-from",
         heading: "Where the value comes from",
         bodyHtml:
-          "<p>The person's own records come first. A benefits statement, a summary plan description, a pay stub that shows the employer's premium share, a retirement plan statement that shows the match, and a union contract that fixes the benefit package establish what this employer paid for this person, and the report values each benefit from them. Where the records are incomplete, the economist asks for them before falling back on averages, because a published average applied where plan documents were available is the most common criticism of a benefit figure.</p><p>Published employer cost data fills the gaps. The Bureau of Labor Statistics measures what employers pay per hour for each benefit category by industry, occupation group, region, and establishment size, so a person whose employer offered benefits but whose plan documents were not produced can be valued from the category that matches the job. The report says which series, which category, and which release it used, and it uses the same source on both streams so the comparison is consistent.</p>",
+          "<p>The person's own records come first. A benefits statement, a summary plan description, a pay stub that shows the employer's premium share, a retirement plan statement that shows the match, and a union contract that fixes the benefit package establish what this employer paid for this person, and the report values each benefit from them. Request missing plan documents before relying on a published average.</p><p>Published employer cost data fills the gaps. The Bureau of Labor Statistics measures what employers pay per hour for each benefit category by industry, occupation group, region, and establishment size, so a person whose employer offered benefits but whose plan documents were not produced can be valued from the category that matches the job. The report says which series, which category, and which release it used, and it uses the same source on both streams so the comparison is consistent.</p>",
+        workedExample: {
+          heading: "What does one missed year of retirement benefits cost?",
+          assumptions:
+            "Compare two alternative plans for a worker with $60,000 in annual pensionable pay. In each, assume one missed year of service, full vesting and no replacement benefit. Hold the pension salary base constant. The worker meets the conditions for the full employer match.",
+          caption: "One missed year changes an annual pension payment in one plan and an account deposit in the other",
+          columns: ["Plan", "Assumed plan terms", "Effect of the missed year"],
+          rows: [
+            { label: "Defined benefit pension", cells: ["1.5% × $60,000 × 1 year of service", "$900 less per year in retirement"] },
+            { label: "Defined contribution account", cells: ["4% employer match × $60,000", "$2,400 less deposited that year"] },
+          ],
+          check:
+            "The amounts describe different plans and different payment dates. Never add them. For the pension, obtain benefit estimates with and without the service credit and check the start age and payment option. For the account, verify eligible pay, employee deferrals and actual deposits. Comparing the alternatives requires a common valuation date.",
+        },
       },
       {
         id: "legally-required-and-discretionary",
@@ -2424,7 +2465,7 @@ export const guides: Guide[] = [
       "A minor plaintiff's economic claim is built without the record that anchors every adult claim, the earnings history, so the economist projects what the child would likely have earned from the education the record supports and the published earnings of people with that education, then carries the projection across a worklife that has not yet begun. The claim consists of the lost earning capacity, the fringe benefits that would have come with it, the household services the child will be unable to perform as an adult, and the present value of the incremental future care, each measured against the path the child was on before the injury. This guide explains how the educational path is established, how the earnings base is built from published data rather than from records, why the long horizon makes the growth and discount assumptions decisive, how the care costs and the parents' claims are separated from the child's, and what each side should expect to see in a report.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-19",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "what-is-different-about-a-child",
@@ -2436,13 +2477,27 @@ export const guides: Guide[] = [
         id: "establishing-the-educational-path",
         heading: "Establishing the educational path the child was on",
         bodyHtml:
-          "<p>Earnings in the published data vary more with education than with any other single characteristic the economist can observe, so the first question is what education the child would likely have completed. The evidence is indirect but not thin. The parents' education and occupations are the strongest predictors in the published research on attainment, and school records, grades, standardized test results, and any special education or gifted placement add to the picture for a child old enough to have them. For an infant, the family's education and circumstances are most of the evidence, and the report says so rather than assuming a particular degree.</p><p>The economist does not pick a single path and assert it. The usual practice is to present the loss under more than one educational outcome, for example a high school diploma, some college, and a bachelor's degree, each with its own earnings profile, and to state which outcome the record most supports and why. Where the record contains opinions from an educational or psychological expert on the child's prospects before and after the injury, the economist builds on those opinions rather than forming an independent view, in the same way that a malpractice report builds on the causation opinions. The <a href=\"/guides/how-lost-earnings-are-calculated\">lost earnings guide</a> describes the base an adult claim uses, and the educational path is what replaces it here.</p>",
+          "<p>Ask which education and training paths the evidence supports before and after the injury. School records, coursework, grades and documented plans for further study may help. An educational or vocational assessment can explain how the injury affects access to training. For a young child there may be little evidence to distinguish the paths. A parent's occupation alone cannot establish the child's eventual degree or career.</p><p>Where more than one outcome remains plausible, present each separately. Specify the credential, time in training, age at first paid work and source of the earnings estimate. Explain what evidence would justify choosing among the paths. The <a href=\"/guides/how-lost-earnings-are-calculated\">lost earnings guide</a> describes the pay history available in many adult claims.</p>",
       },
       {
         id: "building-the-earnings-base-from-published-data",
         heading: "Building the earnings base from published data",
         bodyHtml:
-          "<p>With the educational path stated, the earnings base comes from the published series on earnings by age, sex, and educational attainment, which give the median or mean earnings of full-time workers at each stage of a career. The <a href=\"/methods/age-earnings-profile\">age-earnings profile</a> method describes how those series are used to shape an earnings stream that rises through the early and middle career and flattens later, which matters more for a child than for an adult, because the whole career is being projected rather than the remainder of one. The report states which series, which year, and which measure was used, and whether the figures are for all workers or full-time workers only.</p><p>Two choices in the base are contested often enough to be named. The first is whether to use the national series or the series for the region where the child will likely live and work, and the report should say which and why, since wage levels differ across the country. The second is whether to apply sex-specific earnings and worklife tables or combined tables; several venues have limited the use of sex-based or race-based tables in projecting a child's earnings, and the report should present the figures on the basis the venue directs and note the alternative where it does not. In a <a href=\"/case-types/personal-injury/new-york\">personal injury matter venued in New York</a>, or anywhere, counsel should settle that question before the report is written.</p>",
+          "<p>For each path, identify the earnings series, year, age range, geographic area and work schedule. The Bureau of Labor Statistics publishes educational attainment figures for wage and salary workers age 25 and older. A median for that group cannot establish what an 18-year-old would earn on entering the workforce. Check evidence for the entry wage separately. The <a href=\"/methods/age-earnings-profile\">age-earnings profile</a> describes how pay can vary over a career.</p><p>If a national series and a local estimate differ materially, explain which labor market fits the assumed path. Ask counsel which data restrictions apply in the venue before selecting demographic categories for wages or worklife. This question belongs early in the review of a <a href=\"/case-types/personal-injury/new-york\">New York personal injury case</a> or a claim in any other jurisdiction.</p>",
+        workedExample: {
+          heading: "How does the age at first employment affect a pediatric injury estimate?",
+          assumptions:
+            "Compare earnings from age 18 through age 25 inclusive. Without the injury, one path starts work at 18 and another starts at 22 after college. In both comparisons, assume the child could work after injury starting at 20 for $24,000 a year. Assume no wages before each start date. The figures are invented and omit tuition, benefits, growth and discounting.",
+          caption: "Earnings through age 25 under two education paths with the same post-injury earnings",
+          columns: ["Path", "Earnings in the period", "Gap through age 25"],
+          rows: [
+            { label: "After injury", cells: ["6 × $24,000 = $144,000", "Common comparison"] },
+            { label: "Start at 18 without injury", cells: ["8 × $38,000 = $304,000", "$304,000 − $144,000 = $160,000"] },
+            { label: "Start at 22 without injury", cells: ["4 × $55,000 = $220,000", "$220,000 − $144,000 = $76,000"] },
+          ],
+          check:
+            "The higher annual wage produces a smaller gap over these eight years because the college path starts later. Extending the horizon can change the ordering. Check enrollment, training duration and the vocational evidence for each start date before projecting beyond age 25. Neither amount estimates lifetime damages.",
+        },
       },
       {
         id: "the-horizon-and-the-long-projection",
@@ -2581,7 +2636,7 @@ export const guides: Guide[] = [
       "A self-employed plaintiff's economic claim starts from a figure that is not earnings at all. The net income on a sole proprietor's schedule, or the distributions from a closely held company, combine what the owner's labor earned with what the owner's capital, the equipment, the goodwill, and the employees earned, and only the first is a lost earnings claim. The economist separates the return on the owner's labor from the return on the business, documents it from the business's records rather than from a single return, and then measures the loss along the path the business actually took after the injury: it hired a replacement for the owner's work, it declined while the owner worked less, or it closed. Each path has its own measure, the cost of the replacement labor, the lost profits, or the lost value of the business, and the report has to choose the one the record supports and avoid counting the same dollar twice. This guide explains the separation, the records, the three post-injury paths, the treatment of self-employment taxes and benefits, the worklife horizon for an owner, and what each side should expect to see.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-26",
-    dateModified: "2026-10-26",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "why-business-income-is-not-earnings",
@@ -2599,13 +2654,27 @@ export const guides: Guide[] = [
         id: "the-three-post-injury-paths",
         heading: "The three post-injury paths and the measure for each",
         bodyHtml:
-          "<p>What happened to the business after the injury decides how the loss is measured, and the record, not the economist, says which path it took. Where the business hired someone to do the owner's work and continued, the loss is the cost of the replacement labor, less what the owner still contributes, over the period the replacement is needed; the business's profits are unaffected except by that cost, and a claim for lost profits on top of the replacement cost counts the same loss twice. Where the business continued but declined because the owner worked fewer hours or lost the roles no employee could fill, the loss is the difference between the profits the business would have earned and the profits it did earn, and the <a href=\"/methods/lost-profits-but-for-analysis\">lost profits method</a> describes how the but-for profits are built from the business's own history. Where the business closed, the loss is the value of the business as a going concern at the date it failed, together with the owner's lost earnings from that date forward, with care that the two measures do not overlap.</p><p>The <a href=\"/guides/lost-profits-vs-lost-business-value\">lost profits versus lost business value</a> guide explains the boundary between the second and third measures. The report states which path the record supports, measures the loss along it, and, where the path is contested, presents the loss under each so the fact finder can attach a figure to whichever finding it makes. The single most common error in these claims is to measure the owner's lost earnings at the full business income and then add the business's lost profits, which is the whole income twice over.</p>",
+          "<p><strong>The business hired a replacement.</strong> Compare the new payroll or contractor expense with the duties the owner can still perform. If sales held steady and the only change in profit was the replacement expense, adding that same expense to the profit decline counts it twice.</p><p><strong>The business continued with reduced activity.</strong> Tie missed orders or lost billable hours to the owner's reduced role. The <a href=\"/methods/lost-profits-but-for-analysis\">lost profits method</a> compares the business's expected and actual results, allowing for expenses saved when sales fell.</p><p><strong>The business closed.</strong> Identify why it closed and what assets or proceeds remained. If counsel requests a business valuation, check whether the forecast already includes income from the owner's work. The <a href=\"/guides/lost-profits-vs-lost-business-value\">lost profits versus lost business value</a> guide explains how the same future income can appear in two estimates.</p>",
       },
       {
         id: "the-owners-lost-earnings-on-each-path",
         heading: "The owner's own lost earnings on each path",
         bodyHtml:
-          "<p>Whatever the business did, the owner has a personal claim for the earning capacity the injury took, and it is measured as for any other person: the value of the owner's labor before the injury, from the reasonable compensation analysis, against what the owner can now earn, in the business or elsewhere, over the worklife horizon. The post-injury earnings are often the hardest input to fix, because an owner who still draws from the business may be drawing on the return to capital rather than earning the draw, and the report has to ask what the owner's reduced hours and roles would command if the business paid for them at market. Where the owner has moved into a supervisory or office role that the record shows the business needs, that work has a wage; where the owner is drawing a salary the business pays for reasons of its own, the draw is not earnings.</p><p>The interaction between the personal claim and the business claim is where the two have to be kept apart. On the replacement-labor path, the owner's personal lost earnings and the business's replacement cost are two views of the same dollar, and the report presents one of them. On the lost profits path, the owner's lost earnings are the reasonable compensation the business would have paid, and the lost profits are what the business lost beyond that, so the two can be added only if the compensation was deducted in computing the profits. The report shows the deduction so the reader can see that no dollar appears on both schedules.</p>",
+          "<p>To assess the owner's earning capacity, compare the market value of the work the owner would have performed with what the owner can now earn in the business or elsewhere. Counsel identifies which party can pursue each claim. The post-injury earnings are often the hardest input to fix, because an owner who still draws from the business may be drawing on the return to capital rather than earning the draw, and the report has to ask what the owner's reduced hours and roles would command if the business paid for them at market. Where the owner has moved into a supervisory or office role that the record shows the business needs, that work has a wage; where the owner is drawing a salary the business pays for reasons of its own, the draw is not earnings.</p><p>The interaction between the personal claim and the business claim is where the two have to be kept apart. On the replacement-labor path, the owner's personal lost earnings and the business's replacement cost are two views of the same dollar, and the report presents one of them. On the lost profits path, the owner's lost earnings are the reasonable compensation the business would have paid, and the lost profits are what the business lost beyond that, so the two can be added only if the compensation was deducted in computing the profits. The report shows the deduction so the reader can see that no dollar appears on both schedules.</p>",
+        workedExample: {
+          heading: "How much of the change in profit reflects the owner's work?",
+          assumptions:
+            "For one year, a business would have earned $145,000 before owner compensation. It earned $84,000 on the same basis after the injury. Assume the market value of the owner's duties fell from $90,000 to $49,000. Operating expenses already include all other payroll.",
+          caption: "Separating the market value of the owner's labor from residual business profit",
+          columns: ["Annual amount", "Without injury", "After injury"],
+          rows: [
+            { label: "Profit before owner compensation", cells: ["$145,000", "$84,000"] },
+            { label: "Value of owner labor", cells: ["$90,000", "$49,000"] },
+            { label: "Profit after owner labor", cells: ["$145,000 − $90,000 = $55,000", "$84,000 − $49,000 = $35,000"] },
+          ],
+          check:
+            "The $41,000 labor difference and $20,000 residual profit difference reconcile to the original $61,000 change. Adding $41,000 to the entire $61,000 would count the labor difference twice. Verify the owner's duties and hours against payroll, invoices and comparable wages. Check changes in demand and costs before attributing any residual decline to the injury.",
+        },
       },
       {
         id: "taxes-benefits-and-the-horizon",
