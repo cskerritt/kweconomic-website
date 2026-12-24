@@ -38,6 +38,9 @@ KW Economics is a forensic economics, forensic accounting, and business valuatio
 - Product Liability: https://kweconomics.com/case-types/product-liability
 - Tax and Transfer Pricing Dispute: https://kweconomics.com/case-types/tax-and-transfer-pricing-dispute
 - Intellectual Property Infringement: https://kweconomics.com/case-types/intellectual-property-infringement
+- Trade Secret and Unfair Competition: https://kweconomics.com/case-types/trade-secret-and-unfair-competition
+- Business Interruption: https://kweconomics.com/case-types/business-interruption
+- Wage and Hour Class Action: https://kweconomics.com/case-types/wage-and-hour-class-action
 
 ## Geographic Coverage
 
@@ -72,6 +75,7 @@ Reference pages on how a forensic economist is qualified to testify on damages: 
 
 - Headquarters: Hackensack, New Jersey
 - Office: Richmond, Virginia
+- Office: Smithfield, Rhode Island
 
 ## Contact
 
