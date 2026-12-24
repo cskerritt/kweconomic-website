@@ -196,4 +196,18 @@ export const coloradoCities: City[] = [
     msaCode: "22660",
     msaName: "Fort Collins, CO",
   },
+  {
+    slug: "grand-junction",
+    name: "Grand Junction",
+    stateSlug: "colorado",
+    stateAbbreviation: "CO",
+    county: "Mesa County",
+    population: 71827,
+    latitude: 39.0891,
+    longitude: -108.5675,
+    isStateCapital: false,
+    msaCode: "24300",
+    msaName: "Grand Junction, CO",
+    locationOnly: true,
+  },
 ];

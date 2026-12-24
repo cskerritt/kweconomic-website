@@ -196,4 +196,18 @@ export const illinoisCities: City[] = [
     msaCode: "14010",
     msaName: "Bloomington, IL",
   },
+  {
+    slug: "rock-island",
+    name: "Rock Island",
+    stateSlug: "illinois",
+    stateAbbreviation: "IL",
+    county: "Rock Island County",
+    population: 36225,
+    latitude: 41.4694,
+    longitude: -90.5853,
+    isStateCapital: false,
+    msaCode: "19340",
+    msaName: "Davenport-Moline-Rock Island, IA-IL",
+    locationOnly: true,
+  },
 ];

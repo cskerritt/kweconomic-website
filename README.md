@@ -134,6 +134,8 @@ Sitemap index `public/sitemap.xml` (6 children + image sitemap; `news-sitemap.xm
 
 Service x State x City pages are prerendered for the top slice of each state's cities (`SERVICE_CITY_PRERENDER_TOP = 10`, 6,851 pages) but only the content-ready subset is advertised in the sitemap (`SERVICE_CITY_SITEMAP_TOP = 5` plus prerendered cities with metro labor data, `src/data/contentReadiness.ts`; 3,575 combos). T08 decision (2026-09-05): the gate stays, on all three KW sites. The 2,772 gated combos the audit listed (3,024 since the twelfth pillar, 3,276 since the thirteenth) are prerendered, linked from the Service x State "Cities" grid, self-canonical, and indexable; they are simply not advertised until Search Console evidence supports widening (see "Facts to confirm"). `scripts/sitemap-index.test.mjs` pins the sitemap to the prerender list so no advertised URL is a 404, pins the gate constants, and, after a build, checks that the only shells the sitemap leaves out are the gated combos. Service x case-type pages exist only for the pairs a pillar declares in `services.ts` (`serviceCaseTypePairs()`); an undeclared pair's address 301s to the pillar (`lib/service-case-redirects.server.mjs`). `public/llms.txt` and `public/llms-full.txt` are regenerated from the data files on every build.
 
+Location-only cities (`locationOnly: true`, listed last in their state file) get only `/locations/<state>/<city>`: no service, credential or case-type page per city. Their facts are in `src/data/location-facts.ts` (generated) and `src/data/labor/location-labor.ts` (`BLS_API_KEY=... node scripts/fetch-location-labor.mjs`).
+
 ## Content model (`src/data`)
 
 | File | Holds |

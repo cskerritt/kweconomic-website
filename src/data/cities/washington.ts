@@ -196,4 +196,18 @@ export const washingtonCities: City[] = [
     msaCode: "13380",
     msaName: "Bellingham, WA",
   },
+  {
+    slug: "kennewick",
+    name: "Kennewick",
+    stateSlug: "washington",
+    stateAbbreviation: "WA",
+    county: "Benton County",
+    population: 88366,
+    latitude: 46.1976,
+    longitude: -119.1759,
+    isStateCapital: false,
+    msaCode: "28420",
+    msaName: "Kennewick-Richland, WA",
+    locationOnly: true,
+  },
 ];

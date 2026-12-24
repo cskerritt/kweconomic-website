@@ -34,6 +34,8 @@ import RelatedServices from "@/components/RelatedServices";
 import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
 import ResponsibilityLine from "@/components/ResponsibilityLine";
+import LocationCityPage from "@/pages/LocationCityPage";
+import { getLocationFact, locationContent } from "@/data/location-content";
 import { ArrowRight } from "lucide-react";
 import type { City, State } from "@/types";
 
@@ -75,13 +77,14 @@ export default function CityPage() {
   const cityUrl = state && city ? `${ORG_URL}/locations/${state.slug}/${city.slug}` : "";
   const narrativeForMeta =
     state && city ? getCityNarrative(state, city.name, city.slug, city.county, { msaName: city.msaName }) : null;
+  const fact = city?.locationOnly && state ? getLocationFact(state.slug, city.slug) : undefined;
   usePageMeta(
     state && city && narrativeForMeta
       ? {
           // Shared with scripts/prerender.mjs; the state abbreviation drops
           // only where a long city name cannot fit the 60-character tag.
           title: cityHubTitle(city, state, ORG_NAME),
-          description: truncateAtWord(narrativeForMeta.directAnswer),
+          description: truncateAtWord(fact ? locationContent(fact).answer : narrativeForMeta.directAnswer),
           canonical: cityUrl,
         }
       : null,
@@ -90,6 +93,8 @@ export default function CityPage() {
   if (!state) return <Navigate to="/locations" replace />;
   if (loading) return <Loading />;
   if (!city) return <Navigate to={`/locations/${stateSlug}`} replace />;
+
+  if (city.locationOnly) return <LocationCityPage state={state} city={city} />;
 
   const metroLabor = getMetroLabor(stateSlug!, citySlug!);
   const employers = majorEmployers(metroLabor?.topEmployers);
