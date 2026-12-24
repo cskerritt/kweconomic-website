@@ -2067,7 +2067,7 @@ export const caseTypes: CaseType[] = [
           label: "Discount for lack of control",
           cells: [
             "Rejected in an appraisal, which values the company and then the owner's proportionate share",
-            "The two leading decisions concerned marketability; they observed that most jurisdictions reject both discounts",
+            "The two leading 1999 decisions concerned marketability; they observed that most jurisdictions reject both discounts",
             "Rejected, because it would treat shares of the same class unequally",
           ],
         },
@@ -2075,7 +2075,7 @@ export const caseTypes: CaseType[] = [
           label: "Discount for lack of marketability",
           cells: [
             "Not required at the shareholder level in an appraisal",
-            "Not applied in an appraisal; applied in a buyout where the oppressing owner was the one selling. Fairness between the parties guides the choice",
+            "Not applied in an appraisal; applied in a buyout where the oppressing owner was the one selling; refused in 2022 where the controlling owners' conduct made it inequitable. Fairness between the parties guides the choice",
             "Can be applied, but it has to be measured without a hidden minority discount",
           ],
         },
@@ -2144,7 +2144,7 @@ export const caseTypes: CaseType[] = [
       { title: "Capitalization of Earnings", href: "/methods/capitalization-of-earnings" },
       { title: "Business Valuation in Litigation", href: "/guides/business-valuation-in-litigation" },
     ],
-    sources: refsToSources(["CAVALIER_HARNETT", "NIXON_BLACKWELL", "DGCL_262", "BALSAMIDES", "LAWSON_MARDON", "FRIEDMAN_BEWAY", "AICPA_SSVS1", "NACVA_STANDARDS"]),
+    sources: refsToSources(["CAVALIER_HARNETT", "NIXON_BLACKWELL", "DGCL_262", "BALSAMIDES", "LAWSON_MARDON", "SIPKO_KOGER", "FRIEDMAN_BEWAY", "AICPA_SSVS1", "NACVA_STANDARDS"]),
   },
   {
     slug: "franchise-and-dealership-termination",
