@@ -1,7 +1,7 @@
 import { placeName, placeAttr } from "@/data/geo-prose.mjs";
 import { useParams, Link } from "react-router-dom";
 import {
-  caseTypes,
+  statePageCaseTypes,
   getCaseType,
   caseTypeStateHeading,
   caseTypeStateDescription,
@@ -74,7 +74,9 @@ const federalCourts = (names: string[]) => {
 
 export default function CaseTypeState() {
   const { typeSlug = "", stateSlug = "" } = useParams();
-  const caseType = getCaseType(typeSlug);
+  // A national case type (nationalOnly) has no state pages: its state addresses are the 404 page.
+  const found = getCaseType(typeSlug);
+  const caseType = found && !found.nationalOnly ? found : undefined;
   const state = states.find((s) => s.slug === stateSlug);
 
   const url =
@@ -322,7 +324,7 @@ export default function CaseTypeState() {
       <section id="other-case-types" className="mb-6">
         <h2 className="font-serif text-2xl text-navy mb-2">Other case types in {place}</h2>
         <ul className="grid grid-cols-2 md:grid-cols-3 gap-2 text-sm">
-          {caseTypes
+          {statePageCaseTypes()
             .filter((ct) => ct.slug !== caseType.slug)
             .map((ct) => (
               <li key={ct.slug}>

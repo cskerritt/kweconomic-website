@@ -1,6 +1,7 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kweconomics.com/case-types</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/case-types/business-interruption</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/commercial-contract-dispute</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/commercial-contract-dispute/alabama</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/commercial-contract-dispute/alaska</loc><changefreq>monthly</changefreq></url>
@@ -685,6 +686,7 @@
   <url><loc>https://kweconomics.com/case-types/tax-and-transfer-pricing-dispute/west-virginia</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/tax-and-transfer-pricing-dispute/wisconsin</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/tax-and-transfer-pricing-dispute/wyoming</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/case-types/trade-secret-and-unfair-competition</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/traumatic-brain-injury</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/traumatic-brain-injury/alabama</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/traumatic-brain-injury/alaska</loc><changefreq>monthly</changefreq></url>
@@ -742,6 +744,7 @@
   <url><loc>https://kweconomics.com/case-types/traumatic-brain-injury/west-virginia</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/traumatic-brain-injury/wisconsin</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/traumatic-brain-injury/wyoming</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/case-types/wage-and-hour-class-action</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/workers-compensation</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/workers-compensation/alabama</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/case-types/workers-compensation/alaska</loc><changefreq>monthly</changefreq></url>

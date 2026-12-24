@@ -7,7 +7,7 @@ import CaseTypeHub from "./templates/CaseTypeHub";
 import CaseTypeState from "./templates/CaseTypeState";
 import CredentialState from "./templates/CredentialState";
 import JourneyStage from "./templates/JourneyStage";
-import { caseTypes } from "@/data/caseTypes";
+import { caseTypes, statePageCaseTypes } from "@/data/caseTypes";
 import { credentials } from "@/data/credentials";
 
 // Server renders of the crawl-path link blocks added for the deep-tier pages
@@ -29,9 +29,10 @@ describe("StateHub deep-tier links", () => {
   const html = render("/locations/new-jersey", "/locations/:stateSlug", StateHub);
 
   it("links every case-type x state page for the state", () => {
-    for (const ct of caseTypes) {
+    for (const ct of statePageCaseTypes()) {
       expect(html).toContain(`href="/case-types/${ct.slug}/new-jersey"`);
     }
+    for (const ct of caseTypes.filter((c) => c.nationalOnly)) expect(html).not.toContain(`/case-types/${ct.slug}/`);
   });
 
   it("links every credential x state page for the state", () => {
@@ -65,7 +66,7 @@ describe("CaseTypeState cross-links", () => {
   });
 
   it("links the other case types in the same state", () => {
-    for (const ct of caseTypes.filter((c) => c.slug !== "traumatic-brain-injury")) {
+    for (const ct of statePageCaseTypes().filter((c) => c.slug !== "traumatic-brain-injury")) {
       expect(html).toContain(`href="/case-types/${ct.slug}/new-jersey"`);
     }
     expect(html).not.toContain('href="/case-types/traumatic-brain-injury/new-jersey"');

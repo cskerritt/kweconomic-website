@@ -4,7 +4,7 @@
 
 KW Economics is a forensic economics, forensic accounting, and business valuation practice serving plaintiff and defense attorneys in all 50 states, the District of Columbia, and U.S. territories. Its economists measure economic damages for litigation - lost earnings and earning capacity, wrongful death economic loss, household services, the present value of a life care plan, employment and wage-loss damages, lost profits and commercial damages, and the value of business interests - and prepare fraud and asset-tracing, transfer pricing, intellectual property damages, marital financial, and rebuttal analyses. Every report states the question asked, the records relied on, and the assumption behind each figure, and the economists are available for deposition and trial testimony on their own work.
 
-KW Economics operates from its New Jersey headquarters and a Virginia office and accepts engagements in all 50 states, the District of Columbia, and U.S. territories. Each analysis follows the sequence forensic economists use in injury, death, employment, and commercial matters: the earnings or profit base is established from the records in the case, projected with stated growth and duration assumptions drawn from published data, reduced by the offsets the facts support, and discounted to present value at a documented rate. Reports are written for attorneys, adjusters, mediators, and jurors, list the records relied on, and present the loss under alternative scenarios where the record supports more than one reading of the facts, so the calculation can be examined and reproduced by the other side.
+KW Economics has offices in Hackensack, New Jersey; Richmond, Virginia; and Smithfield, Rhode Island, and accepts engagements in all 50 states, the District of Columbia, and U.S. territories. Each analysis follows the sequence forensic economists use in injury, death, employment, and commercial matters: the earnings or profit base is established from the records in the case, projected with stated growth and duration assumptions drawn from published data, reduced by the offsets the facts support, and discounted to present value at a documented rate. Reports are written for attorneys, adjusters, mediators, and jurors, list the records relied on, and present the loss under alternative scenarios where the record supports more than one reading of the facts, so the calculation can be examined and reproduced by the other side.
 
 KW Economics is part of the Kincaid Wolstein family of expert practices. Employability and post-injury work-capacity opinions and life care plan authorship are performed by sister practices in the same group; this site links to them from its services pages and does not offer those services itself. When a matter needs both, the economist builds the loss on the sister practice's opinion so the reports reconcile.
 
@@ -17,6 +17,8 @@ Phone: (201) 343-0700
 Headquarters: Hackensack, New Jersey
 
 Office: Richmond, Virginia
+
+Office: Smithfield, Rhode Island
 
 ## Leadership
 
@@ -1114,6 +1116,121 @@ A: The accused products' unit sales, revenue, prices, and costs by product and p
 
 Q: Is prejudgment interest part of the damages calculation?
 A: Usually, and over a long damages period it can be a large part of the total. The patent statute provides for damages together with interest as the court fixes it, and the other intellectual property claims follow their own rules on whether and how interest runs. The court decides the rate and whether it compounds; the economist computes the interest on the basis the court adopts and shows it apart from the damages, so either can be adjusted.
+
+### Trade Secret and Unfair Competition
+URL: https://kweconomics.com/case-types/trade-secret-and-unfair-competition
+
+The damages in a trade secret and unfair competition case are the profits the owner lost because of the misconduct, plus any gain to the defendant that those lost profits do not already count, limited to the time the misconduct gave the defendant an advantage. A reasonable royalty is the alternative measure, and some states allow it only where neither can be proved. The case often begins with people rather than products: an employee or a sales team leaves, customers follow, and the complaint joins misappropriation, breach of a non-compete or non-solicitation covenant, and unfair competition. The economist's work is to separate the business that moved because of the wrong from the business that would have moved anyway, and to keep several legal theories from paying for the same loss.
+
+What the economic claim consists of: The owner's loss is usually lost profit on diverted customers: the revenue each account would have continued to produce, less the costs avoided by not serving it, for as long as the account would have stayed. Price concessions made to hold the remaining customers and the cost of repairing the damage can be added where the record ties them to the conduct. The defendant's side of the ledger is unjust enrichment, meaning the profit or the saved development cost attributable to the information and not already counted as the owner's loss. A reasonable royalty is the alternative measure, and the states differ on when it is open: some allow it in place of the other two, while others reserve it for cases in which neither loss nor gain can be proved. A breached covenant adds a contract measure, the profit the owner would have kept had the promise been performed, or a liquidated sum if the agreement sets one that the court will enforce. A deceptive marketing claim turns on sales lost because customers were misled, and in some cases on the defendant's profits.
+
+Where the damages concentrate: Three questions carry most of the result. The first is causation by customer: an account that left with a trusted salesperson may have left because of the relationship, a price, or a service failure, and a claim that treats every departed account as stolen invites the opposing economist to go through the list one by one. The second is time. A secret that a capable competitor could have developed or reverse engineered within months supports a short head start, and a covenant that ran for a year does not ordinarily support a claim for customers lost in the third. The third is apportionment: the defendant's sales may owe something to the secret and much to its own product, brand, and staff. Enforceability sits ahead of all three for the covenant claims, because state law varies widely. Some states enforce reasonable non-compete agreements, some refuse to enforce most of them, and many treat a non-solicitation promise differently, so counsel states which covenants the damages should assume are valid.
+
+How the analysis is built: The economist builds the analysis at the level where the dispute will be fought, which is usually the customer. Each account is placed on a timeline with its sales history, its renewal date, the date of the departure or disclosure, and the documents that explain the change, and the accounts are sorted into those the record ties to the conduct, those it ties to something else, and those in dispute. Expected attrition is taken from the owner's own retention before the events. Lost revenue on the affected accounts is reduced to incremental profit, and the defendant's gain is measured from its records and apportioned to the information it is found to have used. The head start is then applied as a stopping point: the time a competitor working from public information and its own effort would have needed, drawn from the technical evidence and from how long comparable development took. Finally the schedule is run across the claims, so that a sale counted as the owner's lost profit does not reappear as the defendant's gain or as contract damages, and the total can be read for any combination of claims that survives.
+
+Which measure fits which claim:
+- Lost profits on diverted customers - What it counts: Incremental profit on accounts, bids, and renewals the owner would have kept; Where it stops: The end of the advantage, or the date the account would have left anyway; What is usually disputed: Why each customer moved, the retention rate, and which costs were avoided
+- Unjust enrichment - What it counts: The defendant's profit or saved cost attributable to the secret and not already in the owner's loss; Where it stops: The end of the protected period plus any head start; What is usually disputed: Apportionment to the secret, and whether avoided development cost is allowed in the forum
+- Reasonable royalty - What it counts: What a willing licensee would have paid for the use actually made of the information; Where it stops: The period of use the license would have covered; What is usually disputed: Whether the law allows it alongside proof of loss or gain, or only when both fail
+- Breach of a non-compete or non-solicitation covenant - What it counts: Profit the owner would have kept had the promise been performed; Where it stops: Often the covenant's term; whether profits on accounts diverted during the term may run past it varies by state; What is usually disputed: Enforceability under state law, and sales the employee could have made lawfully
+- Deceptive marketing or false advertising - What it counts: Sales lost to the misleading statement, and in some cases the defendant's profits; Where it stops: The time the statement kept influencing buyers; What is usually disputed: Whether the statement, rather than price or quality, moved the buyer
+
+Records: Customer-level sales, pricing, and margin history for several years before and after the departure or the launch; Customer relationship records, bids, proposals, renewal dates, and correspondence that show why each account moved; The employment, confidentiality, non-compete, and non-solicitation agreements, with any liquidated damages clause; The defendant's sales to the same customers, its cost records, and its development or onboarding timeline; Evidence of what the secret is, what it cost to develop, and when any part of it became public; Budgets, forecasts, and board materials both sides prepared before the dispute
+
+Q: How are damages measured when a former employee takes customers?
+A: By rebuilding each account. The economist compares what the customer bought before the departure with what it bought afterward, removes the attrition the owner would have expected in any event, and asks what the documents show about why the customer left. The remaining lost revenue is reduced by the costs the owner no longer had to bear, and the claim runs only as long as the misconduct, rather than ordinary competition, explains the loss.
+
+Q: How does a head start differ from the term of a covenant?
+A: A head start is a finding about time saved: how long an honest competitor would have needed to reach the same point. A covenant's term is a promise the parties wrote down. The two can end on different dates for the same customer, so the economist keeps them apart, applies each only to the claim it belongs to, and shows what the total becomes if the fact finder accepts one period and not the other.
+
+Q: Can contract damages be added to trade secret damages for the same customer?
+A: Not for the same loss. If a customer left because a former employee broke a non-solicitation promise and used protected pricing to do it, the profit on that account is one loss, whichever claim carries it. The claims may still reach different customers or different periods. The economist assigns each account to the claims that could support it and counts it once in the total.
+
+Q: Does an unenforceable non-compete end the damages claim?
+A: Not necessarily. State law decides whether a covenant is enforceable, and the answer varies from state to state, but a misappropriation claim does not depend on the covenant. The practical consequence is that the damages should be calculated claim by claim: if the covenant falls, customers the employee was free to call on come out of the total unless the evidence shows that protected information was used to win them.
+
+Q: How does the economist treat a claim that joins several business torts to the same loss?
+A: As one loss with several possible legal routes to it. Many states also bar tort claims that rest on the same misappropriation as a statutory trade secret claim, which is a question for counsel and the court. The economist keeps one schedule of customers and sales, marks which theories reach each entry, and reports the total once, so a ruling on one claim changes the number in a way everyone can follow.
+
+Q: What does the defense economist look for in a customer-diversion claim?
+A: Reasons other than the alleged misconduct. The defense analysis tests whether the accounts were already declining, whether prices or service had changed, whether the customer asked to follow a particular person, and whether the projected retention is better than the owner's own history. It also checks that the claimed margin deducts selling and delivery costs and that any loss claimed past the covenant's term or the head start has a legal and factual basis.
+
+### Business Interruption
+URL: https://kweconomics.com/case-types/business-interruption
+
+A business interruption loss is the difference between the sales the business would have made had the event not happened and the sales it did make, over the time it should reasonably have taken to recover, with saved expenses deducted and necessary extra expense added. The event may be a fire or storm at the insured's own premises, damage at a supplier or customer, or a cyber attack that takes systems offline. Whether a policy covers the event, and on what terms, is a legal question for counsel and the court. The economist does not interpret the policy or give an opinion on coverage. The economist measures the loss on the terms counsel supplies, for the policyholder, the insurer, or the parties to a claim against whoever caused the shutdown.
+
+What the economic claim consists of: Most claims have three parts. The first is lost business income, which many policies define as the net income the business would have earned plus the normal operating expenses that continued while it was down. The second is extra expense: the temporary premises, rented equipment, overtime, expedited freight, or outside technicians that let the business reopen sooner or keep serving customers. The third, where the policy provides for it, is the income lost after operations resume while customers return. A supply-chain claim, often called contingent business interruption, has the same arithmetic but starts from damage at someone else's property, so the analysis also has to show how the missing supplier or customer reduced the claimant's own sales. A cyber or ransomware claim replaces the damaged building with unavailable systems, and the loss is often a partial slowdown rather than a full stop. A claim against a contractor, utility, or vendor outside any policy uses the same measurement under the damages rules of tort or contract.
+
+Where the damages concentrate: The period of restoration usually moves the number most. Many property policies measure it by the time repairs should take with reasonable speed rather than the time they took, so a delay caused by financing, a redesign, or a slow decision may fall outside it, and the parties argue over a hypothetical schedule. But-for sales come next: a growing business, a new location, or an unusual season makes the pre-loss average a poor guide, and policies and courts differ on whether sales made up after reopening, or a market changed by the same disaster, may be considered. Expenses are the third dispute. Payroll, rent, royalties, and utilities each have to be shown to have continued or stopped, and a business that was losing money before the event raises its own question, because under some policy wording an expected net loss offsets the continuing expenses. In a cyber claim the start and end of the outage are themselves contested, since systems return in stages and orders taken by hand may be entered later.
+
+How the analysis is built: The economist starts from the terms counsel supplies and builds a schedule in which each term is a separate input. But-for sales are projected from the business's own record, adjusted for season, trend, capacity, and known orders, and tested against a comparable location, a peer group, or market data where the history is short. Actual sales are subtracted, and sales that were only postponed are identified so the governing terms can be applied to them. Expenses are then classified from the ledger rather than by a blanket percentage: cost of goods and other costs that vary with sales usually stop, rent and key staff usually continue, and semi-variable costs are split on evidence. Extra expense is listed item by item with the income it preserved. A waiting period, a limit, a sublimit, or a coinsurance provision is applied at the end, as counsel instructs, so the measured loss and the recoverable loss can be seen apart. The report closes with the result at alternative restoration dates and growth assumptions, which is often what the parties need to settle.
+
+How the loss differs by type of interruption:
+- Direct property loss - What stops the income: Physical damage at the business's own premises; How the period is framed: Time to repair or replace with reasonable speed, as the policy defines it; Records that decide it: Repair schedules, permits, point-of-sale and production data; The usual economic question: How long the repair should have taken, and what sales would have been in that time
+- Supply-chain (contingent) interruption - What stops the income: Damage at a supplier, a customer, or a property that draws business; How the period is framed: Time until the third party resumes or a reasonable substitute is in place; Records that decide it: Purchase orders, inventory, allocation notices, and alternative quotes; The usual economic question: Which lost sales trace to the missing input, and what substitution was possible
+- Cyber or ransomware downtime - What stops the income: Systems encrypted, disconnected, or taken offline for safety; How the period is framed: From the end of any waiting period until systems are restored, as the policy defines it; Records that decide it: System and incident logs, transaction data, restoration records, and backlog reports; The usual economic question: How much capacity remained each day, and which orders were delayed rather than lost
+- Interruption caused by another party - What stops the income: A contractor's, utility's, or vendor's breach or negligence, with no policy needed; How the period is framed: The time the wrong affected operations, subject to the duty to mitigate; Records that decide it: The contract, service records, and the claimant's own efforts to recover; The usual economic question: Whether the loss flows from the wrong, and what reasonable steps would have avoided
+
+Records: Monthly and, where kept, daily or hourly sales for several years before the event and through the recovery; Financial statements, tax returns, and the general ledger at account level; Payroll by week, with the employees retained, furloughed, or reassigned; The policy, endorsements, and proof of loss, supplied by counsel with the terms the analysis should assume; Repair contracts, permits, and schedules, or the incident timeline and system restoration logs; Purchase orders, inventory counts, backlog reports, and customer correspondence; Invoices for each extra expense, with the reason it was incurred; Budgets and forecasts prepared before the event
+
+Q: Does the economist decide whether a business interruption loss is covered?
+A: No. Coverage depends on the policy's wording, the cause of the shutdown, and the law of the state, and those are questions for counsel, the insurer, and the court. The economist takes the covered event, the dates, and the policy terms as instructions, states them in the report, and measures the loss under them. When the parties disagree on a term, the report can show the figure under both readings without taking a side on which is right.
+
+Q: What is the period of restoration and why does it matter so much?
+A: It is the span over which the loss is counted. Many property policies define it by how long repair or replacement should take with reasonable speed and similar quality, not by how long the business in fact stayed closed. Every added week brings another week of lost income, so the economist lays the claimed schedule beside the contractor's evidence and reports the loss at each date the evidence could support.
+
+Q: What is the difference between continuing and saved expenses?
+A: A continuing expense is one the business still had to pay while it was down, such as rent, insurance, or the wages of staff it kept. A saved expense is one that fell away with the sales, such as materials, sales commissions, or card processing fees. Continuing expenses stay in the claim and saved expenses come out of it. The sorting is done from the ledger, because the same account can be partly each.
+
+Q: How is downtime from a ransomware attack measured?
+A: Day by day, from system evidence rather than from a single closing date. The economist uses incident logs and transaction records to estimate how much of the business could operate at each stage of the restoration, compares sales with what that period would normally have produced, and checks later weeks for orders that were caught up. Costs of recovering data and improving security are kept apart from lost income, since a policy may treat them under different terms.
+
+Q: Can a business claim for a supplier's shutdown?
+A: Sometimes, if its policy covers dependent or contingent properties or if a contract gives it a claim, which counsel determines. The measurement then has an extra link to prove. The economist traces the missing input to particular products, allows for inventory on hand and substitute sources, and counts only the sales lost because the input was unavailable, separating them from a wider market shortage that would have reduced sales anyway.
+
+Q: How is the loss measured for a business that was not profitable before the event?
+A: Carefully, because the policy's wording controls. Where the loss is defined as net income plus continuing expenses, an expected net loss is set against those expenses and can reduce or eliminate the claim. Other wording may produce another result. The economist projects the income the business would have earned, positive or negative, shows the continuing expenses separately, and lets counsel apply the definition that governs.
+
+Q: How do waiting periods, limits, and deductibles enter the calculation?
+A: As inputs from counsel, applied after the loss has been measured. A waiting period may remove the first hours or days of the interruption, a limit or sublimit may cap one part of the claim, and a deductible may be stated in money or time. Keeping these steps at the end lets the reader see the economic loss first and then the effect of each term, and a ruling on one of them changes a single line.
+
+### Wage and Hour Class Action
+URL: https://kweconomics.com/case-types/wage-and-hour-class-action
+
+Damages in a wage and hour class action are the unpaid hours the class worked, priced at the rate the law requires, less what the employer already paid for them. The arithmetic for one employee in one week is simple. The difficulty is doing it for hundreds or thousands of people over several years, from records that were kept for payroll rather than for litigation and that may omit the very time in dispute. The economist joins the data, rebuilds the hours, tests whether they can be measured in common for the class or only one person at a time, and shows how the total moves with each assumption about violations. Whether employees were exempt, whether time was compensable, and whether a class should be certified are for the court and the fact finder. The kind of case matters to the model as well: in a federal overtime collective action employees join by written consent, and the limitation period generally runs back from each person's consent, while a class action under the class action rule or a state counterpart generally covers members who do not opt out, so counsel states which population and period each claim uses.
+
+What the economic claim consists of: Overtime claims price the hours above the threshold the law sets at the premium it requires, using the regular rate, which is generally all pay for the week divided by the hours worked, not only the posted hourly wage, so nondiscretionary bonuses, commissions, and shift differentials can raise it. A misclassification claim begins with people paid a salary or treated as contractors, for whom no hours may have been recorded, and has to estimate them before it can price them. An off-the-clock claim looks for work outside the recorded shift: logging in before punching in, security lines, closing duties, messages answered at home, or automatic meal deductions for meals that were interrupted. Meal and rest break claims depend most on state law. Some states prescribe breaks and attach extra pay to a missed one, others do not, and the count of violations, not the length of the break, may set the amount. Interest, liquidated damages, and statutory penalties are added on counsel's instructions.
+
+Where the damages concentrate: The violation rate drives the total. A small difference in the minutes assumed per shift, or in the share of shifts with a missed break, is multiplied by every employee and every week, so the evidence for that assumption matters more than any other part of the model. The pay method matters nearly as much in a misclassification case: whether a salary is treated as covering all the hours worked or only a set number decides whether each overtime hour is owed a half-time or a time-and-a-half premium, and courts have not all answered that alike. The length of the period follows from the limitation rules, which are longer for a willful violation under federal law and differ among the states. Then there is uniformity. If the practice affected everyone in much the same way, an average can be fair to all. If it varied by store, supervisor, or job, a single average pays some people who lost nothing and underpays others, and that variation is the center of most disputes over certification and sampling.
+
+How the analysis is built: The first job is data. The economist joins payroll, timekeeping, and human resources files into one table with a row for each employee and workweek, and documents every exclusion. Where punches exist they are tested against independent traces of activity, and gaps are measured rather than assumed. Where no time record exists, hours are estimated from system evidence, or from a random sample designed before the results are known, with its size, response rate, and margin of error reported. The regular rate is computed for each workweek from the pay codes counsel identifies, and each claim is priced separately so that two theories do not pay for the same hour. The model is then run by location, job, and period to show whether the effect is common or concentrated. That test serves both sides: it supports a class-wide average when the pattern is uniform, and it shows where individual proof would be needed when it is not. Counsel's interest and penalty rules are applied last, with the base amounts left visible.
+
+Exposure models by type of claim:
+- Unpaid overtime on recorded hours - What the model counts: Hours over the threshold paid at less than the required premium; Records it uses: Time punches and payroll by workweek; What is most often disputed: Whether the regular rate includes bonuses, commissions, and differentials
+- Misclassification - What the model counts: All hours over the threshold for people treated as exempt or as contractors; Records it uses: Schedules, logins, badge data, calendars, surveys, and testimony; What is most often disputed: Average weekly hours, and whether the salary covered all of them
+- Off-the-clock work - What the model counts: Unrecorded minutes before, after, or within the paid shift; Records it uses: System logins, access records, vehicle data, and message times set against punches; What is most often disputed: Whether the activity was work, and whether it occurred across the class
+- Meal and rest breaks - What the model counts: Shifts with a missed, short, late, or interrupted break where the law requires one; Records it uses: Meal punches, automatic deductions, staffing levels, and break policies; What is most often disputed: Whether a break was denied or skipped by choice, and what premium applies
+
+Records: Timekeeping data at punch level, with the edit history and any rounding rule; Payroll data by pay period showing hours, earnings codes, rates, bonuses, and deductions; Employee rosters with job titles, locations, hire and separation dates, and exemption status; Schedules, staffing plans, and written timekeeping, break, and overtime policies; System records that show activity: logins, badge swipes, point-of-sale entries, telephone, and vehicle data; Data dictionaries and the names of the people who maintain each system; Prior audits, time studies, and any payments or releases already made
+
+Q: How are unpaid hours reconstructed when the employer kept no time records?
+A: From the traces the work left. System logins, badge swipes, register entries, deliveries, and message times can bracket a working day, and schedules and testimony fill in the rest. Under federal law, when an employer failed to keep proper records, employees may show their hours by just and reasonable inference, and the employer may then rebut it. The economist explains the inference, tests it against every independent source, and reports how far the sources agree.
+
+Q: Can sampling prove damages for a whole class?
+A: It can in some cases, and courts look closely at how it was done. A sample has to be drawn at random from the right population, be large enough for a tolerable margin of error, and answer a question that is common to the class. It is on weaker ground when experiences differ widely or when the employer has individual defenses that the sample cannot show. The economist designs it before seeing results and discloses nonresponse and error.
+
+Q: What is the regular rate and why does it change the overtime owed?
+A: It is the hourly rate on which the overtime premium is computed, and it is often more than the base wage. In general the week's total pay, apart from certain payments the law excludes, is divided by the hours worked. If a production bonus or commission was left out, every overtime hour in that week was underpaid, even if the hours were recorded correctly. Counsel decides which pay codes belong, and the economist recomputes each week.
+
+Q: What is the difference between class-wide and individual proof of wage damages?
+A: Class-wide proof uses one method that gives a fair answer for every member, such as applying a pay rule to each person's own punches. Individual proof is needed when the answer depends on facts particular to one person, such as what a supervisor said. The economist can test which describes the data by measuring how much violation rates vary across locations, jobs, and periods, and the damages model must match the theory of liability the class pursues.
+
+Q: Who decides the penalties and interest in a wage and hour case?
+A: The law and the court, with counsel instructing the economist on which to compute. Federal law can add liquidated damages equal to the unpaid wages, subject to a good faith defense, and states have their own penalties, interest rates, and rules about combining them. The economist computes each on the basis counsel supplies and keeps it in its own line, so the unpaid wages are never blended with an amount that depends on a legal finding.
+
+Q: How does a wage and hour model help an employer before certification?
+A: It replaces a headline number with a tested one. A defense economist can show how many weeks in the class period had any overtime, how the claimed minutes compare with login and access data, whether the pattern is limited to certain sites, and what part of the claim falls outside the limitation period. The same work helps counsel judge a settlement range and see which records should be preserved and produced.
 
 ## Credentials and Standards
 
@@ -3096,6 +3213,39 @@ A: Yes, as consulting work. A preliminary review of the licenses, the public inf
 Q: What does a preliminary damages review cost relative to a full report?
 A: A preliminary review is a limited engagement built from the pleadings, the licenses, and the sales data in hand, so it costs far less than a full analysis, which adds the market and license analysis, the apportionment, the damages period, and the written report. The engagement letter states the fee basis for each phase, and counsel can stop after the review.
 
+#### Considering an Economist for Trade Secret and Unfair Competition Cases
+URL: https://kweconomics.com/attorneys/considering/trade-secret-and-unfair-competition
+
+Bring in an economist when the case will turn on why customers or sales moved, not only on whether they did. A departing sales team, a competitor's sudden launch, or a disputed covenant can all produce a drop in revenue that looks like damages and may be ordinary competition. An early review costs little compared with a full report and answers the questions that shape the pleading: which accounts are plausibly tied to the conduct, how long the advantage could have lasted, and whether the loss, the defendant's gain, or a royalty is the measure the records can support. It is most useful before an injunction hearing, because evidence that harm can be measured in money, or cannot, bears on that motion too.
+
+Q: Is an economist useful before a preliminary injunction hearing in a trade secret case?
+A: Often. The court will hear argument on whether the harm can be repaired with money, and an economist can explain which losses are measurable from sales records and which, such as the spread of the information to others, are hard to price. The work is limited to the records available at that stage, and the economist says so, because an early estimate given too confidently can be used against the final report.
+
+Q: How large should a customer loss be before damages work is worthwhile?
+A: There is no set size. What matters is whether the profit on the accounts at issue, over a realistic head start or covenant period, is meaningful beside the cost of proving it. A few customers with high margins and long relationships can justify the work when hundreds of small one-time buyers do not. A short review of customer-level margins usually answers the question before either side commits to a full analysis.
+
+#### Considering an Economist for Business Interruption Cases
+URL: https://kweconomics.com/attorneys/considering/business-interruption
+
+An economist belongs in a business interruption matter as soon as the parties disagree about what the business would have earned, how long it should have taken to recover, or which expenses really stopped. Small, short closures with steady sales can often be resolved from the books by an accountant or an adjuster. Growth, seasonality, a new location, a partial shutdown, a supplier's failure, or a staged system recovery calls for a model. Early involvement also protects the evidence, because daily sales, staffing decisions, and restoration logs are easier to capture during the recovery than to reconstruct a year later. Whether the policy responds to the event is for coverage counsel, and the economist's first question is which terms to assume.
+
+Q: When is an adjuster's or accountant's calculation enough in a business interruption claim?
+A: When the closure was complete and brief, sales were steady, and nobody disputes the dates or the expenses, the books may settle the matter without an expert economist. The need grows with uncertainty about the but-for world: expansion, a seasonal peak, a disaster that changed demand across the region, or a slowdown rather than a stop. It also grows when the matter is headed to appraisal, arbitration, or suit.
+
+Q: Should an economist be involved while the business is still recovering?
+A: It helps. During the recovery the economist can say which sales, labor, and system records will be needed, how to code extra expense, and what evidence would show that customers were lost rather than delayed. The operating decisions remain the owner's. Work done then is usually consulting work, and counsel should decide how it is retained so that privilege and later testimony are both considered.
+
+#### Considering an Economist for Wage and Hour Class Action Cases
+URL: https://kweconomics.com/attorneys/considering/wage-and-hour-class-action
+
+Consider an economist as soon as a wage claim is pleaded for a group, because the first contested questions are about data: which systems hold the hours, how far back they go, and whether they can answer the question for everyone at once. One employee's unpaid overtime can be worked out with a spreadsheet. A class of any size raises questions of sampling, uniformity, and regular rate that affect whether the case can be certified and what it is worth. An early exposure model helps the plaintiff's side decide which claims to press and helps the employer judge risk, preserve the right records, and evaluate mediation, often before either side has the full production.
+
+Q: What does an early exposure model tell counsel in a wage and hour case?
+A: It shows which facts matter. With the number of employees, workweeks, and pay rates in place, the model reveals how much of the total depends on the assumed violation rate, on the limitation period, and on each pay rule. Counsel can then spend discovery on the inputs that move the result. The first range is an illustration of stated assumptions, not a finding that violations took place.
+
+Q: Is an economist needed if the payroll records look complete?
+A: Possibly, because complete payroll records show what was paid, not whether every hour was recorded or every payment was included in the overtime rate. The economist can compare the punches with independent system data and recompute a sample of weeks. If the two agree, that is valuable to the defense. If they do not, the comparison shows where the gap lies and whether it is widespread.
+
 ### Retaining an Economist (https://kweconomics.com/attorneys/retaining)
 Engaging the economist: scope, conflict check, the records request, and how the report fits with the opinions other experts supply. Pick your case type for a step-by-step retention checklist.
 
@@ -3322,6 +3472,39 @@ A: Because the sales, cost, and license data the analysis rests on are usually p
 
 Q: Can consulting work become a disclosed report later?
 A: Yes. Many engagements begin as consulting work that tests the other side's theory and the licenses in the record, and become a disclosed report once counsel decides the damages analysis will be presented. The scope and the form of the work product are set at retention and can be changed as the case develops, subject to the court's disclosure rules.
+
+#### Retaining an Economist for Trade Secret and Unfair Competition Cases
+URL: https://kweconomics.com/attorneys/retaining/trade-secret-and-unfair-competition
+
+At retention, the scope should follow the claims rather than a single damages figure. State which wrongs the analysis covers, which customers or products are in dispute, which state's rules apply to each covenant, and which measures counsel wants computed in the alternative. The economist also needs to know who will define the secret and who will testify about how long an honest competitor would have needed to develop it, because the head start rests on that evidence. Access is the practical hurdle. Customer lists and margins are sensitive to both sides, so the protective order should name the economist and staff and say how the competitor's sales data may be used.
+
+Q: What should the engagement letter cover in a trade secret and unfair competition case?
+A: The claims and the measures for each, the products and customers within scope, the period to be analyzed, and the assumptions counsel is supplying, such as which covenants are enforceable. It should also state the confidentiality terms, the deliverables, and the fee basis by phase. Because claims are often narrowed on motion, the letter should say that schedules will be built so that a dropped claim can be removed without starting again.
+
+Q: Can one economist address both the lost profits and the defendant's gain?
+A: Yes, and there is an advantage in it, because the two have to be reconciled to avoid counting the same sale twice. The economist uses the owner's records for the loss and the defendant's records for the gain, then compares them customer by customer. A separate technical witness still supports the nature of the information and the time it would have taken to develop independently.
+
+#### Retaining an Economist for Business Interruption Cases
+URL: https://kweconomics.com/attorneys/retaining/business-interruption
+
+Engagements in business interruption matters go well when the terms of the measurement are written down before the modeling begins. Counsel should give the economist the period to assume, or the alternatives, along with the definition of loss in the policy or the damages rule in the liability claim, and any waiting period, limit, or coinsurance term. The economist should say in the same exchange what will not be offered: an opinion on whether the event is covered or on what the policy means. Other witnesses need to be lined up early, since a construction or engineering expert supports the repair time and a forensic technology expert supports the outage in a cyber claim.
+
+Q: What instructions should counsel give the economist in a business interruption matter?
+A: The start and end dates to assume or the alternatives to model, the definition of the loss that governs, how make-up sales should be treated, and any waiting period, limit, or deductible to apply. The instructions belong in writing because they will be disclosed if the economist testifies, and because a reader should be able to see which parts of the result come from the law and which from the economic evidence.
+
+Q: Which other experts does a business interruption economist depend on?
+A: Usually the person who can say how long recovery should have taken. For property damage that is a construction or engineering expert, and for a cyber event it is a forensic technology specialist who can date the outage and each stage of restoration. An industry witness may support capacity or demand. The economist states each borrowed opinion and shows what happens to the loss if it changes.
+
+#### Retaining an Economist for Wage and Hour Class Action Cases
+URL: https://kweconomics.com/attorneys/retaining/wage-and-hour-class-action
+
+Retaining an economist in a wage and hour class case is largely a matter of agreeing on data, method, and stage. The stage matters because certification, mediation, and trial ask different questions: whether damages can be measured in common, what the exposure is likely to be, and what the class is owed. The engagement should name the systems to be produced, the fields required, and the person who can explain them, and it should settle early whether a sample or survey is likely, since a sound design takes time and may need the other side's cooperation or the court's approval. Counsel supplies the pay rules, the class definition, and the instruction on penalties.
+
+Q: What data should be requested first in a wage and hour class action?
+A: Punch-level timekeeping with its edit history, payroll by pay period with earnings codes, and a roster with jobs, locations, and dates, all carrying the same employee identifier. A data dictionary should come with them. System logs that show activity are next, and are often the most perishable. A small test extract lets the economist find gaps and format problems before the full production is made.
+
+Q: Should the economist be retained before class certification?
+A: In most class cases, yes. Certification can turn on whether damages, and sometimes hours, can be shown by a method common to the class, and that method has to be more than a promise. The plaintiff's economist explains and tests the model on available data. The defense economist examines whether the pattern really is common and whether the model measures the harm the theory of liability describes.
 
 ### Preparing for Deposition (https://kweconomics.com/attorneys/preparing-deposition)
 Getting the economist and the report ready for deposition. Pick your case type for the assumptions that will be tested, the documents to assemble, and the common attacks.
@@ -3550,6 +3733,39 @@ A: Courts decide many damages disputes in these cases as questions of whether th
 Q: Should the expert be ready to address the technical and survey experts' opinions?
 A: Yes, at the level the damages depend on them. The economist should know which inputs come from the technical expert, such as whether a design-around was available, and which from the survey expert, such as the value buyers place on a feature, and should be able to show what the result is if either input changes.
 
+#### Preparing for Deposition for Trade Secret and Unfair Competition Cases
+URL: https://kweconomics.com/attorneys/preparing-deposition/trade-secret-and-unfair-competition
+
+Expect the deposition to go account by account. Opposing counsel will choose the customers with the weakest link to the alleged conduct and ask the economist to explain why each one is in the claim. The next line of questions is usually the head start, where the economist must be clear about which part of the opinion comes from a technical witness and which from market evidence, and after that the overlap between lost profits, the defendant's gain, and any contract claim. Preparation should therefore center on the disputed-customer list, the retention rate, the avoided costs, and the schedule that shows each dollar counted once.
+
+Q: How should the economist answer questions about customers with no direct evidence of diversion?
+A: By saying plainly what the record shows and how the account was treated. Some accounts may be included because their timing and pattern match others that are documented, and that inference should be stated as one. The economist should also give the result without them. A witness who separates documented, inferred, and doubtful accounts is more credible than one who defends the whole list as a block.
+
+Q: What will opposing counsel ask about the head-start period?
+A: Where the length came from, why it is not shorter, and whether the economist is qualified to give it. The answer should identify the technical witness and the market evidence relied on, explain what an independent developer would have had to do, and show the damages at other lengths. The economist should avoid defending engineering judgments that belong to someone else.
+
+#### Preparing for Deposition for Business Interruption Cases
+URL: https://kweconomics.com/attorneys/preparing-deposition/business-interruption
+
+A business interruption deposition usually tests three things: whether the projected sales were realistic, whether the restoration period was assumed or proved, and whether the expense treatment was checked against the ledger. The economist should be ready to say which dates came from counsel, which came from a construction or technology witness, and what the loss would be under others. Questions that ask for an interpretation of the policy should be met with the instruction the economist was given, not with an opinion on coverage. The most useful preparation is to walk from the financial statements to the claimed figure and back without opening the model.
+
+Q: What if opposing counsel asks the economist to interpret the policy?
+A: The economist should say that policy interpretation is outside the assignment, identify the terms counsel asked to be assumed, and explain how the calculation applies them. It is fair to describe what the numbers would be under a different reading. It is not the economist's place to say which reading is correct, and an answer that strays into coverage gives the other side a reason to challenge the rest.
+
+Q: How are attacks on the but-for sales projection answered?
+A: With the record from before the event. The economist shows the trend, the seasonal pattern, capacity, and orders already booked, and explains what outside data confirmed them. If the projection exceeds anything the business had achieved, the reasons should be documented and an alternative without that growth should be ready. The point is to show that the projection was tested rather than chosen for its size.
+
+#### Preparing for Deposition for Wage and Hour Class Action Cases
+URL: https://kweconomics.com/attorneys/preparing-deposition/wage-and-hour-class-action
+
+In a wage and hour deposition the questions tend to follow the data trail. How many records were excluded, who decided, what the edited punches show, how the sample was drawn, how many people did not respond, and what the margin of error means for the class total are all fair subjects. The economist should be able to explain the join between payroll and time records in plain words, defend each filter, and say what the model assumes about liability and what it measures. Opposing counsel will also pick a real employee and ask for that person's result, so several individual records should be worked through by hand beforehand.
+
+Q: How should an economist defend a sample in a wage and hour deposition?
+A: By starting with the design. The witness explains who was in the population, how names were drawn, why the size was chosen, how many took part, and what was done about those who did not. The margin of error follows, together with what it does not cover, such as faulty memory or a poorly worded question. Admitting those limits, and showing how they were checked, is stronger than claiming precision.
+
+Q: What if some class members have no damages under the model?
+A: The economist should know how many there are and why. A model that uses each person's records will naturally show no loss for some weeks and some people, which can be evidence that it works. Averages need more care, because they can assign a loss to someone who had none. Whether uninjured members affect certification is a legal question, so the witness reports the count and leaves the consequence to the court.
+
 ### Trial Testimony (https://kweconomics.com/attorneys/trial)
 Presenting economic damages at trial. Pick your case type for demonstratives, the present value explanation for the fact finder, and rebuttal of the opposing economist.
 
@@ -3777,6 +3993,39 @@ A: The report's schedules let the fact finder apply the measure to the claims, p
 Q: Does the economist testify about enhanced or exemplary damages?
 A: No. Enhanced patent damages are for the court, and exemplary trade secret damages are for the court under the federal statute and the uniform act, though some state enactments, such as Texas's, give them to the fact finder; either way they turn on the defendant's conduct, not on the economic measure. The economist's testimony covers the compensatory damages and, where the court asks for it, the computation of prejudgment interest.
 
+#### Trial Testimony for Trade Secret and Unfair Competition Cases
+URL: https://kweconomics.com/attorneys/trial/trade-secret-and-unfair-competition
+
+At trial the economist has to turn a tangle of claims into one story about customers and time. A chart that follows a few representative accounts from the owner to the defendant explains the case better than a table of totals, provided the accounts chosen are fair examples. The head start can be shown as a line on the same timeline, marking the date by which an honest competitor would have caught up. The final step is a short reconciliation that lets the jury or judge see what each claim contributes and that nothing is counted twice. The economist speaks to the amount and assumes liability without arguing for it.
+
+Q: How is double recovery avoided on the verdict form?
+A: By giving the fact finder amounts that have already been separated. The economist's schedule shows lost profits, any additional gain to the defendant that the lost profits do not count, and contract damages that cover something different, so adding the lines does not repeat a sale. Counsel and the court decide how the questions are worded. The economist can explain which lines are alternatives and which can stand together.
+
+Q: How can an economist explain a head start to a jury?
+A: As time saved. A runner who starts early leads only until the others would have caught up, and the damages last for that stretch of the race. The economist then ties the picture to the evidence: what work a competitor would have had to do, how long the technical witness says it would have taken, and which sales fell inside that time. Sales after it are left out of the total, and the chart shows them being left out.
+
+#### Trial Testimony for Business Interruption Cases
+URL: https://kweconomics.com/attorneys/trial/business-interruption
+
+The aim at trial, or before an arbitration or appraisal panel, is to show two lines and the space between them: what the business would have sold and what it did sell. Everything else is an adjustment to that picture. The economist marks the event and the end of the restoration period, takes out the expenses that stopped, adds the extra expense that kept the doors open, and shows separately the effect of any policy term the court has construed. If coverage is still for the jury, the presentation has to avoid suggesting an answer. Clear alternatives matter, because the fact finder may accept a different reopening date than either side proposed.
+
+Q: How does the economist show a jury sales that never happened?
+A: By beginning with sales that did. The jury first sees the record from before the event, including the ordinary rise and fall of the seasons. The economist then carries that pattern forward, explains any adjustment, and lays actual sales beneath it. The gap between the lines is the lost revenue, and the saved costs are taken out of it in view. Each step can be checked against a document in evidence.
+
+Q: What if the court rules on the restoration period in the middle of trial?
+A: A schedule built by day, week, or month absorbs the ruling. The economist reads the loss at the new end date, adjusts the continuing expenses and the extra expense to match, and states the revised figure without changing the method. Counsel should confirm beforehand how the court wants revised schedules disclosed, so the change does not become a dispute over a new opinion.
+
+#### Trial Testimony for Wage and Hour Class Action Cases
+URL: https://kweconomics.com/attorneys/trial/wage-and-hour-class-action
+
+Presenting class damages means showing a jury or judge a calculation that is fair to one person and then showing that the same steps were repeated for everyone. A single employee's week works well as the opening example: hours recorded, hours missing, the regular rate, and the unpaid premium. The economist then moves to the class, explains the sample or the system data behind any estimate, and gives the margin of error in ordinary words. Phased trials and representative testimony are common, and the presentation has to match the plan the court approved. Interest, liquidated damages, and penalties are shown apart from wages, because they may be for the court alone.
+
+Q: How does an economist present class damages to a jury?
+A: From one person to many. The witness calculates a single workweek on a board, using that person's actual records, and then explains that the computer repeated those steps for each employee and week in the class. Where hours were estimated, the jury hears how the estimate was made and how far off it could reasonably be. Totals by claim follow, so the jury can award some and not others.
+
+Q: What happens to the calculation if the jury accepts a lower violation rate?
+A: A well-built model lets the rate be changed without disturbing the rest. The economist can show the damages for each missed break per week or each block of unpaid minutes, and the jury's finding is multiplied through the same weeks and pay rates. Presenting it that way helps both sides, because the outcome then follows from the evidence on frequency rather than from a choice between two totals.
+
 ## Frequently Asked Questions
 
 URL: https://kweconomics.com/resources/faq
@@ -3785,7 +4034,7 @@ URL: https://kweconomics.com/resources/faq
 A forensic economist measures economic losses for litigation: lost earnings and fringe benefits, the value of household services, the support a decedent would have provided to survivors, the present value of future care costs, lost profits, and the value of a business interest. The analysis is built from the records in the case and published government data, and every assumption is stated so the calculation can be examined and reproduced. The what is a forensic economist guide describes the discipline.
 
 ### What types of matters does a forensic economist handle?
-Economic damages analyses are prepared for personal injury, wrongful death, medical malpractice, motor vehicle, traumatic brain injury, spinal cord injury, workers' compensation, and product liability matters; employment discrimination and wrongful termination claims; and commercial contract, shareholder and partnership, divorce, fraud and embezzlement, and intellectual property infringement matters, and arm's length analyses are prepared for tax and transfer pricing disputes over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.
+Economic damages analyses are prepared for personal injury, wrongful death, medical malpractice, motor vehicle, traumatic brain injury, spinal cord injury, workers' compensation, and product liability matters; employment discrimination, wrongful termination, and wage and hour class action claims; and commercial contract, shareholder and partnership, divorce, fraud and embezzlement, business interruption, trade secret and unfair competition, and intellectual property infringement matters, and arm's length analyses are prepared for tax and transfer pricing disputes over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.
 
 ### What records does the economist need?
 For a personal claim: tax returns and W-2 or 1099 forms for several years before the event, pay stubs and employer records, benefit statements, the medical and functional evidence bearing on the ability to work, and the household's account of the services the person performed. A records checklist is provided at retention, and the when to retain guide lists what to send first.
@@ -3855,6 +4104,7 @@ Federal district courts: one page per district at https://kweconomics.com/jurisd
 
 - Headquarters: Hackensack, New Jersey
 - Office: Richmond, Virginia
+- Office: Smithfield, Rhode Island
 
 ## Contact Information
 

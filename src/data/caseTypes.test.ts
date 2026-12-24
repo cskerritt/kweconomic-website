@@ -1,6 +1,7 @@
 import { describe, expect, it } from "vitest";
 import {
   caseTypes,
+  statePageCaseTypes,
   getCaseType,
   caseTypeHubHeading,
   caseTypeHubDescription,
@@ -38,10 +39,10 @@ import { placeName, placeAttr, placePossessive } from "./geo-prose.mjs";
 import { LEGACY_BRAND_PATTERN, ORG_NAME } from "@/lib/brand";
 import { caseTypeHubTitle, caseTypeStateTitle, serviceTitleLabels } from "@/lib/page-titles.mjs";
 
-const SLUGS = ["commercial-contract-dispute","divorce-and-marital-dissolution","employment-discrimination","fraud-and-embezzlement","intellectual-property-infringement","medical-malpractice","motor-vehicle-accident","partnership-and-shareholder-dispute","personal-injury","product-liability","spinal-cord-injury","tax-and-transfer-pricing-dispute","traumatic-brain-injury","workers-compensation","wrongful-death","wrongful-termination"];
+const SLUGS = ["business-interruption","commercial-contract-dispute","divorce-and-marital-dissolution","employment-discrimination","fraud-and-embezzlement","intellectual-property-infringement","medical-malpractice","motor-vehicle-accident","partnership-and-shareholder-dispute","personal-injury","product-liability","spinal-cord-injury","tax-and-transfer-pricing-dispute","trade-secret-and-unfair-competition","traumatic-brain-injury","wage-and-hour-class-action","workers-compensation","wrongful-death","wrongful-termination"];
 
 describe("economics case types", () => {
-  it("has the 16 case types", () => {
+  it("has the 19 case types", () => {
     expect(caseTypes.map((c) => c.slug).sort()).toEqual(SLUGS);
     expect(getCaseType("business-valuation")).toBeUndefined();
   });
@@ -108,6 +109,9 @@ const STANDARD_SHORT_FORMS: Record<string, string> = {
   // the query term and "Intellectual Property" runs past the 20-character
   // journey budget.
   "intellectual-property-infringement": "IP Infringement",
+  // "Business Interruption" is 21 characters, one past the budget; "business
+  // income" is the insurance term for the same loss.
+  "business-interruption": "Business Income Loss",
 };
 const escapeRegExp = (s: string) => s.replace(/[.*+?^${}()|[\]\\]/g, "\\$&");
 const stateBySlug = (slug: string) => states.find((s) => s.slug === slug)!;
@@ -143,7 +147,8 @@ describe("case-type SERP fields", () => {
 
   it("the state tier keeps the full stem and the full place wherever they fit, then the short stem, and abbreviates the state only where no stem fits beside the full place name", () => {
     const rungs = { fullStem: 0, shortStem: 0, abbreviated: 0 };
-    for (const c of caseTypes) {
+    // Only the case types with state pages; the national ones publish none.
+    for (const c of statePageCaseTypes()) {
       // A framing entry (the family-law matter) supplies its own stems in
       // place of titleBase and "<shortName> Economist".
       const stems = c.framing?.stateTitleStems ?? [c.titleBase, `${c.shortName} Economist`];
@@ -987,7 +992,12 @@ describe("intellectual property infringement case type: federal courts first", (
 
   it("the journey trial description explains the royalty, not a present value", () => {
     expect(ip.journeyTrialFocus).toBe("explaining the royalty");
-    expect(caseTypes.filter((c) => c.journeyTrialFocus).map((c) => c.slug)).toEqual(["intellectual-property-infringement"]);
+    expect(caseTypes.filter((c) => c.journeyTrialFocus).map((c) => c.slug)).toEqual([
+      "intellectual-property-infringement",
+      "trade-secret-and-unfair-competition",
+      "business-interruption",
+      "wage-and-hour-class-action",
+    ]);
   });
 
   // Review fixes (2026-10-06): the remedies and forums as the statutes and

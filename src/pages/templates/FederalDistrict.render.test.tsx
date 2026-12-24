@@ -3,7 +3,7 @@ import FederalDistrict from "./FederalDistrict";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { federalDistricts, siblingDistricts } from "@/data/courts/federal-districts";
 import { states } from "@/data/states";
-import { caseTypes } from "@/data/caseTypes";
+import { caseTypes, statePageCaseTypes } from "@/data/caseTypes";
 import { ORG_NAME } from "@/lib/brand";
 import { ORG_URL } from "@/lib/schema";
 import { expectServiceIdentity } from "@/test-utils/jsonld";
@@ -77,7 +77,9 @@ describe("FederalDistrict template", () => {
       // links its case type in the state (2026-10-06).
       expect(html).toContain('href="/services/intellectual-property-damages"');
       expect(html).not.toContain('href="/services/transfer-pricing-expert-witness"');
-      for (const c of caseTypes) expect(html).toContain(`href="/case-types/${c.slug}/${d.stateSlug}"`);
+      for (const c of statePageCaseTypes()) expect(html).toContain(`href="/case-types/${c.slug}/${d.stateSlug}"`);
+      // The national case types have no state page to link.
+      for (const c of caseTypes.filter((x) => x.nationalOnly)) expect(html).not.toContain(`/case-types/${c.slug}/`);
       for (const s of siblingDistricts(d)) expect(html).toContain(`href="/jurisdictions/federal/${s.slug}"`);
       expect(html).not.toContain(`href="/jurisdictions/federal/${d.slug}"`);
       // Breadcrumbs, the FAQ, and the Service entity.

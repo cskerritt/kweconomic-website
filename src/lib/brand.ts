@@ -96,6 +96,8 @@ export interface OfficeRecord {
   streetAddress?: string;
   addressLocality: string;
   addressRegion: string;
+  /** The state name in full, for running prose ("Hackensack, New Jersey"). */
+  regionName: string;
   postalCode: string;
   addressCountry: string;
   telephone: string;
@@ -110,6 +112,7 @@ export const OFFICES: readonly OfficeRecord[] = [
     streetAddress: "1 University Plaza, Suite 302",
     addressLocality: "Hackensack",
     addressRegion: "NJ",
+    regionName: "New Jersey",
     postalCode: "07601",
     addressCountry: "US",
     telephone: ORG_PHONE,
@@ -122,6 +125,7 @@ export const OFFICES: readonly OfficeRecord[] = [
     name: `${ORG_NAME} - Virginia`,
     addressLocality: "Richmond",
     addressRegion: "VA",
+    regionName: "Virginia",
     postalCode: "23219",
     addressCountry: "US",
     telephone: ORG_PHONE_VA,
@@ -135,6 +139,7 @@ export const OFFICES: readonly OfficeRecord[] = [
     name: `${ORG_NAME} - Rhode Island`,
     addressLocality: "Smithfield",
     addressRegion: "RI",
+    regionName: "Rhode Island",
     postalCode: "02917",
     addressCountry: "US",
     telephone: ORG_PHONE_RI,
@@ -142,3 +147,29 @@ export const OFFICES: readonly OfficeRecord[] = [
     longitude: -71.5495,
   },
 ];
+
+// Every place the site lists its offices in prose reads one of these, so a new
+// OFFICES record reaches the homepage, /about, the homepage FAQ, and the
+// llms files at once (src/office-lists.test.ts fails on a list that names
+// some of the offices and not the others).
+/** "Hackensack, New Jersey", one per office, headquarters first. */
+export const OFFICE_PLACES: readonly string[] = OFFICES.map((o) => `${o.addressLocality}, ${o.regionName}`);
+/** "Hackensack, NJ", one per office, headquarters first. */
+export const OFFICE_PLACES_SHORT: readonly string[] = OFFICES.map((o) => `${o.addressLocality}, ${o.addressRegion}`);
+/** Places that carry their own commas, joined for a sentence: "A, X; B, Y; and C, Z". */
+export function joinPlaces(places: readonly string[]): string {
+  if (places.length < 2) return places.join("");
+  if (places.length === 2) return places.join(" and ");
+  return `${places.slice(0, -1).join("; ")}; and ${places[places.length - 1]}`;
+}
+/** The offices as a sentence fragment. */
+export const OFFICE_LIST = joinPlaces(OFFICE_PLACES);
+
+/**
+ * How this practice relates to its sister practices, for the Organization
+ * node's `description` (src/lib/schema.ts). It says "affiliated" and no more:
+ * /about and the intake notices describe the practices as affiliated, and no
+ * ownership, parent, or subsidiary relationship between the entities is
+ * confirmed.
+ */
+export const ORG_AFFILIATION = `${ORG_NAME} is the forensic economics, forensic accounting, and business valuation practice of the Kincaid Wolstein family of expert practices. It is affiliated with ${VOC_SITE_NAME} (${VOC_SITE_URL}) and ${LCP_SITE_NAME} (${LCP_SITE_URL}).`;

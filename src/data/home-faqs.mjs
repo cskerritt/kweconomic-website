@@ -1,7 +1,9 @@
 // Homepage FAQ copy shared by the React page (src/pages/Home.tsx) and the
 // static shell (scripts/prerender.mjs) so the FAQPage JSON-LD and the visible
-// <details> block carry exactly the copy the hydrated page renders. Plain ESM
-// (like geo-prose.mjs) because prerender.mjs runs under node, not vite.
+// <details> block carry exactly the copy the hydrated page renders. The office
+// list comes from OFFICES in brand.ts, so it can never fall behind the footer.
+
+import { OFFICE_LIST } from "../lib/brand.ts";
 
 /** @returns {{ question: string; answer: string }[]} */
 export function homepageFaqs(orgName, orgShort) {
@@ -32,7 +34,7 @@ export function homepageFaqs(orgName, orgShort) {
     },
     {
       question: `Where does ${orgShort} provide services?`,
-      answer: `${orgName} accepts engagements in all 50 states, the District of Columbia, and U.S. territories, with wage, cost of living, and labor market data specific to each state and metropolitan area. Offices are in Hackensack, New Jersey, and Richmond, Virginia.`,
+      answer: `${orgName} accepts engagements in all 50 states, the District of Columbia, and U.S. territories, with wage, cost of living, and labor market data specific to each state and metropolitan area. Offices are in ${OFFICE_LIST}.`,
     },
   ];
 }

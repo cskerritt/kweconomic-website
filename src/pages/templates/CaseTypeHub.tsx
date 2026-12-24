@@ -113,6 +113,34 @@ export default function CaseTypeHub() {
         <h2 className="font-serif text-2xl text-navy mb-2">{headings.concentration}</h2>
         <p className="text-neutral-700">{caseType.damagesExposure}</p>
       </section>
+      {caseType.comparison && (
+        <section id="comparison" className="mb-8">
+          <h2 className="font-serif text-2xl text-navy mb-3">{caseType.comparison.heading}</h2>
+          {/* eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- a table that scrolls sideways on a phone must be reachable by keyboard (WCAG 2.1.1), as in Comparison.tsx */}
+          <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={caseType.comparison.heading}>
+            <table className="w-full min-w-[40rem] border border-neutral-200 text-neutral-700">
+              <caption className="sr-only">{caseType.comparison.caption}</caption>
+              <thead className="bg-neutral-50">
+                <tr>
+                  {caseType.comparison.columns.map((col) => (
+                    <th key={col} scope="col" className="text-left align-top p-2 text-navy">{col}</th>
+                  ))}
+                </tr>
+              </thead>
+              <tbody>
+                {caseType.comparison.rows.map((row) => (
+                  <tr key={row.label} className="border-t border-neutral-200">
+                    <th scope="row" className="text-left align-top p-2 font-medium text-navy">{row.label}</th>
+                    {row.cells.map((cell) => (
+                      <td key={cell} className="align-top p-2">{cell}</td>
+                    ))}
+                  </tr>
+                ))}
+              </tbody>
+            </table>
+          </div>
+        </section>
+      )}
       <section id="analysis" className="mb-6">
         <h2 className="font-serif text-2xl text-navy mb-2">{headings.method}</h2>
         <p className="text-neutral-700">{caseType.economicImpact}</p>
@@ -122,6 +150,17 @@ export default function CaseTypeHub() {
           ))}
         </ol>
       </section>
+
+      {caseType.records && (
+        <section id="records" className="mb-6">
+          <h2 className="font-serif text-2xl text-navy mb-2">Records the analysis is built from</h2>
+          <ul className="list-disc ml-5 text-neutral-700 space-y-1">
+            {caseType.records.map((r) => (
+              <li key={r}>{r}</li>
+            ))}
+          </ul>
+        </section>
+      )}
 
       {linkedCredentials.length > 0 && (
         <section id="credentials" className="mb-6">
@@ -152,6 +191,8 @@ export default function CaseTypeHub() {
         </section>
       )}
 
+      {/* A national case type has no state pages, so it prints no state grid. */}
+      {!caseType.nationalOnly && (
       <section id="by-state" className="mb-6">
         <h2 className="font-serif text-2xl text-navy mb-2">{caseType.name} services by state</h2>
         <ul className="grid grid-cols-2 md:grid-cols-4 gap-2 text-sm">
@@ -164,6 +205,7 @@ export default function CaseTypeHub() {
           ))}
         </ul>
       </section>
+      )}
 
       <section id="attorney-guides" className="mb-6">
         <h2 className="font-serif text-2xl text-navy mb-2">Attorney guides for {caseType.name.toLowerCase()} cases</h2>
@@ -194,6 +236,19 @@ export default function CaseTypeHub() {
             {linkedServices.map((s) => (
               <li key={s.slug}>
                 <Link to={`/services/${s.slug}`} className={LINK}>{s.name}</Link>
+              </li>
+            ))}
+          </ul>
+        </section>
+      )}
+      {caseType.relatedReading && (
+        <section id="related-reading" aria-labelledby="related-reading-heading" className="mt-6">
+          <h2 id="related-reading-heading" className="font-serif text-2xl text-navy mb-2">Related guides, methods, and case types</h2>
+          <ul className="list-disc ml-5 text-neutral-700 space-y-1">
+            {caseType.relatedReading.map((r) => (
+              <li key={r.href}>
+                <Link to={r.href} className={LINK}>{r.title}</Link>
+                {r.description && <span className="text-neutral-600"> - {r.description}</span>}
               </li>
             ))}
           </ul>

@@ -2,7 +2,7 @@ import { useParams, Navigate, Link } from "react-router-dom";
 import SchemaOrg from "@/components/SchemaOrg";
 import { graphSchema, organizationSchema, serviceSchema, breadcrumbSchema, faqPageSchema, ORG_URL } from "@/lib/schema";
 import { getServiceBySlug, isPillarService } from "@/data/services";
-import { caseTypes, getCaseType } from "@/data/caseTypes";
+import { caseTypes, getCaseType, nationalCaseTypesForService } from "@/data/caseTypes";
 import { credentials, type Credential } from "@/data/credentials";
 import { states } from "@/data/states";
 import { ORG_NAME } from "@/lib/brand";
@@ -211,6 +211,16 @@ export default function ServicePillar() {
                     </span>
                   );
                 })}
+                {/* National matters have a hub and no pair or state pages, so the pillar links the hub alone. */}
+                {nationalCaseTypesForService(service.slug).map((type) => (
+                  <Link
+                    key={type.slug}
+                    to={`/case-types/${type.slug}`}
+                    className="inline-block bg-navy/5 text-navy font-medium text-sm px-4 py-1.5 rounded-full border border-navy/15 hover:bg-navy hover:text-white transition-colors"
+                  >
+                    {type.name}
+                  </Link>
+                ))}
               </div>
             </section>
 

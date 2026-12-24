@@ -1,4 +1,5 @@
 import type { Faq, Source } from "./types";
+import type { RelatedItem } from "@/components/RelatedContent";
 import { refsToSources } from "./references";
 import { expertInquiryOf } from "./regulations/state-regs";
 import type { CourtSelection } from "./courts/state-courts";
@@ -7,7 +8,7 @@ import { LOCAL_TRADE_SECRET_LAW_UNSTATED, placePossessive, prosePlace } from "./
 /**
  * KW Economics case types.
  *
- * Sixteen matters in which counsel retain a forensic economist. Each entry
+ * The matters in which counsel retain a forensic economist. Each entry
  * is written from the economist's standpoint: what the economic loss claim
  * consists of (`lossComponents`), which components usually dominate and why
  * (`damagesExposure`), and how the economist builds the number
@@ -234,6 +235,16 @@ export interface CaseTypeVenueFraming {
   exposureSources: Source[];
 }
 
+/** A comparison table on a case-type hub (CaseTypeHub.tsx). `columns[0]` heads
+ * the row labels, so each row carries one cell fewer than there are columns. */
+export interface CaseTypeComparison {
+  heading: string;
+  /** Table caption, read by assistive technology. */
+  caption: string;
+  columns: string[];
+  rows: { label: string; cells: string[] }[];
+}
+
 export interface CaseType {
   slug: string;
   name: string;
@@ -257,6 +268,19 @@ export interface CaseType {
    * seldom turns on a present value ("explaining the royalty"). */
   journeyTrialFocus?: string;
   category: CaseTypeCategory;
+  /** A national matter: a hub and its four attorney-stage pages, and no state
+   * pages of any kind. The routes, the sitemaps, the state and federal
+   * district grids, and the "by state" section of the hub read it (through
+   * statePageCaseTypes where they list), CaseTypeState.tsx answers its state
+   * addresses with the 404 page, and no pillar may declare it in services.ts
+   * `caseTypes`, because a declared pair publishes a page in every released
+   * state (services.test.ts). Set it until there is state-specific substance
+   * to publish; an entry without it keeps every state URL it has. */
+  nationalOnly?: true;
+  /** Hub meta description (110-160 characters, closing "Plaintiff and
+   * defense.") in place of the shared sentence, for a damages claim whose
+   * number is seldom a present value. */
+  hubDescription?: string;
   /** SERP title stem, always `${name} Economist` ("Wrongful Death
    * Economist"): the hub appends the brand, so the full keyword stays on the
    * hub, and the state tier appends the place (src/lib/page-titles.mjs
@@ -288,6 +312,13 @@ export interface CaseType {
   relevantCredentials: string[];
   faqs: Faq[];
   sources: Source[];
+  /** Structured comparison the hub renders as an HTML table under the exposure section. */
+  comparison?: CaseTypeComparison;
+  /** The records the analysis is built from, one line each, rendered as a list on the hub. */
+  records?: string[];
+  /** Guides, methods, comparisons, and neighboring case types the hub links
+   * (hrefs must resolve to existing pages; national-case-types.test.ts). */
+  relatedReading?: RelatedItem[];
   /** Set only where the shared economic-damages framing misdescribes the
    * matter (family law, tax and transfer pricing); entries without it keep
    * the templates' defaults. */
@@ -752,6 +783,9 @@ export const caseTypes: CaseType[] = [
           "Yes. The economist compares the employee's compensation with that of the comparators counsel identifies over the relevant period, documents the differences by pay element, and computes the shortfall with interest where applicable. The choice of comparators is counsel's; the economist states the effect of using each set.",
       },
     ],
+    relatedReading: [
+      { title: "Wage and Hour Class Action", href: "/case-types/wage-and-hour-class-action", description: "unpaid hours, overtime, and breaks across a class of employees" },
+    ],
     sources: refsToSources(["BLS_CPS", "BLS_OES", "BLS_ECEC", "TREASURY_YIELD", "NAFE_ETHICS"]),
   },
   {
@@ -807,6 +841,9 @@ export const caseTypes: CaseType[] = [
           "The report can present either or both. The employer's contribution reflects what the compensation package was worth; the employee's cost to replace coverage reflects what the loss actually costs the household. The economist states which is used and why.",
       },
     ],
+    relatedReading: [
+      { title: "Wage and Hour Class Action", href: "/case-types/wage-and-hour-class-action", description: "unpaid hours, overtime, and breaks across a class of employees" },
+    ],
     sources: refsToSources(["BLS_CPS", "BLS_OES", "BLS_ECEC", "TREASURY_YIELD"]),
   },
   {
@@ -861,6 +898,10 @@ export const caseTypes: CaseType[] = [
         answer:
           "Lost profits measure the earnings lost over a period while the business continues. Lost business value measures the reduction in what the business is worth when the breach permanently impaired it or ended it. The report uses one or the other, or both for different periods, and explains why so the claim does not count the same loss twice.",
       },
+    ],
+    relatedReading: [
+      { title: "Business Interruption", href: "/case-types/business-interruption", description: "income lost during a shutdown, under a policy or a claim against the party that caused it" },
+      { title: "Trade Secret and Unfair Competition", href: "/case-types/trade-secret-and-unfair-competition", description: "customers and sales lost to a departing employee or a competitor" },
     ],
     sources: refsToSources(["TREASURY_YIELD", "NAFE_JFE", "AAEFE", "FRE_702", "FRCP_26"]),
   },
@@ -1421,6 +1462,9 @@ export const caseTypes: CaseType[] = [
           "Usually, and over a long damages period it can be a large part of the total. The patent statute provides for damages together with interest as the court fixes it, and the other intellectual property claims follow their own rules on whether and how interest runs. The court decides the rate and whether it compounds; the economist computes the interest on the basis the court adopts and shows it apart from the damages, so either can be adjusted.",
       },
     ],
+    relatedReading: [
+      { title: "Trade Secret and Unfair Competition", href: "/case-types/trade-secret-and-unfair-competition", description: "customer diversion, restrictive covenants, and the head start in state and federal cases" },
+    ],
     sources: refsToSources([
       "JURISDICTION_1338",
       "FEDERAL_CIRCUIT_1295",
@@ -1440,10 +1484,419 @@ export const caseTypes: CaseType[] = [
       "BIG_O_TIRES",
     ]),
   },
+  // National case types (owner brief 2026-12-23, phase 1): a hub and four
+  // attorney-stage pages each, no state pages (nationalOnly). Written for the
+  // claimant and the defending party alike, citation-free, with statutes and
+  // decisions carried by the registry sources and every rule that varies by
+  // state or by policy wording described as counsel's input.
+  {
+    slug: "trade-secret-and-unfair-competition",
+    name: "Trade Secret and Unfair Competition",
+    shortName: "Trade Secret",
+    journeyTrialFocus: "explaining the head start",
+    category: "commercial",
+    nationalOnly: true,
+    hubDescription:
+      "Trade secret and unfair competition damages: diverted customers, unjust enrichment, the head start, and overlap between claims. Plaintiff and defense.",
+    titleBase: "Trade Secret and Unfair Competition Economist",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    summaryShort:
+      "A trade secret and unfair competition case measures what a business lost, and what a competitor or departing employee gained, through misused information, broken restrictive covenants, or deceptive marketing. Each dollar is counted once, whichever claim supports it, and only for the period the wrong affected.",
+    inShort: [
+      "The claims usually plead several wrongs over the same customers, so the first task is a schedule that assigns each lost sale to one measure and one theory.",
+      "Customer-level sales, margins, the covenants themselves, and the timeline of the departure, the launch, and any public disclosure drive the number.",
+      "The head start, the term of the covenant, and the governing law frame how long the damages run, and the result is shown for each claim the fact finder might accept or reject.",
+    ],
+    steps: [
+      "Set out each claim beside the conduct it targets, the period it reaches, and the measures the governing law allows for it, with counsel supplying the legal inputs.",
+      "Trace the customers, bids, and accounts that moved, and test each move against price, service, relationships, and other reasons a customer changes suppliers.",
+      "Compute the incremental profit on the business that moved because of the conduct, the defendant's gain attributable to it, and a royalty in the alternative where the law allows one.",
+      "Run each measure over the period counsel identifies for it, usually framed by the head start or the covenant's term, remove the overlap between claims, and present the total under each combination of findings.",
+    ],
+    summary:
+      "The damages in a trade secret and unfair competition case are the profits the owner lost because of the misconduct, plus any gain to the defendant that those lost profits do not already count, limited to the time the misconduct gave the defendant an advantage. A reasonable royalty is the alternative measure, and some states allow it only where neither can be proved. The case often begins with people rather than products: an employee or a sales team leaves, customers follow, and the complaint joins misappropriation, breach of a non-compete or non-solicitation covenant, and unfair competition. The economist's work is to separate the business that moved because of the wrong from the business that would have moved anyway, and to keep several legal theories from paying for the same loss.",
+    lossComponents:
+      "The owner's loss is usually lost profit on diverted customers: the revenue each account would have continued to produce, less the costs avoided by not serving it, for as long as the account would have stayed. Price concessions made to hold the remaining customers and the cost of repairing the damage can be added where the record ties them to the conduct. The defendant's side of the ledger is unjust enrichment, meaning the profit or the saved development cost attributable to the information and not already counted as the owner's loss. A reasonable royalty is the alternative measure, and the states differ on when it is open: some allow it in place of the other two, while others reserve it for cases in which neither loss nor gain can be proved. A breached covenant adds a contract measure, the profit the owner would have kept had the promise been performed, or a liquidated sum if the agreement sets one that the court will enforce. A deceptive marketing claim turns on sales lost because customers were misled, and in some cases on the defendant's profits.",
+    damagesExposure:
+      "Three questions carry most of the result. The first is causation by customer: an account that left with a trusted salesperson may have left because of the relationship, a price, or a service failure, and a claim that treats every departed account as stolen invites the opposing economist to go through the list one by one. The second is time. A secret that a capable competitor could have developed or reverse engineered within months supports a short head start, and a covenant that ran for a year does not ordinarily support a claim for customers lost in the third. The third is apportionment: the defendant's sales may owe something to the secret and much to its own product, brand, and staff. Enforceability sits ahead of all three for the covenant claims, because state law varies widely. Some states enforce reasonable non-compete agreements, some refuse to enforce most of them, and many treat a non-solicitation promise differently, so counsel states which covenants the damages should assume are valid.",
+    comparison: {
+      heading: "Which measure fits which claim",
+      caption: "Damages measures in trade secret and unfair competition cases, with what each counts, where it stops, and what is usually disputed",
+      columns: ["Measure", "What it counts", "Where it stops", "What is usually disputed"],
+      rows: [
+        {
+          label: "Lost profits on diverted customers",
+          cells: [
+            "Incremental profit on accounts, bids, and renewals the owner would have kept",
+            "The end of the advantage, or the date the account would have left anyway",
+            "Why each customer moved, the retention rate, and which costs were avoided",
+          ],
+        },
+        {
+          label: "Unjust enrichment",
+          cells: [
+            "The defendant's profit or saved cost attributable to the secret and not already in the owner's loss",
+            "The end of the protected period plus any head start",
+            "Apportionment to the secret, and whether avoided development cost is allowed in the forum",
+          ],
+        },
+        {
+          label: "Reasonable royalty",
+          cells: [
+            "What a willing licensee would have paid for the use actually made of the information",
+            "The period of use the license would have covered",
+            "Whether the law allows it alongside proof of loss or gain, or only when both fail",
+          ],
+        },
+        {
+          label: "Breach of a non-compete or non-solicitation covenant",
+          cells: [
+            "Profit the owner would have kept had the promise been performed",
+            "Often the covenant's term; whether profits on accounts diverted during the term may run past it varies by state",
+            "Enforceability under state law, and sales the employee could have made lawfully",
+          ],
+        },
+        {
+          label: "Deceptive marketing or false advertising",
+          cells: [
+            "Sales lost to the misleading statement, and in some cases the defendant's profits",
+            "The time the statement kept influencing buyers",
+            "Whether the statement, rather than price or quality, moved the buyer",
+          ],
+        },
+      ],
+    },
+    records: [
+      "Customer-level sales, pricing, and margin history for several years before and after the departure or the launch",
+      "Customer relationship records, bids, proposals, renewal dates, and correspondence that show why each account moved",
+      "The employment, confidentiality, non-compete, and non-solicitation agreements, with any liquidated damages clause",
+      "The defendant's sales to the same customers, its cost records, and its development or onboarding timeline",
+      "Evidence of what the secret is, what it cost to develop, and when any part of it became public",
+      "Budgets, forecasts, and board materials both sides prepared before the dispute",
+    ],
+    economicImpact:
+      "The economist builds the analysis at the level where the dispute will be fought, which is usually the customer. Each account is placed on a timeline with its sales history, its renewal date, the date of the departure or disclosure, and the documents that explain the change, and the accounts are sorted into those the record ties to the conduct, those it ties to something else, and those in dispute. Expected attrition is taken from the owner's own retention before the events. Lost revenue on the affected accounts is reduced to incremental profit, and the defendant's gain is measured from its records and apportioned to the information it is found to have used. The head start is then applied as a stopping point: the time a competitor working from public information and its own effort would have needed, drawn from the technical evidence and from how long comparable development took. Finally the schedule is run across the claims, so that a sale counted as the owner's lost profit does not reappear as the defendant's gain or as contract damages, and the total can be read for any combination of claims that survives.",
+    relevantServices: ["lost-profits-and-commercial-damages", "intellectual-property-damages", "business-valuation", "expert-rebuttal-and-report-review"],
+    relevantCredentials: ["Forensic Economist", "MBA", "PhD"],
+    faqs: [
+      {
+        question: "How are damages measured when a former employee takes customers?",
+        answer:
+          "By rebuilding each account. The economist compares what the customer bought before the departure with what it bought afterward, removes the attrition the owner would have expected in any event, and asks what the documents show about why the customer left. The remaining lost revenue is reduced by the costs the owner no longer had to bear, and the claim runs only as long as the misconduct, rather than ordinary competition, explains the loss.",
+      },
+      {
+        question: "How does a head start differ from the term of a covenant?",
+        answer:
+          "A head start is a finding about time saved: how long an honest competitor would have needed to reach the same point. A covenant's term is a promise the parties wrote down. The two can end on different dates for the same customer, so the economist keeps them apart, applies each only to the claim it belongs to, and shows what the total becomes if the fact finder accepts one period and not the other.",
+      },
+      {
+        question: "Can contract damages be added to trade secret damages for the same customer?",
+        answer:
+          "Not for the same loss. If a customer left because a former employee broke a non-solicitation promise and used protected pricing to do it, the profit on that account is one loss, whichever claim carries it. The claims may still reach different customers or different periods. The economist assigns each account to the claims that could support it and counts it once in the total.",
+      },
+      {
+        question: "Does an unenforceable non-compete end the damages claim?",
+        answer:
+          "Not necessarily. State law decides whether a covenant is enforceable, and the answer varies from state to state, but a misappropriation claim does not depend on the covenant. The practical consequence is that the damages should be calculated claim by claim: if the covenant falls, customers the employee was free to call on come out of the total unless the evidence shows that protected information was used to win them.",
+      },
+      {
+        question: "How does the economist treat a claim that joins several business torts to the same loss?",
+        answer:
+          "As one loss with several possible legal routes to it. Many states also bar tort claims that rest on the same misappropriation as a statutory trade secret claim, which is a question for counsel and the court. The economist keeps one schedule of customers and sales, marks which theories reach each entry, and reports the total once, so a ruling on one claim changes the number in a way everyone can follow.",
+      },
+      {
+        question: "What does the defense economist look for in a customer-diversion claim?",
+        answer:
+          "Reasons other than the alleged misconduct. The defense analysis tests whether the accounts were already declining, whether prices or service had changed, whether the customer asked to follow a particular person, and whether the projected retention is better than the owner's own history. It also checks that the claimed margin deducts selling and delivery costs and that any loss claimed past the covenant's term or the head start has a legal and factual basis.",
+      },
+    ],
+    relatedReading: [
+      { title: "Trade Secret Damages Explained", href: "/guides/trade-secret-damages-explained", description: "how the statutory measures are built, step by step" },
+      { title: "Intellectual Property Infringement", href: "/case-types/intellectual-property-infringement", description: "patent, trademark, and copyright claims in the federal courts" },
+      { title: "Commercial Contract Dispute", href: "/case-types/commercial-contract-dispute", description: "lost profits from a breached supply, license, or service agreement" },
+      { title: "Lost Profits But-For Analysis", href: "/methods/lost-profits-but-for-analysis" },
+      { title: "Reasonable Royalty Methodology", href: "/methods/reasonable-royalty-analysis" },
+      { title: "Lost Profits vs. Reasonable Royalty", href: "/compare/lost-profits-vs-reasonable-royalty" },
+    ],
+    sources: refsToSources(["DTSA_1836", "DTSA_1839", "UNIFORM_TRADE_SECRETS_ACT", "CACIQUE_REISER", "SYNTEL_TRIZETTO", "CSC_TATA", "EDWARDS_ARTHUR_ANDERSEN", "LANHAM_ACT_1125", "LANHAM_ACT_1117", "FRE_702"]),
+  },
+  {
+    slug: "business-interruption",
+    name: "Business Interruption",
+    // The name is one character past the 20-character title budget. "Business
+    // Income" is the insurance term for the same coverage and keeps half of
+    // the query term, where "Interruption" alone would read as a fragment.
+    shortName: "Business Income Loss",
+    journeyTrialFocus: "explaining the but-for sales",
+    category: "commercial",
+    nationalOnly: true,
+    hubDescription:
+      "Business interruption losses: but-for sales, saved and continuing expenses, extra expense, and the period of restoration. Plaintiff and defense.",
+    titleBase: "Business Interruption Economist",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    summaryShort:
+      "A business interruption claim measures the sales a business would have made during a shutdown or slowdown, less the sales it made and the expenses it saved, plus the reasonable extra cost of keeping going. The policy or the liability claim sets the period and the terms, and the economist measures the loss within them.",
+    inShort: [
+      "The loss is the sales the business would have made, less the sales it made and the expenses that stopped, together with the extra expense of limiting the shutdown.",
+      "Monthly or daily sales, the expense ledger, production and system logs, and the repair or restoration timeline drive the number.",
+      "Coverage, waiting periods, limits, and the length of the restoration period are legal inputs from counsel, and the schedule is built so that each can be changed.",
+    ],
+    steps: [
+      "Take from counsel the event, the coverage or liability theory, the waiting period, the limits, and the start and end dates the analysis should assume.",
+      "Project the sales the business would have made without the event from its own history, seasonality, orders, and market conditions, and compare them with actual sales.",
+      "Sort every expense into continuing and saved, account by account, so that the claim reflects the income and continuing costs actually lost.",
+      "Add the extra expense the governing terms allow, show what income it preserved, credit make-up sales where the governing terms call for it, and show the result under each disputed date and term.",
+    ],
+    summary:
+      "A business interruption loss is the difference between the sales the business would have made had the event not happened and the sales it did make, over the time it should reasonably have taken to recover, with saved expenses deducted and necessary extra expense added. The event may be a fire or storm at the insured's own premises, damage at a supplier or customer, or a cyber attack that takes systems offline. Whether a policy covers the event, and on what terms, is a legal question for counsel and the court. The economist does not interpret the policy or give an opinion on coverage. The economist measures the loss on the terms counsel supplies, for the policyholder, the insurer, or the parties to a claim against whoever caused the shutdown.",
+    lossComponents:
+      "Most claims have three parts. The first is lost business income, which many policies define as the net income the business would have earned plus the normal operating expenses that continued while it was down. The second is extra expense: the temporary premises, rented equipment, overtime, expedited freight, or outside technicians that let the business reopen sooner or keep serving customers. The third, where the policy provides for it, is the income lost after operations resume while customers return. A supply-chain claim, often called contingent business interruption, has the same arithmetic but starts from damage at someone else's property, so the analysis also has to show how the missing supplier or customer reduced the claimant's own sales. A cyber or ransomware claim replaces the damaged building with unavailable systems, and the loss is often a partial slowdown rather than a full stop. A claim against a contractor, utility, or vendor outside any policy uses the same measurement under the damages rules of tort or contract.",
+    damagesExposure:
+      "The period of restoration usually moves the number most. Many property policies measure it by the time repairs should take with reasonable speed rather than the time they took, so a delay caused by financing, a redesign, or a slow decision may fall outside it, and the parties argue over a hypothetical schedule. But-for sales come next: a growing business, a new location, or an unusual season makes the pre-loss average a poor guide, and policies and courts differ on whether sales made up after reopening, or a market changed by the same disaster, may be considered. Expenses are the third dispute. Payroll, rent, royalties, and utilities each have to be shown to have continued or stopped, and a business that was losing money before the event raises its own question, because under some policy wording an expected net loss offsets the continuing expenses. In a cyber claim the start and end of the outage are themselves contested, since systems return in stages and orders taken by hand may be entered later.",
+    comparison: {
+      heading: "How the loss differs by type of interruption",
+      caption: "Three types of business interruption loss compared by trigger, measurement period, key records, and the question the economist most often has to resolve",
+      columns: ["Type of interruption", "What stops the income", "How the period is framed", "Records that decide it", "The usual economic question"],
+      rows: [
+        {
+          label: "Direct property loss",
+          cells: [
+            "Physical damage at the business's own premises",
+            "Time to repair or replace with reasonable speed, as the policy defines it",
+            "Repair schedules, permits, point-of-sale and production data",
+            "How long the repair should have taken, and what sales would have been in that time",
+          ],
+        },
+        {
+          label: "Supply-chain (contingent) interruption",
+          cells: [
+            "Damage at a supplier, a customer, or a property that draws business",
+            "Time until the third party resumes or a reasonable substitute is in place",
+            "Purchase orders, inventory, allocation notices, and alternative quotes",
+            "Which lost sales trace to the missing input, and what substitution was possible",
+          ],
+        },
+        {
+          label: "Cyber or ransomware downtime",
+          cells: [
+            "Systems encrypted, disconnected, or taken offline for safety",
+            "From the end of any waiting period until systems are restored, as the policy defines it",
+            "System and incident logs, transaction data, restoration records, and backlog reports",
+            "How much capacity remained each day, and which orders were delayed rather than lost",
+          ],
+        },
+        {
+          label: "Interruption caused by another party",
+          cells: [
+            "A contractor's, utility's, or vendor's breach or negligence, with no policy needed",
+            "The time the wrong affected operations, subject to the duty to mitigate",
+            "The contract, service records, and the claimant's own efforts to recover",
+            "Whether the loss flows from the wrong, and what reasonable steps would have avoided",
+          ],
+        },
+      ],
+    },
+    records: [
+      "Monthly and, where kept, daily or hourly sales for several years before the event and through the recovery",
+      "Financial statements, tax returns, and the general ledger at account level",
+      "Payroll by week, with the employees retained, furloughed, or reassigned",
+      "The policy, endorsements, and proof of loss, supplied by counsel with the terms the analysis should assume",
+      "Repair contracts, permits, and schedules, or the incident timeline and system restoration logs",
+      "Purchase orders, inventory counts, backlog reports, and customer correspondence",
+      "Invoices for each extra expense, with the reason it was incurred",
+      "Budgets and forecasts prepared before the event",
+    ],
+    economicImpact:
+      "The economist starts from the terms counsel supplies and builds a schedule in which each term is a separate input. But-for sales are projected from the business's own record, adjusted for season, trend, capacity, and known orders, and tested against a comparable location, a peer group, or market data where the history is short. Actual sales are subtracted, and sales that were only postponed are identified so the governing terms can be applied to them. Expenses are then classified from the ledger rather than by a blanket percentage: cost of goods and other costs that vary with sales usually stop, rent and key staff usually continue, and semi-variable costs are split on evidence. Extra expense is listed item by item with the income it preserved. A waiting period, a limit, a sublimit, or a coinsurance provision is applied at the end, as counsel instructs, so the measured loss and the recoverable loss can be seen apart. The report closes with the result at alternative restoration dates and growth assumptions, which is often what the parties need to settle.",
+    relevantServices: ["lost-profits-and-commercial-damages", "business-valuation", "expert-rebuttal-and-report-review"],
+    relevantCredentials: ["Forensic Economist", "MBA", "PhD"],
+    faqs: [
+      {
+        question: "Does the economist decide whether a business interruption loss is covered?",
+        answer:
+          "No. Coverage depends on the policy's wording, the cause of the shutdown, and the law of the state, and those are questions for counsel, the insurer, and the court. The economist takes the covered event, the dates, and the policy terms as instructions, states them in the report, and measures the loss under them. When the parties disagree on a term, the report can show the figure under both readings without taking a side on which is right.",
+      },
+      {
+        question: "What is the period of restoration and why does it matter so much?",
+        answer:
+          "It is the span over which the loss is counted. Many property policies define it by how long repair or replacement should take with reasonable speed and similar quality, not by how long the business in fact stayed closed. Every added week brings another week of lost income, so the economist lays the claimed schedule beside the contractor's evidence and reports the loss at each date the evidence could support.",
+      },
+      {
+        question: "What is the difference between continuing and saved expenses?",
+        answer:
+          "A continuing expense is one the business still had to pay while it was down, such as rent, insurance, or the wages of staff it kept. A saved expense is one that fell away with the sales, such as materials, sales commissions, or card processing fees. Continuing expenses stay in the claim and saved expenses come out of it. The sorting is done from the ledger, because the same account can be partly each.",
+      },
+      {
+        question: "How is downtime from a ransomware attack measured?",
+        answer:
+          "Day by day, from system evidence rather than from a single closing date. The economist uses incident logs and transaction records to estimate how much of the business could operate at each stage of the restoration, compares sales with what that period would normally have produced, and checks later weeks for orders that were caught up. Costs of recovering data and improving security are kept apart from lost income, since a policy may treat them under different terms.",
+      },
+      {
+        question: "Can a business claim for a supplier's shutdown?",
+        answer:
+          "Sometimes, if its policy covers dependent or contingent properties or if a contract gives it a claim, which counsel determines. The measurement then has an extra link to prove. The economist traces the missing input to particular products, allows for inventory on hand and substitute sources, and counts only the sales lost because the input was unavailable, separating them from a wider market shortage that would have reduced sales anyway.",
+      },
+      {
+        question: "How is the loss measured for a business that was not profitable before the event?",
+        answer:
+          "Carefully, because the policy's wording controls. Where the loss is defined as net income plus continuing expenses, an expected net loss is set against those expenses and can reduce or eliminate the claim. Other wording may produce another result. The economist projects the income the business would have earned, positive or negative, shows the continuing expenses separately, and lets counsel apply the definition that governs.",
+      },
+      {
+        question: "How do waiting periods, limits, and deductibles enter the calculation?",
+        answer:
+          "As inputs from counsel, applied after the loss has been measured. A waiting period may remove the first hours or days of the interruption, a limit or sublimit may cap one part of the claim, and a deductible may be stated in money or time. Keeping these steps at the end lets the reader see the economic loss first and then the effect of each term, and a ruling on one of them changes a single line.",
+      },
+    ],
+    relatedReading: [
+      { title: "Lost Profits But-For Analysis", href: "/methods/lost-profits-but-for-analysis", description: "how the sales that would have been made are projected" },
+      { title: "Yardstick and Before-and-After Methods", href: "/methods/yardstick-and-before-and-after-methods" },
+      { title: "Lost Profits for a New Business", href: "/guides/lost-profits-for-a-new-business", description: "when the history is too short to project from" },
+      { title: "Lost Profits vs. Lost Business Value", href: "/guides/lost-profits-vs-lost-business-value", description: "when the business never reopened" },
+      { title: "Commercial Contract Dispute", href: "/case-types/commercial-contract-dispute", description: "when the shutdown follows from a breach rather than a covered event" },
+    ],
+    sources: refsToSources(["DUANE_READE", "FINGER_FURNITURE", "CATLIN_IMPERIAL_PALACE", "DNE_CONTINENTAL", "ZURICH_ABM", "ADM_PHOENIX", "CISA_RANSOMWARE_GUIDE", "FRE_702", "FRCP_26"]),
+  },
+  {
+    slug: "wage-and-hour-class-action",
+    name: "Wage and Hour Class Action",
+    shortName: "Wage and Hour",
+    journeyTrialFocus: "explaining the sample",
+    category: "employment",
+    nationalOnly: true,
+    hubDescription:
+      "Wage and hour class action damages: overtime, misclassification, off-the-clock and break exposure, and sampling. Plaintiff and defense.",
+    titleBase: "Wage and Hour Class Action Economist",
+    datePublished: "2026-12-23",
+    dateModified: "2026-12-23",
+    summaryShort:
+      "A wage and hour class action measures pay a group of employees earned but did not receive, by rebuilding the hours each worked and applying the pay rule that governs them. The economist supplies the exposure model and the statistics, and counsel supplies the legal rules, the class definition, and the penalties.",
+    inShort: [
+      "The exposure is unpaid hours multiplied by the right rate, week by week and employee by employee, for overtime, misclassification, off-the-clock work, and missed breaks.",
+      "Time punches, payroll, schedules, and system records such as logins, badge swipes, and vehicle data drive the number, with sampling where the records are missing.",
+      "Interest, liquidated damages, and penalties are applied on counsel's instructions, in separate lines, because the rules differ between federal law and each state.",
+    ],
+    steps: [
+      "Define the class, the period, and the pay rules with counsel, and join the payroll and timekeeping data into one record for each employee and workweek.",
+      "Rebuild the hours: use recorded time where it is reliable, test it against system records, and design a sample or survey where no record exists.",
+      "Compute the regular rate for each workweek and price the unpaid hours, premiums, and break exposure under each theory of liability.",
+      "Report the class total with its margin of error, the result under narrower class and violation assumptions, and interest and penalties as separate steps.",
+    ],
+    summary:
+      "Damages in a wage and hour class action are the unpaid hours the class worked, priced at the rate the law requires, less what the employer already paid for them. The arithmetic for one employee in one week is simple. The difficulty is doing it for hundreds or thousands of people over several years, from records that were kept for payroll rather than for litigation and that may omit the very time in dispute. The economist joins the data, rebuilds the hours, tests whether they can be measured in common for the class or only one person at a time, and shows how the total moves with each assumption about violations. Whether employees were exempt, whether time was compensable, and whether a class should be certified are for the court and the fact finder. The kind of case matters to the model as well: in a federal overtime collective action employees join by written consent, and the limitation period generally runs back from each person's consent, while a class action under the class action rule or a state counterpart generally covers members who do not opt out, so counsel states which population and period each claim uses.",
+    lossComponents:
+      "Overtime claims price the hours above the threshold the law sets at the premium it requires, using the regular rate, which is generally all pay for the week divided by the hours worked, not only the posted hourly wage, so nondiscretionary bonuses, commissions, and shift differentials can raise it. A misclassification claim begins with people paid a salary or treated as contractors, for whom no hours may have been recorded, and has to estimate them before it can price them. An off-the-clock claim looks for work outside the recorded shift: logging in before punching in, security lines, closing duties, messages answered at home, or automatic meal deductions for meals that were interrupted. Meal and rest break claims depend most on state law. Some states prescribe breaks and attach extra pay to a missed one, others do not, and the count of violations, not the length of the break, may set the amount. Interest, liquidated damages, and statutory penalties are added on counsel's instructions.",
+    damagesExposure:
+      "The violation rate drives the total. A small difference in the minutes assumed per shift, or in the share of shifts with a missed break, is multiplied by every employee and every week, so the evidence for that assumption matters more than any other part of the model. The pay method matters nearly as much in a misclassification case: whether a salary is treated as covering all the hours worked or only a set number decides whether each overtime hour is owed a half-time or a time-and-a-half premium, and courts have not all answered that alike. The length of the period follows from the limitation rules, which are longer for a willful violation under federal law and differ among the states. Then there is uniformity. If the practice affected everyone in much the same way, an average can be fair to all. If it varied by store, supervisor, or job, a single average pays some people who lost nothing and underpays others, and that variation is the center of most disputes over certification and sampling.",
+    comparison: {
+      heading: "Exposure models by type of claim",
+      caption: "Wage and hour exposure models compared by what is counted, the records used, and the point most often in dispute",
+      columns: ["Claim", "What the model counts", "Records it uses", "What is most often disputed"],
+      rows: [
+        {
+          label: "Unpaid overtime on recorded hours",
+          cells: [
+            "Hours over the threshold paid at less than the required premium",
+            "Time punches and payroll by workweek",
+            "Whether the regular rate includes bonuses, commissions, and differentials",
+          ],
+        },
+        {
+          label: "Misclassification",
+          cells: [
+            "All hours over the threshold for people treated as exempt or as contractors",
+            "Schedules, logins, badge data, calendars, surveys, and testimony",
+            "Average weekly hours, and whether the salary covered all of them",
+          ],
+        },
+        {
+          label: "Off-the-clock work",
+          cells: [
+            "Unrecorded minutes before, after, or within the paid shift",
+            "System logins, access records, vehicle data, and message times set against punches",
+            "Whether the activity was work, and whether it occurred across the class",
+          ],
+        },
+        {
+          label: "Meal and rest breaks",
+          cells: [
+            "Shifts with a missed, short, late, or interrupted break where the law requires one",
+            "Meal punches, automatic deductions, staffing levels, and break policies",
+            "Whether a break was denied or skipped by choice, and what premium applies",
+          ],
+        },
+      ],
+    },
+    records: [
+      "Timekeeping data at punch level, with the edit history and any rounding rule",
+      "Payroll data by pay period showing hours, earnings codes, rates, bonuses, and deductions",
+      "Employee rosters with job titles, locations, hire and separation dates, and exemption status",
+      "Schedules, staffing plans, and written timekeeping, break, and overtime policies",
+      "System records that show activity: logins, badge swipes, point-of-sale entries, telephone, and vehicle data",
+      "Data dictionaries and the names of the people who maintain each system",
+      "Prior audits, time studies, and any payments or releases already made",
+    ],
+    economicImpact:
+      "The first job is data. The economist joins payroll, timekeeping, and human resources files into one table with a row for each employee and workweek, and documents every exclusion. Where punches exist they are tested against independent traces of activity, and gaps are measured rather than assumed. Where no time record exists, hours are estimated from system evidence, or from a random sample designed before the results are known, with its size, response rate, and margin of error reported. The regular rate is computed for each workweek from the pay codes counsel identifies, and each claim is priced separately so that two theories do not pay for the same hour. The model is then run by location, job, and period to show whether the effect is common or concentrated. That test serves both sides: it supports a class-wide average when the pattern is uniform, and it shows where individual proof would be needed when it is not. Counsel's interest and penalty rules are applied last, with the base amounts left visible.",
+    relevantServices: ["employment-and-wage-loss-damages", "expert-rebuttal-and-report-review"],
+    relevantCredentials: ["Forensic Economist", "PhD", "NAFE", "AAEFE"],
+    faqs: [
+      {
+        question: "How are unpaid hours reconstructed when the employer kept no time records?",
+        answer:
+          "From the traces the work left. System logins, badge swipes, register entries, deliveries, and message times can bracket a working day, and schedules and testimony fill in the rest. Under federal law, when an employer failed to keep proper records, employees may show their hours by just and reasonable inference, and the employer may then rebut it. The economist explains the inference, tests it against every independent source, and reports how far the sources agree.",
+      },
+      {
+        question: "Can sampling prove damages for a whole class?",
+        answer:
+          "It can in some cases, and courts look closely at how it was done. A sample has to be drawn at random from the right population, be large enough for a tolerable margin of error, and answer a question that is common to the class. It is on weaker ground when experiences differ widely or when the employer has individual defenses that the sample cannot show. The economist designs it before seeing results and discloses nonresponse and error.",
+      },
+      {
+        question: "What is the regular rate and why does it change the overtime owed?",
+        answer:
+          "It is the hourly rate on which the overtime premium is computed, and it is often more than the base wage. In general the week's total pay, apart from certain payments the law excludes, is divided by the hours worked. If a production bonus or commission was left out, every overtime hour in that week was underpaid, even if the hours were recorded correctly. Counsel decides which pay codes belong, and the economist recomputes each week.",
+      },
+      {
+        question: "What is the difference between class-wide and individual proof of wage damages?",
+        answer:
+          "Class-wide proof uses one method that gives a fair answer for every member, such as applying a pay rule to each person's own punches. Individual proof is needed when the answer depends on facts particular to one person, such as what a supervisor said. The economist can test which describes the data by measuring how much violation rates vary across locations, jobs, and periods, and the damages model must match the theory of liability the class pursues.",
+      },
+      {
+        question: "Who decides the penalties and interest in a wage and hour case?",
+        answer:
+          "The law and the court, with counsel instructing the economist on which to compute. Federal law can add liquidated damages equal to the unpaid wages, subject to a good faith defense, and states have their own penalties, interest rates, and rules about combining them. The economist computes each on the basis counsel supplies and keeps it in its own line, so the unpaid wages are never blended with an amount that depends on a legal finding.",
+      },
+      {
+        question: "How does a wage and hour model help an employer before certification?",
+        answer:
+          "It replaces a headline number with a tested one. A defense economist can show how many weeks in the class period had any overtime, how the claimed minutes compare with login and access data, whether the pattern is limited to certain sites, and what part of the claim falls outside the limitation period. The same work helps counsel judge a settlement range and see which records should be preserved and produced.",
+      },
+    ],
+    relatedReading: [
+      { title: "Employment Discrimination", href: "/case-types/employment-discrimination", description: "one employee's back pay and front pay, rather than unpaid hours across a class" },
+      { title: "Wrongful Termination", href: "/case-types/wrongful-termination", description: "earnings lost after the job ended" },
+      { title: "What Personnel Files Add to an Employment Damages Claim", href: "/insights/what-personnel-files-add-to-an-employment-damages-claim" },
+      { title: "How to Read an Opposing Economist's Report", href: "/guides/how-to-read-an-opposing-economists-report" },
+      { title: "Prejudgment Interest in a Damages Claim", href: "/guides/prejudgment-interest-in-damages" },
+    ],
+    sources: refsToSources(["FLSA_207", "FLSA_211", "FLSA_216", "FLSA_255", "FLSA_260", "CFR_29_778", "CFR_29_785", "CFR_29_516", "MT_CLEMENS", "TYSON_BOUAPHAKEO", "COMCAST_BEHREND", "DURAN_US_BANK", "FRCP_23"]),
+  },
 ];
 
 export function getCaseType(slug: string): CaseType | undefined {
   return caseTypes.find((c) => c.slug === slug);
+}
+
+/** The case types that have a page in every state and territory (every entry not marked nationalOnly). */
+export function statePageCaseTypes(): CaseType[] {
+  return caseTypes.filter((c) => !c.nationalOnly);
+}
+
+/** The national case types whose hub lists a pillar: the pillar page links
+ * back to them, since it cannot declare them (see CaseType.nationalOnly). */
+export function nationalCaseTypesForService(serviceSlug: string): CaseType[] {
+  return caseTypes.filter((c) => c.nationalOnly && c.relevantServices.includes(serviceSlug));
 }
 
 // ---------------------------------------------------------------------------
@@ -1552,6 +2005,7 @@ export function caseTypeHubHeading(c: CaseType): string {
 export function caseTypeHubDescription(c: CaseType): string {
   return (
     c.framing?.hubDescription ??
+    c.hubDescription ??
     c.venueFraming?.hubDescription ??
     `${c.name} economic damages: loss components, the records that drive them, and how the present value is built. Plaintiff and defense.`
   );

@@ -79,7 +79,7 @@ async function loadDataModules() {
     appType: "custom",
   });
   const load = (p) => server.ssrLoadModule(p);
-  const [readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates] =
+  const [readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates, caseTypeData] =
     await Promise.all([
       load("/src/data/contentReadiness.ts"),
       load("/src/data/insights.ts"),
@@ -93,9 +93,10 @@ async function loadDataModules() {
       load("/src/data/services.ts"),
       load("/src/data/courts/federal-districts.ts"),
       load("/src/data/serviceCaseTypeStates.ts"),
+      load("/src/data/caseTypes.ts"),
     ]);
   await server.close();
-  return { readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates };
+  return { readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates, caseTypeData };
 }
 
 const states = extractSlugs("states.ts");
@@ -152,9 +153,11 @@ serviceSlugs.forEach((s) => {
   urls.add(`/services/${s}/process`);
   urls.add(`/services/${s}/timeline`);
 });
-caseTypes.forEach((c) => {
-  urls.add(`/case-types/${c}`);
-  states.forEach((st) => urls.add(`/case-types/${c}/${st}`));
+caseTypes.forEach((c) => urls.add(`/case-types/${c}`));
+// Case type x state: every case type except the national ones (nationalOnly in
+// caseTypes.ts), whose state addresses are not pages and answer 404.
+data.caseTypeData.statePageCaseTypes().forEach((c) => {
+  states.forEach((st) => urls.add(`/case-types/${c.slug}/${st}`));
 });
 // Service x case type: only the pairs a pillar declares in services.ts, from
 // the same helper scripts/lib/routes.mjs enumerates (serviceCaseTypePairs()).
@@ -219,7 +222,7 @@ states.forEach((st) => {
 // from. They ride the locations child with the /jurisdictions hub (sectionOf).
 for (const d of data.federal.federalDistricts) urls.add(`/jurisdictions/federal/${d.slug}`);
 
-// Attorney journey pages: 4 stage index pages + 4 stages x every case type (15)
+// Attorney journey pages: 4 stage index pages + 4 stages x every case type
 ["considering", "retaining", "preparing-deposition", "trial"].forEach((stage) => {
   urls.add(`/attorneys/${stage}`);
   caseTypes.forEach((c) => urls.add(`/attorneys/${stage}/${c}`));

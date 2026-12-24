@@ -2083,6 +2083,7 @@ export const guides: Guide[] = [
       { title: "Lost Profits and Commercial Damages", href: "/services/lost-profits-and-commercial-damages" },
       { title: "Intellectual Property Damages", href: "/services/intellectual-property-damages" },
       { title: "Intellectual Property Infringement", href: "/case-types/intellectual-property-infringement" },
+      { title: "Trade Secret and Unfair Competition Cases", href: "/case-types/trade-secret-and-unfair-competition" },
     ],
   },
   // Wave 6 (2026-10-12), editorial batch 6. Written from the economist's
