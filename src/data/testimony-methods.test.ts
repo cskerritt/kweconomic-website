@@ -1,6 +1,8 @@
 import { describe, expect, it } from "vitest";
 import MethodologyExplainer from "@/pages/templates/MethodologyExplainer";
 import { renderRoute, visibleText } from "@/test-utils/markup";
+import Comparison from "@/pages/templates/Comparison";
+import { getComparison } from "./comparisons";
 import { getMethod } from "./methods";
 import { REFERENCES } from "./references";
 
@@ -68,5 +70,35 @@ describe("economic testimony method examples in public HTML", () => {
     }
     expect(text).toContain("convoyed sales separate");
     expect(text).toContain("function together");
+  });
+});
+
+describe("compound rates in the two discount comparisons", () => {
+  const gross = 1.07, growth = 1.05, inflation = 1.03;
+  const rate = (factor: number) => ((factor - 1) * 100).toFixed(4) + "%";
+  const netFactor = gross / growth;
+
+  function page(slug: string) {
+    expect(getComparison(slug)!.dateModified).toBe("2026-12-24");
+    return visibleText(renderRoute(`/compare/${slug}`, "/compare/:slug", Comparison));
+  }
+
+  it("contrasts an exact net factor with the simple subtraction shortcut", () => {
+    const text = page("net-vs-gross-discount-rate");
+    expect(text).toContain("(1 + discount rate) ÷ (1 + growth rate) − 1");
+    expect(text).toContain("Subtracting growth from the discount rate is an approximation");
+    expect(text).toContain(rate(netFactor));
+    expect(1 / netFactor ** 10).toBeCloseTo(growth ** 10 / gross ** 10, 12);
+    expect(1 / netFactor ** 10).toBeGreaterThan(1 / 1.02 ** 10);
+  });
+
+  it("converts yield and growth with the same inflation factor", () => {
+    const text = page("nominal-vs-real-discount-rates");
+    const realYield = gross / inflation, realGrowth = growth / inflation;
+    expect(text).toContain("(1 + nominal yield) ÷ (1 + expected inflation) − 1");
+    expect(text).toContain("(1 + nominal yield) ÷ (1 + nominal growth) − 1");
+    expect(text).toContain("(1 + real yield) ÷ (1 + real growth) − 1");
+    expect(realYield / realGrowth).toBeCloseTo(netFactor, 12);
+    for (const factor of [realYield, realGrowth, netFactor]) expect(text).toContain(rate(factor));
   });
 });

@@ -388,14 +388,14 @@ export const comparisons: Comparison[] = [
     slug: "net-vs-gross-discount-rate",
     title: "Net vs. Gross Discount Rate",
     answer:
-      "A net rate, discount less growth, applies to constant dollars; a gross rate discounts a nominally grown stream; consistent inputs give the same present value.",
+      "A net discount rate combines growth and discounting in one step, while a gross discount rate applies to amounts already projected in future dollars.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-24",
     a: {
       label: "Net Discount Rate",
       summary:
-        "A single rate that combines growth and discounting: the difference between the rate at which the loss stream grows and the rate at which future amounts are discounted. It is applied to a loss stated in today's dollars and is the usual presentation where both rates are drawn from the same period.",
+        "A net rate discounts a loss stated at its current amount without a separate growth step. For equal annual compounding periods, the exact rate is (1 + discount rate) ÷ (1 + growth rate) − 1, with both inputs expressed as decimals. Subtracting growth from the discount rate is an approximation.",
       url: "/methods/present-value-and-discounting",
     },
     b: {
@@ -426,7 +426,7 @@ export const comparisons: Comparison[] = [
       {
         question: "Which produces the larger present value?",
         answer:
-          "Neither, if the assumptions are consistent. A net rate of two percent and a gross presentation with five percent growth and seven percent discount give the same result. Differences appear only when the two components are drawn from different periods or bases, which is a consistency problem rather than a presentation choice.",
+          "Both give the same present value if the growth and discount periods match and the calculation keeps full precision. For example, with 5% annual growth and a 7% annual discount rate, the net rate is 1.07 ÷ 1.05 − 1, or about 1.9048%. Using 2% instead would discount the stream too heavily.",
       },
       {
         question: "Does the economist have to use Treasury yields?",
@@ -1072,7 +1072,7 @@ export const comparisons: Comparison[] = [
       "A nominal discount rate includes expected inflation and pairs with nominal growth; a real rate removes it and pairs with real growth; matched pairs agree.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-26",
-    dateModified: "2026-10-26",
+    dateModified: "2026-12-24",
     a: {
       label: "Nominal Discount Rate",
       summary:
@@ -1082,16 +1082,16 @@ export const comparisons: Comparison[] = [
     b: {
       label: "Real Discount Rate",
       summary:
-        "A real discount rate is the return on a safe security after the inflation it will experience is removed. The economist obtains it either by subtracting an inflation measure from the nominal yield or by reading it directly from the yields on inflation-protected government securities, which are quoted in real terms. It is applied to a loss stream stated in the dollars of the valuation date and grown only at the real rate, the part of wage growth that exceeds inflation, so that neither the stream nor the rate carries inflation. The [[/methods/below-market-discount-rate|below-market discount rate]] method describes the real-rate approach as it is argued in the venues that have adopted it.",
+        "A real discount rate measures a return in purchasing power. To convert a nominal yield for an annual projection, calculate (1 + nominal yield) ÷ (1 + expected inflation) − 1, using decimal rates. Apply the same conversion to projected nominal growth. Simply subtracting inflation is an approximation. Inflation-protected securities also provide quoted real yields. The [[/methods/below-market-discount-rate|below-market discount rate]] method describes the real-rate approach as it is argued in the venues that have adopted it.",
       url: "/methods/below-market-discount-rate",
     },
     rows: [
-      { dimension: "What the rate contains", a: "The real return plus the inflation the market expects", b: "The real return alone" },
+      { dimension: "What the rate contains", a: "The real return compounded with expected inflation", b: "The real return alone" },
       { dimension: "The loss stream it pairs with", a: "Future-year dollars, grown at a nominal rate", b: "Valuation-date dollars, grown at a real rate" },
-      { dimension: "Where the rate is read", a: "Published par yields on government securities", b: "Inflation-protected security yields, or nominal yields less an inflation measure" },
+      { dimension: "Where the rate is read", a: "Published par yields on government securities", b: "Inflation-protected security yields or nominal yields converted to real terms" },
       { dimension: "What the report has to show", a: "That the growth rate carries the same inflation the yield does", b: "That inflation was removed from both the stream and the rate in the same way" },
       { dimension: "The usual error", a: "A nominal yield applied to a stream grown at a real rate, which discounts away inflation the stream never had", b: "A real rate applied to a stream grown at a nominal rate, which leaves inflation in the stream and not in the rate" },
-      { dimension: "Relation to the net discount rate", a: "The net rate is the nominal yield less nominal growth", b: "The net rate is the real yield less real growth, and the two nets are the same number when the inflation measure is the same" },
+      { dimension: "Relation to the net discount rate", a: "(1 + nominal yield) ÷ (1 + nominal growth) − 1", b: "(1 + real yield) ÷ (1 + real growth) − 1" },
       { dimension: "Where each is the convention", a: "The usual presentation in federal practice and most state courts", b: "Directed or preferred in some venues, and the form in which the below-market debate is argued" },
     ],
     whenUseA:
@@ -1099,7 +1099,7 @@ export const comparisons: Comparison[] = [
     whenUseB:
       "The real presentation is the method where the venue directs it or where the parties argue the discount rate as a real rate, which is how the below-market debate has been framed in the venues that adopted it. It fits a report with one loss stream, or several that grow at about the same real rate, because a single real rate net of a single real growth rate states the whole relationship in one number and the inflation forecast drops out of the dispute. It is also the natural form when the rate is read from inflation-protected securities, whose yields are quoted in real terms and need no inflation adjustment, and in a [[/case-types/wrongful-death/new-jersey|wrongful death matter venued in New Jersey]], or anywhere counsel wants the inflation assumption out of the cross-examination, the real presentation puts it there, provided the growth rate was converted to real terms on the same basis.",
     overlap:
-      "The two rates are one rate stated two ways, and the choice between them changes the presentation, not the present value, so long as the growth rate is stated in the same terms. A nominal yield that embeds a given expected inflation, applied to a stream grown at a nominal rate that embeds the same inflation, gives exactly the present value that the corresponding real yield gives when applied to the same stream grown at the real growth rate; the inflation cancels in the first case and was never there in the second. What the economist controls is the match. The report says which convention it uses, shows that the growth rate and the discount rate were drawn on that basis, states the inflation measure where one was used to convert a nominal series to real terms, and applies the same convention to every stream and to both the but-for and the post-event schedules. The [[/compare/net-vs-gross-discount-rate|net versus gross discount rate]] comparison explains the related choice between showing the two rates separately and showing only their difference, and the [[/compare/present-value-vs-total-offset|present value versus total offset]] comparison explains the convention under which the two are assumed to cancel entirely; both of those questions can be asked in either nominal or real terms, and the answer does not change.",
+      "The two rates are one rate stated two ways, and the choice between them changes the presentation, not the present value, so long as the growth rate is stated in the same terms. A nominal yield that embeds a given expected inflation, applied to a stream grown at a nominal rate that embeds the same inflation, gives exactly the present value that the corresponding real yield gives when applied to the same stream grown at the real growth rate; the inflation cancels in the first case and was never there in the second. For example, with a 7% annual nominal yield, 5% annual nominal growth and 3% expected inflation, the corresponding real rates are approximately 3.8835% and 1.9417%. Using unrounded rates gives the same net rate of about 1.9048% under either convention. The report says which convention it uses, shows that the growth rate and the discount rate were drawn on that basis, states the inflation measure where one was used to convert a nominal series to real terms, and applies the same convention to every stream and to both the but-for and the post-event schedules. The [[/compare/net-vs-gross-discount-rate|net versus gross discount rate]] comparison explains the related choice between showing the two rates separately and showing their combined effect as a net rate, and the [[/compare/present-value-vs-total-offset|present value versus total offset]] comparison explains the convention under which the two are assumed to cancel entirely; both of those questions can be asked in either nominal or real terms, and the answer does not change.",
     faqs: [
       {
         question: "Can a report pair a nominal growth rate with a real discount rate?",
@@ -1121,7 +1121,7 @@ export const comparisons: Comparison[] = [
     related: [
       { title: "Present Value and Discounting", href: "/methods/present-value-and-discounting", description: "The general mechanic and the choice of rates." },
       { title: "Below-Market Discount Rate", href: "/methods/below-market-discount-rate", description: "The real-rate approach and where it is argued." },
-      { title: "Net vs. Gross Discount Rate", href: "/compare/net-vs-gross-discount-rate", description: "Showing the two rates separately or only their difference." },
+      { title: "Net vs. Gross Discount Rate", href: "/compare/net-vs-gross-discount-rate", description: "Showing the rates separately or combining them in a net rate." },
     ],
   },
   // Wave 9 (2026-11-30), editorial batch 9: the two claims a death can give
