@@ -158,6 +158,14 @@ for (const hub of HUBS) {
   });
 }
 
+describe("economic testimony guide entry points", () => {
+  it("links the service and attorney hubs to the guide's issue list", () => {
+    for (const html of [render("/services", ServicesHub), render("/attorneys", AttorneysHubPage)]) {
+      expect(html).toContain('href="/knowledge/expert-witness-testimony-guide#testimony-topics"');
+    }
+  });
+});
+
 describe("service discovery before hydration", () => {
   const html = render("/services", ServicesHub);
   const hero = withoutJsonLd(html).match(/<section\b[^>]*>([^]*?)<\/section>/)?.[1] ?? "";

@@ -1,5 +1,6 @@
 import type { Faq, Source } from "./types";
 import { refsToSources } from "./references";
+import { testimonyGroups, type TestimonyGroup } from "./testimonyTopics";
 
 export interface KnowledgeSection {
   heading: string;
@@ -18,6 +19,7 @@ export interface KnowledgeGuide {
   /** Lift-able summary rendered as a list under the byline. */
   keyPoints?: string[];
   sections: KnowledgeSection[];
+  testimonyGroups?: TestimonyGroup[];
   /** Rendered by FAQBlock and emitted as FAQPage JSON-LD. Plain text, no link markers. */
   faqs?: Faq[];
   /** Registry-backed references, rendered by SourcesBlock at the foot of the guide. */
@@ -139,18 +141,18 @@ Finally, look for what is missing. Undocumented promotions, benefits added on to
     sources: refsToSources(["FRE_702", "DAUBERT", "KUMHO_TIRE", "GE_JOINER", "FRYE", "FRCP_26", "NAFE_ETHICS"]),
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
-    title: "Expert Witness Testimony Guide",
-    metaTitle: "Economic Expert Witness Testimony Guide",
-    metaDescription: "What an economic expert does in litigation, how Daubert and Frye courts test the testimony, what gets challenged, and how deposition and disclosure work.",
+    dateModified: "2026-12-24",
+    title: "Economic Expert Witness Testimony",
+    metaTitle: "Economic Expert Witness Testimony by Issue",
+    metaDescription: "Match the economic question in your case to the records an expert needs. Compare earnings, future care, lost profits, valuation and rebuttal testimony.",
     keyPoints: [
-      "The economist translates the record and the other experts' opinions into a projected loss and a present value, and does not opine on liability, causation, or medical questions.",
-      "Challenges to economic testimony rarely attack the discipline; they attack inputs the record does not support.",
-      "Most expert testimony is given at deposition, and the transcript is used at trial to impeach any departure from it.",
-      "In federal court the written report is the disclosure: every opinion, its basis, the facts considered, qualifications, prior testimony, and compensation.",
+      "Identify the amount in dispute, the time period and the records behind each figure.",
+      "Separate the economist's calculations from the medical and vocational opinions used as inputs.",
+      "Ask how the result changes if a disputed assumption changes. An overtime schedule or a return-to-work date can affect more than one year of the estimate.",
     ],
     description:
-      "What an economic expert does in litigation, the reliability and general-acceptance admissibility frameworks, what gets challenged in economic testimony, deposition versus trial, disclosure, and how to select an economist.",
+      "An economic expert witness explains how the evidence supports a dollar estimate and how a different assumption would change it. Compare the questions and records behind each type of loss, then see how the expert explains the calculation at deposition or trial.",
+    testimonyGroups,
     sections: [
       {
         heading: "The Role of the Economic Expert",

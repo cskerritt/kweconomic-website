@@ -552,6 +552,13 @@ async function main() {
     h3(k.title);
     p(`URL: ${SITE}/knowledge/${k.slug}`);
     p(k.description);
+    for (const group of k.testimonyGroups ?? []) {
+      p(group.label);
+      for (const topic of group.topics) {
+        p(topic.label + " (" + SITE + "/services/" + topic.service + ")");
+        p(topic.question + " " + topic.evidence);
+      }
+    }
     if (k.sections && k.sections.length) {
       p(`Sections: ${k.sections.map((s) => s.heading).join("; ")}`);
     }

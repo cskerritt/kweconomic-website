@@ -3923,10 +3923,70 @@ What economic damages consist of, how lost earnings, wrongful death losses, hous
 
 Sections: What Economic Damages Are; Lost Earnings and Earning Capacity; Wrongful Death: Support, Consumption, and Household Services; Household Services and Other Non-Wage Losses; Present Value and the Horizon; Commercial Damages and Business Value; Reading and Testing a Damages Report
 
-### Expert Witness Testimony Guide
+### Economic Expert Witness Testimony
 URL: https://kweconomics.com/knowledge/expert-witness-testimony-guide
 
-What an economic expert does in litigation, the reliability and general-acceptance admissibility frameworks, what gets challenged in economic testimony, deposition versus trial, disclosure, and how to select an economist.
+An economic expert witness explains how the evidence supports a dollar estimate and how a different assumption would change it. Compare the questions and records behind each type of loss, then see how the expert explains the calculation at deposition or trial.
+
+Injury and death
+
+Personal injury damages (https://kweconomics.com/services/personal-injury-economic-damages)
+
+Which losses belong in the same schedule? Line up payroll, care costs and unpaid work by date. Check whether a paid aide and a household services estimate cover the same tasks.
+
+Lost earnings and earning capacity (https://kweconomics.com/services/lost-earnings-and-earning-capacity)
+
+What could the person earn after returning to work? Compare pay records before and after the injury. If the return to work is uncertain, use the work options identified in the vocational assessment to show separate outcomes.
+
+Household services (https://kweconomics.com/services/household-services-valuation)
+
+What would it cost to replace unpaid work? List the tasks, time spent and help still needed. Match each task to a local replacement rate and check the result against invoices where available.
+
+Future care costs (https://kweconomics.com/services/life-care-plan-cost-projection)
+
+What is the present value of the care plan? Start with the care team's recommendations and the plan's prices, frequency and replacement intervals. Show how changing the timing affects the total.
+
+Wrongful death (https://kweconomics.com/services/wrongful-death-economic-loss)
+
+What support did the household lose? Use earnings, benefits and household spending records to distinguish family support from personal spending. Show lost household work separately.
+
+Work and family
+
+Employment and wage loss (https://kweconomics.com/services/employment-and-wage-loss-damages)
+
+How did a job change affect pay and benefits? Compare time records, overtime history and benefit plans at both jobs. Separate past shortfalls from future estimates and identify when replacement earnings began.
+
+Divorce and self-employment income (https://kweconomics.com/services/divorce-and-marital-financial-analysis)
+
+What income does a business owner receive? Reconcile tax returns with owner draws, payroll and business expenses. Check whether a payment appears in more than one place.
+
+Business and intellectual property
+
+Lost profits and commercial damages (https://kweconomics.com/services/lost-profits-and-commercial-damages)
+
+What profit would the business have earned? Use orders, sales history and cost records to estimate lost revenue and subtract expenses the business avoided. Identify the period the loss covers.
+
+Business valuation (https://kweconomics.com/services/business-valuation)
+
+What was the ownership interest worth on a particular date? Identify the interest and valuation date. Compare financial statements, ownership agreements and forecasts available at that time.
+
+Intellectual property damages (https://kweconomics.com/services/intellectual-property-damages)
+
+How much of the product's value comes from the disputed feature? Compare product sales, margins and license terms. Identify which differences between the licensed rights and the rights at issue affect the comparison.
+
+Transfer pricing (https://kweconomics.com/services/transfer-pricing-expert-witness)
+
+How does the price between related companies compare with an independent sale? Match intercompany agreements to invoices and actual transactions. Examine what each company did and which independent transactions offer a useful comparison.
+
+Tracing and rebuttal
+
+Forensic accounting and tracing (https://kweconomics.com/services/fraud-and-asset-tracing)
+
+Where did the funds go? Reconcile bank statements, payment records and ledger entries. Trace transfers between accounts before treating a withdrawal as a loss.
+
+Expert rebuttal and report review (https://kweconomics.com/services/expert-rebuttal-and-report-review)
+
+Why do two reports reach different figures? Align the valuation dates and source records. Recalculate one disputed input at a time, such as overtime hours or the discount rate, to show its effect.
 
 Sections: The Role of the Economic Expert; Reliability and General-Acceptance Frameworks; Deposition Versus Trial Testimony; Reports and Disclosure; Selecting an Economist
 

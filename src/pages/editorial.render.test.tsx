@@ -17,7 +17,7 @@ import { comparisons } from "@/data/comparisons";
 import { knowledgeGuides } from "@/data/knowledge";
 import { insightPosts, insightHeadings, getRelatedPosts } from "@/data/insights";
 import { whitePapers } from "@/data/whitePapers";
-import { getServiceBySlug } from "@/data/services";
+import { getServiceBySlug, pillarServices } from "@/data/services";
 import { LEGACY_BRAND_PATTERN } from "@/lib/brand";
 
 // Server renders of the six editorial page types (guides, methods,
@@ -163,6 +163,38 @@ describe("method pages link the pillar services they support", () => {
       expect(types).toEqual(expect.arrayContaining(["Article", "HowTo", "FAQPage", "BreadcrumbList"]));
     });
   }
+});
+
+describe("economic testimony by issue", () => {
+  const guide = knowledgeGuides.find((g) => g.slug === "expert-witness-testimony-guide")!;
+  const html = pages.find((p) => p.page === "knowledge" && p.slug === guide.slug)!.html;
+  const chooser = html.match(/<section aria-labelledby="testimony-topics"[^]*?<\/section>/)?.[0] ?? "";
+
+  it("preserves existing article fragments and links to each issue before hydration", () => {
+    expect(html).toContain('href="#testimony-topics"');
+    expect(html.split('id="testimony-topics"')).toHaveLength(2);
+    expect(html.indexOf(chooser)).toBeLessThan(html.indexOf('id="section-0"'));
+    expect(guide.sections[0]?.heading).toBe("The Role of the Economic Expert");
+    for (const group of guide.testimonyGroups!) {
+      expect(chooser).toContain(`href="#${group.id}"`);
+      expect(html.split(`id="${group.id}"`)).toHaveLength(2);
+    }
+  });
+
+  it("pairs one concrete question and evidence example with each published service", () => {
+    const targets = [...chooser.matchAll(/href="\/services\/([^"]+)"/g)].map((m) => m[1]);
+    expect(targets.sort()).toEqual(pillarServices().map((item) => item.slug).sort());
+    const topics = guide.testimonyGroups!.flatMap((group) => group.topics);
+    expect(new Set(topics.map((topic) => topic.question)).size).toBe(targets.length);
+    for (const topic of topics) {
+      expect(topic.question.endsWith("?")).toBe(true);
+      expect(topic.evidence.trim()).not.toBe("");
+      expect(chooser).toContain(renderToStaticMarkup(topic.question));
+      expect(chooser).toContain(renderToStaticMarkup(topic.evidence));
+    }
+    expect(articleNode(html).description).toBe(guide.description);
+    expect(chooser).not.toMatch(/prejudgment-interest/);
+  });
 });
 
 describe("knowledge guides expose extractable units", () => {
