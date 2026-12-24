@@ -338,7 +338,7 @@ export const wrongfulDeathDamages: JurisdictionTable = {
       id: "how-to-read-the-table",
       heading: "What does a row cover, and what does it leave out?",
       bodyHtml:
-        "<p>A row reports the sources it links and nothing more. Most cite the statute alone, and many statutes leave the arithmetic to the courts, so a row that says the text does not mention a deduction is describing the statute and not predicting how a court would rule. Dollar limits, filing deadlines, and special rules for particular defendants are left out.</p><p>Where the source is an opinion, its year is shown, and the statute it applied may have been amended since. The statutes were read in the states' current codes; court decisions after about 2020 could not be searched in full for every state.</p>",
+        "<p>A row reports the sources it links and nothing more. Most cite the statute alone, and many statutes leave the arithmetic to the courts, so a row that says the text does not mention a deduction is describing the statute and not predicting how a court would rule. Dollar limits, filing deadlines, and special rules for particular defendants are left out.</p><p>Where the source is an opinion, its year is shown, and the statute it applied may have been amended since. The statutes were read in the states' current codes; court decisions after about 2020 were checked for some states only.</p>",
     },
     {
       id: "what-changes-in-the-calculation",

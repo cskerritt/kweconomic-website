@@ -209,7 +209,7 @@ export const prejudgmentInterest: JurisdictionTable = {
       id: "how-to-read-the-table",
       heading: "What does a row cover, and what does it leave out?",
       bodyHtml:
-        "<p>A row states the general rule in the sources it links and no more. Many states have separate sections for particular claims, defendants, or filing dates, and a row that speaks only to contract or only to tort says so. Where a cited opinion quotes a statute, the row reports the statute as the court quoted it on that date, and the text may have been amended since. Opinions issued after about 2020 could not be searched in full for every state.</p><p>Published rates change. Several states reset theirs every quarter, half year, or year, so the table gives the basis of a variable rate and not the current figure. The rate, the starting date, and the damages it applies to are questions for counsel, as is the choice of which state's rule governs.</p>",
+        "<p>A row states the general rule in the sources it links and no more. Many states have separate sections for particular claims, defendants, or filing dates, and a row that speaks only to contract or only to tort says so. Where a cited opinion quotes a statute, the row reports the statute as the court quoted it on that date, and the text may have been amended since. Opinions issued after about 2020 were checked for some states only.</p><p>Published rates change. Several states reset theirs every quarter, half year, or year, so the table gives the basis of a variable rate and not the current figure. The rate, the starting date, and the damages it applies to are questions for counsel, as is the choice of which state's rule governs.</p>",
     },
     {
       id: "what-counsel-gives-the-economist",

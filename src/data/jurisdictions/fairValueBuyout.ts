@@ -216,7 +216,7 @@ export const fairValueBuyout: JurisdictionTable = {
       id: "how-to-read-the-table",
       heading: "What does a row cover, and what does it leave out?",
       bodyHtml:
-        "<p>The rows concern corporations. Limited liability companies and partnerships have their own statutes and agreements. A row marked appraisal rights means the linked sources deal with a shareholder who dissents from a corporate action; unless the row says more, it does not rule out another remedy under a statute or a court's equitable power. The statutes were read as they now stand, but opinions issued after about 2020 could not be searched in full for every state.</p><p>Several states define fair value in the appraisal article without discounts and use the same words, undefined, in the buyout section. The table reports that gap. Whether the definition carries over is a legal question.</p>",
+        "<p>The rows concern corporations. Limited liability companies and partnerships have their own statutes and agreements. A row marked appraisal rights means the linked sources deal with a shareholder who dissents from a corporate action; unless the row says more, it does not rule out another remedy under a statute or a court's equitable power. The statutes were read as they now stand, but opinions issued after about 2020 were checked for some states only.</p><p>Several states define fair value in the appraisal article without discounts and use the same words, undefined, in the buyout section. The table reports that gap. Whether the definition carries over is a legal question.</p>",
     },
     {
       id: "what-the-standard-changes",
