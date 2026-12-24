@@ -34,6 +34,7 @@ import { methods } from "@/data/methods";
 import { states } from "@/data/states";
 import { pillarServices, serviceCaseTypePairs } from "@/data/services";
 import { federalDistricts } from "@/data/courts/federal-districts";
+import { jurisdictionTables } from "@/data/jurisdictions";
 import { placeName } from "@/data/geo-prose.mjs";
 import { knowledgeGuides } from "@/data/knowledge";
 import { insightPosts } from "@/data/insights";
@@ -86,6 +87,7 @@ import GuidesHubPage from "@/pages/hubs/GuidesHubPage";
 import ComparisonsHubPage from "@/pages/hubs/ComparisonsHubPage";
 import MethodsHubPage from "@/pages/hubs/MethodsHubPage";
 import JurisdictionsHubPage from "@/pages/hubs/JurisdictionsHubPage";
+import JurisdictionReference from "@/pages/templates/JurisdictionReference";
 import AttorneysHubPage from "@/pages/hubs/AttorneysHubPage";
 import ExpertProfile from "@/pages/templates/ExpertProfile";
 import ServicePillar from "@/pages/ServicePillar";
@@ -259,6 +261,7 @@ const ROUTES = [
   { route: "/case-types/intellectual-property-infringement/american-samoa", pattern: "/case-types/:typeSlug/:stateSlug", Page: CaseTypeState },
   { route: "/case-types/intellectual-property-infringement/guam", pattern: "/case-types/:typeSlug/:stateSlug", Page: CaseTypeState },
   { route: "/attorneys/trial/intellectual-property-infringement", pattern: "/attorneys/:stage/:caseTypeSlug", Page: JourneyStage },
+  ...jurisdictionTables.slice(0, 1).map((t) => ({ route: `/jurisdictions/${t.slug}`, pattern: "/jurisdictions/:tableSlug", Page: JurisdictionReference })),
   { route: "/jurisdictions/federal/district-of-delaware", pattern: "/jurisdictions/federal/:districtSlug", Page: FederalDistrict },
   { route: "/credentials/forensic-economist", pattern: "/credentials/:slug", Page: CredentialHub },
   { route: "/credentials/forensic-economist/new-jersey", pattern: "/credentials/:credSlug/:stateSlug", Page: CredentialState },

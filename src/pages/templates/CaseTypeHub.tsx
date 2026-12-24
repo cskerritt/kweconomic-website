@@ -7,6 +7,7 @@ import { credentials as allCredentials, type Credential } from "@/data/credentia
 import { retainableExperts } from "@/data/team";
 import { states } from "@/data/states";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import DataTable from "@/components/DataTable";
 import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
 import AuthorByline from "@/components/AuthorByline";
@@ -116,29 +117,7 @@ export default function CaseTypeHub() {
       {caseType.comparison && (
         <section id="comparison" className="mb-8">
           <h2 className="font-serif text-2xl text-navy mb-3">{caseType.comparison.heading}</h2>
-          {/* eslint-disable-next-line jsx-a11y/no-noninteractive-tabindex -- a table that scrolls sideways on a phone must be reachable by keyboard (WCAG 2.1.1), as in Comparison.tsx */}
-          <div className="overflow-x-auto" tabIndex={0} role="region" aria-label={caseType.comparison.heading}>
-            <table className="w-full min-w-[40rem] border border-neutral-200 text-neutral-700">
-              <caption className="sr-only">{caseType.comparison.caption}</caption>
-              <thead className="bg-neutral-50">
-                <tr>
-                  {caseType.comparison.columns.map((col) => (
-                    <th key={col} scope="col" className="text-left align-top p-2 text-navy">{col}</th>
-                  ))}
-                </tr>
-              </thead>
-              <tbody>
-                {caseType.comparison.rows.map((row) => (
-                  <tr key={row.label} className="border-t border-neutral-200">
-                    <th scope="row" className="text-left align-top p-2 font-medium text-navy">{row.label}</th>
-                    {row.cells.map((cell) => (
-                      <td key={cell} className="align-top p-2">{cell}</td>
-                    ))}
-                  </tr>
-                ))}
-              </tbody>
-            </table>
-          </div>
+          <DataTable table={caseType.comparison} />
         </section>
       )}
       <section id="analysis" className="mb-6">

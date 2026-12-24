@@ -7,6 +7,7 @@ import type { Service } from "@/types";
 import PaginateNav from "@/components/PaginateNav";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import NextSteps from "@/components/NextSteps";
+import DataTable from "@/components/DataTable";
 import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
 import AuthorByline from "@/components/AuthorByline";
@@ -29,8 +30,8 @@ export default function MethodologyExplainer() {
     m
       ? {
           // "<name> Method | <brand>" (or the bare name when it already ends in
-          // "Methodology"); scripts/prerender.mjs must mirror this for the shells.
-          title: `${m.name.endsWith("Methodology") ? m.name : `${m.name} Method`} | ${ORG_NAME}`,
+          // "Methodology" or "Model"); scripts/prerender.mjs must mirror this for the shells.
+          title: `${/(Methodology|Model)$/.test(m.name) ? m.name : `${m.name} Method`} | ${ORG_NAME}`,
           description: m.metaDescription,
           canonical: url,
           ogType: "article",
@@ -82,10 +83,24 @@ export default function MethodologyExplainer() {
           </ul>
         </section>
       )}
+      {m.dependsOn && (
+        <section id="depends-on" className="mb-8">
+          <h2 className="font-serif text-2xl text-navy mb-3">{m.dependsOn.heading}</h2>
+          <DataTable table={m.dependsOn} />
+        </section>
+      )}
       <section id="limitations" className="mb-6">
         <h2 className="font-serif text-2xl text-navy mb-2">Limitations</h2>
         <p className="text-neutral-700">{renderTextWithLinks(m.limitations)}</p>
       </section>
+      {m.testedBy && (
+        <section id="what-the-other-side-tests" className="mb-6">
+          <h2 className="font-serif text-2xl text-navy mb-2">What the other side tests</h2>
+          <ul className="list-disc ml-5 text-neutral-700 space-y-1">
+            {m.testedBy.map((t) => <li key={t}>{renderTextWithLinks(t)}</li>)}
+          </ul>
+        </section>
+      )}
       <section id="daubert" className="mb-6">
         <h2 className="font-serif text-2xl text-navy mb-2">Admissibility</h2>
         <p className="text-neutral-700">{renderTextWithLinks(m.admissibilityHistory)}</p>

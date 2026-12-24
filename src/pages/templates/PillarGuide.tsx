@@ -1,6 +1,7 @@
 import { useParams } from "react-router-dom";
 import { guides } from "@/data/guides";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import DataTable from "@/components/DataTable";
 import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
 import AuthorByline from "@/components/AuthorByline";
@@ -60,6 +61,7 @@ export default function PillarGuide() {
           <section key={s.id} id={s.id} className="mb-8">
             <h2 className="font-serif text-2xl text-navy mb-3">{s.heading}</h2>
             <div className="kw-prose" dangerouslySetInnerHTML={{ __html: s.bodyHtml }} />
+            {s.table && <div className="mt-4"><DataTable table={s.table} /></div>}
           </section>
         ))}
 

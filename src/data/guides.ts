@@ -1,4 +1,4 @@
-import type { Faq, Source } from "./types";
+import type { Faq, Source, TableData } from "./types";
 import type { RelatedItem } from "@/components/RelatedContent";
 import { refsToSources } from "./references";
 
@@ -6,6 +6,8 @@ export interface GuideSection {
   id: string;
   heading: string;
   bodyHtml: string;
+  /** A table rendered under the body, with the section heading above both. */
+  table?: TableData;
 }
 
 export interface Guide {
@@ -472,7 +474,7 @@ export const guides: Guide[] = [
       "Federal courts apply the Daubert framework, a reliability-based gatekeeping test that considers testability, peer review, error rate, controlling standards, and general acceptance. State courts vary: many apply Daubert or a close variant, some retain the narrower Frye general-acceptance test, and several use hybrids. For economic testimony the frameworks rarely exclude the discipline; they exclude inputs the record does not support. Attorneys confirm the governing framework against primary sources.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "federal-framework",
@@ -514,11 +516,12 @@ export const guides: Guide[] = [
       {
         question: "Is an economist's discount rate a methodology question or a fact question?",
         answer:
-          "Usually a question of weight for the trier of fact, provided the economist explains the basis. It becomes an admissibility question when the rate has no stated source or is inconsistent with the growth assumption.",
+          "It can be either. Under Rule 702, as amended in 2023, the proponent has to show that it is more likely than not that the opinion rests on sufficient facts and reflects a reliable application of the method, so a court may examine the basis for the rate before the testimony is heard. Once that showing is made, disagreement over the rate goes to weight. A rate with no stated source, or one inconsistent with the growth assumption, is exposed at the first stage.",
       },
     ],
     sources: refsToSources(["DAUBERT", "KUMHO_TIRE", "GE_JOINER", "FRYE", "FRE_702"]),
     related: [
+      { title: "Admissibility Checklist for Lost Profits and Valuation Opinions", href: "/guides/admissibility-checklist-lost-profits-valuation" },
       { title: "Expert Witness Testimony Guide", href: "/knowledge/expert-witness-testimony-guide" },
       { title: "Daubert vs. Frye for Economic Damages Testimony", href: "/insights/daubert-vs-frye-expert-testimony-standards" },
       { title: "Building a Daubert-Ready Economic Damages Report", href: "/white-papers/daubert-ready-economic-damages-report" },
@@ -739,13 +742,80 @@ export const guides: Guide[] = [
       "Lost profits measure what a continuing business would have earned but for the wrongful act over a defined loss period. Lost business value measures what the business or the owner's interest was worth on a valuation date when the act destroyed it. Both rest on projected cash flows, so claiming both for the same period counts the loss twice. This guide explains when each measure applies, where the boundary lies, and how the proof and the discounting differ.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "two-measures",
         heading: "Two measures of the same harm",
         bodyHtml:
           "<p>A business harmed by a breach, a tort, or a fraud can lose profits for a period and then recover, or it can be destroyed. The first harm is measured as <a href=\"/services/lost-profits-and-commercial-damages\">lost profits</a>: the difference between the profits the business would have earned and the profits it did earn, over a loss period, net of avoided costs and mitigation. The second is measured as lost business value: what the business was worth on the date it was destroyed, developed through a <a href=\"/services/business-valuation\">valuation</a> under the standard of value the framework requires. The measures answer different questions, and the choice depends on what happened to the business.</p>",
+      },
+      {
+        id: "which-measure-fits",
+        heading: "Which measure fits which facts?",
+        bodyHtml:
+          "<p>Start with what happened to the business, not with which figure is larger. The table sets the common situations beside the measure that usually fits, the point at which the loss stops, and the overlap to remove. Which remedies the law allows is for counsel. The <a href=\"/compare/lost-profits-vs-business-valuation\">comparison page</a> sets out how the two calculations differ in form.</p>",
+        table: {
+          heading: "Lost profits or lost business value, by situation",
+          caption: "Common commercial losses matched to lost profits or lost business value, with where the loss stops, the evidence that usually decides it, and the overlap to remove",
+          columns: ["What happened", "Measure that usually fits", "Where the loss stops", "Evidence that usually decides it", "Overlap to remove"],
+          rows: [
+            {
+              label: "Business was interrupted and recovered",
+              cells: [
+                "Lost profits",
+                "The date sales returned to the level they would have reached",
+                "Results before and after, and the reasons for the gap",
+                "Sales made up later",
+              ],
+            },
+            {
+              label: "Business declined, then closed",
+              cells: [
+                "Lost profits to the closing date, then value at that date",
+                "The valuation date",
+                "Records that show why it closed, and its value apart from the wrong",
+                "Profits after the valuation date, already inside the value",
+              ],
+            },
+            {
+              label: "Business closed at once or was taken",
+              cells: [
+                "Business value",
+                "The valuation date",
+                "History, forecasts made before the event, and market evidence",
+                "Any separate claim for later profits, and what the assets brought when sold",
+              ],
+            },
+            {
+              label: "Business survives but is permanently smaller",
+              cells: [
+                "Lost profits, or the drop in value",
+                "The end of the projection, or the valuation date",
+                "Whether the change is lasting and what caused it",
+                "The same future years counted in both",
+              ],
+            },
+            {
+              label: "One contract, license, or other asset was lost",
+              cells: [
+                "Profits under it, or its market value",
+                "The end of its term, or the date it was lost",
+                "Its terms, renewal history, and any offers to buy it",
+                "Income from the asset and a price for the asset",
+              ],
+            },
+            {
+              label: "Business never opened",
+              cells: [
+                "Value of the venture, or lost profits if they can be proved",
+                "The valuation date, or the last year the evidence supports",
+                "Signed contracts, comparable start-ups, and financing terms",
+                "Startup spending claimed on top of the profits it would have produced",
+              ],
+            },
+          ],
+        },
       },
       {
         id: "when-lost-profits-applies",
@@ -769,7 +839,7 @@ export const guides: Guide[] = [
         id: "proof",
         heading: "Proof and reasonable certainty",
         bodyHtml:
-          "<p>Most jurisdictions require the fact of a lost profits loss to be proved with reasonable certainty, with more latitude on the amount once the fact is shown. An established business proves the fact from its history; a new business faces a higher bar and proves it from signed contracts, comparable businesses, or pre-dispute performance. A valuation is proved by following the professional standards and grounding the projections in the company's history and market, as the <a href=\"/guides/business-valuation-in-litigation\">business valuation in litigation</a> guide describes. In both cases the report shows the basis for each projection so the trier of fact can weigh it.</p>",
+          "<p>Most jurisdictions require the fact of a lost profits loss to be proved with reasonable certainty, with more latitude on the amount once the fact is shown. An established business proves the fact from its history; a new business has no history to rely on and proves it from signed contracts, comparable businesses, or pre-dispute performance. A valuation is proved by following the professional standards and grounding the projections in the company's history and market, as the <a href=\"/guides/business-valuation-in-litigation\">business valuation in litigation</a> guide describes. In both cases the report shows the basis for each projection so the trier of fact can weigh it.</p>",
       },
       {
         id: "discounting-differences",
@@ -779,6 +849,11 @@ export const guides: Guide[] = [
       },
     ],
     faqs: [
+      {
+        question: "Can the market value of a lost contract be claimed when its profits are too uncertain?",
+        answer:
+          "Some courts allow it. A federal appeals court applying New York law rejected a start-up channel's lost profits as unproven but treated the market value of its lost supply agreements as a separate category of damages that had to be considered on its own evidence. A price a buyer had agreed to pay can support that value, because the buyer has already weighed the uncertainty.",
+      },
       {
         question: "Can a plaintiff choose the larger of the two?",
         answer:
@@ -795,7 +870,7 @@ export const guides: Guide[] = [
           "Possibly, if it can be valued with reasonable certainty from evidence such as investment rounds, comparable transactions, or contracts in hand. The analysis is demanding, and the report addresses the risks the business faced directly.",
       },
     ],
-    sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS", "TREASURY_YIELD", "AAEFE_JLE"]),
+    sources: refsToSources(["SCHONFELD_HILLIARD", "AICPA_SSVS1", "NACVA_STANDARDS", "TREASURY_YIELD", "AAEFE_JLE"]),
     related: [
       { title: "Lost Profits and Commercial Damages", href: "/services/lost-profits-and-commercial-damages" },
       { title: "Lost Profits and But-For Analysis", href: "/methods/lost-profits-but-for-analysis" },
@@ -1407,7 +1482,7 @@ export const guides: Guide[] = [
       "A new or unestablished business can claim lost profits, but it cannot prove them from its own past results, because it has few or none. The economist builds the but-for projection from other evidence: signed contracts and orders, the early-year performance of comparable businesses, industry data for the market the business was entering, the financing the venture attracted and the terms it was offered on, and whatever operating history the business accumulated before or after the event. This guide explains which of those sources carry weight, how the projection is shaped for a business that had not reached steady state, how the risk of failure and the discount rate are handled together, when the right measure is the value of the venture rather than a stream of profits, and where opposing reports on new-business claims go wrong.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-28",
-    dateModified: "2026-09-28",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "why-a-new-business-is-different",
@@ -1551,7 +1626,7 @@ export const guides: Guide[] = [
       "A discount for lack of marketability reduces the indicated value of an ownership interest to reflect that it cannot be converted to cash quickly, at a known price, through an established market. Shares of a closely held company have no exchange to sell on, often carry transfer restrictions, and may wait years for a buyer, and a hypothetical purchaser pays less for them than for an otherwise identical interest that could be sold tomorrow. This guide explains what the discount measures and what it does not, which standards of value permit it and which exclude it, the evidence the economist draws on to size it for the specific interest, how it is kept separate from the discount for lack of control, how it is handled in divorce, shareholder, and damages matters, and where opposing valuations go wrong when they apply it.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "what-the-discount-measures",
@@ -1563,7 +1638,7 @@ export const guides: Guide[] = [
         id: "where-the-standard-of-value-allows-it",
         heading: "Where the standard of value allows it and where it does not",
         bodyHtml:
-          "<p>Whether the discount belongs in the valuation at all depends on the standard of value the law or the agreement imposes, and that is a legal question the <a href=\"/services/business-valuation\">business valuation</a> report takes from counsel rather than decides. Under fair market value, the price a hypothetical willing buyer would pay a hypothetical willing seller, the discount is ordinarily considered, because a real buyer of an illiquid interest would demand it. Under the fair value standard most states apply to dissenting shareholder appraisals and oppression buyouts, the discount is usually excluded, because the departing owner is not a willing seller to an outsider and the remaining owners are not buying a block they cannot sell. The <a href=\"/compare/fair-value-vs-fair-market-value-in-shareholder-disputes\">fair value versus fair market value</a> comparison sets out the two standards in the shareholder setting.</p><p>Divorce courts split. Some treat the marital interest at fair market value and allow the discount; others reason that the owner spouse is keeping the business, not selling it, and exclude a discount for a sale that will not happen; a third group allows it only where a sale is actually contemplated or the restrictions are real. The <a href=\"/compare/fair-market-value-vs-fair-value\">general comparison of the two standards</a> covers the definitions. Where the governing standard is unsettled, the report shows the value with and without the discount, so that the court can apply whichever rule it adopts to a number built for that rule rather than argue the law from a figure built for the other one.</p>",
+          "<p>Whether the discount belongs in the valuation at all depends on the standard of value the law or the agreement imposes, and that is a legal question the <a href=\"/services/business-valuation\">business valuation</a> report takes from counsel rather than decides. Under fair market value, the price a hypothetical willing buyer would pay a hypothetical willing seller, the discount is ordinarily considered, because a real buyer of an illiquid interest would demand it. Under the fair value standard that many statutes set for dissenting shareholder appraisals and oppression buyouts, courts differ. Delaware rejects the discount at the shareholder level in an appraisal, New York can apply it, and New Jersey decides by fairness between the parties. The <a href=\"/compare/fair-value-vs-fair-market-value-in-shareholder-disputes\">fair value versus fair market value</a> comparison sets out the two standards in the shareholder setting.</p><p>Divorce courts split. Some treat the marital interest at fair market value and allow the discount; others reason that the owner spouse is keeping the business, not selling it, and exclude a discount for a sale that will not happen; a third group allows it only where a sale is actually contemplated or the restrictions are real. The <a href=\"/compare/fair-market-value-vs-fair-value\">general comparison of the two standards</a> covers the definitions. Where the governing standard is unsettled, the report shows the value with and without the discount, so that the court can apply whichever rule it adopts to a number built for that rule rather than argue the law from a figure built for the other one.</p>",
       },
       {
         id: "the-evidence-that-sizes-it",
@@ -1581,7 +1656,7 @@ export const guides: Guide[] = [
         id: "the-settings",
         heading: "Divorce, shareholder, and damages settings",
         bodyHtml:
-          "<p>In a <a href=\"/case-types/divorce-and-marital-dissolution\">divorce</a>, the discount is contested because it moves the marital estate directly and because the sale it assumes will usually not occur. The economist states the standard the venue applies, values the interest with and without the discount, and ties the factors to the agreement and the distribution history in the record. Where the business carries personal goodwill, the <a href=\"/guides/goodwill-in-a-divorce-valuation\">goodwill allocation</a> is made before any discount is considered, so that the same illiquidity is not removed twice, once as goodwill that leaves with the owner and once as a discount on what remains.</p><p>In a shareholder dispute venued in a <a href=\"/case-types/partnership-and-shareholder-dispute/new-jersey\">New Jersey</a> court, or in any venue, the fair value standard usually governs and the discount is usually excluded, but a buy-sell agreement that fixed fair market value as its measure can bring it back, and the report presents both figures. In a damages matter, where an owner's interest was destroyed or impaired, the discount enters only if the measure of loss is the value of the interest rather than a stream of lost profits, and the <a href=\"/guides/lost-profits-vs-lost-business-value\">lost profits versus lost business value</a> guide explains how that choice is made. An estate or gift tax valuation applies fair market value by definition and nearly always carries the discount, but that setting lies outside litigation and is noted here only because its case law is the source of much of the evidence the litigation reports rely on.</p>",
+          "<p>In a <a href=\"/case-types/divorce-and-marital-dissolution\">divorce</a>, the discount is contested because it moves the marital estate directly and because the sale it assumes will usually not occur. The economist states the standard the venue applies, values the interest with and without the discount, and ties the factors to the agreement and the distribution history in the record. Where the business carries personal goodwill, the <a href=\"/guides/goodwill-in-a-divorce-valuation\">goodwill allocation</a> is made before any discount is considered, so that the same illiquidity is not removed twice, once as goodwill that leaves with the owner and once as a discount on what remains.</p><p>In a shareholder dispute venued in a <a href=\"/case-types/partnership-and-shareholder-dispute/new-jersey\">New Jersey</a> court, or in any venue, counsel identifies whether fair value governs and whether the discount applies under it. A buy-sell agreement that fixed fair market value as its measure can change the answer, and the report presents both figures. In a damages matter, where an owner's interest was destroyed or impaired, the discount enters only if the measure of loss is the value of the interest rather than a stream of lost profits, and the <a href=\"/guides/lost-profits-vs-lost-business-value\">lost profits versus lost business value</a> guide explains how that choice is made. An estate or gift tax valuation applies fair market value by definition and nearly always carries the discount, but that setting lies outside litigation and is noted here only because its case law is the source of much of the evidence the litigation reports rely on.</p>",
       },
       {
         id: "where-reports-go-wrong",
@@ -1607,7 +1682,7 @@ export const guides: Guide[] = [
           "Usually, because a right of first refusal, a consent requirement, or a bar on transfer to outsiders narrows the pool of buyers and lengthens the wait. A restriction paired with a put right or a buy-sell formula can cut the other way, since it creates a buyer at a stated price, and the report reads the agreement for both effects before sizing the discount.",
       },
     ],
-    sources: refsToSources(["AICPA_SSVS1","NACVA_STANDARDS"]),
+    sources: refsToSources(["AICPA_SSVS1","NACVA_STANDARDS","CAVALIER_HARNETT","SIPKO_KOGER","FRIEDMAN_BEWAY"]),
     related: [
       { title: "Business Valuation", href: "/services/business-valuation" },
       { title: "Fair Value vs. Fair Market Value in Shareholder Disputes", href: "/compare/fair-value-vs-fair-market-value-in-shareholder-disputes" },
@@ -1988,7 +2063,7 @@ export const guides: Guide[] = [
       "Trade secret damages compensate the owner of confidential business information that was acquired, used, or disclosed by improper means. Under the federal Defend Trade Secrets Act and the state statutes modeled on the Uniform Trade Secrets Act, the owner can recover its actual loss and the misappropriator's unjust enrichment to the extent the two do not overlap, or, in place of both, a reasonable royalty for the unauthorized use or disclosure, and exemplary damages of up to twice that award can be added where the misappropriation was willful and malicious. Every measure shares one limit: it runs only for the period the information deserved protection, plus any head start the misappropriator kept over competitors who did the work honestly. This guide explains where trade secret claims are heard, how each measure is built, how the period is set, what a trade secret damages expert does for the owner or the accused party, and where the analysis is contested.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-06",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "what-a-trade-secret-is",
@@ -2077,6 +2152,7 @@ export const guides: Guide[] = [
       "DIVERSITY_1332",
     ]),
     related: [
+      { title: "Head Start Damages", href: "/methods/head-start-damages" },
       { title: "Reasonable Royalty Methodology", href: "/methods/reasonable-royalty-analysis" },
       { title: "Patent Damages Explained", href: "/guides/patent-damages-reasonable-royalty-explained" },
       { title: "Lost Profits vs. Reasonable Royalty", href: "/compare/lost-profits-vs-reasonable-royalty" },
@@ -2716,7 +2792,7 @@ export const guides: Guide[] = [
       "Prejudgment interest is the amount added to a damages award to compensate for the time between the date a loss was suffered and the date of the judgment that pays for it, and it is the mirror image of present value discounting: discounting brings future losses back to the valuation date, and prejudgment interest brings past losses forward to it. Whether it is awarded, from what date, at what rate, and on which elements of the damages are questions of law the venue answers, and counsel identifies the rule; the economist's work is to build the past-loss schedule so that the interest can be applied to it without counting the time value of money twice. This guide explains what prejudgment interest compensates, how past and future losses are treated on each side of the valuation date, who sets the rate and what the economist does with it, where double counting hides, how the past-loss schedule is built, how commercial and employment claims differ, and what each side should expect in the report.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-07",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "what-it-compensates",
@@ -2871,6 +2947,176 @@ export const guides: Guide[] = [
       { title: "Gross vs. Net Earnings", href: "/compare/gross-vs-net-earnings" },
       { title: "Fringe Benefits Valuation", href: "/methods/fringe-benefits-valuation" },
       { title: "Employment and Wage-Loss Damages", href: "/services/employment-and-wage-loss-damages" },
+    ],
+  },
+  // Admissibility checklist (2026-12-24). The one topic on which the site cites
+  // the evidence rule by number (owner decision, 2026-12-24). It adds the 2023
+  // amendment and a requirement-by-requirement table for commercial opinions;
+  // the Daubert and Frye pages own the frameworks themselves.
+  {
+    slug: "admissibility-checklist-lost-profits-valuation",
+    title: "Admissibility Checklist for Lost Profits and Business Valuation Opinions",
+    metaTitle: "Lost Profits Admissibility Checklist",
+    metaDescription:
+      "A checklist that applies each requirement of Rule 702, as amended in 2023, to lost profits models and business valuations, with what the report should show.",
+    tldr:
+      "Under Rule 702 as amended in 2023, the party offering an expert must show the court that it is more likely than not that each requirement is met: a qualified witness, help to the fact finder, sufficient facts or data, reliable methods, and an opinion that reflects a reliable application of those methods to the case. For a lost profits model or a business valuation that means the base period, the projections, the comparables, the causation analysis, and the discount rate each need support that the court can find in the report. The checklist below takes them one at a time.",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    sections: [
+      {
+        id: "what-the-2023-amendment-changed",
+        heading: "What did the 2023 amendment to Rule 702 change?",
+        bodyHtml:
+          "<p>It put the burden and the standard of proof into the text of the rule. The proponent must demonstrate to the court that it is more likely than not that the requirements are met. The amendment also reworded the last requirement, which now asks whether the expert's opinion reflects a reliable application of the principles and methods to the facts of the case.</p><p>The advisory committee explained why. Many courts had held that the sufficiency of an expert's basis and the application of the expert's method were questions of weight for the jury. The committee called those rulings an incorrect application of the rules. It also set limits on its own point. The proponent does not have to prove that the opinion is correct, only that it is reliable. Once the court finds a requirement met, any remaining attack goes to weight, and where experts reach different conclusions because the facts are contested, the rule does not necessarily require the exclusion of either one.</p><p>For the frameworks behind the rule, and for the states that use a general acceptance test, see <a href=\"/guides/federal-vs-state-court-daubert\">Daubert and Frye in federal and state court</a>. This page is about applying the federal text to two kinds of commercial opinion.</p>",
+      },
+      {
+        id: "checklist",
+        heading: "The checklist, requirement by requirement",
+        bodyHtml:
+          "<p>Each row takes one requirement of the rule and asks how a <a href=\"/services/lost-profits-and-commercial-damages\">lost profits</a> model and a <a href=\"/services/business-valuation\">business valuation</a> meet it. The last column says where a reader can look for the answer. Not every item applies to every engagement. If the answer is only in the expert's head, or appears for the first time at the hearing, treat the item as open.</p>",
+        table: {
+          heading: "Rule 702 checklist for lost profits and valuation opinions",
+          caption: "Each Rule 702 requirement applied to a lost profits model and to a business valuation, with where a reader can look",
+          columns: ["Requirement and question", "In a lost profits model", "In a business valuation", "Where a reader can look"],
+          rows: [
+            {
+              label: "Qualified: is this the witness's field?",
+              cells: [
+                "Training and work in projecting revenue and cost, not only knowledge of the industry",
+                "Training in valuation methods and standards for the kind of interest at issue",
+                "Education, publications, and testimony list, with opinions borrowed from others marked as theirs",
+              ],
+            },
+            {
+              label: "Helpful: does it answer the legal question?",
+              cells: [
+                "Net profit over the period and for the wrong that counsel has pleaded",
+                "The standard of value and the date the law or the agreement sets",
+                "Counsel's legal instructions, quoted, with the measure matched to each claim",
+              ],
+            },
+            {
+              label: "Sufficient facts: is the base representative?",
+              cells: [
+                "Several years of results, or a stated reason for a shorter base",
+                "Normalized earnings, with each adjustment tied to a record",
+                "The result with other base periods, and why the chosen one was preferred",
+              ],
+            },
+            {
+              label: "Sufficient facts: who made the projections?",
+              cells: [
+                "Forecasts made before the dispute, tested against history and capacity",
+                "Management's forecast at the valuation date, with its purpose and past accuracy",
+                "What the expert did to test the forecast, beyond receiving it",
+              ],
+            },
+            {
+              label: "Sufficient facts: are the comparables comparable?",
+              cells: [
+                "Yardstick businesses matched on size, market, product, and stage",
+                "Guideline companies and transactions matched on size, growth, margin, and risk",
+                "The selection rule, the candidates rejected, and the differences that remain",
+              ],
+            },
+            {
+              label: "Reliable method: is cause separated from everything else?",
+              cells: [
+                "Other causes of the decline identified, and measured or ruled out",
+                "Value effects of the alleged wrong kept apart from market movement",
+                "A list of the other causes considered and how each was handled",
+              ],
+            },
+            {
+              label: "Reliable method: can someone else repeat it?",
+              cells: [
+                "A named method, such as before-and-after or yardstick, with working files",
+                "Recognized approaches, with a reason for any approach left out",
+                "Formulas, data, and sources sufficient to reproduce each figure",
+              ],
+            },
+            {
+              label: "Reliable application: are avoided costs deducted?",
+              cells: [
+                "Costs that would have risen with the lost sales, tested by account",
+                "Cash flow after the reinvestment and working capital that growth would need",
+                "The classification of each cost and the evidence for the judgment calls",
+              ],
+            },
+            {
+              label: "Reliable application: does the rate fit the cash flow?",
+              cells: [
+                "A rate that reflects the risk of these profits, with risk counted once",
+                "A rate built for the same cash flow, date, and capital structure",
+                "The source of each component, and the result at other supported rates",
+              ],
+            },
+            {
+              label: "Reliable application: is anything counted twice?",
+              cells: [
+                "Profits after the date of a claimed loss of value left out",
+                "A discount or premium not already in the comparables or the rate",
+                "A reconciliation of the schedules, by period and by claim",
+              ],
+            },
+          ],
+        },
+      },
+      {
+        id: "what-courts-have-looked-at",
+        heading: "What have courts looked at in these opinions?",
+        bodyHtml:
+          "<p>Published decisions show the same few faults. The Fifth Circuit set aside an award that rested on the average return of other indoor sports arenas, because the only evidence that they were comparable was common ownership. The Eighth Circuit upheld the exclusion of an economist who assigned the whole of a price difference between two markets to one event when the record showed other causes at work. The Seventh Circuit upheld the exclusion of a growth projection whose author, when asked for his method, pointed to his expertise. California's high court, applying state law, upheld the exclusion of a lost profits opinion that compared a small company with the leaders of its industry.</p><p>Exclusion is not automatic when an input is debatable. The Seventh Circuit reversed the exclusion of an accountant's business interruption opinion where the dispute was over the period used to select a growth rate, and treated that choice as one for cross-examination. That decision came before the 2023 amendment. More recently the Federal Circuit, sitting with all its judges, held that a patent damages expert's reading of license agreements was not based on sufficient facts or data. Counsel should read the two together with the committee note when deciding whether a dispute over data is about weight or admissibility.</p>",
+      },
+      {
+        id: "how-each-side-uses-it",
+        heading: "How do the proponent and the opponent use the checklist?",
+        bodyHtml:
+          "<p>The proponent works through it before the report is served, while records can still be requested and a weak input replaced. For each row, note the page of the report and the exhibit that answers it. An open row is a reason to change the model or narrow the opinion. The same notes become the outline of the response if a motion is filed, because the proponent has to show the court where each requirement is met.</p><p>The opponent works from the other end. Ask first whether the fault goes to a requirement of the rule or only to the persuasiveness of the result. A projection with no source is a different matter from a projection whose source is disputed. Then ask whether correcting the fault would remove the opinion or only change the figure, since a court may allow the rest of an opinion to stand. The guide to <a href=\"/guides/how-to-rebut-an-economic-damages-report\">rebutting a damages report</a> covers the report that answers on the merits, which is needed whether or not a motion succeeds.</p>",
+      },
+      {
+        id: "state-courts",
+        heading: "Does the checklist work in state court?",
+        bodyHtml:
+          "<p>As a method of preparation, yes. As a statement of law, only where the state has adopted the same test. States differ on the framework and on the proof they require for lost profits, which is a separate rule of damages law. Whether a state has taken up the 2023 wording is something to check and not assume. An opinion can be admissible and still fail to prove the loss with reasonable certainty. For businesses without a track record, the <a href=\"/guides/lost-profits-for-a-new-business\">new business guide</a> explains the evidence that takes the place of history. Counsel confirms the governing rule for the court in question.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Who has the burden of proof on a Rule 702 motion?",
+        answer:
+          "The party offering the expert, even though the other side usually files the motion. That party has to show the court that each requirement is more likely than not satisfied. The advisory committee also noted that the rule does not make a court enter a finding on reliability when nobody has objected.",
+      },
+      {
+        question: "Does relying on management's projections make a lost profits opinion inadmissible?",
+        answer:
+          "Not by itself. Evidence rules let an expert use facts supplied by others if experts in the field would reasonably rely on them. The difficulty comes when the expert adopts a forecast without testing it. Comparing the forecast with earlier results, with capacity, with orders in hand, and with what the company told its lenders shows that the expert did independent work.",
+      },
+      {
+        question: "Can a court exclude part of a valuation and allow the rest?",
+        answer:
+          "A court can rule on each opinion separately, so a report should let one be removed without losing the others. If the market approach is struck because the transactions were not comparable, the income approach should stand on its own support. A single blended figure, with weights that are not explained, is harder to rescue than three conclusions shown side by side.",
+      },
+      {
+        question: "Is a Rule 702 challenge the same as an argument that lost profits are speculative?",
+        answer:
+          "They overlap but are decided under different law. One asks whether the witness may give the opinion. The other asks whether the evidence proves the loss with the certainty the governing damages rule requires, and it can be raised after the opinion has been admitted. A well-supported model helps with both, and counsel should prepare for each on its own terms.",
+      },
+      {
+        question: "When should the checklist be run?",
+        answer:
+          "Three times: when the scope is set, so that missing records can be requested; when the draft is complete, so that a weak input can be fixed or dropped; and when the opposing report arrives, so that both reports are judged by the same questions. Running it only after a motion is filed leaves few choices, because the report has already been served.",
+      },
+    ],
+    sources: refsToSources(["FRE_702", "FRE_703", "DAUBERT", "KUMHO_TIRE", "GE_JOINER", "ELEVEN_LINE", "BLUE_DANE", "ZENITH_WHTV", "SARGON", "MANPOWER_ISOP", "ECOFACTOR_GOOGLE"]),
+    related: [
+      { title: "Daubert vs. Frye in Federal and State Court", href: "/guides/federal-vs-state-court-daubert" },
+      { title: "Building a Daubert-Ready Economic Damages Report", href: "/white-papers/daubert-ready-economic-damages-report" },
+      { title: "How to Rebut an Economic Damages Report", href: "/guides/how-to-rebut-an-economic-damages-report" },
+      { title: "Yardstick and Before-and-After Methods", href: "/methods/yardstick-and-before-and-after-methods" },
+      { title: "Expert Rebuttal and Report Review", href: "/services/expert-rebuttal-and-report-review" },
     ],
   },
 ];

@@ -982,7 +982,7 @@ Where the damages concentrate: The valuation date and the standard of value cont
 How the analysis is built: The economist reviews the agreements to identify the valuation date, the standard of value, and any buyout formula, then normalizes the financial statements for owner compensation, related-party transactions, and non-recurring items. The interest is valued using the income, market, and asset approaches as the facts support, with the weighting and any discounts or premiums explained. Where profits were diverted, the report traces the transactions through the ledger and bank records and quantifies the amounts by year. The result is presented as a value or a damages figure tied to the agreements and the records, with the effect of the principal assumptions shown.
 
 Q: Which standard of value applies to a shareholder dispute?
-A: It depends on the claim and the governing framework counsel identifies. Buyout and oppression claims often use a fair value standard, while agreements may specify fair market value or a formula. The economist values the interest under the standard counsel identifies and can show the result under alternatives.
+A: It depends on the claim and the governing framework counsel identifies. An agreement may specify fair market value, fair value, or a formula, and a statute may set the standard where the agreement does not. The economist values the interest under the standard counsel identifies and can show the result under alternatives.
 
 Q: How are owner compensation and perquisites handled?
 A: The economist compares the compensation paid with market compensation for the role and treats the excess, along with personal expenses run through the business, as normalizing adjustments to earnings. The same analysis quantifies diverted profits when that is part of the claim.
@@ -1231,6 +1231,43 @@ A: The law and the court, with counsel instructing the economist on which to com
 
 Q: How does a wage and hour model help an employer before certification?
 A: It replaces a headline number with a tested one. A defense economist can show how many weeks in the class period had any overtime, how the claimed minutes compare with login and access data, whether the pattern is limited to certain sites, and what part of the claim falls outside the limitation period. The same work helps counsel judge a settlement range and see which records should be preserved and produced.
+
+### Acquisition and Earn-Out Dispute
+URL: https://kweconomics.com/case-types/post-acquisition-and-earn-out-dispute
+
+Money can move after a business is sold for three reasons, and a claim is easier to resolve when they are kept apart. A working-capital adjustment asks whether the balance sheet delivered at closing matched the target the parties set. An earn-out asks whether the business reached a result that triggers more of the price. A claim on a representation or warranty asks what difference it made that a statement in the agreement was untrue. The economist computes each on its own terms, for a buyer or for a seller, and shows where the same fact has been claimed under two of them. Which provision governs an item, and who decides it, depends on the agreement and the forum.
+
+What the economic claim consists of: The adjustment is an accounting comparison: closing working capital, debt, and cash, measured the way the agreement prescribes, against an agreed target or estimate. An earn-out claim is the additional payment that would have been due, which means computing revenue, gross profit, or earnings under the contract's definition rather than under ordinary reporting, and then removing the effect of whatever conduct is alleged to have depressed or inflated it. A warranty claim may be measured as the cost of the undisclosed liability, as the amount the indemnity provision makes recoverable, or as the difference between the business as warranted and the business as it was. The last of these is a valuation question at the date of the transaction. Fraud claims, where they are pleaded, can carry a different measure again, and counsel identifies which one applies.
+
+Where the damages concentrate: The most valuable line in the schedule is often the one that decides where an item belongs. Courts in Delaware and New York have read agreements to keep a challenge to the seller's historical accounting out of the adjustment process and to send it to the warranty and indemnity provisions, with their caps and time limits. The result in any case turns on the words of that agreement. For an earn-out, the exposure lies in the operating covenant: some agreements require the buyer to run the business in a stated way, others leave the buyer free, and courts applying Delaware law have declined to imply a duty to maximize the payment that the parties did not write. For a warranty claim, the question is whether the misstatement affected earnings the buyer priced or only a single item. A recurring overstatement of earnings carries through the valuation, while a one-time cost usually does not.
+
+How the analysis is built: The economist begins with a list of disputed items rather than a total. Each item is tied to a provision, an amount, and a source document, and counsel confirms the reading of the agreement to be assumed. Working-capital lines are rebuilt from the ledger and tested in the order of authority the agreement gives to its specific policies, past practice, and general accounting principles. The earn-out metric is reproduced from the buyer's books, reconciled to the statement the buyer issued, and then recalculated without the changes said to be a breach, with ordinary market movements left in. For a warranty claim, the financial statements are corrected as counsel instructs, the valuation the parties used is rerun or an independent valuation is prepared, and the effect is compared with the claimed sum. A final reconciliation removes overlaps, such as a receivable written down in the adjustment and claimed again as a breach.
+
+Price adjustment, earn-out, or warranty claim:
+- Working-capital adjustment - The question it asks: Did the business arrive with the working capital the price assumed?; Who often decides it: An independent accountant named in the agreement, on written submissions; How it is measured: Closing balance against target, under the agreement's accounting principles; What is usually disputed: Reserves, cutoff, inventory, and consistency with past practice
+- Earn-out - The question it asks: Did the business reach the result that triggers further payment, or would it have?; Who often decides it: An accountant on the arithmetic, a court or arbitrator on alleged breaches, as the agreement provides; How it is measured: The contract's own metric, as reported and with the disputed conduct removed; What is usually disputed: Changed operations, allocated costs, and the cause of the shortfall
+- Breach of a representation or warranty - The question it asks: What difference did the inaccurate statement make?; Who often decides it: A court or arbitrator, after any notice and indemnity steps the agreement requires; How it is measured: Indemnifiable cost, or value as warranted less actual value, as counsel instructs; What is usually disputed: Recurring or one-time effect, limits on recovery, and what the price already reflected
+- Fraud in the sale - The question it asks: What did the buyer lose by relying on a false statement?; Who often decides it: A court or arbitrator; How it is measured: The measure the governing law sets, which can differ from the contract measure; What is usually disputed: Whether contractual limits apply, and what the business was truly worth
+
+Records: The purchase agreement with its schedules, accounting principles, sample working-capital calculation, and any amendments; The estimated and final closing statements, objection notices, and supporting workpapers; The target's general ledger, trial balances, and audited or reviewed statements for the years before closing; The buyer's valuation model, investment committee papers, and quality of earnings report; Earn-out statements, post-closing budgets, and records of integration, transferred staff, and shared costs; Notices of claim, escrow releases, insurance recoveries, and the indemnity limits counsel asks to have applied
+
+Q: Can one accounting error support both a price adjustment and a warranty claim?
+A: It may be pleaded both ways, but the money should be counted once. If obsolete inventory was carried at cost, writing it down reduces closing working capital, and the same write-down can appear in a claim that the financial statements were wrong. The economist traces the entry through both calculations and shows the total with the item in one place or the other. Which place is right depends on the agreement.
+
+Q: When does a purchase multiple belong in a warranty damages calculation?
+A: When the evidence shows that the buyer priced the business on earnings and the misstatement would have lowered those earnings year after year. A lost customer that had been reported as current may qualify; an unrecorded invoice usually will not. The economist also checks that the parties did in fact use a multiple, and whether the agreement excludes this form of loss, which is a legal reading that counsel provides.
+
+Q: Is the price paid proof of what the business was worth as warranted?
+A: It is evidence, not an answer. A price may include value the buyer expected to add, the pressure of an auction, or a view of the market that later changed. The economist asks what the business would have been worth had the statement been true, using the information available at closing, and then what it was worth with the facts corrected. The two valuations should share every assumption except the one in dispute.
+
+Q: How is an earn-out measured when the threshold is all or nothing?
+A: The shape of the payment decides how much precision matters. Under a graduated formula, a small change in the metric moves the payment by a small amount. Under a single threshold, the same change can decide whether anything is owed, so the report shows how close the business came and which adjustments carry it across the line. Whether the chance of reaching a threshold can itself be compensated is a question of law.
+
+Q: What if the acquired business was merged into the buyer and no longer keeps separate books?
+A: The metric has to be reconstructed. The economist identifies the customers, products, and staff that came with the acquisition, traces their revenue through the combined ledger, and allocates shared costs only as the agreement allows. Where the records no longer permit a clean answer, the report says so and gives a range. Preserving separate reporting codes from closing onward avoids much of this work.
+
+Q: Can results after closing be used to value the business as of closing?
+A: With care, and subject to the governing law. A later loss does not prove that the business was worth less on the closing date, because the market or the new owner's decisions may explain it. Courts applying New York law have measured general damages at the time of the breach without regard to later events. Subsequent results can still help test whether a forecast made at the time was reasonable, if the forum permits that use.
 
 ## Credentials and Standards
 
@@ -1485,7 +1522,7 @@ Steps:
 5. Test causation for each component of the loss against other events in the period, such as market changes, competition, or management decisions, and exclude losses with other causes
 6. Reduce future lost profits to present value at a rate that reflects the risk of the projected profits, and state the basis for the rate
 
-Limitations: Lost profits for a new or unestablished business rest on projections without a track record and face a higher bar of proof; the report must show the basis for each projection. The but-for scenario is a counterfactual, and a projection that ignores the ordinary risks the business faced overstates the loss. Fixed and variable cost classification drives the result and should be documented from the company's own accounting rather than assumed.
+Limitations: Lost profits for a new or unestablished business rest on projections without a track record, and states differ on how that proof is tested; the report must show the basis for each projection. The but-for scenario is a counterfactual, and a projection that ignores the ordinary risks the business faced overstates the loss. Fixed and variable cost classification drives the result and should be documented from the company's own accounting rather than assumed.
 
 Q: What is the difference between lost revenue and lost profits?
 A: Lost revenue is the sales the business did not make. Lost profits deduct the costs the business would have incurred to make those sales but avoided. Damages are measured in lost profits, which is why the cost analysis matters as much as the revenue projection.
@@ -1838,6 +1875,168 @@ A: Because the horizon measures the years of life remaining from the date the lo
 Q: Does the life table say when the plaintiff will die?
 A: No. It reports the average years remaining for people of that age and sex under the reference year's death rates, and about half of them will live longer than the average and half shorter. The report uses the expectancy as the expected horizon for the streams that run over life, or weights each future year by the probability of surviving to it, and either way presents a statistical expectation rather than a prediction about one person.
 
+### Head Start Damages
+URL: https://kweconomics.com/methods/head-start-damages
+
+Head start damages limit a trade secret award to the time the misappropriation saved. The economist dates the moment the defendant began to benefit, dates the moment it would have reached the same point by honest work or by using information that had become public, and counts only the loss or the gain that falls between the two. A sale made after the second date is outside the window unless the evidence ties it to the advantage gained inside it. Whether the remedy is limited this way is for counsel.
+
+When used: The method applies when the information was, or would have become, available to the defendant by proper means: through reverse engineering, independent development, or a publication or product that disclosed it. It is used in trade secret and unfair competition cases to put an end date on lost profits, on the defendant's gain, and on the term of a reasonable royalty. The trade secret damages guide describes those three measures. This page covers the window that all of them share. The same idea sets the length of an injunction, and courts have described that period as the time it would have taken the defendant to develop the product legitimately, by reverse engineering or by independent development, so an economist should know whether an injunction has already removed part of the advantage.
+
+Steps:
+1. List the secrets separately and take from counsel and the technical witness what each one is, who used it, and in which product or bid
+2. Fix the start of the benefit for each secret, which may be later than the date of the taking: the first use in design, the first quote, or the first sale
+3. Fix the date the information became properly available, if it did, from the publication, the patent record, or the first product that a competitor could take apart
+4. Obtain the honest development time from the technical evidence, and test it against how long the owner took, how long the defendant took, and how long other companies took without the secret
+5. Build the honest path as a schedule of tasks, with the ones that could run in parallel overlapped, so the time saved is the delay to market and not the sum of every task the secret touched
+6. Place the sales, prices, and saved costs on a calendar and keep those inside the window, allowing for orders won inside it and delivered later where the evidence ties the order to the advantage
+7. Remove what the defendant would have sold anyway with its own earlier product, and remove any item already counted as the owner's loss
+8. Report the result month by month at the shortest, the longest, and the most likely window the evidence supports
+
+What the result depends on:
+- Start of the benefit - Where the evidence comes from: First use, first quote, or first sale made with the information; Who supplies it: Fact witnesses and the technical expert; How it moves the result: A later start shortens the window without changing its end
+- Date of proper availability - Where the evidence comes from: Publication, a patent filing that became public, or a product that could be examined; Who supplies it: Technical expert and the public record; How it moves the result: An early public date can end most of the claim
+- Honest development time - Where the evidence comes from: Task schedules, comparable projects, and the defendant's own earlier work; Who supplies it: Technical expert, tested by the economist for consistency with the records; How it moves the result: Usually the largest single driver, because every month carries sales
+- Sales inside the window - Where the evidence comes from: Order and shipment records by month; Who supplies it: Economist; How it moves the result: Counting by order date or by delivery date can move sales across the line
+- Share due to the secret - Where the evidence comes from: Product features, price comparisons, and customer reasons for buying; Who supplies it: Economist, with technical and customer evidence; How it moves the result: Reduces the gain inside the window and does not change its length
+
+Limitations: The method is weakest where nobody can date the honest path. If the secret could not have been found by study of the product and was never made public, there may be no natural end date, and the analysis has to say so. A federal appeals court reviewing a trade secret award accepted that a jury could have concluded the defendant would never have developed a workable product on its own. The opposite failure can also occur: a claim that runs to the date of trial only because the use continued. In another federal appeal the monetary award was set aside because the evidence did not limit the sales to a head start period, and the court said that on remand there had to be proof of when the information became properly accessible and how long the head start lasted. The method also says nothing about covenant claims, whose time limit comes from the contract, or about the value of a secret that was destroyed by disclosure, which is a valuation question.
+
+What the other side tests: Whether the development time came from a technical witness with a reasoned schedule or from the client's estimate; Whether the defendant's own prior work, staff, and licensed technology were credited to the honest path; Whether the time the defendant took with the secret was used as if it were the time needed without it; Whether the claim treats several secrets as one, so that nothing is left if one of them fails; Whether sales after the window were included as follow-on business without evidence that the first order caused the later ones; Whether an injunction already in force had removed part of the advantage, or the claimed period overlaps it
+
+Q: When does the head start clock begin if the defendant prepared for months before selling?
+A: It depends on what the preparation saved. If the information shortened design work, the advantage began to build during design, but the money usually shows up at the first sale the defendant made earlier than it otherwise could have. The economist keeps the two dates apart: one measures time saved, and the other places the sales that the saved time produced.
+
+Q: Is the owner's own development time the right measure of the head start?
+A: Sometimes it is a useful benchmark, but it is not the measure. The owner may have spent years on dead ends, worked with a small team, or started before the supporting technology existed. The question is how long this defendant, or a reasonable competitor, would have needed from its own starting point. The owner's record is one check on that answer, along with other companies' projects.
+
+Q: Can different trade secrets in one case have different head starts?
+A: Yes, and they often should. A pricing file may be stale within a year while a manufacturing process may take longer to work out. The economist builds a window for each secret, then combines them so that a sale covered by two windows is counted once. If the fact finder rejects one secret, its window drops out and the rest of the schedule still stands.
+
+Q: What if the defendant would have entered the market with a weaker product?
+A: Then the comparison is with that product. The economist estimates what the defendant would have sold without the information, at the price and quality it could have offered, and counts only the additional sales or the additional margin. Internal plans, earlier releases, and customer comments made at the time are better evidence for this than either side's view after the lawsuit began.
+
+### Period of Restoration Analysis
+URL: https://kweconomics.com/methods/period-of-restoration-analysis
+
+Period of restoration analysis separates two questions in a business interruption claim: how long recovery should have taken, and what each day of that time was worth. The first is answered from repair or system evidence under the policy wording counsel supplies. The second is answered by the economist with a schedule of lost income by day or week, so the loss can be read at any end date the evidence supports.
+
+When used: The analysis belongs in any business interruption claim in which the closure ran longer than one side says it should have, the business reopened somewhere else, or operations came back in stages. The hub page explains the parts of the loss. This page covers the calendar that all of those parts sit on. It is prepared for the policyholder, for the insurer, or in a claim against whoever caused the shutdown, where the question becomes how long reasonable efforts to recover should have taken. The meaning of the policy's own definition is a question for counsel and the court, and definitions differ. Under one wording a court measured the period by the theoretical time needed to rebuild, although the insured had replaced its space sooner. Another policy counted only the time of actual interruption, and capped it at the time diligent repair would take.
+
+Steps:
+1. Record counsel's instructions: the event, any waiting period, the wording that defines the end of the period, and which property or system has to be restored
+2. Build the actual timeline from permits, contracts, invoices, inspection records, and system logs, with the reason for each gap
+3. Obtain the reasonable timeline from a construction, engineering, or technology witness, using the same milestones as the actual one
+4. Lay the two side by side and sort each difference by cause: financing, a design change, an owner's decision, permitting, supply, or the insurer's handling of the claim
+5. Compute lost income and continuing expenses for each day or week from the event onward, without assuming an end date
+6. Reduce the loss at each stage at which part of the business was operating, or operations had resumed elsewhere, in line with counsel's instruction on partial resumption
+7. Read the cumulative loss at each candidate end date, then apply waiting periods, limits, and any separate recovery extension at the end
+
+What moves the end date, and how each item is handled:
+- The rebuilt premises are larger or better - Question for counsel or another witness: How long like-for-like repair would have taken; What the economist shows: The loss at the like-for-like date, with later weeks listed apart
+- Money to rebuild was late - Question for counsel or another witness: Whether the wording or the law allows time for financing, and who caused the lack of funds; What the economist shows: The weeks tied to financing, as a line that can be kept or removed
+- Permits, codes, or shared property - Question for counsel or another witness: Whether time to satisfy an authority, or to rebuild a larger complex, counts; What the economist shows: The loss with and without that time
+- The business reopened elsewhere - Question for counsel or another witness: Whether resuming operations at another site ends or only reduces the claim; What the economist shows: Income at the new site, its extra cost, and the shortfall that remained
+- Systems returned in stages - Question for counsel or another witness: Which function has to be back for the period to end; What the economist shows: Capacity on each day, matched to transactions and not to a single date
+- Customers returned slowly - Question for counsel or another witness: Whether the policy has a separate provision for the time after reopening; What the economist shows: Sales after the period ends, kept out of the main loss
+
+Limitations: The economist can price time but cannot say how long concrete takes to cure or how fast a server can be rebuilt. Without a witness who can, the end date is an assumption, and the report should call it one. A theoretical period also asks for evidence about something that did not happen, so the reasonable schedule needs the same detail as a real one. The daily loss is not constant either. A claim that multiplies an average week by the number of weeks closed will misstate a seasonal business, and a restaurant's weeks in December are not its weeks in February. Finally, a loss has to be a loss: where a business stopped paying rent and salaries after a fire and never reopened, a Texas appellate court allowed nothing for those expenses.
+
+What the other side tests: Whether the end date was given to the economist, by whom, and in what words; Whether the reasonable schedule describes the property the policy covers or a different and larger project; Whether delay caused by the insured's own choices was separated from delay it could not avoid; Whether the weekly loss follows the season, including weeks that would have been weak in any event; Whether income earned at a temporary site, and sales made up later, were treated as counsel's instruction requires; Whether continuing expenses were in fact paid or owed during each week they are claimed
+
+Q: Who decides how long the repairs should have taken?
+A: A construction, engineering, or technology witness supports the time, and the court or the appraisal panel decides it if the parties disagree. The economist uses that finding. Where two schedules are in evidence, the economist can give the loss under each one, and can point out facts in the financial records that bear on the dates, such as when deposits were paid or staff were called back.
+
+Q: Can the period of restoration end before the business reopens?
+A: It can, where the wording measures the time repairs should take. If diligent work would have finished in June and the doors opened in September, the measured period may stop in June, unless counsel advises that the later delay counts. The reverse is possible too: some wording looks to a theoretical rebuilding time even when the insured found replacement space earlier, with income from the new space taken into account.
+
+Q: How is a partial reopening treated in the loss schedule?
+A: As reduced loss and not as the end of the claim, unless the governing terms say otherwise. The economist records what share of the business could operate on each date, by department, product line, or number of seats, and compares sales at that capacity with what the same days would have produced. Costs that restarted with the partial opening come back into the expense side on the same dates.
+
+Q: What happens to losses after the repairs are finished?
+A: They are listed separately. Some policies have an additional provision for the time it takes customers to come back, and some do not. In a claim against a party that caused the damage, the question is one of causation and proof under tort or contract law. Keeping the later weeks on their own line lets counsel include or leave them out without disturbing the figure for the repair period.
+
+### Extended Home Office Overhead
+URL: https://kweconomics.com/methods/extended-home-office-overhead
+
+Extended home office overhead is the share of a contractor's company-wide office cost assigned to a contract for the days it was delayed. In federal contract cases it is computed with the Eichleay formula, which uses three divisions of the contractor's own billing and overhead records. The formula estimates overhead left unabsorbed. It does not show that office cost rose, which some forums require, so the conditions for using it are tested before the arithmetic is done.
+
+When used: The item arises in construction delay claims, most often when an owner suspends work for a time nobody can predict and the contractor has to stay ready to return. This page covers the calculation and its proof. In appeals from federal contract decisions the formula has been called the only proper method for unabsorbed office overhead once contract work has begun and been interrupted. Where a federal contract was ended before work began, the same court left room for another reasonable allocation. State courts make their own choice, and New York's high court has rejected the formula where nothing showed that the delay increased office cost. Counsel says which rule applies.
+
+Steps:
+1. Confirm the forum's rule and list the conditions it sets, with the evidence and the witness for each one
+2. Establish the overhead pool for the actual contract period from the general ledger, and remove job costs, costs billed directly, and costs the contract or the applicable cost rules disallow
+3. Establish total company billings and the delayed contract's billings for the same period, on the same accounting basis
+4. Divide the contract's billings by total billings, and multiply by the overhead pool, to find the overhead allocable to the contract
+5. Divide that amount by the days of contract performance to find a daily rate
+6. Multiply the daily rate by the days of compensable delay taken from the schedule analysis, after removing concurrent delay
+7. Deduct overhead already recovered through the markup on change orders, where the change paid for the same days
+8. Set the result beside direct evidence of office cost during the delay, such as staff assigned to the job, and explain any difference
+
+What the result depends on:
+- Delay of uncertain length, caused by the owner - What it means: Nobody could tell the contractor when work would resume; If it is wrong or missing: In a federal case the formula is not available for a delay with a known end
+- Standby - What it means: Contract work effectively stopped, and the contractor had to be ready to resume; If it is wrong or missing: Substantial progress on other parts of the contract can defeat the claim
+- Replacement work - What it means: Whether it was impractical to take other work to absorb the overhead; If it is wrong or missing: Evidence that the contractor could have taken it, or lost it for reasons of its own, defeats the claim
+- Overhead pool - What it means: Fixed office cost for the whole contract period; If it is wrong or missing: Job costs left in the pool raise the daily rate and count the same money twice
+- Billings ratio - What it means: The contract's share of all company billings in that period; If it is wrong or missing: Leaving out other revenue assigns too much overhead to the job
+- Days - What it means: Actual days of performance below the line, compensable days of delay above it; If it is wrong or missing: Using the planned duration to find the daily rate overstates it when the job ran long
+
+Limitations: The formula spreads cost by billings, so it treats a dollar billed on a material purchase and a dollar billed on closely supervised labor as if both used the office equally. The formula estimates overhead left unabsorbed. It does not show that office cost rose, which some forums require. That limit is the reasoning behind both the strict conditions in federal cases and the decisions that refuse the formula. It also gives an odd answer for a contractor with one large job, where nearly all overhead is assigned to it whatever the office was doing. A contractor that kept working, or that replaced the suspended job, may have absorbed the overhead in full. A claim for a share of office cost is separate from a claim for profits lost on other jobs, and both cannot be paid for the same idle capacity.
+
+What the other side tests: Whether work continued during the claimed delay, and how the billings in those months compare with the months before; Whether the contractor bid or won other jobs, and whether its bonding limit came from the delay or from its own situation; Whether the end of each delay was known when it began, for example from a stated number of days in the order; Whether the pool contains job supervision, equipment, interest, entertainment, or one-time costs; Whether the billings, the overhead, and the days all cover the same actual performance period; Whether change orders for the same days already paid an overhead markup
+
+Q: What are the three steps of the Eichleay formula?
+A: First, multiply total home office overhead for the contract period by the ratio of this contract's billings to all company billings. Second, divide the answer by the number of days the contract was performed, which gives a daily rate. Third, multiply the daily rate by the days of delay the owner caused. All three steps use the actual performance period, including the delay itself.
+
+Q: Does light work during a suspension end a home office overhead claim?
+A: Not always. The federal appeals court has said that minor tasks during a suspension do not by themselves defeat the claim, but a contractor that went on performing a substantial part of the contract was found not to be on standby. The economist can show what the billings and payroll were in those months. Whether that amount of work was minor is for the tribunal.
+
+Q: Which costs belong in the home office overhead pool?
+A: Costs that support the whole company and cannot be traced to one job, such as executive and accounting salaries, office rent, insurance on the office, and general legal and audit fees. Job supervision and trailers belong to the project. A government contract or a private agreement may exclude further items. The economist lists each account, says whether it was kept or removed, and gives the reason.
+
+Q: Can a subcontractor claim home office overhead for a delay?
+A: That depends on the subcontract, the prime contract, and the forum. If counsel advises that the claim is available, the calculation uses the subcontractor's own billings, overhead, and performance days, not the prime contractor's. The records are often thinner, so a review of which months the subcontractor was actually needed on site is a sensible first step.
+
+### Time Records Damages Model
+URL: https://kweconomics.com/methods/time-records-damages-model
+
+A time records damages model is a database that puts each employee's recorded time and pay for each workweek on one row, applies the pay rules counsel supplies, and reports what was owed and not paid. Its strength is that every total can be traced back to a person, a week, and a punch. Its weakness is that it can only see time that left a record, so the model has to show what it assumed about the rest.
+
+When used: The model is used in a wage and hour class action where punches, schedules, or system logs exist for most of the period, and in smaller employment and wage loss claims where one person's hours are in dispute. The hub page explains the types of claim. This page explains how the records become a calculation. The unit is the workweek, because federal overtime is measured one week at a time and hours cannot be averaged over two. Under federal rules an employer has to keep hours worked each workday and each workweek for covered employees. If it did not, the employees may prove the amount by just and reasonable inference and the employer may answer with its own evidence, so the model has to keep recorded hours and inferred hours apart.
+
+Steps:
+1. Obtain punch, payroll, schedule, and personnel files in native form with a common employee number, and write down what each field means
+2. Test completeness: count employees and weeks in each file, reconcile total pay to the payroll register, and list the gaps
+3. Clean by written rule and not by hand, covering missing punches, duplicates, overnight shifts, time zones, and edits, and count the records each rule touches
+4. Set the workweek and shift boundaries the employer used, then compute hours for each day and week before any rounding, meal deduction, or adjustment
+5. Apply each disputed rule as a switch: rounding, automatic meal deductions, time before and after the shift, and short breaks
+6. Compute the regular rate for the week by dividing the pay that counts toward it by the hours it covers, using counsel's list of pay codes
+7. Price the unpaid hours, credit what was paid for them, and keep each claim in its own column so that two theories do not pay for one hour
+8. Check the output by hand for a random set of employees and weeks, then total by person, location, job, and period
+
+What the result depends on:
+- Rounded or exact punches - What decides it: Federal rules accept rounding only if it does not underpay employees over time; state law may differ; How its effect is shown: Total minutes gained and lost by each employee, not only the class average
+- Automatic meal deductions - What decides it: Whether the employee was fully relieved of duty during the meal; How its effect is shown: Hours with the deduction kept, removed, and removed only where activity was recorded
+- Time outside the punches - What decides it: Whether the activity was work, a legal question, and how long it took, a factual one; How its effect is shown: Minutes between the first or last system activity and the punch, by shift
+- Small amounts of time - What decides it: Whether the time was too brief and irregular to record, as counsel instructs; How its effect is shown: The result with and without periods under a stated length
+- Pay in the regular rate - What decides it: Which bonuses, commissions, and differentials count under the governing law; How its effect is shown: The rate and the premium recomputed with each disputed code in and out
+- Missing weeks - What decides it: Whether the records were never made or were lost, and what evidence fills the gap; How its effect is shown: Recorded and estimated amounts in separate totals, with the basis for the estimate
+
+Limitations: A punch shows when someone touched a clock. It does not show work done before that, and it does not prove that everyone still clocked in was working. A login may come from an automatic process or a shared account. Records also reflect habits: supervisors may correct missed punches with a standard shift time, which makes a week look regular when it was not. An average carried from good weeks to missing ones assumes the missing weeks were similar, and records often go missing when a site is busy, closing, or changing systems. The model also cannot decide the law. It can say how many shifts had a recorded meal shorter than a stated length, but not whether the meal was lawfully provided. When little of the period was recorded, a sample or survey may be needed, with its own design and proof.
+
+What the other side tests: Whether the cleaning rules were set before the results were seen, and what the total would be without each one; Whether hours paid in the model reconcile to the payroll register for the same weeks; Whether edits were assumed to be wrong, or correct, without looking at who made them and why; Whether estimated weeks are reported separately and drawn from similar people and periods; Whether a few locations, supervisors, or job titles produce most of the unpaid time; Whether the other side can run the same files through the same rules and get the same answer
+
+Q: What is the first check on a time records damages model?
+A: Reconciliation. Before any violation is counted, the hours and dollars the model says were paid should match the payroll register for the same people and weeks. If they do not, records are missing, duplicated, or misread, and every later figure inherits the error. A short table of what matched, what did not, and why gives both sides a common starting point.
+
+Q: How does the model test whether time clock rounding was neutral?
+A: It computes each shift twice, once from the exact punch and once from the rounded one, and adds the difference for each employee over the whole period. Gains and losses that come close to canceling point one way, and a pattern in which most people lose a little every day points the other. Attendance rules matter as well, since a penalty for late arrival pushes punches to one side of the rounding line.
+
+Q: Should edited punches be included or excluded?
+A: Neither by default. Many edits fix a forgotten punch and make the record more accurate. The economist compares original and edited values, groups the edits by editor, reason, and direction, and looks for patterns such as a supervisor who regularly moves clock-out times earlier. The model can then be run on the original and on the edited data, which shows how much of the claim depends on the answer.
+
+Q: Can the same model be used by the employer's economist?
+A: Yes, and often the two sides start from the same files. The defense economist may accept the structure and change the rules: a different list of pay codes, a longer allowance before a gap counts as work, or credit for paid breaks. When both experts use one reconciled data set, their difference comes down to a few stated choices, which is easier for a mediator or a court to resolve.
+
 ## Guides for Attorneys
 
 ### What Is a Forensic Economist?
@@ -1947,7 +2146,7 @@ Q: Do all federal courts apply the framework identically?
 A: The framework is uniform, but application varies by circuit and by trial judge. Prior decisions in the same district and circuit on economic testimony are informative for preparation.
 
 Q: Is an economist's discount rate a methodology question or a fact question?
-A: Usually a question of weight for the trier of fact, provided the economist explains the basis. It becomes an admissibility question when the rate has no stated source or is inconsistent with the growth assumption.
+A: It can be either. Under Rule 702, as amended in 2023, the proponent has to show that it is more likely than not that the opinion rests on sufficient facts and reflects a reliable application of the method, so a court may examine the basis for the rate before the testimony is heard. Once that showing is made, disagreement over the rate goes to weight. A rate with no stated source, or one inconsistent with the growth assumption, is exposed at the first stage.
 
 ### When Do You Need an Economic Expert?
 URL: https://kweconomics.com/guides/when-do-you-need-an-economic-expert
@@ -2002,7 +2201,18 @@ URL: https://kweconomics.com/guides/lost-profits-vs-lost-business-value
 
 Lost profits measure what a continuing business would have earned but for the wrongful act over a defined loss period. Lost business value measures what the business or the owner's interest was worth on a valuation date when the act destroyed it. Both rest on projected cash flows, so claiming both for the same period counts the loss twice. This guide explains when each measure applies, where the boundary lies, and how the proof and the discounting differ.
 
-Sections: Two measures of the same harm; When lost profits is the measure; When business value is the measure; The boundary and double recovery; Proof and reasonable certainty; How the discounting differs
+Sections: Two measures of the same harm; Which measure fits which facts?; When lost profits is the measure; When business value is the measure; The boundary and double recovery; Proof and reasonable certainty; How the discounting differs
+
+Lost profits or lost business value, by situation:
+- Business was interrupted and recovered - Measure that usually fits: Lost profits; Where the loss stops: The date sales returned to the level they would have reached; Evidence that usually decides it: Results before and after, and the reasons for the gap; Overlap to remove: Sales made up later
+- Business declined, then closed - Measure that usually fits: Lost profits to the closing date, then value at that date; Where the loss stops: The valuation date; Evidence that usually decides it: Records that show why it closed, and its value apart from the wrong; Overlap to remove: Profits after the valuation date, already inside the value
+- Business closed at once or was taken - Measure that usually fits: Business value; Where the loss stops: The valuation date; Evidence that usually decides it: History, forecasts made before the event, and market evidence; Overlap to remove: Any separate claim for later profits, and what the assets brought when sold
+- Business survives but is permanently smaller - Measure that usually fits: Lost profits, or the drop in value; Where the loss stops: The end of the projection, or the valuation date; Evidence that usually decides it: Whether the change is lasting and what caused it; Overlap to remove: The same future years counted in both
+- One contract, license, or other asset was lost - Measure that usually fits: Profits under it, or its market value; Where the loss stops: The end of its term, or the date it was lost; Evidence that usually decides it: Its terms, renewal history, and any offers to buy it; Overlap to remove: Income from the asset and a price for the asset
+- Business never opened - Measure that usually fits: Value of the venture, or lost profits if they can be proved; Where the loss stops: The valuation date, or the last year the evidence supports; Evidence that usually decides it: Signed contracts, comparable start-ups, and financing terms; Overlap to remove: Startup spending claimed on top of the profits it would have produced
+
+Q: Can the market value of a lost contract be claimed when its profits are too uncertain?
+A: Some courts allow it. A federal appeals court applying New York law rejected a start-up channel's lost profits as unproven but treated the market value of its lost supply agreements as a separate category of damages that had to be considered on its own evidence. A price a buyer had agreed to pay can support that value, because the buyer has already weighed the uncertainty.
 
 Q: Can a plaintiff choose the larger of the two?
 A: The measure follows the facts: whether the business survived or was destroyed. Where the facts are contested, the report can present both measures with the boundary stated, but they cannot be combined for the same period.
@@ -2431,6 +2641,40 @@ A: Yes. The plaintiff who invests the award pays tax on the interest or dividend
 
 Q: Does the economist add a sum for the extra tax on a lump-sum back pay award?
 A: Only where the venue allows it and counsel asks. Several years of back pay received in one year can be taxed in a higher bracket than the wages would have reached year by year, and some courts have allowed an offsetting amount so the plaintiff is not left short by the tax on the award. The economist computes it by comparing the tax on the lump sum with the tax the wages would have borne in each year, applies it to the net award after mitigation, and shows it on its own line.
+
+### Admissibility Checklist for Lost Profits and Business Valuation Opinions
+URL: https://kweconomics.com/guides/admissibility-checklist-lost-profits-valuation
+
+Under Rule 702 as amended in 2023, the party offering an expert must show the court that it is more likely than not that each requirement is met: a qualified witness, help to the fact finder, sufficient facts or data, reliable methods, and an opinion that reflects a reliable application of those methods to the case. For a lost profits model or a business valuation that means the base period, the projections, the comparables, the causation analysis, and the discount rate each need support that the court can find in the report. The checklist below takes them one at a time.
+
+Sections: What did the 2023 amendment to Rule 702 change?; The checklist, requirement by requirement; What have courts looked at in these opinions?; How do the proponent and the opponent use the checklist?; Does the checklist work in state court?
+
+Rule 702 checklist for lost profits and valuation opinions:
+- Qualified: is this the witness's field? - In a lost profits model: Training and work in projecting revenue and cost, not only knowledge of the industry; In a business valuation: Training in valuation methods and standards for the kind of interest at issue; Where a reader can look: Education, publications, and testimony list, with opinions borrowed from others marked as theirs
+- Helpful: does it answer the legal question? - In a lost profits model: Net profit over the period and for the wrong that counsel has pleaded; In a business valuation: The standard of value and the date the law or the agreement sets; Where a reader can look: Counsel's legal instructions, quoted, with the measure matched to each claim
+- Sufficient facts: is the base representative? - In a lost profits model: Several years of results, or a stated reason for a shorter base; In a business valuation: Normalized earnings, with each adjustment tied to a record; Where a reader can look: The result with other base periods, and why the chosen one was preferred
+- Sufficient facts: who made the projections? - In a lost profits model: Forecasts made before the dispute, tested against history and capacity; In a business valuation: Management's forecast at the valuation date, with its purpose and past accuracy; Where a reader can look: What the expert did to test the forecast, beyond receiving it
+- Sufficient facts: are the comparables comparable? - In a lost profits model: Yardstick businesses matched on size, market, product, and stage; In a business valuation: Guideline companies and transactions matched on size, growth, margin, and risk; Where a reader can look: The selection rule, the candidates rejected, and the differences that remain
+- Reliable method: is cause separated from everything else? - In a lost profits model: Other causes of the decline identified, and measured or ruled out; In a business valuation: Value effects of the alleged wrong kept apart from market movement; Where a reader can look: A list of the other causes considered and how each was handled
+- Reliable method: can someone else repeat it? - In a lost profits model: A named method, such as before-and-after or yardstick, with working files; In a business valuation: Recognized approaches, with a reason for any approach left out; Where a reader can look: Formulas, data, and sources sufficient to reproduce each figure
+- Reliable application: are avoided costs deducted? - In a lost profits model: Costs that would have risen with the lost sales, tested by account; In a business valuation: Cash flow after the reinvestment and working capital that growth would need; Where a reader can look: The classification of each cost and the evidence for the judgment calls
+- Reliable application: does the rate fit the cash flow? - In a lost profits model: A rate that reflects the risk of these profits, with risk counted once; In a business valuation: A rate built for the same cash flow, date, and capital structure; Where a reader can look: The source of each component, and the result at other supported rates
+- Reliable application: is anything counted twice? - In a lost profits model: Profits after the date of a claimed loss of value left out; In a business valuation: A discount or premium not already in the comparables or the rate; Where a reader can look: A reconciliation of the schedules, by period and by claim
+
+Q: Who has the burden of proof on a Rule 702 motion?
+A: The party offering the expert, even though the other side usually files the motion. That party has to show the court that each requirement is more likely than not satisfied. The advisory committee also noted that the rule does not make a court enter a finding on reliability when nobody has objected.
+
+Q: Does relying on management's projections make a lost profits opinion inadmissible?
+A: Not by itself. Evidence rules let an expert use facts supplied by others if experts in the field would reasonably rely on them. The difficulty comes when the expert adopts a forecast without testing it. Comparing the forecast with earlier results, with capacity, with orders in hand, and with what the company told its lenders shows that the expert did independent work.
+
+Q: Can a court exclude part of a valuation and allow the rest?
+A: A court can rule on each opinion separately, so a report should let one be removed without losing the others. If the market approach is struck because the transactions were not comparable, the income approach should stand on its own support. A single blended figure, with weights that are not explained, is harder to rescue than three conclusions shown side by side.
+
+Q: Is a Rule 702 challenge the same as an argument that lost profits are speculative?
+A: They overlap but are decided under different law. One asks whether the witness may give the opinion. The other asks whether the evidence proves the loss with the certainty the governing damages rule requires, and it can be raised after the opinion has been admitted. A well-supported model helps with both, and counsel should prepare for each on its own terms.
+
+Q: When should the checklist be run?
+A: Three times: when the scope is set, so that missing records can be requested; when the draft is complete, so that a weak input can be fixed or dropped; and when the opposing report arrives, so that both reports are judged by the same questions. Running it only after a motion is filed leaves few choices, because the report has already been served.
 
 ## Comparisons
 
@@ -3246,6 +3490,17 @@ A: It shows which facts matter. With the number of employees, workweeks, and pay
 Q: Is an economist needed if the payroll records look complete?
 A: Possibly, because complete payroll records show what was paid, not whether every hour was recorded or every payment was included in the overtime rate. The economist can compare the punches with independent system data and recompute a sample of weeks. If the two agree, that is valuable to the defense. If they do not, the comparison shows where the gap lies and whether it is widespread.
 
+#### Considering an Economist for Acquisition and Earn-Out Dispute Cases
+URL: https://kweconomics.com/attorneys/considering/post-acquisition-and-earn-out-dispute
+
+Before asking how large a post-acquisition claim is, find out what kind of claim it is. A buyer unhappy with the closing balance sheet, a seller who missed an earn-out, and a buyer who discovered a misstatement may all describe the problem as an overpayment, yet each may face a different deadline and a different decision maker. An economist helps at this point by sorting the items and putting a rough range on each, so counsel can judge which are worth pursuing and in what order. A small working-capital variance can often be settled between the finance teams. A dispute that reaches the earn-out metric or the valuation behind the price usually cannot.
+
+Q: Is an economist needed if the agreement already names an independent accountant?
+A: Often, but in a different role. The named accountant decides the items the agreement submits. A party may still need its own analyst to prepare the submission, test the other side's figures, and measure whatever falls outside the process, such as a warranty claim. For a dispute limited to a few balance sheet lines, the company's finance team and its accountants may be enough.
+
+Q: What is a quick way to test whether an earn-out claim has value?
+A: Start from the reported metric and ask how much it would have to change to trigger a payment. Then list the decisions said to have caused the shortfall and give each a generous estimate. If the total does not close the gap, the claim is weak however poorly the business was run. If one or two items close it, those are the items to document first.
+
 ### Retaining an Economist (https://kweconomics.com/attorneys/retaining)
 Engaging the economist: scope, conflict check, the records request, and how the report fits with the opinions other experts supply. Pick your case type for a step-by-step retention checklist.
 
@@ -3505,6 +3760,17 @@ A: Punch-level timekeeping with its edit history, payroll by pay period with ear
 
 Q: Should the economist be retained before class certification?
 A: In most class cases, yes. Certification can turn on whether damages, and sometimes hours, can be shown by a method common to the class, and that method has to be more than a promise. The plaintiff's economist explains and tests the model on available data. The defense economist examines whether the pattern really is common and whether the model measures the harm the theory of liability describes.
+
+#### Retaining an Economist for Acquisition and Earn-Out Dispute Cases
+URL: https://kweconomics.com/attorneys/retaining/post-acquisition-and-earn-out-dispute
+
+The engagement should be defined by role before it is defined by scope. An accountant appointed under the agreement as a neutral cannot also advise one of the parties, and an analyst who helps prepare a submission to the neutral may later be asked to testify in court on a warranty claim arising from the same books. Counsel should decide which of these the economist will do and record it in the engagement letter. Access is the second issue. After closing, the buyer holds the ledger, the staff, and the earn-out records, so a seller's economist depends on information rights in the agreement or on discovery, and a buyer's economist should expect every file reviewed to be requested.
+
+Q: Can the company's own auditor act as the economist in a post-acquisition dispute?
+A: Usually another person is the better choice. The auditor may be a fact witness on the very statements in dispute and has independence obligations of its own. The economist can use the audit workpapers if they are produced, and can ask through counsel why a judgment was made, without having to defend that judgment as its author.
+
+Q: What should an instruction letter say about accounting principles?
+A: It should set out the order in which the agreement ranks them: any specific policies in the schedules, the target's past practice, and generally accepted principles. It should also say what to do when they conflict, or tell the economist to compute the item each way. That keeps a legal reading with counsel and lets the arithmetic be reviewed without reopening it.
 
 ### Preparing for Deposition (https://kweconomics.com/attorneys/preparing-deposition)
 Getting the economist and the report ready for deposition. Pick your case type for the assumptions that will be tested, the documents to assemble, and the common attacks.
@@ -3766,6 +4032,17 @@ A: By starting with the design. The witness explains who was in the population, 
 Q: What if some class members have no damages under the model?
 A: The economist should know how many there are and why. A model that uses each person's records will naturally show no loss for some weeks and some people, which can be evidence that it works. Averages need more care, because they can assign a loss to someone who had none. Whether uninjured members affect certification is a legal question, so the witness reports the count and leaves the consequence to the court.
 
+#### Preparing for Deposition for Acquisition and Earn-Out Dispute Cases
+URL: https://kweconomics.com/attorneys/preparing-deposition/post-acquisition-and-earn-out-dispute
+
+Deposition questions in these cases tend to go to cause and to circularity. On an earn-out, the economist will be asked how the effect of a disputed decision was separated from a soft market, a lost customer, or a target that was always ambitious. On a warranty claim, the challenge is whether the valuation assumes what it sets out to prove, by treating the price as the value promised and the later disappointment as the value received. The witness should be able to walk from the ledger to the metric, name the single input that differs between the two valuations, and say which facts were known or knowable at closing.
+
+Q: How does the economist answer the charge that the earn-out target was unrealistic?
+A: By keeping the target and the but-for result apart. The target is what the parties agreed would trigger payment; the economist's task is to estimate what the business would have earned without the disputed conduct. That estimate rests on orders, prices, capacity, and history, not on the target. If it falls short of the target, the report should already say so and show what follows under the formula.
+
+Q: What if the deal model and the economist's valuation disagree?
+A: The difference should be explained before anyone asks. A buyer's model may contain planned savings, financing assumptions, or a strategic premium that does not belong in the value of the business as warranted. The economist lists each departure, its effect, and the reason for it, and shows the damages with the deal model's own inputs so the questioner cannot present that result as something hidden.
+
 ### Trial Testimony (https://kweconomics.com/attorneys/trial)
 Presenting economic damages at trial. Pick your case type for demonstratives, the present value explanation for the fact finder, and rebuttal of the opposing economist.
 
@@ -4026,6 +4303,17 @@ A: From one person to many. The witness calculates a single workweek on a board,
 Q: What happens to the calculation if the jury accepts a lower violation rate?
 A: A well-built model lets the rate be changed without disturbing the rest. The economist can show the damages for each missed break per week or each block of unpaid minutes, and the jury's finding is multiplied through the same weeks and pay rates. Presenting it that way helps both sides, because the outcome then follows from the evidence on frequency rather than from a choice between two totals.
 
+#### Trial Testimony for Acquisition and Earn-Out Dispute Cases
+URL: https://kweconomics.com/attorneys/trial/post-acquisition-and-earn-out-dispute
+
+A judge, jury, or arbitration panel hearing a post-acquisition case has to follow the price as it moves. The clearest exhibit is a bridge that starts at the price paid and shows each claimed change as its own step: the working-capital adjustment, the earn-out, and the warranty loss. If an accountant has already determined one step, the bridge shows it as fixed. If a ruling removes another, the rest should still stand. The economist's testimony explains how large each step is and why. Whether the seller broke a promise, or the buyer ran the business as the agreement required, remains for the evidence and the court.
+
+Q: How can a jury be shown an earn-out that was never reached?
+A: By starting with the formula and the reported result, which are not in dispute. The economist then changes one thing at a time, for example restoring a product line that was withdrawn, and shows the metric after each change with the document that supports it. The jury can see which changes matter, reject any it does not accept, and still know what the formula would pay.
+
+Q: What happens to the damages if the court enforces a cap or excludes a category of loss?
+A: The measured amounts do not change, but the recoverable amount may. The economist keeps the contractual limits in a final step, applied as the court directs, so the ruling can be carried through without a new analysis. Showing the uncapped figure to a jury after such a ruling can cause trouble, so counsel should settle in advance what the exhibit may display.
+
 ## Frequently Asked Questions
 
 URL: https://kweconomics.com/resources/faq
@@ -4034,7 +4322,7 @@ URL: https://kweconomics.com/resources/faq
 A forensic economist measures economic losses for litigation: lost earnings and fringe benefits, the value of household services, the support a decedent would have provided to survivors, the present value of future care costs, lost profits, and the value of a business interest. The analysis is built from the records in the case and published government data, and every assumption is stated so the calculation can be examined and reproduced. The what is a forensic economist guide describes the discipline.
 
 ### What types of matters does a forensic economist handle?
-Economic damages analyses are prepared for personal injury, wrongful death, medical malpractice, motor vehicle, traumatic brain injury, spinal cord injury, workers' compensation, and product liability matters; employment discrimination, wrongful termination, and wage and hour class action claims; and commercial contract, shareholder and partnership, divorce, fraud and embezzlement, business interruption, trade secret and unfair competition, and intellectual property infringement matters, and arm's length analyses are prepared for tax and transfer pricing disputes over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.
+Economic damages analyses are prepared for personal injury, wrongful death, medical malpractice, motor vehicle, traumatic brain injury, spinal cord injury, workers' compensation, and product liability matters; employment discrimination, wrongful termination, and wage and hour class action claims; and commercial contract, shareholder and partnership, divorce, fraud and embezzlement, business interruption, acquisition and earn-out, trade secret and unfair competition, and intellectual property infringement matters, and arm's length analyses are prepared for tax and transfer pricing disputes over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.
 
 ### What records does the economist need?
 For a personal claim: tax returns and W-2 or 1099 forms for several years before the event, pay stubs and employer records, benefit statements, the medical and functional evidence bearing on the ability to work, and the household's account of the services the person performed. A records checklist is provided at retention, and the when to retain guide lists what to send first.

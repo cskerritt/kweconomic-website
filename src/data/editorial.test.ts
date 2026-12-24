@@ -39,7 +39,7 @@ const pageTitles = (): { page: string; title: string }[] => [
   ...guides.map((g) => ({ page: `guides/${g.slug}`, title: `${g.metaTitle ?? g.title} | ${ORG_NAME}` })),
   ...methods.map((m) => ({
     page: `methods/${m.slug}`,
-    title: `${m.name.endsWith("Methodology") ? m.name : `${m.name} Method`} | ${ORG_NAME}`,
+    title: `${/(Methodology|Model)$/.test(m.name) ? m.name : `${m.name} Method`} | ${ORG_NAME}`,
   })),
   ...comparisons.map((c) => ({ page: `compare/${c.slug}`, title: `${c.metaTitle ?? c.title} | ${ORG_NAME}` })),
   ...knowledge.map((k) => ({ page: `knowledge/${k.slug}`, title: `${k.metaTitle ?? k.title} | ${ORG_NAME}` })),
@@ -102,15 +102,19 @@ describe("economics editorial data", () => {
       "capitalization-of-earnings",
       "discounted-cash-flow",
       "earnings-growth-rate-selection",
+      "extended-home-office-overhead",
       "fringe-benefits-valuation",
+      "head-start-damages",
       "household-services-methodology",
       "life-expectancy-tables",
       "lost-profits-but-for-analysis",
       "mitigation-and-offsets",
       "net-discount-rate-sensitivity",
+      "period-of-restoration-analysis",
       "personal-consumption-tables",
       "present-value-and-discounting",
       "reasonable-royalty-analysis",
+      "time-records-damages-model",
       "total-offset-method",
       "transfer-pricing-methods",
       "wage-growth-and-earnings-projection",
@@ -119,6 +123,7 @@ describe("economics editorial data", () => {
     ]));
   it("guides", () =>
     expect(slugs(guides)).toEqual([
+      "admissibility-checklist-lost-profits-valuation",
       "business-valuation-in-litigation",
       "collateral-source-rule-explained",
       "discounts-for-lack-of-marketability",
@@ -255,10 +260,10 @@ describe("author and date signals on every editorial page", () => {
       ...knowledge.map((k) => ({ page: `knowledge/${k.slug}`, ...k })),
       ...whitePapers.map((w) => ({ page: `white-papers/${w.slug}`, ...w })),
     ];
-    // 20 methods, 37 guides, 20 comparisons, 2 knowledge guides, 2 white papers (waves 1 to 10 each added one, two,
+    // 24 methods, 38 guides, 20 comparisons, 2 knowledge guides, 2 white papers (waves 1 to 10 each added one, two,
     // and one; the transfer pricing batch of 2026-10-05 and the intellectual property batch of 2026-10-06 each
     // added one, two, and one).
-    expect(dated.length).toBe(20 + 37 + 20 + 2 + 2);
+    expect(dated.length).toBe(24 + 38 + 20 + 2 + 2);
     for (const x of dated) {
       expect(ROSTER, `${x.page} authorSlug`).toContain(x.authorSlug);
       expect(x.datePublished, `${x.page} datePublished`).toMatch(ISO_DATE);
@@ -279,7 +284,7 @@ describe("author and date signals on every editorial page", () => {
 describe("titles and meta descriptions are written for the SERP", () => {
   it("every editorial <title> is 40-60 characters with the brand suffix", () => {
     const titles = pageTitles();
-    expect(titles.length).toBe(20 + 37 + 20 + 2 + 14 + 2);
+    expect(titles.length).toBe(24 + 38 + 20 + 2 + 14 + 2);
     for (const { page, title } of titles) {
       expect(title.length, `${page}: "${title}" (${title.length})`).toBeLessThanOrEqual(60);
       expect(title.length, `${page}: "${title}" (${title.length})`).toBeGreaterThanOrEqual(40);
@@ -296,7 +301,7 @@ describe("titles and meta descriptions are written for the SERP", () => {
   });
   it("every meta description is a complete written sentence of 110-160 characters (no auto-cut, no markers)", () => {
     const descs = metaDescriptions();
-    expect(descs.length).toBe(20 + 37 + 20 + 2 + 14 + 2);
+    expect(descs.length).toBe(24 + 38 + 20 + 2 + 14 + 2);
     for (const { page, text } of descs) {
       expect(text.length, `${page} (${text.length})`).toBeLessThanOrEqual(160);
       expect(text.length, `${page} (${text.length})`).toBeGreaterThanOrEqual(110);

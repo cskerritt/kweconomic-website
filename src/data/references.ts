@@ -94,6 +94,21 @@ import type { Source, SourceType } from "./types";
  * page is cited. The court of appeals and state opinions link to the
  * Caselaw Access Project, whose metadata confirmed each reporter, first page,
  * court, and decision date. The CISA guide was read on cisa.gov.
+ *
+ * LIVE-CHECK NOTES (2026-12-24, second group of national case-type sources):
+ * the text was fetched that day with curl sending a browser user agent, and the
+ * passages relied on were read in the fetched text, not every opinion from end
+ * to end. Every URL in the group was requested again that day with curl's own
+ * user agent and returned HTTP 200. The opinions link to the Caselaw Access
+ * Project, whose metadata confirmed each reporter, first page, court, and
+ * decision date, except Sipko v. Koger: the Court's opinion was read in full,
+ * and because njcourts.gov returns HTTP 403 to curl the entry links to the
+ * copy kept by the Rutgers Law School library, where the syllabus and the
+ * marketability passages were checked. The statutes and the acquisition
+ * regulation link to the publishers named in their URLs. nysenate.gov and
+ * leginfo.legislature.ca.gov also refused curl, so New York's and New Jersey's
+ * buyout statutes are described only as far as the cited opinions quote or
+ * apply them.
  */
 
 export type ReferenceTier = "verified" | "anchor" | "live-verified";
@@ -1101,6 +1116,281 @@ export const REFERENCES: Record<string, Reference> = {
     "case-law",
     "Fed. R. Civ. P. 23.",
     "https://www.law.cornell.edu/rules/frcp/rule_23",
+  ),
+  // Post-acquisition disputes (live-verified 2026-12-24). A purchase price
+  // true-up is a narrow remedy measured with the accounting principles used
+  // before; a challenge to those principles goes to the warranty provisions.
+  CHICAGO_BRIDGE: R(
+    "CHICAGO_BRIDGE",
+    "live-verified",
+    "case-law",
+    "Chicago Bridge & Iron Co. N.V. v. Westinghouse Electric Co., 166 A.3d 912 (Del. 2017).",
+    "https://static.case.law/a3d/166/html/0912-03.html",
+  ),
+  OSI_SYSTEMS: R(
+    "OSI_SYSTEMS",
+    "live-verified",
+    "case-law",
+    "OSI Systems, Inc. v. Instrumentarium Corp., 892 A.2d 1086 (Del. Ch. 2006).",
+    "https://static.case.law/a2d/892/html/1086-01.html",
+  ),
+  WESTMORELAND_ENTECH: R(
+    "WESTMORELAND_ENTECH",
+    "live-verified",
+    "case-law",
+    "Westmoreland Coal Co. v. Entech, Inc., 100 N.Y.2d 352 (2003).",
+    "https://static.case.law/ny-2d/100/html/0352-01.html",
+  ),
+  // No implied duty to maximize an earn-out the agreement does not impose.
+  WINSHALL_VIACOM: R(
+    "WINSHALL_VIACOM",
+    "live-verified",
+    "case-law",
+    "Winshall v. Viacom International Inc., 76 A.3d 808 (Del. 2013).",
+    "https://static.case.law/a3d/76/html/0808-01.html",
+  ),
+  AIRBORNE_SQUID: R(
+    "AIRBORNE_SQUID",
+    "live-verified",
+    "case-law",
+    "Airborne Health, Inc. v. Squid Soap, LP, 984 A.2d 126 (Del. Ch. 2009).",
+    "https://static.case.law/a2d/984/html/0126-01.html",
+  ),
+  // New York law: value as warranted less true value at the time of the
+  // transaction, without regard to later events.
+  MERRILL_ALLEGHENY: R(
+    "MERRILL_ALLEGHENY",
+    "live-verified",
+    "case-law",
+    "Merrill Lynch & Co. v. Allegheny Energy, Inc., 500 F.3d 171 (2d Cir. 2007).",
+    "https://static.case.law/f3d/500/html/0171-01.html",
+  ),
+  // The price paid is not by itself proof of the value of the business as
+  // represented; a remedy is excluded only by clear contract language.
+  INTERIM_SPHERION: R(
+    "INTERIM_SPHERION",
+    "live-verified",
+    "case-law",
+    "Interim Healthcare, Inc. v. Spherion Corp., 884 A.2d 513 (Del. Super. Ct. 2005).",
+    "https://static.case.law/a2d/884/html/0513-01.html",
+  ),
+  // The fact of damage must be reasonably certain; the amount can be an estimate.
+  SIGA_PHARMATHENE: R(
+    "SIGA_PHARMATHENE",
+    "live-verified",
+    "case-law",
+    "SIGA Technologies, Inc. v. PharmAthene, Inc., 132 A.3d 1108 (Del. 2015).",
+    "https://static.case.law/a3d/132/html/1108-01.html",
+  ),
+  // Shareholder oppression and fair value (live-verified 2026-12-24).
+  // Delaware: no minority or marketability discount at the shareholder level
+  // in an appraisal; the company is valued first, without post-merger events.
+  CAVALIER_HARNETT: R(
+    "CAVALIER_HARNETT",
+    "live-verified",
+    "case-law",
+    "Cavalier Oil Corp. v. Harnett, 564 A.2d 1137 (Del. 1989).",
+    "https://static.case.law/a2d/564/html/1137-01.html",
+  ),
+  // The Court's latest word: a marketability discount turns on fairness and equity, and was refused here.
+  SIPKO_KOGER: R(
+    "SIPKO_KOGER",
+    "live-verified",
+    "case-law",
+    "Sipko v. Koger, Inc., 251 N.J. 162 (2022).",
+    "https://njlaw.rutgers.edu/courts/supreme/a-74-20.opn.pdf",
+  ),
+  // New York: no minority discount in an appraisal or an elected buyout; a
+  // discount for unmarketability may be applied; fault is not a fair value input.
+  FRIEDMAN_BEWAY: R(
+    "FRIEDMAN_BEWAY",
+    "live-verified",
+    "case-law",
+    "Friedman v. Beway Realty Corp., 87 N.Y.2d 161 (1995).",
+    "https://static.case.law/ny-2d/87/html/0161-01.html",
+  ),
+  // The market value of a lost income-producing asset is set at one point in
+  // time by what a buyer would pay for the chance to earn the profits.
+  SCHONFELD_HILLIARD: R(
+    "SCHONFELD_HILLIARD",
+    "live-verified",
+    "case-law",
+    "Schonfeld v. Hilliard, 218 F.3d 164 (2d Cir. 2000).",
+    "https://static.case.law/f3d/218/html/0164-01.html",
+  ),
+  // Construction delay and disruption (live-verified 2026-12-24). The Eichleay
+  // formula's three steps and its strict prerequisites; the formula may not be
+  // modified to fit a contract on which no work began.
+  NICON_US: R(
+    "NICON_US",
+    "live-verified",
+    "case-law",
+    "Nicon, Inc. v. United States, 331 F.3d 878 (Fed. Cir. 2003).",
+    "https://static.case.law/f3d/331/html/0878-01.html",
+  ),
+  // The standby, concurrency, and replacement-work questions in order.
+  PJ_DICK_PRINCIPI: R(
+    "PJ_DICK_PRINCIPI",
+    "live-verified",
+    "case-law",
+    "P.J. Dick Inc. v. Principi, 324 F.3d 1364 (Fed. Cir. 2003).",
+    "https://static.case.law/f3d/324/html/1364-01.html",
+  ),
+  // The formula is the exclusive means where its prerequisites are met; direct
+  // field costs are not overhead.
+  WICKHAM_FISCHER: R(
+    "WICKHAM_FISCHER",
+    "live-verified",
+    "case-law",
+    "Wickham Contracting Co. v. Fischer, 12 F.3d 1574 (Fed. Cir. 1994).",
+    "https://static.case.law/f3d/12/html/1574-01.html",
+  ),
+  ALL_STATE_BOILER: R(
+    "ALL_STATE_BOILER",
+    "live-verified",
+    "case-law",
+    "West v. All State Boiler, Inc., 146 F.3d 1368 (Fed. Cir. 1998).",
+    "https://static.case.law/f3d/146/html/1368-01.html",
+  ),
+  // New York: the formula cannot stand in for proof that overhead increased.
+  BERLEY_NYC: R(
+    "BERLEY_NYC",
+    "live-verified",
+    "case-law",
+    "Berley Industries, Inc. v. City of New York, 45 N.Y.2d 683 (1978).",
+    "https://static.case.law/ny-2d/45/html/0683-01.html",
+  ),
+  // Head start damages (live-verified 2026-12-24). Damages stop when the defendant
+  // would have discovered the secret without the misappropriation.
+  SOKOL_DSC: R(
+    "SOKOL_DSC",
+    "live-verified",
+    "case-law",
+    "Sokol Crystal Products, Inc. v. DSC Communications Corp., 15 F.3d 1427 (7th Cir. 1994).",
+    "https://static.case.law/f3d/15/html/1427-01.html",
+  ),
+  // The award was vacated because the evidence did not limit the covered sales to
+  // a head start period (Texas law).
+  TAOS_RENESAS: R(
+    "TAOS_RENESAS",
+    "live-verified",
+    "case-law",
+    "Texas Advanced Optoelectronic Solutions, Inc. v. Renesas Electronics America, Inc., 895 F.3d 1304 (Fed. Cir. 2018).",
+    "https://static.case.law/f3d/895/html/1304-01.html",
+  ),
+  // Injunction for the time legitimate development would have taken, by reverse
+  // engineering or independent development.
+  K2_HEAD: R(
+    "K2_HEAD",
+    "live-verified",
+    "case-law",
+    "K-2 Ski Co. v. Head Ski Co., 506 F.2d 471 (9th Cir. 1974).",
+    "https://static.case.law/f2d/506/html/0471-01.html",
+  ),
+  WINSTON_3M: R(
+    "WINSTON_3M",
+    "live-verified",
+    "case-law",
+    "Winston Research Corp. v. Minnesota Mining & Manufacturing Co., 350 F.2d 134 (9th Cir. 1965).",
+    "https://static.case.law/f2d/350/html/0134-01.html",
+  ),
+  // Period of restoration (live-verified 2026-12-24). A theoretical, not an actual,
+  // replacement time where the policy says so.
+  BEAUTYTUFT: R(
+    "BEAUTYTUFT",
+    "live-verified",
+    "case-law",
+    "Beautytuft, Inc. v. Factory Insurance Ass'n, 431 F.2d 1122 (6th Cir. 1970).",
+    "https://static.case.law/f2d/431/html/1122-01.html",
+  ),
+  // Quotes a policy computed on the time of actual interruption, capped by the time
+  // diligent repair would take.
+  OMAHA_PAPER: R(
+    "OMAHA_PAPER",
+    "live-verified",
+    "case-law",
+    "Omaha Paper Stock Co. v. Harbor Insurance Co., 596 F.2d 283 (8th Cir. 1979).",
+    "https://static.case.law/f2d/596/html/0283-01.html",
+  ),
+  // No business interruption award for rent and salaries never paid after the fire.
+  LITTLE_JOES: R(
+    "LITTLE_JOES",
+    "live-verified",
+    "case-law",
+    "Royal Indemnity Co. v. Little Joe's Catfish Inn, Inc., 636 S.W.2d 530 (Tex. App. 1982).",
+    "https://static.case.law/sw2d/636/html/0530-01.html",
+  ),
+  // Home office overhead: standby and replacement work.
+  MELKA_MARINE: R(
+    "MELKA_MARINE",
+    "live-verified",
+    "case-law",
+    "Melka Marine, Inc. v. United States, 187 F.3d 1370 (Fed. Cir. 1999).",
+    "https://static.case.law/f3d/187/html/1370-01.html",
+  ),
+  SATELLITE_DALTON: R(
+    "SATELLITE_DALTON",
+    "live-verified",
+    "case-law",
+    "Satellite Electric Co. v. Dalton, 105 F.3d 1418 (Fed. Cir. 1997).",
+    "https://static.case.law/f3d/105/html/1418-01.html",
+  ),
+  FRE_1006: R(
+    "FRE_1006",
+    "live-verified",
+    "case-law",
+    "Fed. R. Evid. 1006 (summaries to prove content).",
+    "https://www.law.cornell.edu/rules/fre/rule_1006",
+  ),
+  // Admissibility of lost profits and valuation opinions (live-verified 2026-12-24).
+  FRE_703: R(
+    "FRE_703",
+    "live-verified",
+    "case-law",
+    "Fed. R. Evid. 703 (bases of an expert's opinion testimony).",
+    "https://www.law.cornell.edu/rules/fre/rule_703",
+  ),
+  // A yardstick needs proof that the businesses compared are closely comparable.
+  ELEVEN_LINE: R(
+    "ELEVEN_LINE",
+    "live-verified",
+    "case-law",
+    "Eleven Line, Inc. v. North Texas State Soccer Ass'n, 213 F.3d 198 (5th Cir. 2000).",
+    "https://static.case.law/f3d/213/html/0198-01.html",
+  ),
+  // A comparison of price declines in two markets, before and after one event (the plaintiffs called it a
+  // before-and-after model), gave the whole difference to that event and was excluded.
+  BLUE_DANE: R(
+    "BLUE_DANE",
+    "live-verified",
+    "case-law",
+    "Blue Dane Simmental Corp. v. American Simmental Ass'n, 178 F.3d 1035 (8th Cir. 1999).",
+    "https://static.case.law/f3d/178/html/1035-01.html",
+  ),
+  // A projection resting on the witness's expertise, with no method shown, was excluded.
+  ZENITH_WHTV: R(
+    "ZENITH_WHTV",
+    "live-verified",
+    "case-law",
+    "Zenith Electronics Corp. v. WH-TV Broadcasting Corp., 395 F.3d 416 (7th Cir. 2005).",
+    "https://static.case.law/f3d/395/html/0416-01.html",
+  ),
+  // California: the trial court as gatekeeper against speculative lost profits testimony,
+  // and the rule for unestablished businesses.
+  SARGON: R(
+    "SARGON",
+    "live-verified",
+    "case-law",
+    "Sargon Enterprises, Inc. v. University of Southern California, 55 Cal. 4th 747 (2012).",
+    "https://static.case.law/cal-4th/55/html/0747-01.html",
+  ),
+  // The choice of base period for a growth rate was a matter for cross-examination.
+  MANPOWER_ISOP: R(
+    "MANPOWER_ISOP",
+    "live-verified",
+    "case-law",
+    "Manpower, Inc. v. Insurance Co. of the State of Pennsylvania, 732 F.3d 796 (7th Cir. 2013).",
+    "https://static.case.law/f3d/732/html/0796-01.html",
   ),
 };
 

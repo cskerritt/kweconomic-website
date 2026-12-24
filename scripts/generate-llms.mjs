@@ -158,6 +158,7 @@ async function main() {
     { federalDistricts },
     { releasedStates },
     { OFFICE_PLACES, OFFICE_LIST },
+    { jurisdictionTables, tableStates, unconfirmedSentence },
   ] = await Promise.all([
     load("/src/data/services.ts"),
     load("/src/data/team.ts"),
@@ -178,6 +179,7 @@ async function main() {
     load("/src/data/courts/federal-districts.ts"),
     load("/src/data/serviceCaseTypeStates.ts"),
     load("/src/lib/brand.ts"),
+    load("/src/data/jurisdictions/index.ts"),
   ]);
 
   await server.close();
@@ -315,6 +317,11 @@ async function main() {
   const h3 = (t) => full.push(`### ${t}`);
   const p = (t) => full.push(t, "");
   const li = (t) => full.push(`- ${t}`);
+  const tableBlock = (t) => {
+    full.push(`${t.heading}:`);
+    for (const row of t.rows) li(`${row.label} - ${row.cells.map((cell, i) => `${t.columns[i + 1]}: ${cell}`).join("; ")}`);
+    full.push("");
+  };
   const faqBlock = (list) => {
     for (const f of list || []) {
       full.push(`Q: ${stripLinkMarkers(f.question)}`);
@@ -441,13 +448,7 @@ async function main() {
     if (c.lossComponents) p(`${headings.components}: ${c.lossComponents}`);
     if (c.damagesExposure) p(`${headings.concentration}: ${c.damagesExposure}`);
     if (c.economicImpact) p(`${headings.method}: ${c.economicImpact}`);
-    if (c.comparison) {
-      full.push(`${c.comparison.heading}:`);
-      for (const row of c.comparison.rows) {
-        li(`${row.label} - ${row.cells.map((cell, i) => `${c.comparison.columns[i + 1]}: ${cell}`).join("; ")}`);
-      }
-      full.push("");
-    }
+    if (c.comparison) tableBlock(c.comparison);
     if (c.records) p(`Records: ${c.records.join("; ")}`);
     faqBlock(c.faqs);
   }
@@ -474,7 +475,9 @@ async function main() {
       m.steps.forEach((step, i) => full.push(`${i + 1}. ${stripLinkMarkers(step)}`));
       full.push("");
     }
+    if (m.dependsOn) tableBlock(m.dependsOn);
     if (m.limitations) p(`Limitations: ${stripLinkMarkers(m.limitations)}`);
+    if (m.testedBy) p(`What the other side tests: ${m.testedBy.map(stripLinkMarkers).join("; ")}`);
     faqBlock(m.faqs);
   }
 
@@ -485,8 +488,26 @@ async function main() {
     p(g.tldr);
     if (g.sections && g.sections.length) {
       p(`Sections: ${g.sections.map((s) => s.heading).join("; ")}`);
+      for (const s of g.sections) if (s.table) tableBlock(s.table);
     }
     faqBlock(g.faqs);
+  }
+
+  if (jurisdictionTables.length) h2("State Reference Tables");
+  for (const t of jurisdictionTables) {
+    h3(t.title);
+    p(`URL: ${SITE}/jurisdictions/${t.slug}`);
+    p(t.tldr);
+    full.push(`${t.tableHeading}:`);
+    for (const row of t.rows) {
+      const name = tableStates.find((s) => s.slug === row.state).name;
+      const cells = row.cells.map((cell, i) => `${t.columns[i]}: ${cell}`).join("; ");
+      li(`${name} - ${cells}; Source: ${row.sources.map((s) => `${s.label} (${s.url})`).join("; ")}; read ${row.readOn}`);
+    }
+    full.push("");
+    const missing = unconfirmedSentence(t);
+    if (missing) p(missing);
+    faqBlock(t.faqs);
   }
 
   h2("Comparisons");

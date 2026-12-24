@@ -1,4 +1,4 @@
-import type { Faq, Source } from "./types";
+import type { Faq, Source, TableData } from "./types";
 import { refsToSources } from "./references";
 
 export interface Methodology {
@@ -15,7 +15,11 @@ export interface Methodology {
   whenUsed: string;
   steps: string[];
   dataSources: string[];
+  /** What the result depends on, rendered as a table under the data sources. */
+  dependsOn?: TableData;
   limitations: string;
+  /** What the other side tests, one line each, rendered as a list after the limitations. */
+  testedBy?: string[];
   admissibilityHistory: string;
   relevantServices: string[];
   faqs: Faq[];
@@ -335,7 +339,7 @@ export const methods: Methodology[] = [
     name: "Lost Profits and But-For Analysis",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-24",
     metaDescription: "Lost profits are but-for profits minus actual profits over a loss period, net of avoided costs and mitigation, tested for causation, and discounted for risk.",
     summary:
       "Lost profits measure the difference between the profits a business would have earned had the wrongful act not occurred and the profits it actually earned or will earn. The economist builds the but-for scenario from the company's own history, its market, and the terms of the disrupted relationship, subtracts actual results and avoided costs, and reduces future losses to present value.",
@@ -356,7 +360,7 @@ export const methods: Methodology[] = [
       "Treasury yields and published cost-of-capital data for the discount rate",
     ],
     limitations:
-      "Lost profits for a new or unestablished business rest on projections without a track record and face a higher bar of proof; the report must show the basis for each projection. The but-for scenario is a counterfactual, and a projection that ignores the ordinary risks the business faced overstates the loss. Fixed and variable cost classification drives the result and should be documented from the company's own accounting rather than assumed.",
+      "Lost profits for a new or unestablished business rest on projections without a track record, and states differ on how that proof is tested; the report must show the basis for each projection. The but-for scenario is a counterfactual, and a projection that ignores the ordinary risks the business faced overstates the loss. Fixed and variable cost classification drives the result and should be documented from the company's own accounting rather than assumed.",
     admissibilityHistory:
       "Lost profits methodology using before-and-after and yardstick approaches is well established in commercial litigation. Reports are excluded when the projection has no foundation in the company's history or market, when avoided costs are not deducted, or when the expert assumes causation rather than analyzing it. Reasonable certainty is the standard most jurisdictions apply to the fact of loss, with more latitude on the amount once the fact is shown.",
     relevantServices: ["lost-profits-and-commercial-damages", "business-valuation", "expert-rebuttal-and-report-review"],
@@ -1083,6 +1087,467 @@ export const methods: Methodology[] = [
       },
     ],
     sources: refsToSources(["NCHS_LIFE_TABLES","CDC_LIFE_TABLES","SKOOG_CIECKA_KRUEGER_2011"]),
+  },
+  // Methods behind the national case types (2026-12-24). Each page deepens the
+  // measurement its case-type hub describes and links back to it. The table
+  // states what the result depends on, and `testedBy` what the opposing side
+  // examines. Rules come from the opened sources in the References block.
+  {
+    slug: "head-start-damages",
+    name: "Head Start Damages",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    metaDescription:
+      "How head start damages are measured in a trade secret case: the start date, the time an honest competitor needed, the sales inside the window, and the limits.",
+    summary:
+      "Head start damages limit a trade secret award to the time the misappropriation saved. The economist dates the moment the defendant began to benefit, dates the moment it would have reached the same point by honest work or by using information that had become public, and counts only the loss or the gain that falls between the two. A sale made after the second date is outside the window unless the evidence ties it to the advantage gained inside it. Whether the remedy is limited this way is for counsel.",
+    whenUsed:
+      "The method applies when the information was, or would have become, available to the defendant by proper means: through reverse engineering, independent development, or a publication or product that disclosed it. It is used in [[/case-types/trade-secret-and-unfair-competition|trade secret and unfair competition]] cases to put an end date on lost profits, on the defendant's gain, and on the term of a [[/methods/reasonable-royalty-analysis|reasonable royalty]]. The [[/guides/trade-secret-damages-explained|trade secret damages guide]] describes those three measures. This page covers the window that all of them share. The same idea sets the length of an injunction, and courts have described that period as the time it would have taken the defendant to develop the product legitimately, by reverse engineering or by independent development, so an economist should know whether an injunction has already removed part of the advantage.",
+    steps: [
+      "List the secrets separately and take from counsel and the technical witness what each one is, who used it, and in which product or bid",
+      "Fix the start of the benefit for each secret, which may be later than the date of the taking: the first use in design, the first quote, or the first sale",
+      "Fix the date the information became properly available, if it did, from the publication, the patent record, or the first product that a competitor could take apart",
+      "Obtain the honest development time from the technical evidence, and test it against how long the owner took, how long the defendant took, and how long other companies took without the secret",
+      "Build the honest path as a schedule of tasks, with the ones that could run in parallel overlapped, so the time saved is the delay to market and not the sum of every task the secret touched",
+      "Place the sales, prices, and saved costs on a calendar and keep those inside the window, allowing for orders won inside it and delivered later where the evidence ties the order to the advantage",
+      "Remove what the defendant would have sold anyway with its own earlier product, and remove any item already counted as the owner's loss",
+      "Report the result month by month at the shortest, the longest, and the most likely window the evidence supports",
+    ],
+    dataSources: [
+      "Development records of both companies: notebooks, source control history, test results, project budgets, and staffing",
+      "The date and content of any patent publication, product release, manual, or presentation that disclosed the information",
+      "Development times for comparable products by companies that did not have the secret",
+      "Sales, quotes, and pipeline records by customer and month, with the dates orders were won as well as shipped",
+      "Any injunction, stipulation, or standstill, and the dates it was in force",
+    ],
+    dependsOn: {
+      heading: "What the result depends on",
+      caption: "Inputs to a head start calculation, with the evidence for each, who supplies it, and how a change in the input moves the result",
+      columns: ["Input", "Where the evidence comes from", "Who supplies it", "How it moves the result"],
+      rows: [
+        {
+          label: "Start of the benefit",
+          cells: [
+            "First use, first quote, or first sale made with the information",
+            "Fact witnesses and the technical expert",
+            "A later start shortens the window without changing its end",
+          ],
+        },
+        {
+          label: "Date of proper availability",
+          cells: [
+            "Publication, a patent filing that became public, or a product that could be examined",
+            "Technical expert and the public record",
+            "An early public date can end most of the claim",
+          ],
+        },
+        {
+          label: "Honest development time",
+          cells: [
+            "Task schedules, comparable projects, and the defendant's own earlier work",
+            "Technical expert, tested by the economist for consistency with the records",
+            "Usually the largest single driver, because every month carries sales",
+          ],
+        },
+        {
+          label: "Sales inside the window",
+          cells: [
+            "Order and shipment records by month",
+            "Economist",
+            "Counting by order date or by delivery date can move sales across the line",
+          ],
+        },
+        {
+          label: "Share due to the secret",
+          cells: [
+            "Product features, price comparisons, and customer reasons for buying",
+            "Economist, with technical and customer evidence",
+            "Reduces the gain inside the window and does not change its length",
+          ],
+        },
+      ],
+    },
+    limitations:
+      "The method is weakest where nobody can date the honest path. If the secret could not have been found by study of the product and was never made public, there may be no natural end date, and the analysis has to say so. A federal appeals court reviewing a trade secret award accepted that a jury could have concluded the defendant would never have developed a workable product on its own. The opposite failure can also occur: a claim that runs to the date of trial only because the use continued. In another federal appeal the monetary award was set aside because the evidence did not limit the sales to a head start period, and the court said that on remand there had to be proof of when the information became properly accessible and how long the head start lasted. The method also says nothing about [[/case-types/trade-secret-and-unfair-competition|covenant claims]], whose time limit comes from the contract, or about the value of a secret that was destroyed by disclosure, which is a [[/services/business-valuation|valuation]] question.",
+    testedBy: [
+      "Whether the development time came from a technical witness with a reasoned schedule or from the client's estimate",
+      "Whether the defendant's own prior work, staff, and licensed technology were credited to the honest path",
+      "Whether the time the defendant took with the secret was used as if it were the time needed without it",
+      "Whether the claim treats several secrets as one, so that nothing is left if one of them fails",
+      "Whether sales after the window were included as follow-on business without evidence that the first order caused the later ones",
+      "Whether an injunction already in force had removed part of the advantage, or the claimed period overlaps it",
+    ],
+    admissibilityHistory:
+      "Courts have accepted the head start as a limit on trade secret remedies for decades, both for the length of an injunction and for money. Challenges go to the support for the dates. An economist who supplies the development time without a technical foundation is open to exclusion on that point, and one who applies a technical witness's range, shows the result at each end, and checks the range against company records is in a stronger position. The [[/guides/admissibility-checklist-lost-profits-valuation|admissibility checklist]] sets out the same questions for any lost profits model.",
+    relevantServices: ["intellectual-property-damages", "lost-profits-and-commercial-damages", "expert-rebuttal-and-report-review"],
+    faqs: [
+      {
+        question: "When does the head start clock begin if the defendant prepared for months before selling?",
+        answer:
+          "It depends on what the preparation saved. If the information shortened design work, the advantage began to build during design, but the money usually shows up at the first sale the defendant made earlier than it otherwise could have. The economist keeps the two dates apart: one measures time saved, and the other places the sales that the saved time produced.",
+      },
+      {
+        question: "Is the owner's own development time the right measure of the head start?",
+        answer:
+          "Sometimes it is a useful benchmark, but it is not the measure. The owner may have spent years on dead ends, worked with a small team, or started before the supporting technology existed. The question is how long this defendant, or a reasonable competitor, would have needed from its own starting point. The owner's record is one check on that answer, along with other companies' projects.",
+      },
+      {
+        question: "Can different trade secrets in one case have different head starts?",
+        answer:
+          "Yes, and they often should. A pricing file may be stale within a year while a manufacturing process may take longer to work out. The economist builds a window for each secret, then combines them so that a sale covered by two windows is counted once. If the fact finder rejects one secret, its window drops out and the rest of the schedule still stands.",
+      },
+      {
+        question: "What if the defendant would have entered the market with a weaker product?",
+        answer:
+          "Then the comparison is with that product. The economist estimates what the defendant would have sold without the information, at the price and quality it could have offered, and counts only the additional sales or the additional margin. Internal plans, earlier releases, and customer comments made at the time are better evidence for this than either side's view after the lawsuit began.",
+      },
+    ],
+    sources: refsToSources(["SOKOL_DSC", "TAOS_RENESAS", "K2_HEAD", "WINSTON_3M", "UNIFORM_TRADE_SECRETS_ACT", "DTSA_1836", "FRE_702"]),
+  },
+  {
+    slug: "period-of-restoration-analysis",
+    name: "Period of Restoration Analysis",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    metaDescription:
+      "Period of restoration analysis sets the dates a business interruption loss runs between and prices each week, so any repair schedule can be applied to it.",
+    summary:
+      "Period of restoration analysis separates two questions in a business interruption claim: how long recovery should have taken, and what each day of that time was worth. The first is answered from repair or system evidence under the policy wording counsel supplies. The second is answered by the economist with a schedule of lost income by day or week, so the loss can be read at any end date the evidence supports.",
+    whenUsed:
+      "The analysis belongs in any [[/case-types/business-interruption|business interruption]] claim in which the closure ran longer than one side says it should have, the business reopened somewhere else, or operations came back in stages. The hub page explains the parts of the loss. This page covers the calendar that all of those parts sit on. It is prepared for the policyholder, for the insurer, or in a claim against whoever caused the shutdown, where the question becomes how long reasonable efforts to recover should have taken. The meaning of the policy's own definition is a question for counsel and the court, and definitions differ. Under one wording a court measured the period by the theoretical time needed to rebuild, although the insured had replaced its space sooner. Another policy counted only the time of actual interruption, and capped it at the time diligent repair would take.",
+    steps: [
+      "Record counsel's instructions: the event, any waiting period, the wording that defines the end of the period, and which property or system has to be restored",
+      "Build the actual timeline from permits, contracts, invoices, inspection records, and system logs, with the reason for each gap",
+      "Obtain the reasonable timeline from a construction, engineering, or technology witness, using the same milestones as the actual one",
+      "Lay the two side by side and sort each difference by cause: financing, a design change, an owner's decision, permitting, supply, or the insurer's handling of the claim",
+      "Compute lost income and continuing expenses for each day or week from the event onward, without assuming an end date",
+      "Reduce the loss at each stage at which part of the business was operating, or operations had resumed elsewhere, in line with counsel's instruction on partial resumption",
+      "Read the cumulative loss at each candidate end date, then apply waiting periods, limits, and any separate recovery extension at the end",
+    ],
+    dataSources: [
+      "Building permits, contractor bids and schedules, change orders, and inspection and occupancy records",
+      "For a system outage, incident reports, restoration logs, and the order in which applications came back",
+      "Leases, financing records, and correspondence that explain why work started, stopped, or changed",
+      "Daily or weekly sales, production, and payroll before the event and through the recovery",
+      "The policy wording and counsel's written instructions about how it should be read",
+    ],
+    dependsOn: {
+      heading: "What moves the end date, and how each item is handled",
+      caption: "Common causes of a longer closure, the question each raises, and how the economist shows its effect",
+      columns: ["Reason the closure ran longer", "Question for counsel or another witness", "What the economist shows"],
+      rows: [
+        {
+          label: "The rebuilt premises are larger or better",
+          cells: [
+            "How long like-for-like repair would have taken",
+            "The loss at the like-for-like date, with later weeks listed apart",
+          ],
+        },
+        {
+          label: "Money to rebuild was late",
+          cells: [
+            "Whether the wording or the law allows time for financing, and who caused the lack of funds",
+            "The weeks tied to financing, as a line that can be kept or removed",
+          ],
+        },
+        {
+          label: "Permits, codes, or shared property",
+          cells: [
+            "Whether time to satisfy an authority, or to rebuild a larger complex, counts",
+            "The loss with and without that time",
+          ],
+        },
+        {
+          label: "The business reopened elsewhere",
+          cells: [
+            "Whether resuming operations at another site ends or only reduces the claim",
+            "Income at the new site, its extra cost, and the shortfall that remained",
+          ],
+        },
+        {
+          label: "Systems returned in stages",
+          cells: [
+            "Which function has to be back for the period to end",
+            "Capacity on each day, matched to transactions and not to a single date",
+          ],
+        },
+        {
+          label: "Customers returned slowly",
+          cells: [
+            "Whether the policy has a separate provision for the time after reopening",
+            "Sales after the period ends, kept out of the main loss",
+          ],
+        },
+      ],
+    },
+    limitations:
+      "The economist can price time but cannot say how long concrete takes to cure or how fast a server can be rebuilt. Without a witness who can, the end date is an assumption, and the report should call it one. A theoretical period also asks for evidence about something that did not happen, so the reasonable schedule needs the same detail as a real one. The daily loss is not constant either. A claim that multiplies an average week by the number of weeks closed will misstate a seasonal business, and a restaurant's weeks in December are not its weeks in February. Finally, a loss has to be a loss: where a business stopped paying rent and salaries after a fire and never reopened, a Texas appellate court allowed nothing for those expenses.",
+    testedBy: [
+      "Whether the end date was given to the economist, by whom, and in what words",
+      "Whether the reasonable schedule describes the property the policy covers or a different and larger project",
+      "Whether delay caused by the insured's own choices was separated from delay it could not avoid",
+      "Whether the weekly loss follows the season, including weeks that would have been weak in any event",
+      "Whether income earned at a temporary site, and sales made up later, were treated as counsel's instruction requires",
+      "Whether continuing expenses were in fact paid or owed during each week they are claimed",
+    ],
+    admissibilityHistory:
+      "Disputes about the period are often resolved as questions of policy wording before any expert testifies. One federal appeals court, for instance, tied the end of the period to when the insured could resume operations, and declined to tie it to rebuilding at the original site. What is left for the economist is arithmetic that has to follow the ruling. Testimony is vulnerable when it includes a view on what the policy means, or when the end date is adopted from the client without another witness behind it. A schedule by week avoids both problems, because it holds the measured loss steady while the legal and construction questions are decided. The [[/methods/lost-profits-but-for-analysis|but-for analysis]] page covers how the sales line itself is supported. The [[/guides/admissibility-checklist-lost-profits-valuation|admissibility checklist]] lists what a court can ask of each input.",
+    relevantServices: ["lost-profits-and-commercial-damages", "business-valuation", "expert-rebuttal-and-report-review"],
+    faqs: [
+      {
+        question: "Who decides how long the repairs should have taken?",
+        answer:
+          "A construction, engineering, or technology witness supports the time, and the court or the appraisal panel decides it if the parties disagree. The economist uses that finding. Where two schedules are in evidence, the economist can give the loss under each one, and can point out facts in the financial records that bear on the dates, such as when deposits were paid or staff were called back.",
+      },
+      {
+        question: "Can the period of restoration end before the business reopens?",
+        answer:
+          "It can, where the wording measures the time repairs should take. If diligent work would have finished in June and the doors opened in September, the measured period may stop in June, unless counsel advises that the later delay counts. The reverse is possible too: some wording looks to a theoretical rebuilding time even when the insured found replacement space earlier, with income from the new space taken into account.",
+      },
+      {
+        question: "How is a partial reopening treated in the loss schedule?",
+        answer:
+          "As reduced loss and not as the end of the claim, unless the governing terms say otherwise. The economist records what share of the business could operate on each date, by department, product line, or number of seats, and compares sales at that capacity with what the same days would have produced. Costs that restarted with the partial opening come back into the expense side on the same dates.",
+      },
+      {
+        question: "What happens to losses after the repairs are finished?",
+        answer:
+          "They are listed separately. Some policies have an additional provision for the time it takes customers to come back, and some do not. In a claim against a party that caused the damage, the question is one of causation and proof under tort or contract law. Keeping the later weeks on their own line lets counsel include or leave them out without disturbing the figure for the repair period.",
+      },
+    ],
+    sources: refsToSources(["DUANE_READE", "BEAUTYTUFT", "OMAHA_PAPER", "LITTLE_JOES", "FRE_702"]),
+  },
+  {
+    slug: "extended-home-office-overhead",
+    name: "Extended Home Office Overhead",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    metaDescription:
+      "How home office overhead is claimed on a delayed construction contract: the Eichleay steps, the conditions tested first, the overhead pool, and the limits.",
+    summary:
+      "Extended home office overhead is the share of a contractor's company-wide office cost assigned to a contract for the days it was delayed. In federal contract cases it is computed with the Eichleay formula, which uses three divisions of the contractor's own billing and overhead records. The formula estimates overhead left unabsorbed. It does not show that office cost rose, which some forums require, so the conditions for using it are tested before the arithmetic is done.",
+    whenUsed:
+      "The item arises in construction delay claims, most often when an owner suspends work for a time nobody can predict and the contractor has to stay ready to return. This page covers the calculation and its proof. In appeals from federal contract decisions the formula has been called the only proper method for unabsorbed office overhead once contract work has begun and been interrupted. Where a federal contract was ended before work began, the same court left room for another reasonable allocation. State courts make their own choice, and New York's high court has rejected the formula where nothing showed that the delay increased office cost. Counsel says which rule applies.",
+    steps: [
+      "Confirm the forum's rule and list the conditions it sets, with the evidence and the witness for each one",
+      "Establish the overhead pool for the actual contract period from the general ledger, and remove job costs, costs billed directly, and costs the contract or the applicable cost rules disallow",
+      "Establish total company billings and the delayed contract's billings for the same period, on the same accounting basis",
+      "Divide the contract's billings by total billings, and multiply by the overhead pool, to find the overhead allocable to the contract",
+      "Divide that amount by the days of contract performance to find a daily rate",
+      "Multiply the daily rate by the days of compensable delay taken from the schedule analysis, after removing concurrent delay",
+      "Deduct overhead already recovered through the markup on change orders, where the change paid for the same days",
+      "Set the result beside direct evidence of office cost during the delay, such as staff assigned to the job, and explain any difference",
+    ],
+    dataSources: [
+      "General ledger detail for every home office account over the full contract period",
+      "Billings by contract and by month, reconciled to the financial statements",
+      "The notice to proceed, suspension orders, extensions, and the actual completion date",
+      "Bid logs, bonding capacity, and new awards during the delay, which bear on replacement work",
+      "Daily reports and payroll that show how much contract work went on during the suspension",
+    ],
+    dependsOn: {
+      heading: "What the result depends on",
+      caption: "Inputs and conditions in a home office overhead claim, what each one means, and how an error in it changes the claim",
+      columns: ["Input or condition", "What it means", "If it is wrong or missing"],
+      rows: [
+        {
+          label: "Delay of uncertain length, caused by the owner",
+          cells: [
+            "Nobody could tell the contractor when work would resume",
+            "In a federal case the formula is not available for a delay with a known end",
+          ],
+        },
+        {
+          label: "Standby",
+          cells: [
+            "Contract work effectively stopped, and the contractor had to be ready to resume",
+            "Substantial progress on other parts of the contract can defeat the claim",
+          ],
+        },
+        {
+          label: "Replacement work",
+          cells: [
+            "Whether it was impractical to take other work to absorb the overhead",
+            "Evidence that the contractor could have taken it, or lost it for reasons of its own, defeats the claim",
+          ],
+        },
+        {
+          label: "Overhead pool",
+          cells: [
+            "Fixed office cost for the whole contract period",
+            "Job costs left in the pool raise the daily rate and count the same money twice",
+          ],
+        },
+        {
+          label: "Billings ratio",
+          cells: [
+            "The contract's share of all company billings in that period",
+            "Leaving out other revenue assigns too much overhead to the job",
+          ],
+        },
+        {
+          label: "Days",
+          cells: [
+            "Actual days of performance below the line, compensable days of delay above it",
+            "Using the planned duration to find the daily rate overstates it when the job ran long",
+          ],
+        },
+      ],
+    },
+    limitations:
+      "The formula spreads cost by billings, so it treats a dollar billed on a material purchase and a dollar billed on closely supervised labor as if both used the office equally. The formula estimates overhead left unabsorbed. It does not show that office cost rose, which some forums require. That limit is the reasoning behind both the strict conditions in federal cases and the decisions that refuse the formula. It also gives an odd answer for a contractor with one large job, where nearly all overhead is assigned to it whatever the office was doing. A contractor that kept working, or that replaced the suspended job, may have absorbed the overhead in full. A claim for a share of office cost is separate from a claim for [[/services/lost-profits-and-commercial-damages|profits lost on other jobs]], and both cannot be paid for the same idle capacity.",
+    testedBy: [
+      "Whether work continued during the claimed delay, and how the billings in those months compare with the months before",
+      "Whether the contractor bid or won other jobs, and whether its bonding limit came from the delay or from its own situation",
+      "Whether the end of each delay was known when it began, for example from a stated number of days in the order",
+      "Whether the pool contains job supervision, equipment, interest, entertainment, or one-time costs",
+      "Whether the billings, the overhead, and the days all cover the same actual performance period",
+      "Whether change orders for the same days already paid an overhead markup",
+    ],
+    admissibilityHistory:
+      "A contest over this item can turn on entitlement, and whether the contractor was on standby is a question of fact and law outside the arithmetic. The economist should state who supplied each condition and give no opinion on it beyond what the financial records show. The arithmetic is simple enough to be checked by anyone with the ledger, so the pool and the billings are where the opinion is tested. In a forum that has not adopted the formula, counsel should expect to need evidence of actual added cost, and a report that offers only the formula may leave the claimant with no supported figure. The [[/methods/mitigation-and-offsets|mitigation and offsets]] page describes the same discipline for income earned elsewhere.",
+    relevantServices: ["lost-profits-and-commercial-damages", "expert-rebuttal-and-report-review", "business-valuation"],
+    faqs: [
+      {
+        question: "What are the three steps of the Eichleay formula?",
+        answer:
+          "First, multiply total home office overhead for the contract period by the ratio of this contract's billings to all company billings. Second, divide the answer by the number of days the contract was performed, which gives a daily rate. Third, multiply the daily rate by the days of delay the owner caused. All three steps use the actual performance period, including the delay itself.",
+      },
+      {
+        question: "Does light work during a suspension end a home office overhead claim?",
+        answer:
+          "Not always. The federal appeals court has said that minor tasks during a suspension do not by themselves defeat the claim, but a contractor that went on performing a substantial part of the contract was found not to be on standby. The economist can show what the billings and payroll were in those months. Whether that amount of work was minor is for the tribunal.",
+      },
+      {
+        question: "Which costs belong in the home office overhead pool?",
+        answer:
+          "Costs that support the whole company and cannot be traced to one job, such as executive and accounting salaries, office rent, insurance on the office, and general legal and audit fees. Job supervision and trailers belong to the project. A government contract or a private agreement may exclude further items. The economist lists each account, says whether it was kept or removed, and gives the reason.",
+      },
+      {
+        question: "Can a subcontractor claim home office overhead for a delay?",
+        answer:
+          "That depends on the subcontract, the prime contract, and the forum. If counsel advises that the claim is available, the calculation uses the subcontractor's own billings, overhead, and performance days, not the prime contractor's. The records are often thinner, so a review of which months the subcontractor was actually needed on site is a sensible first step.",
+      },
+    ],
+    sources: refsToSources(["WICKHAM_FISCHER", "NICON_US", "PJ_DICK_PRINCIPI", "MELKA_MARINE", "SATELLITE_DALTON", "ALL_STATE_BOILER", "BERLEY_NYC", "FRE_702"]),
+  },
+  {
+    slug: "time-records-damages-model",
+    name: "Time Records Damages Model",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    metaDescription:
+      "A time records damages model turns punches and payroll into unpaid hours by person and workweek; here are its inputs, tests, and the points each side disputes.",
+    summary:
+      "A time records damages model is a database that puts each employee's recorded time and pay for each workweek on one row, applies the pay rules counsel supplies, and reports what was owed and not paid. Its strength is that every total can be traced back to a person, a week, and a punch. Its weakness is that it can only see time that left a record, so the model has to show what it assumed about the rest.",
+    whenUsed:
+      "The model is used in a [[/case-types/wage-and-hour-class-action|wage and hour class action]] where punches, schedules, or system logs exist for most of the period, and in smaller [[/services/employment-and-wage-loss-damages|employment and wage loss]] claims where one person's hours are in dispute. The hub page explains the types of claim. This page explains how the records become a calculation. The unit is the workweek, because federal overtime is measured one week at a time and hours cannot be averaged over two. Under federal rules an employer has to keep hours worked each workday and each workweek for covered employees. If it did not, the employees may prove the amount by just and reasonable inference and the employer may answer with its own evidence, so the model has to keep recorded hours and inferred hours apart.",
+    steps: [
+      "Obtain punch, payroll, schedule, and personnel files in native form with a common employee number, and write down what each field means",
+      "Test completeness: count employees and weeks in each file, reconcile total pay to the payroll register, and list the gaps",
+      "Clean by written rule and not by hand, covering missing punches, duplicates, overnight shifts, time zones, and edits, and count the records each rule touches",
+      "Set the workweek and shift boundaries the employer used, then compute hours for each day and week before any rounding, meal deduction, or adjustment",
+      "Apply each disputed rule as a switch: rounding, automatic meal deductions, time before and after the shift, and short breaks",
+      "Compute the regular rate for the week by dividing the pay that counts toward it by the hours it covers, using counsel's list of pay codes",
+      "Price the unpaid hours, credit what was paid for them, and keep each claim in its own column so that two theories do not pay for one hour",
+      "Check the output by hand for a random set of employees and weeks, then total by person, location, job, and period",
+    ],
+    dataSources: [
+      "Punch-level timekeeping data with original and edited values, the editor, and the date of each edit",
+      "Payroll by pay period with earnings codes, rates, hours paid, and adjustments",
+      "Schedules, job and location histories, and leave records",
+      "Independent traces of activity, such as computer logins, door access, register entries, or vehicle data",
+      "Written policies on rounding, meals, and overtime approval, with the dates each was in force",
+    ],
+    dependsOn: {
+      heading: "What the result depends on",
+      caption: "Choices in a time records damages model, the rule or fact behind each, and how to test its effect",
+      columns: ["Choice in the model", "What decides it", "How its effect is shown"],
+      rows: [
+        {
+          label: "Rounded or exact punches",
+          cells: [
+            "Federal rules accept rounding only if it does not underpay employees over time; state law may differ",
+            "Total minutes gained and lost by each employee, not only the class average",
+          ],
+        },
+        {
+          label: "Automatic meal deductions",
+          cells: [
+            "Whether the employee was fully relieved of duty during the meal",
+            "Hours with the deduction kept, removed, and removed only where activity was recorded",
+          ],
+        },
+        {
+          label: "Time outside the punches",
+          cells: [
+            "Whether the activity was work, a legal question, and how long it took, a factual one",
+            "Minutes between the first or last system activity and the punch, by shift",
+          ],
+        },
+        {
+          label: "Small amounts of time",
+          cells: [
+            "Whether the time was too brief and irregular to record, as counsel instructs",
+            "The result with and without periods under a stated length",
+          ],
+        },
+        {
+          label: "Pay in the regular rate",
+          cells: [
+            "Which bonuses, commissions, and differentials count under the governing law",
+            "The rate and the premium recomputed with each disputed code in and out",
+          ],
+        },
+        {
+          label: "Missing weeks",
+          cells: [
+            "Whether the records were never made or were lost, and what evidence fills the gap",
+            "Recorded and estimated amounts in separate totals, with the basis for the estimate",
+          ],
+        },
+      ],
+    },
+    limitations:
+      "A punch shows when someone touched a clock. It does not show work done before that, and it does not prove that everyone still clocked in was working. A login may come from an automatic process or a shared account. Records also reflect habits: supervisors may correct missed punches with a standard shift time, which makes a week look regular when it was not. An average carried from good weeks to missing ones assumes the missing weeks were similar, and records often go missing when a site is busy, closing, or changing systems. The model also cannot decide the law. It can say how many shifts had a recorded meal shorter than a stated length, but not whether the meal was lawfully provided. When little of the period was recorded, a sample or survey may be needed, with its own [[/case-types/wage-and-hour-class-action|design and proof]].",
+    testedBy: [
+      "Whether the cleaning rules were set before the results were seen, and what the total would be without each one",
+      "Whether hours paid in the model reconcile to the payroll register for the same weeks",
+      "Whether edits were assumed to be wrong, or correct, without looking at who made them and why",
+      "Whether estimated weeks are reported separately and drawn from similar people and periods",
+      "Whether a few locations, supervisors, or job titles produce most of the unpaid time",
+      "Whether the other side can run the same files through the same rules and get the same answer",
+    ],
+    admissibilityHistory:
+      "Courts have long allowed reasonable inference where an employer failed to keep the required records, and the Supreme Court has allowed a representative sample to fill a gap in the records where each class member could have relied on it in an individual case. Neither decision excuses a weak model. Objections usually concern undisclosed exclusions, averages applied to people whose jobs differ, and code that the opposing expert cannot reproduce. If the underlying records are too large to examine in court, the evidence rules also allow a summary, provided the originals are made available to the other side. That is one more reason to preserve the raw files and to log every change.",
+    relevantServices: ["employment-and-wage-loss-damages", "expert-rebuttal-and-report-review", "lost-earnings-and-earning-capacity"],
+    faqs: [
+      {
+        question: "What is the first check on a time records damages model?",
+        answer:
+          "Reconciliation. Before any violation is counted, the hours and dollars the model says were paid should match the payroll register for the same people and weeks. If they do not, records are missing, duplicated, or misread, and every later figure inherits the error. A short table of what matched, what did not, and why gives both sides a common starting point.",
+      },
+      {
+        question: "How does the model test whether time clock rounding was neutral?",
+        answer:
+          "It computes each shift twice, once from the exact punch and once from the rounded one, and adds the difference for each employee over the whole period. Gains and losses that come close to canceling point one way, and a pattern in which most people lose a little every day points the other. Attendance rules matter as well, since a penalty for late arrival pushes punches to one side of the rounding line.",
+      },
+      {
+        question: "Should edited punches be included or excluded?",
+        answer:
+          "Neither by default. Many edits fix a forgotten punch and make the record more accurate. The economist compares original and edited values, groups the edits by editor, reason, and direction, and looks for patterns such as a supervisor who regularly moves clock-out times earlier. The model can then be run on the original and on the edited data, which shows how much of the claim depends on the answer.",
+      },
+      {
+        question: "Can the same model be used by the employer's economist?",
+        answer:
+          "Yes, and often the two sides start from the same files. The defense economist may accept the structure and change the rules: a different list of pay codes, a longer allowance before a gap counts as work, or credit for paid breaks. When both experts use one reconciled data set, their difference comes down to a few stated choices, which is easier for a mediator or a court to resolve.",
+      },
+    ],
+    sources: refsToSources(["CFR_29_516", "CFR_29_778", "CFR_29_785", "MT_CLEMENS", "TYSON_BOUAPHAKEO", "FRE_1006", "FRE_702"]),
   },
 ];
 
