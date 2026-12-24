@@ -238,7 +238,7 @@ describe("service x case-type declarations agree with the case-type hubs", () =>
 
   it("no pillar declares a national case type, whose pairs would publish state pages", () => {
     const national = caseTypes.filter((c) => c.nationalOnly).map((c) => c.slug);
-    expect(national).toHaveLength(4);
+    expect(national).toHaveLength(5);
     for (const s of pillarServices()) for (const slug of national) expect(s.caseTypes, `${s.slug} x ${slug}`).not.toContain(slug);
   });
 

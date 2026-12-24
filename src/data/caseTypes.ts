@@ -959,6 +959,9 @@ export const caseTypes: CaseType[] = [
           "Yes. Where the agreement specifies a formula, the economist applies it to the financial records as of the relevant date and, if counsel asks, compares the formula result with the value under the applicable standard so the difference is quantified.",
       },
     ],
+    relatedReading: [
+      { title: "Shareholder Oppression", href: "/case-types/shareholder-oppression", description: "fair value, discounts, and the valuation date when a minority owner is bought out" },
+    ],
     sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS", "TREASURY_YIELD", "FRE_702"]),
   },
   {
@@ -2011,6 +2014,135 @@ export const caseTypes: CaseType[] = [
       { title: "Partnership and Shareholder Dispute", href: "/case-types/partnership-and-shareholder-dispute", description: "when the parties are still co-owners" },
     ],
     sources: refsToSources(["CHICAGO_BRIDGE", "OSI_SYSTEMS", "WESTMORELAND_ENTECH", "WINSHALL_VIACOM", "AIRBORNE_SQUID", "MERRILL_ALLEGHENY", "INTERIM_SPHERION", "SIGA_PHARMATHENE", "FRE_702"]),
+  },
+  {
+    slug: "shareholder-oppression",
+    name: "Shareholder Oppression",
+    // The name is two characters past the 20-character title budget; the
+    // short form names the party whose shares are valued.
+    shortName: "Minority Shareholder",
+    journeyTrialFocus: "explaining the buyout value",
+    category: "commercial",
+    nationalOnly: true,
+    hubDescription:
+      "Shareholder oppression buyouts: fair value, minority and marketability discounts, the valuation date, and equitable adjustments. Plaintiff and defense.",
+    titleBase: "Shareholder Oppression Economist",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    summaryShort:
+      "A shareholder oppression case often ends in a buyout, so the economic question is the price: what the whole company was worth on the date the law selects, what share of it the minority owner held, and whether any discount or adjustment comes between the two.",
+    inShort: [
+      "The usual measure is fair value, a legal standard that many courts read as a proportionate share of the whole company rather than the resale price of a minority block.",
+      "Discounts, the valuation date, and adjustments for misconduct vary by state and by statute, and each can move the price more than a disagreement over earnings.",
+      "Counsel identifies the standard, the date, and the discounts to assume, and the economist values the company once and shows the price under each ruling the court might make.",
+    ],
+    steps: [
+      "Obtain from counsel the claim, the governing statute, the standard of value, and the valuation date or the alternatives in dispute.",
+      "Restate the company's earnings and assets for pay, perquisites, and related-party dealings that did not reflect market terms.",
+      "Value the company as a going concern, reconcile the methods used, and take the owner's percentage of the result.",
+      "Apply or omit each discount as instructed, list any equitable adjustments separately, and check that no item is counted in both the price and a damages claim.",
+    ],
+    summary:
+      "When a minority owner proves that those in control acted oppressively, many states allow a court to order a buyout of the shares, and in some the company or the other owners can choose to buy. The economist's work is to state the price of that buyout and to show how it was reached. That means valuing the company, not the hypothetical sale of a small block of its stock, unless the governing law calls for something else. Whether the conduct was oppressive is for the court. So are the remedy and the standard of value. A request for fair value is not the same as a request for fair market value, and the comparison page on those two standards explains the difference. This page deals with what an oppression case adds: discounts in dispute, a contested date, and conduct that may have changed the company's own numbers.",
+    lossComponents:
+      "The buyout price is the main component. It starts with the value of the company as a going concern, drawn from earnings that have been restated to remove excess salaries, personal expenses, and transactions with the controlling owners' other businesses. The owner's percentage is applied to that value, and any discount the court permits is taken next. Alongside the price there may be separate claims: distributions that were declared for some owners and not others, wages or benefits lost when the minority owner was removed from a job, and money that should be returned to the company. Those claims need care. Some belong to the company rather than to the owner, and if the restated earnings already include the diverted money, a second award for the same years can pay for part of it twice.",
+    damagesExposure:
+      "Four rulings usually matter more than the choice of multiple. The first is the standard of value. The second is whether discounts for lack of control or lack of marketability apply; most courts reject a minority discount in a fair value buyout, while the treatment of marketability is less uniform. The third is the date. A business that lost customers after the dispute began is worth less at a later date, and one that has grown is worth more, so each side's preferred date tends to follow the trend. The fourth is whether misconduct changes the price. New Jersey's statute allows equitable adjustments in an oppression case. New York's high court has said that fault is not part of fair value once the company has elected to buy the shares. The table compares three states on the points their leading decisions address. It is a starting point for counsel, who should confirm later authority and the rules for other kinds of entity.",
+    comparison: {
+      heading: "How three states approach the buyout price",
+      caption: "Delaware, New Jersey, and New York compared on the source of the fair value remedy, discounts, the valuation date, and the role of misconduct",
+      columns: ["Question", "Delaware", "New Jersey", "New York"],
+      rows: [
+        {
+          label: "Where fair value arises",
+          cells: [
+            "The appraisal statute, after a merger or similar transaction. The Supreme Court declined to create special rules for minority holders of a closely held company that was not a statutory close corporation",
+            "The appraisal statute, and a separate statute under which a court can order a sale of shares when those in control acted oppressively",
+            "The appraisal statute, and the company's election to buy after a minority owner petitions to dissolve it for oppressive conduct",
+          ],
+        },
+        {
+          label: "Discount for lack of control",
+          cells: [
+            "Rejected in an appraisal, which values the company and then the owner's proportionate share",
+            "The two leading decisions concerned marketability; they observed that most jurisdictions reject both discounts",
+            "Rejected, because it would treat shares of the same class unequally",
+          ],
+        },
+        {
+          label: "Discount for lack of marketability",
+          cells: [
+            "Not required at the shareholder level in an appraisal",
+            "Not applied in an appraisal; applied in a buyout where the oppressing owner was the one selling. Fairness between the parties guides the choice",
+            "Can be applied, but it has to be measured without a hidden minority discount",
+          ],
+        },
+        {
+          label: "Valuation date",
+          cells: [
+            "In an appraisal, value apart from the merger and without regard to later events",
+            "The start of the action, or an earlier or later date the court finds equitable",
+            "Set by the statute for the proceeding; counsel confirms the date to use",
+          ],
+        },
+        {
+          label: "Effect of misconduct on price",
+          cells: [
+            "Generally a matter for fiduciary duty claims, reviewed for entire fairness where that test applies",
+            "The court may add or subtract equitable adjustments in an oppression case",
+            "Not part of the fair value determination once the election to buy is made",
+          ],
+        },
+      ],
+    },
+    records: [
+      "The certificate of incorporation, bylaws, shareholder agreement, and any buy-sell provision or earlier valuation",
+      "Stock ledger, option records, and the history of issuances, redemptions, and transfers",
+      "Five or more years of financial statements, tax returns, and the general ledger",
+      "Payroll, bonus, expense, and loan records for the controlling owners and their relatives",
+      "Distribution history by owner, with board minutes and consents",
+      "Leases, service contracts, and invoices with businesses the controlling owners also own",
+      "Offers, term sheets, financing applications, and appraisals prepared for other purposes",
+    ],
+    economicImpact:
+      "The valuation is built from the company down. Earnings are restated first, because in a closely held company the reported profit reflects choices the controlling owners made about pay, rent, and expenses, and those choices are often what the case is about. The income approach is usually tested against market evidence and, for a company that holds property or investments, against its assets. The choice of valuation date fixes which facts can be used: orders, forecasts, and market rates available then are considered, and later events are used only if the court allows. The owner's share is computed next, before any discount, so the reader can see what each discount is worth. If counsel asks for the price as it would have been without the misconduct, the economist identifies the specific effects, such as a diverted contract, and restores them one by one. The report ends with a grid that shows the price for each combination of standard, date, and discount left open.",
+    relevantServices: ["business-valuation", "fraud-and-asset-tracing", "expert-rebuttal-and-report-review"],
+    relevantCredentials: ["Forensic Economist", "MBA", "PhD"],
+    faqs: [
+      {
+        question: "Does proving oppression increase the value of the shares?",
+        answer:
+          "Not by itself. A valuation measures the company, and bad conduct matters to the number only through its effects, such as profits sent elsewhere or a customer lost in the dispute. The law of the state decides whether those effects are restored in the price, handled as an adjustment, or pursued as a separate claim. The economist shows them on their own lines so that any of the three can be followed.",
+      },
+      {
+        question: "Can an oppressed owner recover unpaid distributions as well as the buyout price?",
+        answer:
+          "Possibly, if the two cover different money. Profits left in the company raise its value, so an owner who is paid a share of that value has already received part of the benefit. Profits paid out to other owners before the valuation date have left the company and may support a separate claim. The economist follows the cash to decide which description fits each year.",
+      },
+      {
+        question: "Who chooses the valuation date in an oppression case?",
+        answer:
+          "The statute or the court. Some statutes fix a date tied to the filing, and some let the judge select another date when fairness calls for it. The economist does not choose the date to suit a trend. The report can value the company at each date the parties are arguing for and explain what changed in between, which is often the most useful evidence on whether one date is fairer than another.",
+      },
+      {
+        question: "Do the same rules apply to a limited liability company?",
+        answer:
+          "Do not assume so. The rights of a member in a limited liability company come from that statute and from the operating agreement, which may displace the default remedy, set a formula, or deny a buyout altogether. The financial work of valuing the enterprise is similar. The standard, the date, and the treatment of discounts must be confirmed by counsel for the type of entity involved.",
+      },
+      {
+        question: "How does a control group's salary affect the minority owner's price?",
+        answer:
+          "Through the earnings on which the company is valued. If the controlling owners were paid more than the market rate for the jobs they performed, the excess is treated as profit and raises the value of every share. If they were paid less, the adjustment runs the other way. The economist needs evidence of duties, hours, and market pay for each role, because a general claim that pay was too high does not produce a number.",
+      },
+    ],
+    relatedReading: [
+      { title: "Fair Value vs. Fair Market Value in Shareholder Disputes", href: "/compare/fair-value-vs-fair-market-value-in-shareholder-disputes", description: "the two standards set side by side" },
+      { title: "Discounts for Lack of Marketability", href: "/guides/discounts-for-lack-of-marketability", description: "the evidence behind the discount and its size" },
+      { title: "Partnership and Shareholder Dispute", href: "/case-types/partnership-and-shareholder-dispute", description: "agreements, buyout formulas, and diverted profits when oppression is not the claim" },
+      { title: "Capitalization of Earnings", href: "/methods/capitalization-of-earnings" },
+      { title: "Business Valuation in Litigation", href: "/guides/business-valuation-in-litigation" },
+    ],
+    sources: refsToSources(["CAVALIER_HARNETT", "NIXON_BLACKWELL", "DGCL_262", "BALSAMIDES", "LAWSON_MARDON", "FRIEDMAN_BEWAY", "AICPA_SSVS1", "NACVA_STANDARDS"]),
   },
 ];
 

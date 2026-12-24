@@ -1269,6 +1269,41 @@ A: The metric has to be reconstructed. The economist identifies the customers, p
 Q: Can results after closing be used to value the business as of closing?
 A: With care, and subject to the governing law. A later loss does not prove that the business was worth less on the closing date, because the market or the new owner's decisions may explain it. Courts applying New York law have measured general damages at the time of the breach without regard to later events. Subsequent results can still help test whether a forecast made at the time was reasonable, if the forum permits that use.
 
+### Shareholder Oppression
+URL: https://kweconomics.com/case-types/shareholder-oppression
+
+When a minority owner proves that those in control acted oppressively, many states allow a court to order a buyout of the shares, and in some the company or the other owners can choose to buy. The economist's work is to state the price of that buyout and to show how it was reached. That means valuing the company, not the hypothetical sale of a small block of its stock, unless the governing law calls for something else. Whether the conduct was oppressive is for the court. So are the remedy and the standard of value. A request for fair value is not the same as a request for fair market value, and the comparison page on those two standards explains the difference. This page deals with what an oppression case adds: discounts in dispute, a contested date, and conduct that may have changed the company's own numbers.
+
+What the economic claim consists of: The buyout price is the main component. It starts with the value of the company as a going concern, drawn from earnings that have been restated to remove excess salaries, personal expenses, and transactions with the controlling owners' other businesses. The owner's percentage is applied to that value, and any discount the court permits is taken next. Alongside the price there may be separate claims: distributions that were declared for some owners and not others, wages or benefits lost when the minority owner was removed from a job, and money that should be returned to the company. Those claims need care. Some belong to the company rather than to the owner, and if the restated earnings already include the diverted money, a second award for the same years can pay for part of it twice.
+
+Where the damages concentrate: Four rulings usually matter more than the choice of multiple. The first is the standard of value. The second is whether discounts for lack of control or lack of marketability apply; most courts reject a minority discount in a fair value buyout, while the treatment of marketability is less uniform. The third is the date. A business that lost customers after the dispute began is worth less at a later date, and one that has grown is worth more, so each side's preferred date tends to follow the trend. The fourth is whether misconduct changes the price. New Jersey's statute allows equitable adjustments in an oppression case. New York's high court has said that fault is not part of fair value once the company has elected to buy the shares. The table compares three states on the points their leading decisions address. It is a starting point for counsel, who should confirm later authority and the rules for other kinds of entity.
+
+How the analysis is built: The valuation is built from the company down. Earnings are restated first, because in a closely held company the reported profit reflects choices the controlling owners made about pay, rent, and expenses, and those choices are often what the case is about. The income approach is usually tested against market evidence and, for a company that holds property or investments, against its assets. The choice of valuation date fixes which facts can be used: orders, forecasts, and market rates available then are considered, and later events are used only if the court allows. The owner's share is computed next, before any discount, so the reader can see what each discount is worth. If counsel asks for the price as it would have been without the misconduct, the economist identifies the specific effects, such as a diverted contract, and restores them one by one. The report ends with a grid that shows the price for each combination of standard, date, and discount left open.
+
+How three states approach the buyout price:
+- Where fair value arises - Delaware: The appraisal statute, after a merger or similar transaction. The Supreme Court declined to create special rules for minority holders of a closely held company that was not a statutory close corporation; New Jersey: The appraisal statute, and a separate statute under which a court can order a sale of shares when those in control acted oppressively; New York: The appraisal statute, and the company's election to buy after a minority owner petitions to dissolve it for oppressive conduct
+- Discount for lack of control - Delaware: Rejected in an appraisal, which values the company and then the owner's proportionate share; New Jersey: The two leading decisions concerned marketability; they observed that most jurisdictions reject both discounts; New York: Rejected, because it would treat shares of the same class unequally
+- Discount for lack of marketability - Delaware: Not required at the shareholder level in an appraisal; New Jersey: Not applied in an appraisal; applied in a buyout where the oppressing owner was the one selling. Fairness between the parties guides the choice; New York: Can be applied, but it has to be measured without a hidden minority discount
+- Valuation date - Delaware: In an appraisal, value apart from the merger and without regard to later events; New Jersey: The start of the action, or an earlier or later date the court finds equitable; New York: Set by the statute for the proceeding; counsel confirms the date to use
+- Effect of misconduct on price - Delaware: Generally a matter for fiduciary duty claims, reviewed for entire fairness where that test applies; New Jersey: The court may add or subtract equitable adjustments in an oppression case; New York: Not part of the fair value determination once the election to buy is made
+
+Records: The certificate of incorporation, bylaws, shareholder agreement, and any buy-sell provision or earlier valuation; Stock ledger, option records, and the history of issuances, redemptions, and transfers; Five or more years of financial statements, tax returns, and the general ledger; Payroll, bonus, expense, and loan records for the controlling owners and their relatives; Distribution history by owner, with board minutes and consents; Leases, service contracts, and invoices with businesses the controlling owners also own; Offers, term sheets, financing applications, and appraisals prepared for other purposes
+
+Q: Does proving oppression increase the value of the shares?
+A: Not by itself. A valuation measures the company, and bad conduct matters to the number only through its effects, such as profits sent elsewhere or a customer lost in the dispute. The law of the state decides whether those effects are restored in the price, handled as an adjustment, or pursued as a separate claim. The economist shows them on their own lines so that any of the three can be followed.
+
+Q: Can an oppressed owner recover unpaid distributions as well as the buyout price?
+A: Possibly, if the two cover different money. Profits left in the company raise its value, so an owner who is paid a share of that value has already received part of the benefit. Profits paid out to other owners before the valuation date have left the company and may support a separate claim. The economist follows the cash to decide which description fits each year.
+
+Q: Who chooses the valuation date in an oppression case?
+A: The statute or the court. Some statutes fix a date tied to the filing, and some let the judge select another date when fairness calls for it. The economist does not choose the date to suit a trend. The report can value the company at each date the parties are arguing for and explain what changed in between, which is often the most useful evidence on whether one date is fairer than another.
+
+Q: Do the same rules apply to a limited liability company?
+A: Do not assume so. The rights of a member in a limited liability company come from that statute and from the operating agreement, which may displace the default remedy, set a formula, or deny a buyout altogether. The financial work of valuing the enterprise is similar. The standard, the date, and the treatment of discounts must be confirmed by counsel for the type of entity involved.
+
+Q: How does a control group's salary affect the minority owner's price?
+A: Through the earnings on which the company is valued. If the controlling owners were paid more than the market rate for the jobs they performed, the excess is treated as profit and raises the value of every share. If they were paid less, the adjustment runs the other way. The economist needs evidence of duties, hours, and market pay for each role, because a general claim that pay was too high does not produce a number.
+
 ## Credentials and Standards
 
 Reference pages on how a forensic economist is qualified to testify on damages: graduate training in economics, finance, and business, the professional standards of the national forensic economics associations, and a record of reports and testimony. No state licenses forensic economists. These pages describe the qualification and how courts weigh it; they do not list the roster and make no claim that the practice or any named person holds an association membership.
@@ -3294,6 +3329,17 @@ A: Often, but in a different role. The named accountant decides the items the ag
 Q: What is a quick way to test whether an earn-out claim has value?
 A: Start from the reported metric and ask how much it would have to change to trigger a payment. Then list the decisions said to have caused the shortfall and give each a generous estimate. If the total does not close the gap, the claim is weak however poorly the business was run. If one or two items close it, those are the items to document first.
 
+#### Considering an Economist for Shareholder Oppression Cases
+URL: https://kweconomics.com/attorneys/considering/shareholder-oppression
+
+The first economic question in an oppression matter is whether the stake is worth the fight, and it should be asked before a petition is filed. In some states a petition to dissolve the company gives the other side the option to buy the petitioner's shares at fair value, so a filing meant as pressure can turn into a sale. For the company and the controlling owners the same point runs the other way: a response to the petition can commit them to a price nobody has yet estimated. An economist can give either side a range from limited records and point out which of the disputed rulings the range depends on.
+
+Q: Can a preliminary value be given without access to the company's books?
+A: Yes, as a range with stated limits. Tax returns, an owner's Schedule K-1, public filings, and industry data allow a first view of revenue, reported profit, and debt. They do not show whether salaries were excessive or related-party prices were fair, and those are often the points in dispute. The range should say which missing records would narrow it most, and it should not be used as an opinion of value.
+
+Q: When is a shareholder dispute too small for a full valuation?
+A: When the likely spread between the two sides' prices is close to the cost of proving it. A company with thin earnings and few assets may produce a modest value under any standard. In that case a calculation limited to agreed procedures, or one appraiser retained jointly, may serve better. If an owner also worked in the business, the lost pay may deserve more attention than the shares.
+
 ### Retaining an Economist (https://kweconomics.com/attorneys/retaining)
 Engaging the economist: scope, conflict check, the records request, and how the report fits with the opinions other experts supply. Pick your case type for a step-by-step retention checklist.
 
@@ -3564,6 +3610,17 @@ A: Usually another person is the better choice. The auditor may be a fact witnes
 
 Q: What should an instruction letter say about accounting principles?
 A: It should set out the order in which the agreement ranks them: any specific policies in the schedules, the target's past practice, and generally accepted principles. It should also say what to do when they conflict, or tell the economist to compute the item each way. That keeps a legal reading with counsel and lets the arithmetic be reviewed without reopening it.
+
+#### Retaining an Economist for Shareholder Oppression Cases
+URL: https://kweconomics.com/attorneys/retaining/shareholder-oppression
+
+Three instructions should be settled before a valuation begins: the standard of value, the valuation date, and the interest to be valued. An economist who chooses them alone has made legal decisions that the court may reverse, and the whole report can fall with them. Where the law is unsettled, the engagement should call for alternatives from the start, since adding a second date later usually means a second set of normalizing adjustments. The company's outside accountant seldom suits the expert role, having prepared the statements at issue and often having advised the controlling owners. Both sides will be working from the same ledger, so an early agreement on what is produced and in what form saves repeated requests.
+
+Q: Can both owners agree on one appraiser?
+A: They can, and for a company with sound records it may resolve the matter faster. The parties should agree in writing on the standard, the date, discounts, access to records, and whether the result binds them. If they cannot agree on those points, the appraiser will be left to choose, and the losing side will attack the choice. Each party may still want an adviser to review the draft.
+
+Q: What access to the company should a minority owner's economist expect?
+A: Enough to test the earnings and no more than the court orders. That usually means ledger detail, tax returns, payroll for the owners, related-party contracts, and a chance to question management. Customer names and pricing may be produced under a confidentiality order, particularly if the departing owner might compete. A refusal should be documented when it happens, along with the assumption used in place of the missing record.
 
 ### Preparing for Deposition (https://kweconomics.com/attorneys/preparing-deposition)
 Getting the economist and the report ready for deposition. Pick your case type for the assumptions that will be tested, the documents to assemble, and the common attacks.
@@ -3836,6 +3893,17 @@ A: By keeping the target and the but-for result apart. The target is what the pa
 Q: What if the deal model and the economist's valuation disagree?
 A: The difference should be explained before anyone asks. A buyer's model may contain planned savings, financing assumptions, or a strategic premium that does not belong in the value of the business as warranted. The economist lists each departure, its effect, and the reason for it, and shows the damages with the deal model's own inputs so the questioner cannot present that result as something hidden.
 
+#### Preparing for Deposition for Shareholder Oppression Cases
+URL: https://kweconomics.com/attorneys/preparing-deposition/shareholder-oppression
+
+The deposition will look for a legal conclusion hidden in a valuation. An economist who says that a discount does not apply, that a date is unfair, or that the owners behaved oppressively has stepped outside the assignment; one who says what counsel instructed, and what the price would be otherwise, has not. The second line of questions concerns restated earnings. Every adjustment for salary, rent, or personal expense should trace to a record and a market benchmark, and adjustments that lower the value should appear beside those that raise it. Review the subsequent events too, because the questioner will ask what the economist knew about them and whether they were used.
+
+Q: How should the economist respond when asked whether the owners acted oppressively?
+A: By declining the characterization and describing the transaction. The economist can say that rent paid to a related company exceeded the market evidence by a stated amount over stated years. Whether that was oppressive, permitted by the agreement, or approved by the board is for the court. Staying with the measured fact keeps the valuation useful no matter how the conduct is judged.
+
+Q: What if an earlier appraisal of the same company reached a very different number?
+A: Differences in purpose may explain it. An appraisal for a gift, a loan, or a divorce may have used another standard, another date, or a discounted block of shares. The economist should identify each difference and estimate its effect, leaving a remainder that is a true disagreement about earnings or risk. An unexplained gap will be put to the witness, so it is better addressed in the report.
+
 ### Trial Testimony (https://kweconomics.com/attorneys/trial)
 Presenting economic damages at trial. Pick your case type for demonstratives, the present value explanation for the fact finder, and rebuttal of the opposing economist.
 
@@ -4107,6 +4175,17 @@ A: By starting with the formula and the reported result, which are not in disput
 Q: What happens to the damages if the court enforces a cap or excludes a category of loss?
 A: The measured amounts do not change, but the recoverable amount may. The economist keeps the contractual limits in a final step, applied as the court directs, so the ruling can be carried through without a new analysis. Showing the uncapped figure to a jury after such a ruling can cause trouble, so counsel should settle in advance what the exhibit may display.
 
+#### Trial Testimony for Shareholder Oppression Cases
+URL: https://kweconomics.com/attorneys/trial/shareholder-oppression
+
+A buyout case is often decided by a judge, who has to end with a price, a date, and terms of payment. The economist helps most by making the choices visible. A short sequence works: the company's value, the owner's percentage, each discount still in dispute, and any adjustment the court may order. The judge can then stop at the step the law supports. Technical disagreement over a capitalization rate should be put in proportion, by showing how much of the gap between the experts it explains. If interest, installments, or security for payment are at issue, the economist can compute what each proposal is worth without recommending one.
+
+Q: Can the judge adopt parts of each expert's valuation?
+A: Often, within the limits of the evidence and the law of the state. A judge may accept one expert's earnings and the other's rate, or reject a single adjustment. That works only if the pieces fit together, since a rate chosen for one level of earnings may not suit another. An economist who shows how the parts depend on each other helps the court avoid a price that neither method supports.
+
+Q: Who pays if the company cannot afford the buyout at once?
+A: That is for the statute and the court, which may allow installments, interest, or security, or may order a different purchaser. The economist can show the company's cash flow under each proposal and the present value of the payments to the departing owner. A price paid over years without adequate interest is worth less than the same price paid today, and that difference can be stated in money.
+
 ## Frequently Asked Questions
 
 URL: https://kweconomics.com/resources/faq
@@ -4115,7 +4194,7 @@ URL: https://kweconomics.com/resources/faq
 A forensic economist measures economic losses for litigation: lost earnings and fringe benefits, the value of household services, the support a decedent would have provided to survivors, the present value of future care costs, lost profits, and the value of a business interest. The analysis is built from the records in the case and published government data, and every assumption is stated so the calculation can be examined and reproduced. The what is a forensic economist guide describes the discipline.
 
 ### What types of matters does a forensic economist handle?
-Economic damages analyses are prepared for personal injury, wrongful death, medical malpractice, motor vehicle, traumatic brain injury, spinal cord injury, workers' compensation, and product liability matters; employment discrimination, wrongful termination, and wage and hour class action claims; and commercial contract, shareholder and partnership, divorce, fraud and embezzlement, business interruption, acquisition and earn-out, trade secret and unfair competition, and intellectual property infringement matters, and arm's length analyses are prepared for tax and transfer pricing disputes over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.
+Economic damages analyses are prepared for personal injury, wrongful death, medical malpractice, motor vehicle, traumatic brain injury, spinal cord injury, workers' compensation, and product liability matters; employment discrimination, wrongful termination, and wage and hour class action claims; and commercial contract, shareholder and partnership, shareholder oppression, divorce, fraud and embezzlement, business interruption, acquisition and earn-out, trade secret and unfair competition, and intellectual property infringement matters, and arm's length analyses are prepared for tax and transfer pricing disputes over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.
 
 ### What records does the economist need?
 For a personal claim: tax returns and W-2 or 1099 forms for several years before the event, pay stubs and employer records, benefit statements, the medical and functional evidence bearing on the ability to work, and the household's account of the services the person performed. A records checklist is provided at retention, and the when to retain guide lists what to send first.

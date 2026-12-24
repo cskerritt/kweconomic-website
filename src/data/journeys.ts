@@ -1068,6 +1068,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["CHICAGO_BRIDGE", "WESTMORELAND_ENTECH", "AIRBORNE_SQUID"]),
   },
+  {
+    stage: "considering",
+    caseTypeSlug: "shareholder-oppression",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "The first economic question in an oppression matter is whether the stake is worth the fight, and it should be asked before a petition is filed. In some states a petition to dissolve the company gives the other side the option to buy the petitioner's shares at fair value, so a filing meant as pressure can turn into a sale. For the company and the controlling owners the same point runs the other way: a response to the petition can commit them to a price nobody has yet estimated. An economist can give either side a range from limited records and point out which of the disputed rulings the range depends on.",
+    checklist: [
+      "Ask counsel whether a petition would trigger a buyout right or election, and on what timetable",
+      "Confirm the exact share count and percentage, including options, redemptions, and unissued promises",
+      "Collect any agreement that sets a price, a formula, or a valuation date",
+      "Note when the relationship changed: a firing, a stopped distribution, or a share issuance",
+      "Preserve financial records the owner already holds lawfully, and ask counsel how to request the rest",
+    ],
+    questionsToAsk: [
+      "What range would you put on the company from tax returns alone, and how wide is it?",
+      "How much of that range comes from discounts and how much from earnings?",
+      "Is the company growing or shrinking, and what does that mean for the choice of date?",
+      "Would a claim for lost salary or withheld distributions be larger than the dispute over price?",
+    ],
+    timeline: "One to three weeks for a preliminary range from tax returns and financial statements. A demand to inspect the company's books may be needed first, and that step runs on the statute's schedule.",
+    requiredDocuments: [
+      "Company tax returns and year-end financial statements for five years",
+      "The owner's Schedules K-1, stock certificates, and any loan or guarantee to the company",
+      "The shareholder agreement and any amendments",
+      "Letters or messages that ended the owner's job, role, or distributions",
+    ],
+    pitfalls: [
+      "Filing for dissolution without an estimate of the price at which the shares could be bought",
+      "Treating an old buy-sell value or an estate appraisal as the present value of the shares",
+      "Reading book equity on the balance sheet as the worth of a business that earns well above it",
+    ],
+    faqs: [
+      {
+        question: "Can a preliminary value be given without access to the company's books?",
+        answer:
+          "Yes, as a range with stated limits. Tax returns, an owner's Schedule K-1, public filings, and industry data allow a first view of revenue, reported profit, and debt. They do not show whether salaries were excessive or related-party prices were fair, and those are often the points in dispute. The range should say which missing records would narrow it most, and it should not be used as an opinion of value.",
+      },
+      {
+        question: "When is a shareholder dispute too small for a full valuation?",
+        answer:
+          "When the likely spread between the two sides' prices is close to the cost of proving it. A company with thin earnings and few assets may produce a modest value under any standard. In that case a calculation limited to agreed procedures, or one appraiser retained jointly, may serve better. If an owner also worked in the business, the lost pay may deserve more attention than the shares.",
+      },
+    ],
+    sources: refsToSources(["BALSAMIDES", "FRIEDMAN_BEWAY", "AICPA_SSVS1"]),
+  },
   // ── Retaining stage ───────────────────────────────────────────
   {
     stage: "retaining",
@@ -2097,6 +2144,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["OSI_SYSTEMS", "CHICAGO_BRIDGE", "FRCP_26"]),
   },
+  {
+    stage: "retaining",
+    caseTypeSlug: "shareholder-oppression",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "Three instructions should be settled before a valuation begins: the standard of value, the valuation date, and the interest to be valued. An economist who chooses them alone has made legal decisions that the court may reverse, and the whole report can fall with them. Where the law is unsettled, the engagement should call for alternatives from the start, since adding a second date later usually means a second set of normalizing adjustments. The company's outside accountant seldom suits the expert role, having prepared the statements at issue and often having advised the controlling owners. Both sides will be working from the same ledger, so an early agreement on what is produced and in what form saves repeated requests.",
+    checklist: [
+      "Record the standard, the date or dates, and the percentage interest in the engagement letter",
+      "Clear conflicts for the company, every owner, their families' businesses, and the company's lenders",
+      "Decide whether forensic review of owner pay and related-party dealings is part of the same assignment",
+      "Ask whether the court is likely to appoint its own appraiser and how the parties' experts would respond",
+      "Arrange a site visit and a management interview, with ground rules agreed by counsel",
+    ],
+    questionsToAsk: [
+      "At which point in your report will the owner's percentage be applied, and what comes after it?",
+      "How will you find market pay for the jobs the controlling owners actually do?",
+      "If the company refuses an interview, what will your report say about it?",
+      "Can you show the price at two valuation dates without doubling the work?",
+    ],
+    timeline: "A valuation with forensic review often runs to a few months after the ledger and compensation records arrive. A single appraisal question takes less. Court-ordered appraisal schedules override both.",
+    requiredDocuments: [
+      "Counsel's written instructions on standard, date, discounts, and any adjustments to model",
+      "General ledger detail, payroll, and owner expense records",
+      "Leases, loans, and contracts between the company and the owners' other businesses",
+      "Prior valuations, offers, and buy-sell calculations, whatever their purpose",
+    ],
+    pitfalls: [
+      "Retaining a valuation analyst for the price and a separate accountant for owner pay, with no one reconciling the two",
+      "Leaving the discount question out of the instructions until the reports are exchanged",
+      "Instructing the economist to assume misconduct without saying which transactions are meant",
+    ],
+    faqs: [
+      {
+        question: "Can both owners agree on one appraiser?",
+        answer:
+          "They can, and for a company with sound records it may resolve the matter faster. The parties should agree in writing on the standard, the date, discounts, access to records, and whether the result binds them. If they cannot agree on those points, the appraiser will be left to choose, and the losing side will attack the choice. Each party may still want an adviser to review the draft.",
+      },
+      {
+        question: "What access to the company should a minority owner's economist expect?",
+        answer:
+          "Enough to test the earnings and no more than the court orders. That usually means ledger detail, tax returns, payroll for the owners, related-party contracts, and a chance to question management. Customer names and pricing may be produced under a confidentiality order, particularly if the departing owner might compete. A refusal should be documented when it happens, along with the assumption used in place of the missing record.",
+      },
+    ],
+    sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS", "FRCP_26"]),
+  },
   // ── Preparing for Deposition ──────────────────────────────────
   {
     stage: "preparing-deposition",
@@ -3118,6 +3212,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["MERRILL_ALLEGHENY", "INTERIM_SPHERION", "WINSHALL_VIACOM"]),
   },
+  {
+    stage: "preparing-deposition",
+    caseTypeSlug: "shareholder-oppression",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "The deposition will look for a legal conclusion hidden in a valuation. An economist who says that a discount does not apply, that a date is unfair, or that the owners behaved oppressively has stepped outside the assignment; one who says what counsel instructed, and what the price would be otherwise, has not. The second line of questions concerns restated earnings. Every adjustment for salary, rent, or personal expense should trace to a record and a market benchmark, and adjustments that lower the value should appear beside those that raise it. Review the subsequent events too, because the questioner will ask what the economist knew about them and whether they were used.",
+    checklist: [
+      "Assemble support for each normalizing adjustment, including the ones that reduced value",
+      "Reconcile the valuation to the company's tax returns and to any price stated in an offer or loan application",
+      "Separate facts available at the valuation date from facts learned later",
+      "Prepare the price with and without each discount, stopping at each intermediate step",
+      "Check that profits restored to earnings do not also appear as a separate damages item",
+    ],
+    questionsToAsk: [
+      "Which market salary data did you use, and does it match the size and place of this company?",
+      "Did you ask management about the drop in sales, and what answer did you receive?",
+      "Is there already an allowance for illiquidity in your rate or your multiples?",
+      "What would your opinion be if the court selected the other side's date?",
+    ],
+    timeline: "Allow two or three weeks. Reworking the adjustments from source records takes most of that time, and a second session should cover later events and prior statements about the company's value.",
+    requiredDocuments: [
+      "The report, valuation model, and a source index for each adjustment",
+      "Compensation surveys and comparable transactions relied on",
+      "Management interview notes and any requests that went unanswered",
+      "The opposing valuation, set out step by step against the economist's own",
+    ],
+    pitfalls: [
+      "Adjusting the controlling owners' pay but ignoring what it would cost to replace the departing owner",
+      "Using a low multiple because the company is hard to sell and then taking a marketability discount as well",
+      "Defending a discount by its popularity in other cases rather than by evidence about these shares",
+    ],
+    faqs: [
+      {
+        question: "How should the economist respond when asked whether the owners acted oppressively?",
+        answer:
+          "By declining the characterization and describing the transaction. The economist can say that rent paid to a related company exceeded the market evidence by a stated amount over stated years. Whether that was oppressive, permitted by the agreement, or approved by the board is for the court. Staying with the measured fact keeps the valuation useful no matter how the conduct is judged.",
+      },
+      {
+        question: "What if an earlier appraisal of the same company reached a very different number?",
+        answer:
+          "Differences in purpose may explain it. An appraisal for a gift, a loan, or a divorce may have used another standard, another date, or a discounted block of shares. The economist should identify each difference and estimate its effect, leaving a remainder that is a true disagreement about earnings or risk. An unexplained gap will be put to the witness, so it is better addressed in the report.",
+      },
+    ],
+    sources: refsToSources(["CAVALIER_HARNETT", "LAWSON_MARDON", "FRE_702"]),
+  },
   // ── Trial Testimony ───────────────────────────────────────────
   {
     stage: "trial",
@@ -4138,6 +4279,53 @@ export const journeys: JourneyStage[] = [
       },
     ],
     sources: refsToSources(["SIGA_PHARMATHENE", "MERRILL_ALLEGHENY", "FRE_702"]),
+  },
+  {
+    stage: "trial",
+    caseTypeSlug: "shareholder-oppression",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "A buyout case is often decided by a judge, who has to end with a price, a date, and terms of payment. The economist helps most by making the choices visible. A short sequence works: the company's value, the owner's percentage, each discount still in dispute, and any adjustment the court may order. The judge can then stop at the step the law supports. Technical disagreement over a capitalization rate should be put in proportion, by showing how much of the gap between the experts it explains. If interest, installments, or security for payment are at issue, the economist can compute what each proposal is worth without recommending one.",
+    checklist: [
+      "Prepare a one-page reconciliation of the two experts' prices, ranked by effect",
+      "Set out the price at every valuation date still open",
+      "Bring the restated income statement with each adjustment labeled by source",
+      "Compute the present value of any installment proposal, with the rate stated",
+      "Draft a table the court could adapt for findings on standard, date, and discounts",
+    ],
+    questionsToAsk: [
+      "Which three differences account for most of the gap between the experts?",
+      "Can you explain a normalizing adjustment with one example from this company's ledger?",
+      "How will your numbers change if the court accepts some adjustments and rejects others?",
+      "What would a payment plan over several years be worth on the valuation date?",
+    ],
+    timeline: "One to two weeks before the hearing, longer if the court asks the experts to confer and file a joint statement of agreed and disputed points.",
+    requiredDocuments: [
+      "The reconciliation of the two valuations and its supporting schedules",
+      "Orders on the standard, the date, and the admissibility of later events",
+      "The company's financial statements and owner pay records admitted in evidence",
+      "Payment, interest, and security proposals from each side",
+    ],
+    pitfalls: [
+      "Debating the general theory of discounts when the court has asked only which one applies",
+      "Presenting a price that assumes findings of misconduct the court has not made",
+      "Overlooking loans, guarantees, and tax distributions that must be settled when the owner leaves",
+    ],
+    faqs: [
+      {
+        question: "Can the judge adopt parts of each expert's valuation?",
+        answer:
+          "Often, within the limits of the evidence and the law of the state. A judge may accept one expert's earnings and the other's rate, or reject a single adjustment. That works only if the pieces fit together, since a rate chosen for one level of earnings may not suit another. An economist who shows how the parts depend on each other helps the court avoid a price that neither method supports.",
+      },
+      {
+        question: "Who pays if the company cannot afford the buyout at once?",
+        answer:
+          "That is for the statute and the court, which may allow installments, interest, or security, or may order a different purchaser. The economist can show the company's cash flow under each proposal and the present value of the payments to the departing owner. A price paid over years without adequate interest is worth less than the same price paid today, and that difference can be stated in money.",
+      },
+    ],
+    sources: refsToSources(["BALSAMIDES", "FRIEDMAN_BEWAY", "NIXON_BLACKWELL"]),
   },
 ];
 

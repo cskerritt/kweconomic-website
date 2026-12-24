@@ -1176,6 +1176,55 @@ export const REFERENCES: Record<string, Reference> = {
     "SIGA Technologies, Inc. v. PharmAthene, Inc., 132 A.3d 1108 (Del. 2015).",
     "https://static.case.law/a3d/132/html/1108-01.html",
   ),
+  // Shareholder oppression and fair value (live-verified 2026-12-24).
+  // Delaware: no minority or marketability discount at the shareholder level
+  // in an appraisal; the company is valued first, without post-merger events.
+  CAVALIER_HARNETT: R(
+    "CAVALIER_HARNETT",
+    "live-verified",
+    "case-law",
+    "Cavalier Oil Corp. v. Harnett, 564 A.2d 1137 (Del. 1989).",
+    "https://static.case.law/a2d/564/html/1137-01.html",
+  ),
+  NIXON_BLACKWELL: R(
+    "NIXON_BLACKWELL",
+    "live-verified",
+    "case-law",
+    "Nixon v. Blackwell, 626 A.2d 1366 (Del. 1993).",
+    "https://static.case.law/a2d/626/html/1366-01.html",
+  ),
+  DGCL_262: R(
+    "DGCL_262",
+    "live-verified",
+    "case-law",
+    "Del. Code Ann. tit. 8, sec. 262 (appraisal rights).",
+    "https://delcode.delaware.gov/title8/c001/sc09/index.html",
+  ),
+  // New Jersey: the oppression statute's buyout provision is quoted in full,
+  // and the marketability discount was applied against the oppressing seller.
+  BALSAMIDES: R(
+    "BALSAMIDES",
+    "live-verified",
+    "case-law",
+    "Balsamides v. Protameen Chemicals, Inc., 160 N.J. 352 (1999).",
+    "https://static.case.law/nj/160/html/0352-01.html",
+  ),
+  LAWSON_MARDON: R(
+    "LAWSON_MARDON",
+    "live-verified",
+    "case-law",
+    "Lawson Mardon Wheaton, Inc. v. Smith, 160 N.J. 383 (1999).",
+    "https://static.case.law/nj/160/html/0383-01.html",
+  ),
+  // New York: no minority discount in an appraisal or an elected buyout; a
+  // discount for unmarketability may be applied; fault is not a fair value input.
+  FRIEDMAN_BEWAY: R(
+    "FRIEDMAN_BEWAY",
+    "live-verified",
+    "case-law",
+    "Friedman v. Beway Realty Corp., 87 N.Y.2d 161 (1995).",
+    "https://static.case.law/ny-2d/87/html/0161-01.html",
+  ),
 };
 
 /**
