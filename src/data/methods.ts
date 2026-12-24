@@ -1293,7 +1293,7 @@ export const methods: Methodology[] = [
       "Whether continuing expenses were in fact paid or owed during each week they are claimed",
     ],
     admissibilityHistory:
-      "Disputes about the period are often resolved as questions of policy wording before any expert testifies. One federal appeals court, for instance, tied the end of the period to when the insured could resume operations, and declined to tie it to rebuilding at the original site. What is left for the economist is arithmetic that has to follow the ruling. Testimony is vulnerable when it includes a view on what the policy means, or when the end date is adopted from the client without another witness behind it. A schedule by week avoids both problems, because it holds the measured loss steady while the legal and construction questions are decided. The [[/methods/lost-profits-but-for-analysis|but-for analysis]] page covers how the sales line itself is supported. The [[/guides/admissibility-checklist-lost-profits-valuation|admissibility checklist]] lists what a court can ask of each input.",
+      "Disputes about the period are often resolved as questions of policy wording before any expert testifies. One federal appeals court, for instance, ended the period at the time it should reasonably take the insured to resume operations in a permanent location reasonably equivalent to the old one, and declined to tie it to rebuilding at the original site. What is left for the economist is arithmetic that has to follow the ruling. Testimony is vulnerable when it includes a view on what the policy means, or when the end date is adopted from the client without another witness behind it. A schedule by week avoids both problems, because it holds the measured loss steady while the legal and construction questions are decided. The [[/methods/lost-profits-but-for-analysis|but-for analysis]] page covers how the sales line itself is supported. The [[/guides/admissibility-checklist-lost-profits-valuation|admissibility checklist]] lists what a court can ask of each input.",
     relevantServices: ["lost-profits-and-commercial-damages", "business-valuation", "expert-rebuttal-and-report-review"],
     faqs: [
       {
@@ -1328,7 +1328,7 @@ export const methods: Methodology[] = [
     metaDescription:
       "How home office overhead is claimed on a delayed construction contract: the Eichleay steps, the conditions tested first, the overhead pool, and the limits.",
     summary:
-      "Extended home office overhead is the share of a contractor's company-wide office cost assigned to a contract for the days it was delayed. In federal contract cases it is computed with the Eichleay formula, which uses three divisions of the contractor's own billing and overhead records. The formula estimates overhead left unabsorbed. It does not show that office cost rose, which some forums require, so the conditions for using it are tested before the arithmetic is done.",
+      "Extended home office overhead is the share of a contractor's company-wide office cost assigned to a contract for the days that delay extended its performance. In federal contract cases it is computed with the Eichleay formula, which uses three divisions of the contractor's own billing and overhead records. The formula estimates overhead left unabsorbed. It does not show that office cost rose, which some forums require, so the conditions for using it are tested before the arithmetic is done.",
     whenUsed:
       "The item arises in construction delay claims, most often when an owner suspends work for a time nobody can predict and the contractor has to stay ready to return. This page covers the calculation and its proof. In appeals from federal contract decisions the formula has been called the only proper method for unabsorbed office overhead once contract work has begun and been interrupted. Where a federal contract was ended before work began, the same court left room for another reasonable allocation. State courts make their own choice, and New York's high court has rejected the formula where nothing showed that the delay increased office cost. Counsel says which rule applies.",
     steps: [
@@ -1337,7 +1337,7 @@ export const methods: Methodology[] = [
       "Establish total company billings and the delayed contract's billings for the same period, on the same accounting basis",
       "Divide the contract's billings by total billings, and multiply by the overhead pool, to find the overhead allocable to the contract",
       "Divide that amount by the days of contract performance to find a daily rate",
-      "Multiply the daily rate by the days of compensable delay taken from the schedule analysis, after removing concurrent delay",
+      "Multiply the daily rate by the days the owner's delay pushed back completion, taken from the schedule analysis after removing concurrent delay",
       "Deduct overhead already recovered through the markup on change orders, where the change paid for the same days",
       "Set the result beside direct evidence of office cost during the delay, such as staff assigned to the job, and explain any difference",
     ],
@@ -1375,6 +1375,13 @@ export const methods: Methodology[] = [
           ],
         },
         {
+          label: "Extended performance",
+          cells: [
+            "The contract finished past its deadline because of the delay, or the contractor proves it planned to finish early and would have",
+            "If neither is shown, the formula gives no recovery in a federal case",
+          ],
+        },
+        {
           label: "Overhead pool",
           cells: [
             "Fixed office cost for the whole contract period",
@@ -1391,7 +1398,7 @@ export const methods: Methodology[] = [
         {
           label: "Days",
           cells: [
-            "Actual days of performance below the line, compensable days of delay above it",
+            "Actual days of performance below the line, days of extended performance above it",
             "Using the planned duration to find the daily rate overstates it when the job ran long",
           ],
         },
@@ -1414,7 +1421,7 @@ export const methods: Methodology[] = [
       {
         question: "What are the three steps of the Eichleay formula?",
         answer:
-          "First, multiply total home office overhead for the contract period by the ratio of this contract's billings to all company billings. Second, divide the answer by the number of days the contract was performed, which gives a daily rate. Third, multiply the daily rate by the days of delay the owner caused. All three steps use the actual performance period, including the delay itself.",
+          "First, multiply total home office overhead for the contract period by the ratio of this contract's billings to all company billings. Second, divide the answer by the number of days the contract was performed, which gives a daily rate. Third, multiply the daily rate by the days the owner's delay pushed back completion of the contract, which can be fewer than the days work was suspended. In one federal appeal a 58-day suspension supported 22 days. All three steps use the actual performance period, including the delay itself.",
       },
       {
         question: "Does light work during a suspension end a home office overhead claim?",
@@ -1445,7 +1452,7 @@ export const methods: Methodology[] = [
     summary:
       "A time records damages model is a database that puts each employee's recorded time and pay for each workweek on one row, applies the pay rules counsel supplies, and reports what was owed and not paid. Its strength is that every total can be traced back to a person, a week, and a punch. Its weakness is that it can only see time that left a record, so the model has to show what it assumed about the rest.",
     whenUsed:
-      "The model is used in a [[/case-types/wage-and-hour-class-action|wage and hour class action]] where punches, schedules, or system logs exist for most of the period, and in smaller [[/services/employment-and-wage-loss-damages|employment and wage loss]] claims where one person's hours are in dispute. The hub page explains the types of claim. This page explains how the records become a calculation. The unit is the workweek, because federal overtime is measured one week at a time and hours cannot be averaged over two. Under federal rules an employer has to keep hours worked each workday and each workweek for covered employees. If it did not, the employees may prove the amount by just and reasonable inference and the employer may answer with its own evidence, so the model has to keep recorded hours and inferred hours apart.",
+      "The model is used in a [[/case-types/wage-and-hour-class-action|wage and hour class action]] where punches, schedules, or system logs exist for most of the period, and in smaller [[/services/employment-and-wage-loss-damages|employment and wage loss]] claims where one person's hours are in dispute. The hub page explains the types of claim. This page explains how the records become a calculation. The unit is the workweek, because federal overtime is generally measured one week at a time and hours cannot be averaged over two. By statute some employers use a different period, such as the 14-day period open to hospitals and residential care facilities, so counsel confirms the period first. Under federal rules an employer has to keep hours worked each workday and each workweek for covered employees. If it did not, the employees may prove the amount by just and reasonable inference and the employer may answer with its own evidence, so the model has to keep recorded hours and inferred hours apart.",
     steps: [
       "Obtain punch, payroll, schedule, and personnel files in native form with a common employee number, and write down what each field means",
       "Test completeness: count employees and weeks in each file, reconcile total pay to the payroll register, and list the gaps",
