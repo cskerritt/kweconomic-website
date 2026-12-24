@@ -2137,6 +2137,7 @@ export const caseTypes: CaseType[] = [
     relatedReading: [
       { title: "Fair Value vs. Fair Market Value in Shareholder Disputes", href: "/compare/fair-value-vs-fair-market-value-in-shareholder-disputes", description: "the two standards set side by side" },
       { title: "Discounts for Lack of Marketability", href: "/guides/discounts-for-lack-of-marketability", description: "the evidence behind the discount and its size" },
+      { title: "Fair Value Buyout Standards by State", href: "/jurisdictions/fair-value-buyout-standards", description: "the remedy and the treatment of discounts in the other states" },
       { title: "Partnership and Shareholder Dispute", href: "/case-types/partnership-and-shareholder-dispute", description: "agreements, buyout formulas, and diverted profits when oppression is not the claim" },
       { title: "Capitalization of Earnings", href: "/methods/capitalization-of-earnings" },
       { title: "Business Valuation in Litigation", href: "/guides/business-valuation-in-litigation" },

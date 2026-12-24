@@ -111,7 +111,7 @@ From `npm run build` at this commit (14,056 prerendered `index.html` pages):
 | Federal district court pages (`/jurisdictions/federal/<district>`) | 94 |
 | Federal circuit pages (`/jurisdictions/federal/circuits/<circuit>`) | 13 |
 | State business courts (`/jurisdictions/commercial-courts` hub + 4) | 5 |
-| State reference tables (`/jurisdictions/<table>`) | 2 |
+| State reference tables (`/jurisdictions/<table>`) | 5 |
 | Service variant (cost/process/timeline) | 39 |
 | Service x Case-type (declared pairs only) | 72 |
 | Service x Case-type x State (`/services/<pillar>/case/<case-type>/<state>`, declared pairs x released state batches) | 4,032 |
@@ -160,7 +160,7 @@ Service x State x City pages are prerendered for the top slice of each state's c
 | `serviceCaseTypeStates.ts` | The release plan for the service x case type x state family (`STATE_BATCHES`, four batches of 14 states in crawl-priority order, `released` flipped one batch per wave and all four released as of wave 5; `releasedStates()`, `declaredPairs()`, `isReleased()`, `serviceCaseStatePath()`); `ServiceCaseTypeState.tsx` renders `/services/<pillar>/case/<case-type>/<state>` for any declared pair in any state, and the prerender, the sitemap child `sitemap-service-case-types.xml`, and the "by state" grids on the pair and case-type x state pages follow the released set. Title from `serviceCaseStateTitle` (`page-titles.mjs`), description from `serviceCaseStateDescription` (`service-prose.mjs`) |
 | `courts/federal-districts.ts` | The 94 federal district courts derived from `state-courts.ts` (slug, reporter abbreviation, state, circuit); `FederalDistrict.tsx` renders one page each under `/jurisdictions/federal/`, the jurisdictions hub groups them by circuit, and the prerender and sitemap load the same module; `FEDERAL_SERVICE_SLUGS` names the pillars every district page lists as most often retained in federal matters (intellectual property damages added 2026-10-06; transfer pricing left off) |
 | `courts/circuits.ts`, `courts/commercial-courts.ts` | The federal circuit pages (each rests on at least two of the circuit's own opened opinions) and the four state business court pages with their hub. Both use the `CourtPage` shape in `courts/court-page.ts`: dated source links on the page, not `references.ts` keys. Thresholds and expert rules change, so reread the sources when `readOn` is old. |
-| `jurisdictions/*.ts` | The state-by-state reference tables (`new-business-rule`, `prejudgment-interest`): one row per state confirmed against an official page or published opinion, each with its source links and the date read. `index.ts` derives the sentence naming the states left out; `JurisdictionReference.tsx` renders them; `jurisdictions.test.ts` fails on a row with no source or read date |
+| `jurisdictions/*.ts` | The state-by-state reference tables (`new-business-rule`, `prejudgment-interest`, `wrongful-death-damages`, `collateral-source-rule`, `fair-value-buyout-standards`): one row per state confirmed against an official page or published opinion, each with its source links and the date read. `index.ts` derives the sentence naming the states left out; `JurisdictionReference.tsx` renders them; `jurisdictions.test.ts` fails on a row with no source or read date |
 | `labor/*.ts` | State and metro labor context (never rendered as rates or wage figures in prose) |
 | `types.ts` | Shared TS types |
 

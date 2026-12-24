@@ -45,7 +45,7 @@ const COLLECTIONS = {
   "case-types": slugsIn("data/caseTypes.ts"),
   services: slugsIn("data/services.ts"),
   team: slugsIn("data/team.ts"),
-  jurisdictions: new Set([...slugsIn("data/jurisdictions/newBusinessRule.ts"), ...slugsIn("data/jurisdictions/prejudgmentInterest.ts")]),
+  jurisdictions: new Set([...slugsIn("data/jurisdictions/newBusinessRule.ts"), ...slugsIn("data/jurisdictions/prejudgmentInterest.ts"), ...slugsIn("data/jurisdictions/wrongfulDeathDamages.ts"), ...slugsIn("data/jurisdictions/collateralSourceRule.ts"), ...slugsIn("data/jurisdictions/fairValueBuyout.ts")]),
 };
 
 const SERVICE_SUFFIXES = new Set(["cost", "process", "timeline"]);
@@ -80,6 +80,9 @@ const EDITORIAL = [
   "data/whitePapers.ts",
   "data/jurisdictions/newBusinessRule.ts",
   "data/jurisdictions/prejudgmentInterest.ts",
+  "data/jurisdictions/wrongfulDeathDamages.ts",
+  "data/jurisdictions/collateralSourceRule.ts",
+  "data/jurisdictions/fairValueBuyout.ts",
 ];
 
 const ALLOWED_ROUTE = /^\/[a-z0-9/-]*$/;
