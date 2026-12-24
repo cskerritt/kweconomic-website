@@ -1480,6 +1480,57 @@ A: Both, and together. The degree establishes that the witness was trained in th
 Q: Can an economist with an economics degree testify on business valuation?
 A: Only with training in valuation methods. Valuation has its own standards and its own body of methods, the income, market, and asset approaches, and an economist offering a valuation opinion should be able to show coursework or recognized valuation credentials that cover them, not general economic training alone.
 
+## Economic damages calculators
+
+URL: https://kweconomics.com/calculators
+
+The interactive examples use fictional assumptions, annual growth and midyear discounting.
+
+### Economic Damages Calculator
+URL: https://kweconomics.com/calculators/economic-damages
+
+Compare earnings and benefits without an injury with the earnings and benefits available afterward. Use totals for the past period and annual amounts for the first future year.
+
+Multiply each pay amount by one plus its benefit rate. Subtract actual or projected post-injury compensation from compensation without the injury. The same two benefit rates apply to both periods.
+
+Check wages against payroll records and benefit amounts against the actual plans. A fixed benefit percentage can misstate pension vesting or a flat insurance premium. Work capacity and the duration of any restriction require separate support.
+
+### Discount Rate Sensitivity Calculator
+URL: https://kweconomics.com/calculators/discount-rate-sensitivity
+
+Enter a recurring cost in first-year dollars. The table compares nine combinations of growth and discount rates, holding the cost and duration constant. Try a different rate to see its effect.
+
+The cost grows once per year starting in year two. Each year's amount is then discounted from its midpoint. The exact net discount rate is (1 + discount rate) ÷ (1 + growth rate) − 1.
+
+A single growth rate is a simplification. For medical expenses, check the service, frequency and local price first. Separate one-time purchases and replacement cycles from recurring care. Historical price indexes do not establish a future rate.
+
+### Wrongful Death Support Calculator
+URL: https://kweconomics.com/calculators/wrongful-death-support
+
+Estimate the share of the decedent's first-year income available to others. Add a separate replacement value for unpaid work only if it belongs in the scenario. Use zero to exclude that work.
+
+Multiply after-tax income by one minus the personal share. Add the value of replacement services. Both components grow at the selected rate over the same period.
+
+Confirm the required loss measure with counsel. Personal maintenance and personal consumption can include different expenses. Household size and composition can change over time. The example share is fictional. Do not count the same hired help in both components.
+
+### Employment Damages Calculator
+URL: https://kweconomics.com/calculators/employment-damages
+
+Enter pay and employer-paid benefits for the same past period, then compare annual compensation for the first future year. For a back-pay-only illustration, use zero future years.
+
+For each period, subtract replacement wages and benefits from the original wages and benefits. The past amount stays separate. Only future differences receive growth and discount adjustments.
+
+Use pay records and plan statements to match each offset to its period. The model assumes gross compensation and a constant growth rate on the gap. Reinstatement, the duration of front pay, tax treatment and the appropriate offsets depend on the evidence and instructions.
+
+### Commercial Lost Profits Calculator
+URL: https://kweconomics.com/calculators/lost-profits
+
+Model a continuing business interruption. Enter annual sales with and without the disruption, the expenses the business avoided and any incremental costs incurred to limit the loss.
+
+Subtract sales with the disruption from sales without it. Subtract costs saved, then add incremental costs counted only once. Apply the selected growth rate to the resulting annual difference.
+
+Use unadjusted revenue amounts. Continuing expenses shared by both scenarios cancel. Reconcile orders, units sold, margins and actual invoices. A loss that ends partway through a year or differs by month needs a dated schedule. Check for overlap with any loss of business value.
+
 ## Methodologies
 
 ### Present Value and Discounting
@@ -1684,15 +1735,25 @@ URL: https://kweconomics.com/methods/mitigation-and-offsets
 
 Mitigation and offsets are the deductions that turn a gross loss into a net loss: the earnings the person has earned or can reasonably earn after the event, the profits a business recovered, and, where the governing framework directs, collateral payments such as disability benefits, personal consumption in a death claim, or income taxes. The economist applies each deduction explicitly and separately so counsel can include or exclude it as the law requires.
 
-When used: Every damages calculation involves at least one offset. Post-event earnings are netted in lost earnings and employment matters; personal consumption is deducted in wrongful death claims; replacement business is netted in lost profits; and the treatment of insurance, benefits, and taxes follows the venue's collateral source and tax rules as the collateral source guide explains.
+When used: The first question is which amounts, if any, reduce the projected loss. Post-event earnings are netted in lost earnings and employment matters; counsel may specify a personal expense deduction in wrongful death claims; replacement business is netted in lost profits; and the treatment of insurance, benefits, and taxes follows the venue's collateral source and tax rules as the collateral source guide explains.
 
 Steps:
 1. Identify post-event earnings from tax returns and pay records and, where the person is not yet working, the earnings the vocational and medical evidence supports over the post-event horizon
 2. Project post-event earnings and benefits on the same basis as but-for earnings, with the same growth assumptions and the same worklife horizon, and net the two streams year by year
-3. In a death claim, apply a personal consumption deduction derived from household expenditure data for a household of the same size and income, and state the percentage and its source
+3. In a death claim, check which expenses counsel directs the economist to deduct. Where a table is appropriate, match household size and income to the personal consumption table and state the percentage and its source
 4. Catalog collateral payments in the record, such as disability benefits, workers' compensation, and insurance, and present them separately so counsel can apply the venue's collateral source rule
 5. Where the venue requires after-tax damages, compute the tax on but-for and post-event earnings using the person's filing status and the applicable rates, and present both gross and net figures
 6. Document each offset in its own schedule so the trier of fact can see the gross loss, each deduction, and the net result
+
+Fictional example. Assume the original job paid $5,000 a month plus $500 in employer contributions. After two months without work, the employee started a job paying $4,000 plus $400 in monthly contributions. The valuation date falls at the end of month six. Counsel requests a separate six-month front pay scenario at unchanged rates.
+
+What changes when a replacement job starts during the back pay period?:
+- Months 1 and 2 without work - Calculation: 2 × ($5,000 + $500); Difference before tax: $11,000
+- Months 3 through 6 with replacement work - Calculation: 4 × ($5,500 − $4,400); Difference before tax: $4,400
+- Back pay and benefits through month 6 - Calculation: $11,000 + $4,400; Difference before tax: $15,400
+- Months 7 through 12, projected front pay and benefits - Calculation: 6 × ($5,500 − $4,400); Difference before tax: $6,600 before discounting
+
+Check the termination date, the first day at the replacement job and the effective date of each benefit against payroll and plan records. One month without the replacement contribution would increase the past shortfall by $400. The projection assumes the gap continues. If pay and benefits catch up earlier, shorten the schedule and discount only the future differences.
 
 Limitations: Mitigation is a legal concept as well as an economic one: whether a person was required to accept particular work, or a business to take particular steps, is for counsel and the trier of fact, and the economist's role is to quantify the alternatives. Personal consumption percentages vary by method and data source, and the report should show the result under the alternatives when the deduction is contested. Collateral source and tax treatment differ by venue, so the report presents each offset separately rather than folding it into a single number.
 
@@ -1710,7 +1771,7 @@ URL: https://kweconomics.com/methods/personal-consumption-tables
 
 A decedent would have spent part of the household's income on personal needs, and the survivors' loss of support excludes that share. The personal consumption deduction is the percentage of income the decedent would have consumed personally, read from published tables built on household expenditure data and stratified by household size and income, applied to the projected earnings in a wrongful death claim, and stated with its source so the percentage can be tested.
 
-When used: The deduction is taken whenever a claim measures the support survivors lost rather than the decedent's own earnings: the earnings component of a wrongful death economic loss analysis, the lost financial support in a wrongful death case whatever its cause, and the survivors' share of a self-employed decedent's income once the owner's labor has been separated from the return on the business. A survival claim that measures the decedent's own lost earnings between injury and death may not take it, and the wrongful death guide explains which components each framework recovers.
+When used: When counsel requests a support calculation, the economist identifies the personal expenses to deduct under the supplied instructions. The calculation can cover the earnings component of a wrongful death economic loss analysis, the lost financial support in a wrongful death case whatever its cause, and the survivors' share of a self-employed decedent's income once the owner's labor has been separated from the return on the business. Keep the decedent's own earnings between injury and death separate from future support. The wrongful death guide explains the two measures.
 
 Steps:
 1. Establish the household on the date of death: the number of members, their ages, and the household's total income from all earners, from the tax returns and the family's account
@@ -1719,6 +1780,14 @@ Steps:
 4. Apply the percentage year by year to the projected earnings, adjusting it where the household's composition changes over the projection, for example when a child reaches majority and the household becomes smaller
 5. Leave household services, retirement income shared with a spouse, and the value of guidance and care outside the deduction unless the governing framework directs otherwise, and say so
 6. Present the net support figure alongside the gross earnings figure and the percentage, with a sensitivity line for the alternative percentage the other side is likely to argue
+
+Fictional example. Assume a sole earner would have brought home $72,000 over one year. Counsel asks for two alternatives. The first counts $12,000 of the earner's own necessary expenses as personal maintenance. The second also counts $6,000 of discretionary personal spending. These are assumed categories for this household, not legal definitions or published averages.
+
+How do personal maintenance and personal consumption change the result?:
+- Maintenance only - Personal spending deducted: $12,000; Income left for support: $72,000 − $12,000 = $60,000
+- Broader personal consumption - Personal spending deducted: $12,000 + $6,000 = $18,000; Income left for support: $72,000 − $18,000 = $54,000
+
+The $6,000 difference comes entirely from the disputed purchases. Trace those items to the household budget and check who benefited from them. If a dependent leaves home, revisit shared expenses for that year. Before using a published percentage, match the table's income definition to the earnings figure. Keep unpaid household work on a separate schedule.
 
 Limitations: The tables describe how an average household of a given size and income divides its spending, not how this household did. A decedent with unusual personal expenses, or one who spent very little on personal needs, is an argument from the record, and the report presents the table figure and explains any departure rather than substituting an undocumented percentage. The percentage also depends on the basis: a share of the decedent's own income and a share of the household's combined income are different numbers, and applying one basis's percentage to the other basis's income is the most common error in the deduction. Because the percentage scales the entire earnings figure, a difference of a few points moves the total materially, so the present value schedule should show the result under the contested alternatives.
 
@@ -1880,6 +1949,14 @@ Steps:
 7. Apply the royalty to the infringing use over the recoverable period, with the six-year limit, the marking and notice rule, or the trade secret period applied, and compute prejudgment interest on the basis the court adopts
 8. Show the sensitivity of the result to the base, the licenses relied on, the apportionment, and the alternatives, so the reader can see which inputs drive the conclusion
 
+Fictional example. Assume 1,000 sales of a product containing a patented feature. The patent owner says it could have made 300 of those sales. A second analysis finds that a competing substitute would have captured 120 of those 300 orders. Here each order is for one unit. Both analyses assign the remaining units to a reasonable royalty.
+
+Which units belong in lost profits and which carry a royalty?:
+- All 300 orders go to the owner - Units for lost profits: 300; Units for the royalty: 1,000 − 300 = 700
+- A substitute captures 120 orders - Units for lost profits: 300 − 120 = 180; Units for the royalty: 1,000 − 180 = 820
+
+Check order histories, capacity and substitute availability before multiplying the lost units by incremental profit per unit. For the other units, explain how the royalty base and rate isolate the patented feature's value. Avoid adjusting twice for the same apportionment. Suppose 60 orders also included an unpatented accessory. Keep those potential convoyed sales separate and ask what evidence shows the products function together and which accessory orders the owner would have won.
+
 Limitations: Every input is a reconstruction. Comparable licenses differ from the hypothetical license in scope, timing, and circumstances, and each adjustment that bridges a difference adds an assumption; a lump-sum license converted to a running rate depends on what the parties expected the licensee to sell, which the license rarely states. The income approach depends on separating the profit attributable to the protected feature from the profit that the rest of the product, the user's brand and distribution, and its other technology earn, and survey evidence of feature value carries the design choices of the survey. The bargaining range can be wide, and the point within it is a judgment the evidence narrows but seldom fixes, which is why the Federal Circuit rejected the 25 percent rule of thumb as a starting point. The cost of an alternative caps the royalty only if the alternative was actually available and acceptable at the time, a question the technical evidence answers. And outside the patent and trade secret statutes the royalty is no statutory measure: in a license dispute the agreement governs, and in a trademark case a reasonable royalty can measure the owner's damages or set the baseline for an award, but nothing makes it a floor.
 
 Q: What is the hypothetical negotiation in a reasonable royalty analysis?
@@ -1972,22 +2049,32 @@ A: Yes, and the better reports do where the record supports both. One method car
 ### Net Discount Rate Sensitivity
 URL: https://kweconomics.com/methods/net-discount-rate-sensitivity
 
-The net discount rate is the difference between the rate at which a future loss stream is discounted and the rate at which it grows, and it is the one number that decides how much a long projection is worth today. A net discount rate sensitivity analysis recomputes the present value of the loss across a range of net rates, from the total offset convention at the low end, where the two rates cancel, through the historical real rates the published series support, to the highest net rate either side can defend, and presents the results in a table beside the report's primary figure. The table does not replace the economist's choice of rate; it shows the court and the parties how far the present value moves when that choice moves, which on a projection of several decades is the largest single sensitivity in the report.
+The net discount rate combines the discount rate and the growth rate for a future cost or loss. With annual compounding and rates expressed as decimals, the exact net rate is (1 + discount rate) ÷ (1 + growth rate) − 1. Subtracting the growth rate from the discount rate gives an approximation. A sensitivity table shows the value today under different assumptions while holding the payment dates and starting amounts fixed.
 
-When used: The analysis accompanies every present value of a long future stream: the earnings in a lost earnings and earning capacity claim, the support and services in a wrongful death claim, the care costs and household services in a personal injury claim, and the front pay horizon in an employment matter. It matters most where the horizon is long, as it is for a young plaintiff or a minor, and where the venue leaves the rate to the evidence, since the parties will then argue different rates and the table shows what the difference is worth. The present value method describes the discounting mechanic the table varies, and the present value versus total offset comparison places the two conventions the table brackets. In a personal injury matter venued in Pennsylvania, where the total offset is directed for lost earnings, the table serves the other direction, showing what the directed convention assumes against the market rates, and anywhere else it is the schedule that lets the fact finder adopt either side's rate without a new calculation.
+When used: Counsel can use a sensitivity table to test lost earnings, lost support, future medical costs in a personal injury claim, or front pay. Compounding magnifies small rate differences over a long horizon. The present value method explains the discount calculation. The present value and total offset comparison illustrates what changes when growth and discounting cancel. Where counsel directs a particular convention, as in some Pennsylvania injury matters, identify the requested result separately from any alternatives.
 
 Steps:
 1. State the report's primary discount rate and growth rate, the series each was read from, and the historical window used, so the net rate the primary figure rests on is explicit before any alternative is shown
-2. Fix the range of net rates the evidence supports: the total offset at the low end, the real rate implied by the long-run relationship between the published safe yields and the published wage series through the middle, and the highest net rate the opposing side is likely to argue at the top
+2. Select a range based on the evidence for each stream. Include a negative net rate where supported growth exceeds the discount rate and identify the point at which growth and discounting offset each other
 3. Hold every other input constant, the earnings base, the horizon, the fringe benefit rate, the consumption deduction in a death claim, so that the table isolates the net rate and attributes no movement to anything else
 4. Recompute the present value of each future stream at each net rate in the range, in steps small enough that the fact finder can interpolate to a rate the table does not list, and keep the past loss, which is not discounted, on a separate line
 5. Present the results as a table beside the primary figure, with the total offset and the primary rate marked, and state in the text which inputs the table does not vary and where those are shown
 6. Where the growth rate and the discount rate are argued separately rather than as a net, add a second table that varies the two independently, so that a mismatch between the nominal and real conventions cannot hide inside the net
 
+Fictional example. Assume one item in a care plan costs $10,000 today and will be purchased once at the end of year ten. Apply ten years of price growth and ten years of discounting. Each row uses illustrative annual nominal rates and rounds the final present value to the nearest dollar.
+
+What is a medical expense due in ten years worth today?:
+- 3% growth - Discount rate: 4%; Present value today: $10,000 × (1.03 ÷ 1.04)¹⁰ = $9,079
+- 4% growth - Discount rate: 4%; Present value today: $10,000 × (1.04 ÷ 1.04)¹⁰ = $10,000
+- 5% growth - Discount rate: 4%; Present value today: $10,000 × (1.05 ÷ 1.04)¹⁰ = $11,004
+- 3% growth with a higher discount rate - Discount rate: 5%; Present value today: $10,000 × (1.03 ÷ 1.05)¹⁰ = $8,250
+
+The first three rows isolate growth. Compare the first and last rows to isolate the discount rate. Confirm the quote date, purchase year and service category before selecting a price index. For example, hospital services and physician services have distinct price indexes. An index tracks past prices and does not establish a future growth rate.
+
 Limitations: The table isolates one input, and a reader who sees only the spread of present values can mistake the net rate for the only contested assumption, when the horizon, the base, and the growth path often matter as much; the report presents the other sensitivities separately and says so. A range chosen too wide, running to rates no published series has produced, makes every figure in it look uncertain and invites the fact finder to split the difference between an extreme and the evidence, and a range chosen too narrow hides the position the other side will take. The net rate also assumes that the growth rate and the discount rate share an inflation basis, as the nominal and real comparison explains, and a table built on a mismatched pair is a precise presentation of a wrong number. Where the stream has components that grow at different rates, wages, replacement services, and medical costs, one net rate does not describe the whole, and the table has to vary each component's net rate or state which it varied. The analysis is a presentation of the arithmetic, and it cannot say which rate is right; that is the economist's judgment, stated with its basis, and the table shows what the judgment is worth.
 
 Q: What range of net discount rates should a sensitivity table cover?
-A: The range the evidence supports and no wider: the total offset at the low end, where the discount and growth rates cancel, the real rates the long-run relationship between safe yields and wage growth has produced through the middle, and at the top the highest net rate the opposing side can defend from the same series. A table that runs past that range makes every figure in it look uncertain, and one that stops short of the other side's position leaves the fact finder without the figure it will be asked to adopt.
+A: Use the rates supported by the evidence for the particular stream. Zero marks the point where annual growth and discounting cancel over equal periods. For a cost projected to rise faster than the discount rate, the net rate is negative and the present value can exceed the price of that item today.
 
 Q: Does a sensitivity table mean the economist is unsure of the discount rate?
 A: No. The report states one rate as its opinion, with the series and the window it came from, and the table shows what the present value becomes if the fact finder adopts a different rate instead. The two serve different readers: the primary figure is the economist's conclusion, and the table is the arithmetic the court needs when the parties disagree about the rate, so that neither side has to call its economist back to recompute the loss.
@@ -2084,6 +2171,15 @@ What moves the end date, and how each item is handled:
 - The business reopened elsewhere - Question for counsel or another witness: Whether resuming operations at another site ends or only reduces the claim; What the economist shows: Income at the new site, its extra cost, and the shortfall that remained
 - Systems returned in stages - Question for counsel or another witness: Which function has to be back for the period to end; What the economist shows: Capacity on each day, matched to transactions and not to a single date
 - Customers returned slowly - Question for counsel or another witness: Whether the policy has a separate provision for the time after reopening; What the economist shows: Sales after the period ends, kept out of the main loss
+
+Fictional example. Assume expected sales of $20,000 per week. The business closed for week one and earned $12,000 in sales at a temporary site in week two. Each dollar of missed sales saved 40 cents in materials and shipping. Regular rent continued unchanged. Counsel asks to see temporary rent separately.
+
+How much does a second week of partial interruption add?:
+- Week 1, closed - Missed sales less avoided expenses: $20,000 − $8,000; Income shortfall: $12,000
+- Week 2, partially open - Missed sales less avoided expenses: ($20,000 − $12,000) − $3,200; Income shortfall: $4,800
+- Through week 2 - Missed sales less avoided expenses: $12,000 + $4,800; Income shortfall: $16,800
+
+Ending the calculation after week one leaves $12,000. Including week two raises the shortfall to $16,800. If counsel includes a separate $1,000 temporary rent invoice, the combined amount becomes $17,800. Reconcile the sales to receipts and the saved costs to purchasing records. Adding ordinary rent again would count it twice because the comparison already leaves that cost in place.
 
 Limitations: The economist can price time but cannot say how long concrete takes to cure or how fast a server can be rebuilt. Without a witness who can, the end date is an assumption, and the report should call it one. A theoretical period also asks for evidence about something that did not happen, so the reasonable schedule needs the same detail as a real one. The daily loss is not constant either. A claim that multiplies an average week by the number of weeks closed will misstate a seasonal business, and a restaurant's weeks in December are not its weeks in February. Finally, a loss has to be a loss: where a business stopped paying rent and salaries after a fire and never reopened, a Texas appellate court allowed nothing for those expenses.
 
@@ -2208,6 +2304,15 @@ URL: https://kweconomics.com/guides/how-lost-earnings-are-calculated
 Lost earnings are the difference between two projected streams: the earnings and benefits a person would have received but for the event, and the earnings and benefits the person can now expect. Each stream starts from documented records, grows at a stated rate over a published worklife horizon, includes fringe benefits, and the future difference is reduced to present value. This guide walks through the calculation input by input.
 
 Sections: The two streams; The earnings base; Growth and horizon; Fringe benefits; Post-event earnings and offsets; Present value; The structure of the schedules
+
+Fictional example. A collective bargaining agreement raises the hourly wage from $34 to $36 and the employer's benefit contribution from $7 to $8. Assume 800 eligible hours before the change and 1,000 afterward. The replacement job pays $60,000 in wages and $8,000 in employer benefits for the same year. Exclude overtime.
+
+How does a union wage increase change the earnings gap?:
+- Wages - Contract calculation: 800 × $34 + 1,000 × $36; Annual difference: $63,200 − $60,000 = $3,200
+- Employer contributions - Contract calculation: 800 × $7 + 1,000 × $8; Annual difference: $13,600 − $8,000 = $5,600
+- Total compensation - Contract calculation: $63,200 + $13,600; Annual difference: $76,800 − $68,000 = $8,800
+
+Match the worker's classification and the raise date to the signed wage schedule. Reconcile payroll hours with fund remittances. If a benefit applies only to certain hours, recalculate that line using the eligible hours. Check whether a quoted package rate already includes the contributions.
 
 Q: How far back does the earnings history go?
 A: Usually three to five years before the event, and further where earnings were irregular or a career change is at issue. The report explains which years were used and why any year was excluded or adjusted.
@@ -2402,6 +2507,15 @@ A rebuttal tests an opposing economic report input by input against the record: 
 
 Sections: What a rebuttal is and is not; Records considered and assumptions adopted; Earnings base and growth; Worklife and life expectancy; Benefits, offsets, and consumption; Discounting; Commercial reports; Deposition themes
 
+Fictional example. Both reports use $62,000 in annual base wages and $45 per overtime hour. The first assumes 200 overtime hours and $46,000 in replacement wages. A competing schedule uses 120 hours and $50,000 in replacement wages. Compare one past year of gross wages only.
+
+Which assumption explains the difference between two reports?:
+- Reproduce the first report - Gross wage calculation: $62,000 + 200 × $45 − $46,000; Annual gap: $25,000
+- Change overtime hours only - Gross wage calculation: $62,000 + 120 × $45 − $46,000; Annual gap: $21,400
+- Then change replacement wages - Gross wage calculation: $62,000 + 120 × $45 − $50,000; Annual gap: $17,400
+
+The 80 disputed hours explain $3,600 of the $7,600 difference. The remaining $4,000 comes from replacement wages. Ask which time sheets support recurring overtime and whether the payroll records cover the same dates in both reports. The arithmetic alone cannot resolve those questions.
+
 Q: Should the rebuttal include an alternative calculation?
 A: Usually. An alternative calculation grounded in the same record gives the trier of fact a supported number rather than only a critique, and it demonstrates that the reviewer applied the method rather than simply rejecting the result. Where the record does not support any loss, the rebuttal says so and explains why.
 
@@ -2436,6 +2550,14 @@ URL: https://kweconomics.com/guides/fringe-benefits-in-a-lost-earnings-claim
 Compensation is wages plus the benefits the employer pays for, and a lost earnings claim that stops at wages understates the loss. Fringe benefits are the employer's cost of health coverage, retirement contributions, legally required payroll contributions, and paid leave, valued from the person's own plan documents where they exist and from published employer cost data where they do not, added to both the but-for and the post-event streams, and carried over the worklife horizon. This guide explains what counts, where the value comes from, and the double-counting errors that show up in opposing reports.
 
 Sections: What counts as a fringe benefit; Where the value comes from; Legally required and discretionary benefits; Benefits in the post-event stream; The double-counting errors; Records to gather
+
+Fictional example. Compare two alternative plans for a worker with $60,000 in annual pensionable pay. In each, assume one missed year of service, full vesting and no replacement benefit. Hold the pension salary base constant. The worker meets the conditions for the full employer match.
+
+What does one missed year of retirement benefits cost?:
+- Defined benefit pension - Assumed plan terms: 1.5% × $60,000 × 1 year of service; Effect of the missed year: $900 less per year in retirement
+- Defined contribution account - Assumed plan terms: 4% employer match × $60,000; Effect of the missed year: $2,400 less deposited that year
+
+The amounts describe different plans and different payment dates. Never add them. For the pension, obtain benefit estimates with and without the service credit and check the start age and payment option. For the account, verify eligible pay, employee deferrals and actual deposits. Comparing the alternatives requires a common valuation date.
 
 Q: Is health insurance valued at the premium or at the employer's share?
 A: At the employer's share. The employee's share was already deducted from the wages in the earnings base, so counting it again would double the benefit. Where the pay stubs do not separate the two, the summary plan description or the employer's benefits statement usually does.
@@ -2693,6 +2815,15 @@ A minor plaintiff's economic claim is built without the record that anchors ever
 
 Sections: What is different when the plaintiff is a child; Establishing the educational path the child was on; Building the earnings base from published data; The horizon and why the long projection makes the rates decisive; Care costs, household services, and the parents' claims; What each side should expect in the report
 
+Fictional example. Compare earnings from age 18 through age 25 inclusive. Without the injury, one path starts work at 18 and another starts at 22 after college. In both comparisons, assume the child could work after injury starting at 20 for $24,000 a year. Assume no wages before each start date. The figures are invented and omit tuition, benefits, growth and discounting.
+
+How does the age at first employment affect a pediatric injury estimate?:
+- After injury - Earnings in the period: 6 × $24,000 = $144,000; Gap through age 25: Common comparison
+- Start at 18 without injury - Earnings in the period: 8 × $38,000 = $304,000; Gap through age 25: $304,000 − $144,000 = $160,000
+- Start at 22 without injury - Earnings in the period: 4 × $55,000 = $220,000; Gap through age 25: $220,000 − $144,000 = $76,000
+
+The higher annual wage produces a smaller gap over these eight years because the college path starts later. Extending the horizon can change the ordering. Check enrollment, training duration and the vocational evidence for each start date before projecting beyond age 25. Neither amount estimates lifetime damages.
+
 Q: How is a child's future earning capacity estimated without any work history?
 A: From the education the record supports and the published earnings of people with that education. The parents' education and occupations, the school records, and any expert opinions on the child's prospects establish the likely educational path; the published series on earnings by age and attainment supply the earnings profile for that path; and the worklife tables for that education supply the horizon. The report presents the loss under more than one educational outcome and states which the record favors.
 
@@ -2724,6 +2855,15 @@ URL: https://kweconomics.com/guides/economic-damages-for-a-self-employed-plainti
 A self-employed plaintiff's economic claim starts from a figure that is not earnings at all. The net income on a sole proprietor's schedule, or the distributions from a closely held company, combine what the owner's labor earned with what the owner's capital, the equipment, the goodwill, and the employees earned, and only the first is a lost earnings claim. The economist separates the return on the owner's labor from the return on the business, documents it from the business's records rather than from a single return, and then measures the loss along the path the business actually took after the injury: it hired a replacement for the owner's work, it declined while the owner worked less, or it closed. Each path has its own measure, the cost of the replacement labor, the lost profits, or the lost value of the business, and the report has to choose the one the record supports and avoid counting the same dollar twice. This guide explains the separation, the records, the three post-injury paths, the treatment of self-employment taxes and benefits, the worklife horizon for an owner, and what each side should expect to see.
 
 Sections: Why business income is not the same as earnings; The records the claim rests on; The three post-injury paths and the measure for each; The owner's own lost earnings on each path; Self-employment taxes, benefits, and the horizon; Household services and the family business; What each side should expect in the report
+
+Fictional example. For one year, a business would have earned $145,000 before owner compensation. It earned $84,000 on the same basis after the injury. Assume the market value of the owner's duties fell from $90,000 to $49,000. Operating expenses already include all other payroll.
+
+How much of the change in profit reflects the owner's work?:
+- Profit before owner compensation - Without injury: $145,000; After injury: $84,000
+- Value of owner labor - Without injury: $90,000; After injury: $49,000
+- Profit after owner labor - Without injury: $145,000 − $90,000 = $55,000; After injury: $84,000 − $49,000 = $35,000
+
+The $41,000 labor difference and $20,000 residual profit difference reconcile to the original $61,000 change. Adding $41,000 to the entire $61,000 would count the labor difference twice. Verify the owner's duties and hours against payroll, invoices and comparable wages. Check changes in demand and costs before attributing any residual decline to the injury.
 
 Q: Is a self-employed plaintiff's lost earnings claim the net income on the tax return?
 A: No. The net income combines the return on the owner's labor with the return on the business's capital, goodwill, and employees, and the injury took away only the labor. The economist measures the owner's earnings as the reasonable compensation the business would have paid someone else to do the owner's work, benchmarked to the published wage for the occupation and the hours the record shows, and treats the remainder as the return on the business.
@@ -3694,7 +3834,7 @@ Q: What is the total offset method?
 A: A convention under which the growth rate and the discount rate are assumed to cancel, so future losses are neither grown nor discounted and the present value equals the sum of the losses stated in today's dollars. Some states direct it by case law; elsewhere it is one assumption among several and must be justified.
 
 Q: Which produces the larger present value?
-A: Neither, if the assumptions are consistent. A net rate of two percent and a gross presentation with five percent growth and seven percent discount give the same result. Differences appear only when the two components are drawn from different periods or bases, which is a consistency problem rather than a presentation choice.
+A: Both give the same present value if the growth and discount periods match and the calculation keeps full precision. For example, with 5% annual growth and a 7% annual discount rate, the net rate is 1.07 ÷ 1.05 − 1, or about 1.9048%. Using 2% instead would discount the stream too heavily.
 
 Q: Does the economist have to use Treasury yields?
 A: Yields on low-risk instruments are the mainstream basis because the award is meant to be invested safely, not speculatively. The report states the instruments, the maturities, and the period used, and shows the sensitivity of the result to reasonable alternatives.
@@ -3908,7 +4048,7 @@ When Nominal Discount Rate applies: The nominal presentation is the usual one wh
 
 When Real Discount Rate applies: The real presentation is the method where the venue directs it or where the parties argue the discount rate as a real rate, which is how the below-market debate has been framed in the venues that adopted it. It fits a report with one loss stream, or several that grow at about the same real rate, because a single real rate net of a single real growth rate states the whole relationship in one number and the inflation forecast drops out of the dispute. It is also the natural form when the rate is read from inflation-protected securities, whose yields are quoted in real terms and need no inflation adjustment, and in a wrongful death matter venued in New Jersey, or anywhere counsel wants the inflation assumption out of the cross-examination, the real presentation puts it there, provided the growth rate was converted to real terms on the same basis.
 
-Where they overlap: The two rates are one rate stated two ways, and the choice between them changes the presentation, not the present value, so long as the growth rate is stated in the same terms. A nominal yield that embeds a given expected inflation, applied to a stream grown at a nominal rate that embeds the same inflation, gives exactly the present value that the corresponding real yield gives when applied to the same stream grown at the real growth rate; the inflation cancels in the first case and was never there in the second. What the economist controls is the match. The report says which convention it uses, shows that the growth rate and the discount rate were drawn on that basis, states the inflation measure where one was used to convert a nominal series to real terms, and applies the same convention to every stream and to both the but-for and the post-event schedules. The net versus gross discount rate comparison explains the related choice between showing the two rates separately and showing only their difference, and the present value versus total offset comparison explains the convention under which the two are assumed to cancel entirely; both of those questions can be asked in either nominal or real terms, and the answer does not change.
+Where they overlap: The two rates are one rate stated two ways, and the choice between them changes the presentation, not the present value, so long as the growth rate is stated in the same terms. A nominal yield that embeds a given expected inflation, applied to a stream grown at a nominal rate that embeds the same inflation, gives exactly the present value that the corresponding real yield gives when applied to the same stream grown at the real growth rate; the inflation cancels in the first case and was never there in the second. For example, with a 7% annual nominal yield, 5% annual nominal growth and 3% expected inflation, the corresponding real rates are approximately 3.8835% and 1.9417%. Using unrounded rates gives the same net rate of about 1.9048% under either convention. The report says which convention it uses, shows that the growth rate and the discount rate were drawn on that basis, states the inflation measure where one was used to convert a nominal series to real terms, and applies the same convention to every stream and to both the but-for and the post-event schedules. The net versus gross discount rate comparison explains the related choice between showing the two rates separately and showing their combined effect as a net rate, and the present value versus total offset comparison explains the convention under which the two are assumed to cancel entirely; both of those questions can be asked in either nominal or real terms, and the answer does not change.
 
 Q: Can a report pair a nominal growth rate with a real discount rate?
 A: No, and the mismatch is the most common discounting error an opposing economist finds. A nominal growth rate carries expected inflation into the loss stream, and a real discount rate removes none of it, so the present value is overstated by the inflation left in the stream; the reverse pairing understates it by the same mechanism. The report has to show that the two rates were drawn on the same basis, both with inflation or both without.

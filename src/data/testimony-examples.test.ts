@@ -14,12 +14,14 @@ function example(slug: string) {
   const html = renderRoute("/guides/" + slug, "/guides/:slug", PillarGuide);
   const tables = html.match(/<section id="worked-example"[^]*?<\/section>/g) ?? [];
   expect(tables).toHaveLength(1);
-  const output = visibleText(tables[0]).replace(/\s+/g, " ");
+  const table = tables[0];
+  if (!table) throw new Error('Missing worked example: ' + slug);
+  const output = visibleText(table).replace(/\s+/g, " ");
   for (const phrase of ["Fictional example", data.assumptions, data.check]) expect(output).toContain(phrase);
-  expect(tables[0]).toContain("<h3");
-  expect(tables[0]).toContain('role="region"');
-  expect(tables[0].match(/scope="col"/g)).toHaveLength(3);
-  expect(tables[0].match(/scope="row"/g)).toHaveLength(data.rows.length);
+  expect(table).toContain("<h3");
+  expect(table).toContain('role="region"');
+  expect(table.match(/scope="col"/g)).toHaveLength(3);
+  expect(table.match(/scope="row"/g)).toHaveLength(data.rows.length);
   expect(guide.sources!.length).toBeGreaterThan(0);
   return output;
 }

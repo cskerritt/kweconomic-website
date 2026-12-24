@@ -29,6 +29,7 @@ const resourceLinks = [
   { name: "Guides", href: "/guides" },
   { name: "Compare", href: "/compare" },
   { name: "Methods", href: "/methods" },
+  { name: "Calculators", href: "/calculators" },
   { name: "Knowledge Center", href: "/knowledge" },
   { name: "Insights", href: "/insights" },
   { name: "White Papers", href: "/white-papers" },

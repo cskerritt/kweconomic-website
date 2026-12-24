@@ -50,6 +50,7 @@ const CaseTypesHubPage = lazy(() => import("@/pages/hubs/CaseTypesHubPage"));
 const CredentialsHubPage = lazy(() => import("@/pages/hubs/CredentialsHubPage"));
 const GuidesHubPage = lazy(() => import("@/pages/hubs/GuidesHubPage"));
 const ComparisonsHubPage = lazy(() => import("@/pages/hubs/ComparisonsHubPage"));
+const Calculators = lazy(() => import("@/pages/Calculators"));
 const MethodsHubPage = lazy(() => import("@/pages/hubs/MethodsHubPage"));
 const JurisdictionsHubPage = lazy(() => import("@/pages/hubs/JurisdictionsHubPage"));
 const FederalDistrict = lazy(() => import("@/pages/templates/FederalDistrict"));
@@ -300,6 +301,8 @@ export default function App() {
         <Route path="/credentials" element={<CredentialsHubPage />} />
         <Route path="/guides" element={<GuidesHubPage />} />
         <Route path="/compare" element={<ComparisonsHubPage />} />
+        <Route path="/calculators" element={<Calculators />} />
+        <Route path="/calculators/:slug" element={<Calculators />} />
         <Route path="/methods" element={<MethodsHubPage />} />
         <Route path="/jurisdictions" element={<JurisdictionsHubPage />} />
         {/* One page per federal district court (wave 1, 2026-09-07). */}

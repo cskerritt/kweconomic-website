@@ -478,8 +478,8 @@ describe("PR2's inert motion names are gone (spec 3.2)", () => {
 
 // This site's own lists for the ported rules: its form files and the named exceptions. Each exception is exact (file and
 // class), so it fails the day the source is fixed and the entry must then be removed.
-const FIELD_FORMS = ["/src/pages/Contact.tsx", "/src/pages/ScheduleConsultation.tsx", "/src/components/WhitePaperGate.tsx"];
-const DETAILS_AT = ["/src/components/FAQBlock.tsx", "/src/pages/FAQ.tsx", "/src/pages/Home.tsx"];
+const FIELD_FORMS = ["/src/components/ScenarioWorkbench.tsx", "/src/pages/Contact.tsx", "/src/pages/ScheduleConsultation.tsx", "/src/components/WhitePaperGate.tsx"];
+const DETAILS_AT = ["/src/components/ScenarioWorkbench.tsx", "/src/components/FAQBlock.tsx", "/src/pages/FAQ.tsx", "/src/pages/Home.tsx"];
 const NAMED_SHADOWS: Record<string, string[]> = {
   "/src/components/layout/Header.tsx": [
     "shadow-lg",
@@ -810,7 +810,7 @@ describe("one disclosure (spec 4.10)", () => {
     expect(unlayered(CSS)).not.toContain(".kw-disclosure");
   });
 
-  it("every details in the code is a kw-disclosure FAQ card (the whole row the summary, ring inside) or the phone menu's group, but the home map's own", () => {
+  it("every details in the code is a kw-disclosure card (the whole row the summary, ring inside) or the phone menu's group, but the home map's own", () => {
     const CARD = "kw-disclosure rounded-xl border border-neutral-200 bg-white";
     const ROW = "kw-ring-inset rounded-[11px] px-4 py-4 font-semibold text-navy";
     const found = Object.entries(SOURCES).flatMap(([path, source]) => jsxClasses(source, /^(details|summary)$/).map(([tag, classes]) => `${path}: ${tag} "${classes.join(" ")}"`));

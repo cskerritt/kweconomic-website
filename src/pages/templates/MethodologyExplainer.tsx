@@ -1,4 +1,4 @@
-import { useParams } from "react-router-dom";
+import { Link, useParams } from "react-router-dom";
 import { truncateAtWord } from "@/lib/text";
 import { renderTextWithLinks } from "@/lib/richtext";
 import { methods, getMethod } from "@/data/methods";
@@ -8,6 +8,7 @@ import PaginateNav from "@/components/PaginateNav";
 import Breadcrumbs from "@/components/Breadcrumbs";
 import NextSteps from "@/components/NextSteps";
 import DataTable from "@/components/DataTable";
+import { calculatorByArticle } from "@/data/calculators";
 import WorkedExample from "@/components/WorkedExample";
 import FAQBlock from "@/components/FAQBlock";
 import SourcesBlock from "@/components/SourcesBlock";
@@ -25,6 +26,7 @@ const SPEAKABLE = { speakable: { "@type": "SpeakableSpecification", cssSelector:
 
 export default function MethodologyExplainer() {
   const { slug = "" } = useParams();
+  const calculator = calculatorByArticle.get("/methods/" + slug);
   const m = getMethod(slug);
   const url = m ? `${ORG_URL}/methods/${m.slug}` : "";
   usePageMeta(
@@ -91,6 +93,11 @@ export default function MethodologyExplainer() {
         </section>
       )}
       {m.workedExample && <WorkedExample example={m.workedExample} />}
+      {calculator && (
+        <p className="mb-8 rounded-xl border border-neutral-200 p-4">
+          Test your assumptions in the <Link className="kw-link" to={"/calculators/" + calculator.slug}>{calculator.title}</Link>.
+        </p>
+      )}
       <section id="limitations" className="mb-6">
         <h2 className="font-serif text-2xl text-navy mb-2">Limitations</h2>
         <p className="text-neutral-700">{renderTextWithLinks(m.limitations)}</p>

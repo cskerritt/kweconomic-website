@@ -112,6 +112,7 @@ const serviceSlugs = pillarServiceSlugs(
 const caseTypes = extractSlugs("caseTypes.ts");
 const credentials = extractSlugs("credentials.ts");
 const methods = extractSlugs("methods.ts");
+const calculators = extractSlugs("calculators.ts");
 const team = extractSlugs("team.ts");
 const guides = extractSlugs("guides.ts");
 const comparisons = extractSlugs("comparisons.ts");
@@ -181,6 +182,8 @@ credentials.forEach((c) => {
   states.forEach((st) => urls.add(`/credentials/${c}/${st}`));
 });
 methods.forEach((m) => urls.add(`/methods/${m}`));
+urls.add("/calculators");
+calculators.forEach((slug) => urls.add(`/calculators/${slug}`));
 // White papers (email-gated long-form content) - new non-thin pages.
 urls.add("/white-papers");
 extractSlugs("whitePapers.ts").forEach((w) => urls.add(`/white-papers/${w}`));
@@ -256,6 +259,8 @@ for (const c of data.caseTypeData.caseTypes) {
   if (c.hubDateModified) setDate(`/case-types/${c.slug}`, c.hubDateModified);
 }
 for (const p of data.insights.insightPosts) setDate(`/insights/${p.slug}`, p.dateModified ?? p.publishedDate);
+setDate("/calculators", "2026-12-24");
+for (const slug of calculators) setDate(`/calculators/${slug}`, "2026-12-24");
 for (const g of data.guides.guides) setDate(`/guides/${g.slug}`, g.dateModified);
 for (const c of data.circuits.circuitCourts) setDate(`/jurisdictions/federal/circuits/${c.slug}`, c.dateModified);
 setDate("/jurisdictions/commercial-courts", data.commercial.commercialCourtsHub.dateModified);
