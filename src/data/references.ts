@@ -94,6 +94,15 @@ import type { Source, SourceType } from "./types";
  * page is cited. The court of appeals and state opinions link to the
  * Caselaw Access Project, whose metadata confirmed each reporter, first page,
  * court, and decision date. The CISA guide was read on cisa.gov.
+ *
+ * LIVE-CHECK NOTES (2026-12-24, second group of national case-type sources):
+ * every URL in the group returned HTTP 200 with curl and the cited text was
+ * read on the page. The opinions link to the Caselaw Access Project, whose
+ * metadata confirmed each reporter, first page, court, and decision date; the
+ * statutes and the acquisition regulation link to the publishers named in
+ * their URLs. nysenate.gov, njcourts.gov, and leginfo.legislature.ca.gov
+ * refused curl that day, so New York's and New Jersey's buyout statutes are
+ * described only as far as the cited opinions quote or apply them.
  */
 
 export type ReferenceTier = "verified" | "anchor" | "live-verified";
@@ -1101,6 +1110,71 @@ export const REFERENCES: Record<string, Reference> = {
     "case-law",
     "Fed. R. Civ. P. 23.",
     "https://www.law.cornell.edu/rules/frcp/rule_23",
+  ),
+  // Post-acquisition disputes (live-verified 2026-12-24). A purchase price
+  // true-up is a narrow remedy measured with the accounting principles used
+  // before; a challenge to those principles goes to the warranty provisions.
+  CHICAGO_BRIDGE: R(
+    "CHICAGO_BRIDGE",
+    "live-verified",
+    "case-law",
+    "Chicago Bridge & Iron Co. N.V. v. Westinghouse Electric Co., 166 A.3d 912 (Del. 2017).",
+    "https://static.case.law/a3d/166/html/0912-03.html",
+  ),
+  OSI_SYSTEMS: R(
+    "OSI_SYSTEMS",
+    "live-verified",
+    "case-law",
+    "OSI Systems, Inc. v. Instrumentarium Corp., 892 A.2d 1086 (Del. Ch. 2006).",
+    "https://static.case.law/a2d/892/html/1086-01.html",
+  ),
+  WESTMORELAND_ENTECH: R(
+    "WESTMORELAND_ENTECH",
+    "live-verified",
+    "case-law",
+    "Westmoreland Coal Co. v. Entech, Inc., 100 N.Y.2d 352 (2003).",
+    "https://static.case.law/ny-2d/100/html/0352-01.html",
+  ),
+  // No implied duty to maximize an earn-out the agreement does not impose.
+  WINSHALL_VIACOM: R(
+    "WINSHALL_VIACOM",
+    "live-verified",
+    "case-law",
+    "Winshall v. Viacom International Inc., 76 A.3d 808 (Del. 2013).",
+    "https://static.case.law/a3d/76/html/0808-01.html",
+  ),
+  AIRBORNE_SQUID: R(
+    "AIRBORNE_SQUID",
+    "live-verified",
+    "case-law",
+    "Airborne Health, Inc. v. Squid Soap, LP, 984 A.2d 126 (Del. Ch. 2009).",
+    "https://static.case.law/a2d/984/html/0126-01.html",
+  ),
+  // New York law: value as warranted less true value at the time of the
+  // transaction, without regard to later events.
+  MERRILL_ALLEGHENY: R(
+    "MERRILL_ALLEGHENY",
+    "live-verified",
+    "case-law",
+    "Merrill Lynch & Co. v. Allegheny Energy, Inc., 500 F.3d 171 (2d Cir. 2007).",
+    "https://static.case.law/f3d/500/html/0171-01.html",
+  ),
+  // The price paid is not by itself proof of the value of the business as
+  // represented; a remedy is excluded only by clear contract language.
+  INTERIM_SPHERION: R(
+    "INTERIM_SPHERION",
+    "live-verified",
+    "case-law",
+    "Interim Healthcare, Inc. v. Spherion Corp., 884 A.2d 513 (Del. Super. Ct. 2005).",
+    "https://static.case.law/a2d/884/html/0513-01.html",
+  ),
+  // The fact of damage must be reasonably certain; the amount can be an estimate.
+  SIGA_PHARMATHENE: R(
+    "SIGA_PHARMATHENE",
+    "live-verified",
+    "case-law",
+    "SIGA Technologies, Inc. v. PharmAthene, Inc., 132 A.3d 1108 (Del. 2015).",
+    "https://static.case.law/a3d/132/html/1108-01.html",
   ),
 };
 

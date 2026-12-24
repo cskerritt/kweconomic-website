@@ -39,10 +39,10 @@ import { placeName, placeAttr, placePossessive } from "./geo-prose.mjs";
 import { LEGACY_BRAND_PATTERN, ORG_NAME } from "@/lib/brand";
 import { caseTypeHubTitle, caseTypeStateTitle, serviceTitleLabels } from "@/lib/page-titles.mjs";
 
-const SLUGS = ["business-interruption","commercial-contract-dispute","divorce-and-marital-dissolution","employment-discrimination","fraud-and-embezzlement","intellectual-property-infringement","medical-malpractice","motor-vehicle-accident","partnership-and-shareholder-dispute","personal-injury","product-liability","spinal-cord-injury","tax-and-transfer-pricing-dispute","trade-secret-and-unfair-competition","traumatic-brain-injury","wage-and-hour-class-action","workers-compensation","wrongful-death","wrongful-termination"];
+const SLUGS = ["business-interruption","commercial-contract-dispute","divorce-and-marital-dissolution","employment-discrimination","fraud-and-embezzlement","intellectual-property-infringement","medical-malpractice","motor-vehicle-accident","partnership-and-shareholder-dispute","personal-injury","post-acquisition-and-earn-out-dispute","product-liability","spinal-cord-injury","tax-and-transfer-pricing-dispute","trade-secret-and-unfair-competition","traumatic-brain-injury","wage-and-hour-class-action","workers-compensation","wrongful-death","wrongful-termination"];
 
 describe("economics case types", () => {
-  it("has the 19 case types", () => {
+  it("has the 20 case types", () => {
     expect(caseTypes.map((c) => c.slug).sort()).toEqual(SLUGS);
     expect(getCaseType("business-valuation")).toBeUndefined();
   });
@@ -997,6 +997,7 @@ describe("intellectual property infringement case type: federal courts first", (
       "trade-secret-and-unfair-competition",
       "business-interruption",
       "wage-and-hour-class-action",
+      "post-acquisition-and-earn-out-dispute",
     ]);
   });
 

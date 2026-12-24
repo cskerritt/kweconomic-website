@@ -902,6 +902,7 @@ export const caseTypes: CaseType[] = [
     relatedReading: [
       { title: "Business Interruption", href: "/case-types/business-interruption", description: "income lost during a shutdown, under a policy or a claim against the party that caused it" },
       { title: "Trade Secret and Unfair Competition", href: "/case-types/trade-secret-and-unfair-competition", description: "customers and sales lost to a departing employee or a competitor" },
+      { title: "Acquisition and Earn-Out Dispute", href: "/case-types/post-acquisition-and-earn-out-dispute", description: "price adjustments, earn-outs, and warranty claims after a business is sold" },
     ],
     sources: refsToSources(["TREASURY_YIELD", "NAFE_JFE", "AAEFE", "FRE_702", "FRCP_26"]),
   },
@@ -1881,6 +1882,135 @@ export const caseTypes: CaseType[] = [
       { title: "Prejudgment Interest in a Damages Claim", href: "/guides/prejudgment-interest-in-damages" },
     ],
     sources: refsToSources(["FLSA_207", "FLSA_211", "FLSA_216", "FLSA_255", "FLSA_260", "CFR_29_778", "CFR_29_785", "CFR_29_516", "MT_CLEMENS", "TYSON_BOUAPHAKEO", "COMCAST_BEHREND", "DURAN_US_BANK", "FRCP_23"]),
+  },
+  {
+    slug: "post-acquisition-and-earn-out-dispute",
+    // The slug's own words run past the 45-character title stem the hub
+    // publishes, so the name leaves "Post" to the slug and the copy.
+    name: "Acquisition and Earn-Out Dispute",
+    shortName: "Earn-Out Dispute",
+    journeyTrialFocus: "explaining the price bridge",
+    category: "commercial",
+    nationalOnly: true,
+    hubDescription:
+      "Post-acquisition disputes: working-capital adjustments, earn-outs, and warranty claims, and which belong to an accounting expert. Plaintiff and defense.",
+    titleBase: "Acquisition and Earn-Out Dispute Economist",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    summaryShort:
+      "A post-acquisition dispute asks how much of the price should move after closing: through a working-capital adjustment, an earn-out, or damages for a representation that was not true. Each has its own test, its own evidence, and often its own decision maker.",
+    inShort: [
+      "The first task is to sort the disagreement into price adjustment, earn-out, and warranty items, because each is measured differently and may be decided by someone different.",
+      "The purchase agreement and its sample calculation, the closing statement, the target's ledger, and the buyer's deal model drive the numbers.",
+      "Which forum hears an item, whether an obligation was breached, and which remedies the agreement leaves open are questions for counsel, and the schedule keeps each item separate.",
+    ],
+    steps: [
+      "Place every disputed item under the provision it arises from, with counsel supplying the reading of the agreement and the remedies that remain open.",
+      "Recompute the closing statement under the accounting hierarchy the agreement sets, and compare each line with the sample calculation and past practice.",
+      "Rebuild the earn-out metric as the agreement defines it, first as reported and then as it would have been without the conduct counsel asks the economist to assume was a breach.",
+      "Measure any warranty loss on the basis counsel identifies, remove amounts already recovered through another provision, and present each item so that it can stand or fall alone.",
+    ],
+    summary:
+      "Money can move after a business is sold for three reasons, and a claim is easier to resolve when they are kept apart. A working-capital adjustment asks whether the balance sheet delivered at closing matched the target the parties set. An earn-out asks whether the business reached a result that triggers more of the price. A claim on a representation or warranty asks what difference it made that a statement in the agreement was untrue. The economist computes each on its own terms, for a buyer or for a seller, and shows where the same fact has been claimed under two of them. Which provision governs an item, and who decides it, depends on the agreement and the forum.",
+    lossComponents:
+      "The adjustment is an accounting comparison: closing working capital, debt, and cash, measured the way the agreement prescribes, against an agreed target or estimate. An earn-out claim is the additional payment that would have been due, which means computing revenue, gross profit, or earnings under the contract's definition rather than under ordinary reporting, and then removing the effect of whatever conduct is alleged to have depressed or inflated it. A warranty claim may be measured as the cost of the undisclosed liability, as the amount the indemnity provision makes recoverable, or as the difference between the business as warranted and the business as it was. The last of these is a valuation question at the date of the transaction. Fraud claims, where they are pleaded, can carry a different measure again, and counsel identifies which one applies.",
+    damagesExposure:
+      "The most valuable line in the schedule is often the one that decides where an item belongs. Courts in Delaware and New York have read agreements to keep a challenge to the seller's historical accounting out of the adjustment process and to send it to the warranty and indemnity provisions, with their caps and time limits. The result in any case turns on the words of that agreement. For an earn-out, the exposure lies in the operating covenant: some agreements require the buyer to run the business in a stated way, others leave the buyer free, and courts applying Delaware law have declined to imply a duty to maximize the payment that the parties did not write. For a warranty claim, the question is whether the misstatement affected earnings the buyer priced or only a single item. A recurring overstatement of earnings carries through the valuation, while a one-time cost usually does not.",
+    comparison: {
+      heading: "Price adjustment, earn-out, or warranty claim",
+      caption: "Three post-acquisition claims compared by the question each asks, who often decides it, how it is measured, and what is usually disputed",
+      columns: ["Claim", "The question it asks", "Who often decides it", "How it is measured", "What is usually disputed"],
+      rows: [
+        {
+          label: "Working-capital adjustment",
+          cells: [
+            "Did the business arrive with the working capital the price assumed?",
+            "An independent accountant named in the agreement, on written submissions",
+            "Closing balance against target, under the agreement's accounting principles",
+            "Reserves, cutoff, inventory, and consistency with past practice",
+          ],
+        },
+        {
+          label: "Earn-out",
+          cells: [
+            "Did the business reach the result that triggers further payment, or would it have?",
+            "An accountant on the arithmetic, a court or arbitrator on alleged breaches, as the agreement provides",
+            "The contract's own metric, as reported and with the disputed conduct removed",
+            "Changed operations, allocated costs, and the cause of the shortfall",
+          ],
+        },
+        {
+          label: "Breach of a representation or warranty",
+          cells: [
+            "What difference did the inaccurate statement make?",
+            "A court or arbitrator, after any notice and indemnity steps the agreement requires",
+            "Indemnifiable cost, or value as warranted less actual value, as counsel instructs",
+            "Recurring or one-time effect, limits on recovery, and what the price already reflected",
+          ],
+        },
+        {
+          label: "Fraud in the sale",
+          cells: [
+            "What did the buyer lose by relying on a false statement?",
+            "A court or arbitrator",
+            "The measure the governing law sets, which can differ from the contract measure",
+            "Whether contractual limits apply, and what the business was truly worth",
+          ],
+        },
+      ],
+    },
+    records: [
+      "The purchase agreement with its schedules, accounting principles, sample working-capital calculation, and any amendments",
+      "The estimated and final closing statements, objection notices, and supporting workpapers",
+      "The target's general ledger, trial balances, and audited or reviewed statements for the years before closing",
+      "The buyer's valuation model, investment committee papers, and quality of earnings report",
+      "Earn-out statements, post-closing budgets, and records of integration, transferred staff, and shared costs",
+      "Notices of claim, escrow releases, insurance recoveries, and the indemnity limits counsel asks to have applied",
+    ],
+    economicImpact:
+      "The economist begins with a list of disputed items rather than a total. Each item is tied to a provision, an amount, and a source document, and counsel confirms the reading of the agreement to be assumed. Working-capital lines are rebuilt from the ledger and tested in the order of authority the agreement gives to its specific policies, past practice, and general accounting principles. The earn-out metric is reproduced from the buyer's books, reconciled to the statement the buyer issued, and then recalculated without the changes said to be a breach, with ordinary market movements left in. For a warranty claim, the financial statements are corrected as counsel instructs, the valuation the parties used is rerun or an independent valuation is prepared, and the effect is compared with the claimed sum. A final reconciliation removes overlaps, such as a receivable written down in the adjustment and claimed again as a breach.",
+    relevantServices: ["business-valuation", "lost-profits-and-commercial-damages", "fraud-and-asset-tracing", "expert-rebuttal-and-report-review"],
+    relevantCredentials: ["Forensic Economist", "MBA", "PhD"],
+    faqs: [
+      {
+        question: "Can one accounting error support both a price adjustment and a warranty claim?",
+        answer:
+          "It may be pleaded both ways, but the money should be counted once. If obsolete inventory was carried at cost, writing it down reduces closing working capital, and the same write-down can appear in a claim that the financial statements were wrong. The economist traces the entry through both calculations and shows the total with the item in one place or the other. Which place is right depends on the agreement.",
+      },
+      {
+        question: "When does a purchase multiple belong in a warranty damages calculation?",
+        answer:
+          "When the evidence shows that the buyer priced the business on earnings and the misstatement would have lowered those earnings year after year. A lost customer that had been reported as current may qualify; an unrecorded invoice usually will not. The economist also checks that the parties did in fact use a multiple, and whether the agreement excludes this form of loss, which is a legal reading that counsel provides.",
+      },
+      {
+        question: "Is the price paid proof of what the business was worth as warranted?",
+        answer:
+          "It is evidence, not an answer. A price may include value the buyer expected to add, the pressure of an auction, or a view of the market that later changed. The economist asks what the business would have been worth had the statement been true, using the information available at closing, and then what it was worth with the facts corrected. The two valuations should share every assumption except the one in dispute.",
+      },
+      {
+        question: "How is an earn-out measured when the threshold is all or nothing?",
+        answer:
+          "The shape of the payment decides how much precision matters. Under a graduated formula, a small change in the metric moves the payment by a small amount. Under a single threshold, the same change can decide whether anything is owed, so the report shows how close the business came and which adjustments carry it across the line. Whether the chance of reaching a threshold can itself be compensated is a question of law.",
+      },
+      {
+        question: "What if the acquired business was merged into the buyer and no longer keeps separate books?",
+        answer:
+          "The metric has to be reconstructed. The economist identifies the customers, products, and staff that came with the acquisition, traces their revenue through the combined ledger, and allocates shared costs only as the agreement allows. Where the records no longer permit a clean answer, the report says so and gives a range. Preserving separate reporting codes from closing onward avoids much of this work.",
+      },
+      {
+        question: "Can results after closing be used to value the business as of closing?",
+        answer:
+          "With care, and subject to the governing law. A later loss does not prove that the business was worth less on the closing date, because the market or the new owner's decisions may explain it. Courts applying New York law have measured general damages at the time of the breach without regard to later events. Subsequent results can still help test whether a forecast made at the time was reasonable, if the forum permits that use.",
+      },
+    ],
+    relatedReading: [
+      { title: "Business Valuation Approaches", href: "/methods/business-valuation-approaches", description: "how a business is valued as represented and as it was" },
+      { title: "Discounted Cash Flow", href: "/methods/discounted-cash-flow" },
+      { title: "What General Ledgers Add to a Lost Profits Claim", href: "/insights/what-general-ledgers-add-to-a-lost-profits-claim", description: "tracing an entry to the closing statement" },
+      { title: "Commercial Contract Dispute", href: "/case-types/commercial-contract-dispute", description: "profits lost to a breach outside a business sale" },
+      { title: "Partnership and Shareholder Dispute", href: "/case-types/partnership-and-shareholder-dispute", description: "when the parties are still co-owners" },
+    ],
+    sources: refsToSources(["CHICAGO_BRIDGE", "OSI_SYSTEMS", "WESTMORELAND_ENTECH", "WINSHALL_VIACOM", "AIRBORNE_SQUID", "MERRILL_ALLEGHENY", "INTERIM_SPHERION", "SIGA_PHARMATHENE", "FRE_702"]),
   },
 ];
 

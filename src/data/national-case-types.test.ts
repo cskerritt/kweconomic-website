@@ -20,13 +20,18 @@ import { ORG_NAME, ORG_SHORT } from "@/lib/brand";
 // surface that enumerates case types by state, and hold the copy to the rules
 // the brief set.
 const ROOT = process.cwd();
-const NATIONAL = ["trade-secret-and-unfair-competition", "business-interruption", "wage-and-hour-class-action"];
+const NATIONAL = [
+  "trade-secret-and-unfair-competition",
+  "business-interruption",
+  "wage-and-hour-class-action",
+  "post-acquisition-and-earn-out-dispute",
+];
 const national = caseTypes.filter((c) => c.nationalOnly);
 const nationalJourneys = journeys.filter((j) => NATIONAL.includes(j.caseTypeSlug));
 const ownText = (x: { sources: unknown }) => JSON.stringify({ ...x, sources: [] });
 
 describe("national case types have no state pages", () => {
-  it("are exactly the three entries, and every other case type keeps its state pages", () => {
+  it("are exactly the listed entries, and every other case type keeps its state pages", () => {
     expect(national.map((c) => c.slug)).toEqual(NATIONAL);
     expect(statePageCaseTypes()).toHaveLength(16);
     expect(statePageCaseTypes().some((c) => NATIONAL.includes(c.slug))).toBe(false);
@@ -80,7 +85,7 @@ describe("national case-type hubs", () => {
     const back = (slug: string) => (caseTypes.find((c) => c.slug === slug)!.relatedReading ?? []).map((r) => r.href);
     expect(back("intellectual-property-infringement")).toContain("/case-types/trade-secret-and-unfair-competition");
     expect(back("commercial-contract-dispute")).toEqual(
-      expect.arrayContaining(["/case-types/business-interruption", "/case-types/trade-secret-and-unfair-competition"]),
+      expect.arrayContaining(["/case-types/business-interruption", "/case-types/trade-secret-and-unfair-competition", "/case-types/post-acquisition-and-earn-out-dispute"]),
     );
     expect(back("employment-discrimination")).toContain("/case-types/wage-and-hour-class-action");
     expect(guides.find((g) => g.slug === "trade-secret-damages-explained")!.related!.map((r) => r.href)).toContain("/case-types/trade-secret-and-unfair-competition");

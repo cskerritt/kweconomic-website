@@ -1232,6 +1232,43 @@ A: The law and the court, with counsel instructing the economist on which to com
 Q: How does a wage and hour model help an employer before certification?
 A: It replaces a headline number with a tested one. A defense economist can show how many weeks in the class period had any overtime, how the claimed minutes compare with login and access data, whether the pattern is limited to certain sites, and what part of the claim falls outside the limitation period. The same work helps counsel judge a settlement range and see which records should be preserved and produced.
 
+### Acquisition and Earn-Out Dispute
+URL: https://kweconomics.com/case-types/post-acquisition-and-earn-out-dispute
+
+Money can move after a business is sold for three reasons, and a claim is easier to resolve when they are kept apart. A working-capital adjustment asks whether the balance sheet delivered at closing matched the target the parties set. An earn-out asks whether the business reached a result that triggers more of the price. A claim on a representation or warranty asks what difference it made that a statement in the agreement was untrue. The economist computes each on its own terms, for a buyer or for a seller, and shows where the same fact has been claimed under two of them. Which provision governs an item, and who decides it, depends on the agreement and the forum.
+
+What the economic claim consists of: The adjustment is an accounting comparison: closing working capital, debt, and cash, measured the way the agreement prescribes, against an agreed target or estimate. An earn-out claim is the additional payment that would have been due, which means computing revenue, gross profit, or earnings under the contract's definition rather than under ordinary reporting, and then removing the effect of whatever conduct is alleged to have depressed or inflated it. A warranty claim may be measured as the cost of the undisclosed liability, as the amount the indemnity provision makes recoverable, or as the difference between the business as warranted and the business as it was. The last of these is a valuation question at the date of the transaction. Fraud claims, where they are pleaded, can carry a different measure again, and counsel identifies which one applies.
+
+Where the damages concentrate: The most valuable line in the schedule is often the one that decides where an item belongs. Courts in Delaware and New York have read agreements to keep a challenge to the seller's historical accounting out of the adjustment process and to send it to the warranty and indemnity provisions, with their caps and time limits. The result in any case turns on the words of that agreement. For an earn-out, the exposure lies in the operating covenant: some agreements require the buyer to run the business in a stated way, others leave the buyer free, and courts applying Delaware law have declined to imply a duty to maximize the payment that the parties did not write. For a warranty claim, the question is whether the misstatement affected earnings the buyer priced or only a single item. A recurring overstatement of earnings carries through the valuation, while a one-time cost usually does not.
+
+How the analysis is built: The economist begins with a list of disputed items rather than a total. Each item is tied to a provision, an amount, and a source document, and counsel confirms the reading of the agreement to be assumed. Working-capital lines are rebuilt from the ledger and tested in the order of authority the agreement gives to its specific policies, past practice, and general accounting principles. The earn-out metric is reproduced from the buyer's books, reconciled to the statement the buyer issued, and then recalculated without the changes said to be a breach, with ordinary market movements left in. For a warranty claim, the financial statements are corrected as counsel instructs, the valuation the parties used is rerun or an independent valuation is prepared, and the effect is compared with the claimed sum. A final reconciliation removes overlaps, such as a receivable written down in the adjustment and claimed again as a breach.
+
+Price adjustment, earn-out, or warranty claim:
+- Working-capital adjustment - The question it asks: Did the business arrive with the working capital the price assumed?; Who often decides it: An independent accountant named in the agreement, on written submissions; How it is measured: Closing balance against target, under the agreement's accounting principles; What is usually disputed: Reserves, cutoff, inventory, and consistency with past practice
+- Earn-out - The question it asks: Did the business reach the result that triggers further payment, or would it have?; Who often decides it: An accountant on the arithmetic, a court or arbitrator on alleged breaches, as the agreement provides; How it is measured: The contract's own metric, as reported and with the disputed conduct removed; What is usually disputed: Changed operations, allocated costs, and the cause of the shortfall
+- Breach of a representation or warranty - The question it asks: What difference did the inaccurate statement make?; Who often decides it: A court or arbitrator, after any notice and indemnity steps the agreement requires; How it is measured: Indemnifiable cost, or value as warranted less actual value, as counsel instructs; What is usually disputed: Recurring or one-time effect, limits on recovery, and what the price already reflected
+- Fraud in the sale - The question it asks: What did the buyer lose by relying on a false statement?; Who often decides it: A court or arbitrator; How it is measured: The measure the governing law sets, which can differ from the contract measure; What is usually disputed: Whether contractual limits apply, and what the business was truly worth
+
+Records: The purchase agreement with its schedules, accounting principles, sample working-capital calculation, and any amendments; The estimated and final closing statements, objection notices, and supporting workpapers; The target's general ledger, trial balances, and audited or reviewed statements for the years before closing; The buyer's valuation model, investment committee papers, and quality of earnings report; Earn-out statements, post-closing budgets, and records of integration, transferred staff, and shared costs; Notices of claim, escrow releases, insurance recoveries, and the indemnity limits counsel asks to have applied
+
+Q: Can one accounting error support both a price adjustment and a warranty claim?
+A: It may be pleaded both ways, but the money should be counted once. If obsolete inventory was carried at cost, writing it down reduces closing working capital, and the same write-down can appear in a claim that the financial statements were wrong. The economist traces the entry through both calculations and shows the total with the item in one place or the other. Which place is right depends on the agreement.
+
+Q: When does a purchase multiple belong in a warranty damages calculation?
+A: When the evidence shows that the buyer priced the business on earnings and the misstatement would have lowered those earnings year after year. A lost customer that had been reported as current may qualify; an unrecorded invoice usually will not. The economist also checks that the parties did in fact use a multiple, and whether the agreement excludes this form of loss, which is a legal reading that counsel provides.
+
+Q: Is the price paid proof of what the business was worth as warranted?
+A: It is evidence, not an answer. A price may include value the buyer expected to add, the pressure of an auction, or a view of the market that later changed. The economist asks what the business would have been worth had the statement been true, using the information available at closing, and then what it was worth with the facts corrected. The two valuations should share every assumption except the one in dispute.
+
+Q: How is an earn-out measured when the threshold is all or nothing?
+A: The shape of the payment decides how much precision matters. Under a graduated formula, a small change in the metric moves the payment by a small amount. Under a single threshold, the same change can decide whether anything is owed, so the report shows how close the business came and which adjustments carry it across the line. Whether the chance of reaching a threshold can itself be compensated is a question of law.
+
+Q: What if the acquired business was merged into the buyer and no longer keeps separate books?
+A: The metric has to be reconstructed. The economist identifies the customers, products, and staff that came with the acquisition, traces their revenue through the combined ledger, and allocates shared costs only as the agreement allows. Where the records no longer permit a clean answer, the report says so and gives a range. Preserving separate reporting codes from closing onward avoids much of this work.
+
+Q: Can results after closing be used to value the business as of closing?
+A: With care, and subject to the governing law. A later loss does not prove that the business was worth less on the closing date, because the market or the new owner's decisions may explain it. Courts applying New York law have measured general damages at the time of the breach without regard to later events. Subsequent results can still help test whether a forecast made at the time was reasonable, if the forum permits that use.
+
 ## Credentials and Standards
 
 Reference pages on how a forensic economist is qualified to testify on damages: graduate training in economics, finance, and business, the professional standards of the national forensic economics associations, and a record of reports and testimony. No state licenses forensic economists. These pages describe the qualification and how courts weigh it; they do not list the roster and make no claim that the practice or any named person holds an association membership.
@@ -3246,6 +3283,17 @@ A: It shows which facts matter. With the number of employees, workweeks, and pay
 Q: Is an economist needed if the payroll records look complete?
 A: Possibly, because complete payroll records show what was paid, not whether every hour was recorded or every payment was included in the overtime rate. The economist can compare the punches with independent system data and recompute a sample of weeks. If the two agree, that is valuable to the defense. If they do not, the comparison shows where the gap lies and whether it is widespread.
 
+#### Considering an Economist for Acquisition and Earn-Out Dispute Cases
+URL: https://kweconomics.com/attorneys/considering/post-acquisition-and-earn-out-dispute
+
+Before asking how large a post-acquisition claim is, find out what kind of claim it is. A buyer unhappy with the closing balance sheet, a seller who missed an earn-out, and a buyer who discovered a misstatement may all describe the problem as an overpayment, yet each may face a different deadline and a different decision maker. An economist helps at this point by sorting the items and putting a rough range on each, so counsel can judge which are worth pursuing and in what order. A small working-capital variance can often be settled between the finance teams. A dispute that reaches the earn-out metric or the valuation behind the price usually cannot.
+
+Q: Is an economist needed if the agreement already names an independent accountant?
+A: Often, but in a different role. The named accountant decides the items the agreement submits. A party may still need its own analyst to prepare the submission, test the other side's figures, and measure whatever falls outside the process, such as a warranty claim. For a dispute limited to a few balance sheet lines, the company's finance team and its accountants may be enough.
+
+Q: What is a quick way to test whether an earn-out claim has value?
+A: Start from the reported metric and ask how much it would have to change to trigger a payment. Then list the decisions said to have caused the shortfall and give each a generous estimate. If the total does not close the gap, the claim is weak however poorly the business was run. If one or two items close it, those are the items to document first.
+
 ### Retaining an Economist (https://kweconomics.com/attorneys/retaining)
 Engaging the economist: scope, conflict check, the records request, and how the report fits with the opinions other experts supply. Pick your case type for a step-by-step retention checklist.
 
@@ -3505,6 +3553,17 @@ A: Punch-level timekeeping with its edit history, payroll by pay period with ear
 
 Q: Should the economist be retained before class certification?
 A: In most class cases, yes. Certification can turn on whether damages, and sometimes hours, can be shown by a method common to the class, and that method has to be more than a promise. The plaintiff's economist explains and tests the model on available data. The defense economist examines whether the pattern really is common and whether the model measures the harm the theory of liability describes.
+
+#### Retaining an Economist for Acquisition and Earn-Out Dispute Cases
+URL: https://kweconomics.com/attorneys/retaining/post-acquisition-and-earn-out-dispute
+
+The engagement should be defined by role before it is defined by scope. An accountant appointed under the agreement as a neutral cannot also advise one of the parties, and an analyst who helps prepare a submission to the neutral may later be asked to testify in court on a warranty claim arising from the same books. Counsel should decide which of these the economist will do and record it in the engagement letter. Access is the second issue. After closing, the buyer holds the ledger, the staff, and the earn-out records, so a seller's economist depends on information rights in the agreement or on discovery, and a buyer's economist should expect every file reviewed to be requested.
+
+Q: Can the company's own auditor act as the economist in a post-acquisition dispute?
+A: Usually another person is the better choice. The auditor may be a fact witness on the very statements in dispute and has independence obligations of its own. The economist can use the audit workpapers if they are produced, and can ask through counsel why a judgment was made, without having to defend that judgment as its author.
+
+Q: What should an instruction letter say about accounting principles?
+A: It should set out the order in which the agreement ranks them: any specific policies in the schedules, the target's past practice, and generally accepted principles. It should also say what to do when they conflict, or tell the economist to compute the item each way. That keeps a legal reading with counsel and lets the arithmetic be reviewed without reopening it.
 
 ### Preparing for Deposition (https://kweconomics.com/attorneys/preparing-deposition)
 Getting the economist and the report ready for deposition. Pick your case type for the assumptions that will be tested, the documents to assemble, and the common attacks.
@@ -3766,6 +3825,17 @@ A: By starting with the design. The witness explains who was in the population, 
 Q: What if some class members have no damages under the model?
 A: The economist should know how many there are and why. A model that uses each person's records will naturally show no loss for some weeks and some people, which can be evidence that it works. Averages need more care, because they can assign a loss to someone who had none. Whether uninjured members affect certification is a legal question, so the witness reports the count and leaves the consequence to the court.
 
+#### Preparing for Deposition for Acquisition and Earn-Out Dispute Cases
+URL: https://kweconomics.com/attorneys/preparing-deposition/post-acquisition-and-earn-out-dispute
+
+Deposition questions in these cases tend to go to cause and to circularity. On an earn-out, the economist will be asked how the effect of a disputed decision was separated from a soft market, a lost customer, or a target that was always ambitious. On a warranty claim, the challenge is whether the valuation assumes what it sets out to prove, by treating the price as the value promised and the later disappointment as the value received. The witness should be able to walk from the ledger to the metric, name the single input that differs between the two valuations, and say which facts were known or knowable at closing.
+
+Q: How does the economist answer the charge that the earn-out target was unrealistic?
+A: By keeping the target and the but-for result apart. The target is what the parties agreed would trigger payment; the economist's task is to estimate what the business would have earned without the disputed conduct. That estimate rests on orders, prices, capacity, and history, not on the target. If it falls short of the target, the report should already say so and show what follows under the formula.
+
+Q: What if the deal model and the economist's valuation disagree?
+A: The difference should be explained before anyone asks. A buyer's model may contain planned savings, financing assumptions, or a strategic premium that does not belong in the value of the business as warranted. The economist lists each departure, its effect, and the reason for it, and shows the damages with the deal model's own inputs so the questioner cannot present that result as something hidden.
+
 ### Trial Testimony (https://kweconomics.com/attorneys/trial)
 Presenting economic damages at trial. Pick your case type for demonstratives, the present value explanation for the fact finder, and rebuttal of the opposing economist.
 
@@ -4026,6 +4096,17 @@ A: From one person to many. The witness calculates a single workweek on a board,
 Q: What happens to the calculation if the jury accepts a lower violation rate?
 A: A well-built model lets the rate be changed without disturbing the rest. The economist can show the damages for each missed break per week or each block of unpaid minutes, and the jury's finding is multiplied through the same weeks and pay rates. Presenting it that way helps both sides, because the outcome then follows from the evidence on frequency rather than from a choice between two totals.
 
+#### Trial Testimony for Acquisition and Earn-Out Dispute Cases
+URL: https://kweconomics.com/attorneys/trial/post-acquisition-and-earn-out-dispute
+
+A judge, jury, or arbitration panel hearing a post-acquisition case has to follow the price as it moves. The clearest exhibit is a bridge that starts at the price paid and shows each claimed change as its own step: the working-capital adjustment, the earn-out, and the warranty loss. If an accountant has already determined one step, the bridge shows it as fixed. If a ruling removes another, the rest should still stand. The economist's testimony explains how large each step is and why. Whether the seller broke a promise, or the buyer ran the business as the agreement required, remains for the evidence and the court.
+
+Q: How can a jury be shown an earn-out that was never reached?
+A: By starting with the formula and the reported result, which are not in dispute. The economist then changes one thing at a time, for example restoring a product line that was withdrawn, and shows the metric after each change with the document that supports it. The jury can see which changes matter, reject any it does not accept, and still know what the formula would pay.
+
+Q: What happens to the damages if the court enforces a cap or excludes a category of loss?
+A: The measured amounts do not change, but the recoverable amount may. The economist keeps the contractual limits in a final step, applied as the court directs, so the ruling can be carried through without a new analysis. Showing the uncapped figure to a jury after such a ruling can cause trouble, so counsel should settle in advance what the exhibit may display.
+
 ## Frequently Asked Questions
 
 URL: https://kweconomics.com/resources/faq
@@ -4034,7 +4115,7 @@ URL: https://kweconomics.com/resources/faq
 A forensic economist measures economic losses for litigation: lost earnings and fringe benefits, the value of household services, the support a decedent would have provided to survivors, the present value of future care costs, lost profits, and the value of a business interest. The analysis is built from the records in the case and published government data, and every assumption is stated so the calculation can be examined and reproduced. The what is a forensic economist guide describes the discipline.
 
 ### What types of matters does a forensic economist handle?
-Economic damages analyses are prepared for personal injury, wrongful death, medical malpractice, motor vehicle, traumatic brain injury, spinal cord injury, workers' compensation, and product liability matters; employment discrimination, wrongful termination, and wage and hour class action claims; and commercial contract, shareholder and partnership, divorce, fraud and embezzlement, business interruption, trade secret and unfair competition, and intellectual property infringement matters, and arm's length analyses are prepared for tax and transfer pricing disputes over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.
+Economic damages analyses are prepared for personal injury, wrongful death, medical malpractice, motor vehicle, traumatic brain injury, spinal cord injury, workers' compensation, and product liability matters; employment discrimination, wrongful termination, and wage and hour class action claims; and commercial contract, shareholder and partnership, divorce, fraud and embezzlement, business interruption, acquisition and earn-out, trade secret and unfair competition, and intellectual property infringement matters, and arm's length analyses are prepared for tax and transfer pricing disputes over the prices charged between related companies. Engagements are accepted from plaintiff and defense counsel and from carriers.
 
 ### What records does the economist need?
 For a personal claim: tax returns and W-2 or 1099 forms for several years before the event, pay stubs and employer records, benefit statements, the medical and functional evidence bearing on the ability to work, and the household's account of the services the person performed. A records checklist is provided at retention, and the when to retain guide lists what to send first.

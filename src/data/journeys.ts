@@ -1021,6 +1021,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["FLSA_207", "CFR_29_516", "MT_CLEMENS"]),
   },
+  {
+    stage: "considering",
+    caseTypeSlug: "post-acquisition-and-earn-out-dispute",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "Before asking how large a post-acquisition claim is, find out what kind of claim it is. A buyer unhappy with the closing balance sheet, a seller who missed an earn-out, and a buyer who discovered a misstatement may all describe the problem as an overpayment, yet each may face a different deadline and a different decision maker. An economist helps at this point by sorting the items and putting a rough range on each, so counsel can judge which are worth pursuing and in what order. A small working-capital variance can often be settled between the finance teams. A dispute that reaches the earn-out metric or the valuation behind the price usually cannot.",
+    checklist: [
+      "List each disputed item with the agreement provision it falls under and the amount at issue",
+      "Calendar the objection, earn-out notice, and indemnity claim periods with counsel before any analysis starts",
+      "Find the sample working-capital calculation and compare its line items with the closing statement",
+      "Ask whether the buyer changed accounting systems, pricing, or staffing during the earn-out period",
+      "Check the size of each item against any basket, cap, or minimum claim in the agreement",
+    ],
+    questionsToAsk: [
+      "Which of these items look like accounting differences, and which question the seller's historical statements?",
+      "Did the business miss the earn-out by a margin that the disputed decisions could explain?",
+      "Would the misstatement have changed the earnings the buyer was valuing, or only the closing balance sheet?",
+      "What could we learn from the documents we already have, before discovery?",
+    ],
+    timeline: "One to two weeks for a first sort and a range, once the agreement, the closing statement, and the earn-out statement are in hand. Contractual objection periods can be shorter than that, so send the deadlines first.",
+    requiredDocuments: [
+      "The purchase agreement, disclosure schedules, and sample calculation",
+      "The estimated closing statement, the final statement, and any objection letter",
+      "Earn-out statements issued to date and the budgets for the same periods",
+      "Monthly financial statements for the two years before closing and every period since",
+    ],
+    pitfalls: [
+      "Folding every complaint into the working-capital objection and finding later that the accountant has no authority over most of them",
+      "Assuming that a missed earn-out shows a breach, without testing market conditions and the target itself",
+      "Letting the buyer's system migration overwrite the records on which the closing balances were based",
+    ],
+    faqs: [
+      {
+        question: "Is an economist needed if the agreement already names an independent accountant?",
+        answer:
+          "Often, but in a different role. The named accountant decides the items the agreement submits. A party may still need its own analyst to prepare the submission, test the other side's figures, and measure whatever falls outside the process, such as a warranty claim. For a dispute limited to a few balance sheet lines, the company's finance team and its accountants may be enough.",
+      },
+      {
+        question: "What is a quick way to test whether an earn-out claim has value?",
+        answer:
+          "Start from the reported metric and ask how much it would have to change to trigger a payment. Then list the decisions said to have caused the shortfall and give each a generous estimate. If the total does not close the gap, the claim is weak however poorly the business was run. If one or two items close it, those are the items to document first.",
+      },
+    ],
+    sources: refsToSources(["CHICAGO_BRIDGE", "WESTMORELAND_ENTECH", "AIRBORNE_SQUID"]),
+  },
   // ── Retaining stage ───────────────────────────────────────────
   {
     stage: "retaining",
@@ -2003,6 +2050,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["CFR_29_516", "COMCAST_BEHREND", "FRCP_23"]),
   },
+  {
+    stage: "retaining",
+    caseTypeSlug: "post-acquisition-and-earn-out-dispute",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "The engagement should be defined by role before it is defined by scope. An accountant appointed under the agreement as a neutral cannot also advise one of the parties, and an analyst who helps prepare a submission to the neutral may later be asked to testify in court on a warranty claim arising from the same books. Counsel should decide which of these the economist will do and record it in the engagement letter. Access is the second issue. After closing, the buyer holds the ledger, the staff, and the earn-out records, so a seller's economist depends on information rights in the agreement or on discovery, and a buyer's economist should expect every file reviewed to be requested.",
+    checklist: [
+      "State in the engagement letter whether the work is a party submission, consulting, or testimony",
+      "Clear conflicts for buyer, seller, their sponsors and lenders, the auditors, and the firm that prepared the quality of earnings report",
+      "Give written instructions on the order of accounting authority the agreement sets",
+      "Identify the contractual right, or the discovery request, that will produce the post-closing ledger",
+      "Ask who will address industry practice or operating decisions if the earn-out turns on them",
+    ],
+    questionsToAsk: [
+      "Can you keep the adjustment work separate from the damages work if they go to different forums?",
+      "How will you allocate shared costs if the agreement is silent on them?",
+      "What would you need from the other side to recompute the earn-out metric from source records?",
+      "Which valuation inputs from the deal would you adopt, and which would you test independently?",
+    ],
+    timeline: "About a week to agree on the role, the instructions, and the information request. A submission to an independent accountant is often due within weeks, while a warranty or earn-out report follows the court or arbitration schedule.",
+    requiredDocuments: [
+      "Counsel's instructions on the governing provisions, alleged breaches, and remedies to assume",
+      "The closing workpapers and ledger detail in electronic form",
+      "The buyer's deal model with its formulas intact, if it has been produced",
+      "Any engagement terms or procedural rules for the independent accountant",
+    ],
+    pitfalls: [
+      "Asking the independent accountant and a party's expert to answer the same question without noticing that their instructions differ",
+      "Leaving the economist to decide what a consistency clause means",
+      "Requesting only summary financial statements, which cannot show how a reserve was set",
+    ],
+    faqs: [
+      {
+        question: "Can the company's own auditor act as the economist in a post-acquisition dispute?",
+        answer:
+          "Usually another person is the better choice. The auditor may be a fact witness on the very statements in dispute and has independence obligations of its own. The economist can use the audit workpapers if they are produced, and can ask through counsel why a judgment was made, without having to defend that judgment as its author.",
+      },
+      {
+        question: "What should an instruction letter say about accounting principles?",
+        answer:
+          "It should set out the order in which the agreement ranks them: any specific policies in the schedules, the target's past practice, and generally accepted principles. It should also say what to do when they conflict, or tell the economist to compute the item each way. That keeps a legal reading with counsel and lets the arithmetic be reviewed without reopening it.",
+      },
+    ],
+    sources: refsToSources(["OSI_SYSTEMS", "CHICAGO_BRIDGE", "FRCP_26"]),
+  },
   // ── Preparing for Deposition ──────────────────────────────────
   {
     stage: "preparing-deposition",
@@ -2977,6 +3071,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["TYSON_BOUAPHAKEO", "DURAN_US_BANK", "FRE_702"]),
   },
+  {
+    stage: "preparing-deposition",
+    caseTypeSlug: "post-acquisition-and-earn-out-dispute",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "Deposition questions in these cases tend to go to cause and to circularity. On an earn-out, the economist will be asked how the effect of a disputed decision was separated from a soft market, a lost customer, or a target that was always ambitious. On a warranty claim, the challenge is whether the valuation assumes what it sets out to prove, by treating the price as the value promised and the later disappointment as the value received. The witness should be able to walk from the ledger to the metric, name the single input that differs between the two valuations, and say which facts were known or knowable at closing.",
+    checklist: [
+      "Reconcile the recomputed earn-out metric to the buyer's issued statement, line by line",
+      "Mark every valuation input as taken from the deal model, from counsel, or from independent evidence",
+      "Prepare the earn-out result with each alleged breach removed one at a time",
+      "Test whether the misstatement recurs by tracing it through the periods before and after closing",
+      "Confirm that nothing in the damages schedule was already paid through the adjustment or the escrow",
+    ],
+    questionsToAsk: [
+      "Which changes after closing did you leave in the but-for earn-out, and why?",
+      "If the market had moved the other way, would your method still give a sensible answer?",
+      "Why does your valuation use this multiple, and who in the deal used it?",
+      "What did the buyer's diligence show about this issue, and did you take it into account?",
+    ],
+    timeline: "Two sessions in the weeks before testimony: one to rebuild the earn-out or adjustment from the ledger, and one on the valuation inputs and the documents each came from.",
+    requiredDocuments: [
+      "The report with its native schedules and reconciliations",
+      "The deal model, diligence reports, and board or committee papers relied on",
+      "Post-closing budgets, integration plans, and internal emails about the earn-out that were produced",
+      "The opposing report and any determination by the independent accountant",
+    ],
+    pitfalls: [
+      "Presenting the seller's forecast as the but-for result without testing it against the business's record",
+      "Explaining a multiple by reference to general practice when the buyer's own model used something else",
+      "Offering an opinion on whether the buyer acted in good faith",
+    ],
+    faqs: [
+      {
+        question: "How does the economist answer the charge that the earn-out target was unrealistic?",
+        answer:
+          "By keeping the target and the but-for result apart. The target is what the parties agreed would trigger payment; the economist's task is to estimate what the business would have earned without the disputed conduct. That estimate rests on orders, prices, capacity, and history, not on the target. If it falls short of the target, the report should already say so and show what follows under the formula.",
+      },
+      {
+        question: "What if the deal model and the economist's valuation disagree?",
+        answer:
+          "The difference should be explained before anyone asks. A buyer's model may contain planned savings, financing assumptions, or a strategic premium that does not belong in the value of the business as warranted. The economist lists each departure, its effect, and the reason for it, and shows the damages with the deal model's own inputs so the questioner cannot present that result as something hidden.",
+      },
+    ],
+    sources: refsToSources(["MERRILL_ALLEGHENY", "INTERIM_SPHERION", "WINSHALL_VIACOM"]),
+  },
   // ── Trial Testimony ───────────────────────────────────────────
   {
     stage: "trial",
@@ -3950,6 +4091,53 @@ export const journeys: JourneyStage[] = [
       },
     ],
     sources: refsToSources(["MT_CLEMENS", "TYSON_BOUAPHAKEO", "DURAN_US_BANK"]),
+  },
+  {
+    stage: "trial",
+    caseTypeSlug: "post-acquisition-and-earn-out-dispute",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "A judge, jury, or arbitration panel hearing a post-acquisition case has to follow the price as it moves. The clearest exhibit is a bridge that starts at the price paid and shows each claimed change as its own step: the working-capital adjustment, the earn-out, and the warranty loss. If an accountant has already determined one step, the bridge shows it as fixed. If a ruling removes another, the rest should still stand. The economist's testimony explains how large each step is and why. Whether the seller broke a promise, or the buyer ran the business as the agreement required, remains for the evidence and the court.",
+    checklist: [
+      "Build one price bridge with every disputed item as a separate step",
+      "Conform the schedule to rulings on forum, contractual limits, and excluded remedies",
+      "Choose two or three ledger entries that show how a disputed reserve or cost was treated",
+      "Show the contract's earn-out formula beside the computation, in the agreement's own terms",
+      "Prepare totals for each combination of findings the verdict form or award could contain",
+    ],
+    questionsToAsk: [
+      "Can you explain the earn-out definition without using accounting terms?",
+      "How will you show that a decline came from the disputed decision and not from the market?",
+      "Which steps in the bridge depend on each other?",
+      "If the fact finder accepts part of the adjustment, can the total be read from your exhibit?",
+    ],
+    timeline: "Two weeks of preparation after the pretrial rulings, with time held to revise the bridge if an accounting determination or a legal ruling arrives late.",
+    requiredDocuments: [
+      "The price bridge and the schedules behind each step",
+      "Rulings on arbitrability, contractual limits, and the measure of damages",
+      "Any final determination by the independent accountant",
+      "Trial exhibits from the closing binder, the ledger, and the earn-out statements",
+    ],
+    pitfalls: [
+      "Giving one combined number that cannot be divided when a claim is dismissed",
+      "Rearguing before the jury an item the independent accountant has already decided",
+      "Calling the full unpaid earn-out the loss when only part of the shortfall is tied to the conduct",
+    ],
+    faqs: [
+      {
+        question: "How can a jury be shown an earn-out that was never reached?",
+        answer:
+          "By starting with the formula and the reported result, which are not in dispute. The economist then changes one thing at a time, for example restoring a product line that was withdrawn, and shows the metric after each change with the document that supports it. The jury can see which changes matter, reject any it does not accept, and still know what the formula would pay.",
+      },
+      {
+        question: "What happens to the damages if the court enforces a cap or excludes a category of loss?",
+        answer:
+          "The measured amounts do not change, but the recoverable amount may. The economist keeps the contractual limits in a final step, applied as the court directs, so the ruling can be carried through without a new analysis. Showing the uncapped figure to a jury after such a ruling can cause trouble, so counsel should settle in advance what the exhibit may display.",
+      },
+    ],
+    sources: refsToSources(["SIGA_PHARMATHENE", "MERRILL_ALLEGHENY", "FRE_702"]),
   },
 ];
 
