@@ -53,6 +53,7 @@ const ComparisonsHubPage = lazy(() => import("@/pages/hubs/ComparisonsHubPage"))
 const MethodsHubPage = lazy(() => import("@/pages/hubs/MethodsHubPage"));
 const JurisdictionsHubPage = lazy(() => import("@/pages/hubs/JurisdictionsHubPage"));
 const FederalDistrict = lazy(() => import("@/pages/templates/FederalDistrict"));
+const JurisdictionReference = lazy(() => import("@/pages/templates/JurisdictionReference"));
 const AttorneysHubPage = lazy(() => import("@/pages/hubs/AttorneysHubPage"));
 
 /**
@@ -300,6 +301,8 @@ export default function App() {
         <Route path="/jurisdictions" element={<JurisdictionsHubPage />} />
         {/* One page per federal district court (wave 1, 2026-09-07). */}
         <Route path="/jurisdictions/federal/:districtSlug" element={<FederalDistrict />} />
+        {/* State-by-state reference tables (src/data/jurisdictions). */}
+        <Route path="/jurisdictions/:tableSlug" element={<JurisdictionReference />} />
         <Route path="/attorneys" element={<AttorneysHubPage />} />
 
         {/* New landing-page templates */}

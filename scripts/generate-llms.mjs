@@ -158,6 +158,7 @@ async function main() {
     { federalDistricts },
     { releasedStates },
     { OFFICE_PLACES, OFFICE_LIST },
+    { jurisdictionTables, tableStates, unconfirmedSentence },
   ] = await Promise.all([
     load("/src/data/services.ts"),
     load("/src/data/team.ts"),
@@ -178,6 +179,7 @@ async function main() {
     load("/src/data/courts/federal-districts.ts"),
     load("/src/data/serviceCaseTypeStates.ts"),
     load("/src/lib/brand.ts"),
+    load("/src/data/jurisdictions/index.ts"),
   ]);
 
   await server.close();
@@ -489,6 +491,23 @@ async function main() {
       for (const s of g.sections) if (s.table) tableBlock(s.table);
     }
     faqBlock(g.faqs);
+  }
+
+  h2("State Reference Tables");
+  for (const t of jurisdictionTables) {
+    h3(t.title);
+    p(`URL: ${SITE}/jurisdictions/${t.slug}`);
+    p(t.tldr);
+    full.push(`${t.tableHeading}:`);
+    for (const row of t.rows) {
+      const name = tableStates.find((s) => s.slug === row.state).name;
+      const cells = row.cells.map((cell, i) => `${t.columns[i]}: ${cell}`).join("; ");
+      li(`${name} - ${cells}; Source: ${row.sources.map((s) => `${s.label} (${s.url})`).join("; ")}; read ${row.readOn}`);
+    }
+    full.push("");
+    const missing = unconfirmedSentence(t);
+    if (missing) p(missing);
+    faqBlock(t.faqs);
   }
 
   h2("Comparisons");

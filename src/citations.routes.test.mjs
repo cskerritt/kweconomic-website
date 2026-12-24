@@ -45,6 +45,7 @@ const COLLECTIONS = {
   "case-types": slugsIn("data/caseTypes.ts"),
   services: slugsIn("data/services.ts"),
   team: slugsIn("data/team.ts"),
+  jurisdictions: slugsIn("data/jurisdictions/newBusinessRule.ts"),
 };
 
 const SERVICE_SUFFIXES = new Set(["cost", "process", "timeline"]);
@@ -77,6 +78,7 @@ const EDITORIAL = [
   "data/guides.ts",
   "data/methods.ts",
   "data/whitePapers.ts",
+  "data/jurisdictions/newBusinessRule.ts",
 ];
 
 const ALLOWED_ROUTE = /^\/[a-z0-9/-]*$/;

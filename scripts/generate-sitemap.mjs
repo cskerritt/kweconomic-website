@@ -16,7 +16,7 @@
  *                                     pairs in the released state batches,
  *                                     src/data/serviceCaseTypeStates.ts)
  *   public/sitemap-locations.xml    - /locations subtree (hub, states, cities)
- *                                     plus /jurisdictions (hub, federal districts)
+ *                                     plus /jurisdictions (hub, federal districts, state tables)
  *   public/sitemap-case-types.xml   - /case-types subtree
  *   public/sitemap-credentials.xml  - /credentials subtree
  *
@@ -79,7 +79,7 @@ async function loadDataModules() {
     appType: "custom",
   });
   const load = (p) => server.ssrLoadModule(p);
-  const [readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates, caseTypeData] =
+  const [readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates, caseTypeData, jurisdictions] =
     await Promise.all([
       load("/src/data/contentReadiness.ts"),
       load("/src/data/insights.ts"),
@@ -94,9 +94,10 @@ async function loadDataModules() {
       load("/src/data/courts/federal-districts.ts"),
       load("/src/data/serviceCaseTypeStates.ts"),
       load("/src/data/caseTypes.ts"),
+      load("/src/data/jurisdictions/index.ts"),
     ]);
   await server.close();
-  return { readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates, caseTypeData };
+  return { readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates, caseTypeData, jurisdictions };
 }
 
 const states = extractSlugs("states.ts");
@@ -221,6 +222,8 @@ states.forEach((st) => {
 // row in state-courts.ts, from the module scripts/prerender.mjs writes them
 // from. They ride the locations child with the /jurisdictions hub (sectionOf).
 for (const d of data.federal.federalDistricts) urls.add(`/jurisdictions/federal/${d.slug}`);
+// State-by-state reference tables, in the same child.
+for (const t of data.jurisdictions.jurisdictionTables) urls.add(`/jurisdictions/${t.slug}`);
 
 // Attorney journey pages: 4 stage index pages + 4 stages x every case type
 ["considering", "retaining", "preparing-deposition", "trial"].forEach((stage) => {
@@ -237,6 +240,7 @@ const setDate = (route, date) => {
 };
 for (const p of data.insights.insightPosts) setDate(`/insights/${p.slug}`, p.dateModified ?? p.publishedDate);
 for (const g of data.guides.guides) setDate(`/guides/${g.slug}`, g.dateModified);
+for (const t of data.jurisdictions.jurisdictionTables) setDate(`/jurisdictions/${t.slug}`, t.dateModified);
 for (const c of data.comparisons.comparisons) setDate(`/compare/${c.slug}`, c.dateModified);
 for (const k of data.knowledge.knowledgeGuides) setDate(`/knowledge/${k.slug}`, k.dateModified);
 for (const w of data.whitePapers.whitePapers) setDate(`/white-papers/${w.slug}`, w.dateModified ?? w.datePublished);

@@ -23,6 +23,7 @@ import { federalDistricts } from "@/data/courts/federal-districts";
 import { pillarServices, serviceCaseTypePairs } from "@/data/services";
 import { team } from "@/data/team";
 import { guides } from "@/data/guides";
+import { jurisdictionTables } from "@/data/jurisdictions";
 import { comparisons } from "@/data/comparisons";
 import { methods } from "@/data/methods";
 import { knowledgeGuides } from "@/data/knowledge";
@@ -112,6 +113,7 @@ function allTitles(): Map<string, string> {
   // Federal district pages: the reporter abbreviation beside the fixed stem
   // (FederalDistrict.tsx and the prerender block carry the same literal).
   for (const d of federalDistricts) add(`/jurisdictions/federal/${d.slug}`, `Economic Damages Expert, ${d.abbreviation}${SUFFIX}`);
+  for (const t of jurisdictionTables) add(`/jurisdictions/${t.slug}`, `${t.metaTitle}${SUFFIX}`);
   // Service x case type x state (wave 2): the prerender emits the released
   // batches; the app renders every declared pair in every state, so every
   // state is checked.

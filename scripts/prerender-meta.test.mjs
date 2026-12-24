@@ -91,7 +91,7 @@ describe("retired vocational-site routes are neither prerendered nor advertised"
     const routes = collectRoutes({
       states: [{ slug: "new-jersey" }], pillarServices: [{ slug: "business-valuation" }], serviceCaseTypePairs: [], caseTypes: [],
       credentials: [], team: [], journeys: [], guides: [], knowledgeGuides: [], insightPosts: [], methods: [], comparisons: [],
-      whitePapers: [], attorneyStages: [], federalDistricts: [], releasedStateSlugs: [], serviceCaseStatePath: () => "",
+      whitePapers: [], attorneyStages: [], federalDistricts: [], jurisdictionTables: [], releasedStateSlugs: [], serviceCaseStatePath: () => "",
       citiesByState: {}, serviceCityCities: () => [],
     });
     for (const r of routes) expect(r.path).not.toMatch(/vocational-evaluation|life-care-planning/);
