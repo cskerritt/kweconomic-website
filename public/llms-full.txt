@@ -2311,7 +2311,18 @@ URL: https://kweconomics.com/guides/lost-profits-vs-lost-business-value
 
 Lost profits measure what a continuing business would have earned but for the wrongful act over a defined loss period. Lost business value measures what the business or the owner's interest was worth on a valuation date when the act destroyed it. Both rest on projected cash flows, so claiming both for the same period counts the loss twice. This guide explains when each measure applies, where the boundary lies, and how the proof and the discounting differ.
 
-Sections: Two measures of the same harm; When lost profits is the measure; When business value is the measure; The boundary and double recovery; Proof and reasonable certainty; How the discounting differs
+Sections: Two measures of the same harm; Which measure fits which facts?; When lost profits is the measure; When business value is the measure; The boundary and double recovery; Proof and reasonable certainty; How the discounting differs
+
+Lost profits or lost business value, by situation:
+- Business was interrupted and recovered - Measure that usually fits: Lost profits; Where the loss stops: The date sales returned to the level they would have reached; Evidence that usually decides it: Results before and after, and the reasons for the gap; Overlap to remove: Sales made up later
+- Business declined, then closed - Measure that usually fits: Lost profits to the closing date, then value at that date; Where the loss stops: The valuation date; Evidence that usually decides it: Records that show why it closed, and its value apart from the wrong; Overlap to remove: Profits after the valuation date, already inside the value
+- Business closed at once or was taken - Measure that usually fits: Business value; Where the loss stops: The valuation date; Evidence that usually decides it: History, forecasts made before the event, and market evidence; Overlap to remove: Any separate claim for later profits, and what the assets brought when sold
+- Business survives but is permanently smaller - Measure that usually fits: Lost profits, or the drop in value; Where the loss stops: The end of the projection, or the valuation date; Evidence that usually decides it: Whether the change is lasting and what caused it; Overlap to remove: The same future years counted in both
+- One contract, license, or other asset was lost - Measure that usually fits: Profits under it, or its market value; Where the loss stops: The end of its term, or the date it was lost; Evidence that usually decides it: Its terms, renewal history, and any offers to buy it; Overlap to remove: Income from the asset and a price for the asset
+- Business never opened - Measure that usually fits: Value of the venture, or lost profits if they can be proved; Where the loss stops: The valuation date, or the last year the evidence supports; Evidence that usually decides it: Signed contracts, comparable start-ups, and financing terms; Overlap to remove: Startup spending claimed on top of the profits it would have produced
+
+Q: Can the market value of a lost contract be claimed when its profits are too uncertain?
+A: Some courts allow it. A federal appeals court applying New York law rejected a start-up channel's lost profits as unproven but treated the market value of its lost supply agreements as a separate category of damages that had to be considered on its own evidence. A price a buyer had agreed to pay can support that value, because the buyer has already weighed the uncertainty.
 
 Q: Can a plaintiff choose the larger of the two?
 A: The measure follows the facts: whether the business survived or was destroyed. Where the facts are contested, the report can present both measures with the boundary stated, but they cannot be combined for the same period.
@@ -2740,6 +2751,40 @@ A: Yes. The plaintiff who invests the award pays tax on the interest or dividend
 
 Q: Does the economist add a sum for the extra tax on a lump-sum back pay award?
 A: Only where the venue allows it and counsel asks. Several years of back pay received in one year can be taxed in a higher bracket than the wages would have reached year by year, and some courts have allowed an offsetting amount so the plaintiff is not left short by the tax on the award. The economist computes it by comparing the tax on the lump sum with the tax the wages would have borne in each year, applies it to the net award after mitigation, and shows it on its own line.
+
+### Admissibility Checklist for Lost Profits and Business Valuation Opinions
+URL: https://kweconomics.com/guides/admissibility-checklist-lost-profits-valuation
+
+Under Rule 702 as amended in 2023, the party offering an expert must show the court that it is more likely than not that each requirement is met: a qualified witness, help to the fact finder, sufficient facts or data, reliable methods, and an opinion that reflects a reliable application of those methods to the case. For a lost profits model or a business valuation that means the base period, the projections, the comparables, the causation analysis, and the discount rate each need support that the court can find in the report. The checklist below takes them one at a time.
+
+Sections: What did the 2023 amendment to Rule 702 change?; The checklist, requirement by requirement; What have courts looked at in these opinions?; How do the proponent and the opponent use the checklist?; Does the checklist work in state court?
+
+Rule 702 checklist for lost profits and valuation opinions:
+- Qualified: is this the witness's field? - In a lost profits model: Training and work in projecting revenue and cost, not only knowledge of the industry; In a business valuation: Training in valuation methods and standards for the kind of interest at issue; What the report should show: Education, publications, and testimony list, with opinions borrowed from others marked as theirs
+- Helpful: does it answer the legal question? - In a lost profits model: Net profit over the period and for the wrong that counsel has pleaded; In a business valuation: The standard of value and the date the law or the agreement sets; What the report should show: Counsel's legal instructions, quoted, with the measure matched to each claim
+- Sufficient facts: is the base representative? - In a lost profits model: Several years of results, or a stated reason for a shorter base; In a business valuation: Normalized earnings, with each adjustment tied to a record; What the report should show: The result with other base periods, and why the chosen one was preferred
+- Sufficient facts: who made the projections? - In a lost profits model: Forecasts made before the dispute, tested against history and capacity; In a business valuation: Management's forecast at the valuation date, with its purpose and past accuracy; What the report should show: What the expert did to test the forecast, beyond receiving it
+- Sufficient facts: are the comparables comparable? - In a lost profits model: Yardstick businesses matched on size, market, product, and stage; In a business valuation: Guideline companies and transactions matched on size, growth, margin, and risk; What the report should show: The selection rule, the candidates rejected, and the differences that remain
+- Reliable method: is cause separated from everything else? - In a lost profits model: Other causes of the decline identified, and measured or ruled out; In a business valuation: Value effects of the alleged wrong kept apart from market movement; What the report should show: A list of the other causes considered and how each was handled
+- Reliable method: can someone else repeat it? - In a lost profits model: A named method, such as before-and-after or yardstick, with working files; In a business valuation: Recognized approaches, with a reason for any approach left out; What the report should show: Formulas, data, and sources sufficient to reproduce each figure
+- Reliable application: are avoided costs deducted? - In a lost profits model: Costs that would have risen with the lost sales, tested by account; In a business valuation: Cash flow after the reinvestment and working capital that growth would need; What the report should show: The classification of each cost and the evidence for the judgment calls
+- Reliable application: does the rate fit the cash flow? - In a lost profits model: A rate that reflects the risk of these profits, with risk counted once; In a business valuation: A rate built for the same cash flow, date, and capital structure; What the report should show: The source of each component, and the result at other supported rates
+- Reliable application: is anything counted twice? - In a lost profits model: Profits after the date of a claimed loss of value left out; In a business valuation: A discount or premium not already in the comparables or the rate; What the report should show: A reconciliation of the schedules, by period and by claim
+
+Q: Who has the burden of proof on a Rule 702 motion?
+A: The party offering the expert, even though the other side usually files the motion. That party has to show the court that each requirement is more likely than not satisfied. The advisory committee also noted that the rule does not make a court enter a finding on reliability when nobody has objected.
+
+Q: Does relying on management's projections make a lost profits opinion inadmissible?
+A: Not by itself. Evidence rules let an expert use facts supplied by others if experts in the field would reasonably rely on them. The difficulty comes when the expert adopts a forecast without testing it. Comparing the forecast with earlier results, with capacity, with orders in hand, and with what the company told its lenders shows that the expert did independent work.
+
+Q: Can a court exclude part of a valuation and allow the rest?
+A: A court can rule on each opinion separately, so a report should let one be removed without losing the others. If the market approach is struck because the transactions were not comparable, the income approach should stand on its own support. A single blended figure, with weights that are not explained, is harder to rescue than three conclusions shown side by side.
+
+Q: Is a Rule 702 challenge the same as an argument that lost profits are speculative?
+A: They overlap but are decided under different law. One asks whether the witness may give the opinion. The other asks whether the evidence proves the loss with the certainty the governing damages rule requires, and it can be raised after the opinion has been admitted. A well-supported model helps with both, and counsel should prepare for each on its own terms.
+
+Q: When should the checklist be run?
+A: Three times: when the scope is set, so that missing records can be requested; when the draft is complete, so that a weak input can be fixed or dropped; and when the opposing report arrives, so that both reports are judged by the same questions. Running it only after a motion is filed leaves few choices, because the report has already been served.
 
 ## Comparisons
 

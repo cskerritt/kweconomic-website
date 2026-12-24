@@ -1511,6 +1511,55 @@ export const REFERENCES: Record<string, Reference> = {
     "Fed. R. Evid. 1006 (summaries to prove content).",
     "https://www.law.cornell.edu/rules/fre/rule_1006",
   ),
+  // Admissibility of lost profits and valuation opinions (live-verified 2026-12-24).
+  FRE_703: R(
+    "FRE_703",
+    "live-verified",
+    "case-law",
+    "Fed. R. Evid. 703 (bases of an expert's opinion testimony).",
+    "https://www.law.cornell.edu/rules/fre/rule_703",
+  ),
+  // A yardstick needs proof that the businesses compared are closely comparable.
+  ELEVEN_LINE: R(
+    "ELEVEN_LINE",
+    "live-verified",
+    "case-law",
+    "Eleven Line, Inc. v. North Texas State Soccer Ass'n, 213 F.3d 198 (5th Cir. 2000).",
+    "https://static.case.law/f3d/213/html/0198-01.html",
+  ),
+  // A before-and-after model that gave the whole difference to one cause was excluded.
+  BLUE_DANE: R(
+    "BLUE_DANE",
+    "live-verified",
+    "case-law",
+    "Blue Dane Simmental Corp. v. American Simmental Ass'n, 178 F.3d 1035 (8th Cir. 1999).",
+    "https://static.case.law/f3d/178/html/1035-01.html",
+  ),
+  // A projection resting on the witness's expertise, with no method shown, was excluded.
+  ZENITH_WHTV: R(
+    "ZENITH_WHTV",
+    "live-verified",
+    "case-law",
+    "Zenith Electronics Corp. v. WH-TV Broadcasting Corp., 395 F.3d 416 (7th Cir. 2005).",
+    "https://static.case.law/f3d/395/html/0416-01.html",
+  ),
+  // California: the trial court as gatekeeper against speculative lost profits testimony,
+  // and the rule for unestablished businesses.
+  SARGON: R(
+    "SARGON",
+    "live-verified",
+    "case-law",
+    "Sargon Enterprises, Inc. v. University of Southern California, 55 Cal. 4th 747 (2012).",
+    "https://static.case.law/cal-4th/55/html/0747-01.html",
+  ),
+  // The choice of base period for a growth rate was a matter for cross-examination.
+  MANPOWER_ISOP: R(
+    "MANPOWER_ISOP",
+    "live-verified",
+    "case-law",
+    "Manpower, Inc. v. Insurance Co. of the State of Pennsylvania, 732 F.3d 796 (7th Cir. 2013).",
+    "https://static.case.law/f3d/732/html/0796-01.html",
+  ),
 };
 
 /**

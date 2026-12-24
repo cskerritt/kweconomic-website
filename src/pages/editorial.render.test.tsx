@@ -69,10 +69,10 @@ const pages: Rendered[] = [
   ...whitePapers.map((w) => ({ page: "white-papers", slug: w.slug, html: render(`/white-papers/${w.slug}`, "/white-papers/:slug", WhitePaper), datePublished: w.datePublished, dateModified: w.dateModified })),
 ];
 
-describe("every editorial page (99 renders across six templates)", () => {
-  it("renders all 99 pages", () => {
-    // 37 guides, 20 comparisons, 24 methods, 2 knowledge guides, 14 insight posts, 2 white papers.
-    expect(pages.length).toBe(37 + 20 + 24 + 2 + 14 + 2);
+describe("every editorial page (100 renders across six templates)", () => {
+  it("renders all 100 pages", () => {
+    // 38 guides, 20 comparisons, 24 methods, 2 knowledge guides, 14 insight posts, 2 white papers.
+    expect(pages.length).toBe(38 + 20 + 24 + 2 + 14 + 2);
     for (const p of pages) expect(p.html.length, `${p.page}/${p.slug}`).toBeGreaterThan(2000);
   });
 

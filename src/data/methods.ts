@@ -1179,7 +1179,7 @@ export const methods: Methodology[] = [
       "Whether an injunction already in force had removed part of the advantage, or the claimed period overlaps it",
     ],
     admissibilityHistory:
-      "Courts have accepted the head start as a limit on trade secret remedies for decades, both for the length of an injunction and for money. Challenges go to the support for the dates. An economist who supplies the development time without a technical foundation is open to exclusion on that point, and one who applies a technical witness's range, shows the result at each end, and checks the range against company records is in a stronger position.",
+      "Courts have accepted the head start as a limit on trade secret remedies for decades, both for the length of an injunction and for money. Challenges go to the support for the dates. An economist who supplies the development time without a technical foundation is open to exclusion on that point, and one who applies a technical witness's range, shows the result at each end, and checks the range against company records is in a stronger position. The [[/guides/admissibility-checklist-lost-profits-valuation|admissibility checklist]] sets out the same questions for any lost profits model.",
     relevantServices: ["intellectual-property-damages", "lost-profits-and-commercial-damages", "expert-rebuttal-and-report-review"],
     faqs: [
       {
@@ -1293,7 +1293,7 @@ export const methods: Methodology[] = [
       "Whether continuing expenses were in fact paid or owed during each week they are claimed",
     ],
     admissibilityHistory:
-      "Disputes about the period are often resolved as questions of policy wording before any expert testifies. One federal appeals court, for instance, tied the end of the period to when the insured could resume operations, and declined to tie it to rebuilding at the original site. What is left for the economist is arithmetic that has to follow the ruling. Testimony is vulnerable when it includes a view on what the policy means, or when the end date is adopted from the client without another witness behind it. A schedule by week avoids both problems, because it holds the measured loss steady while the legal and construction questions are decided. The [[/methods/lost-profits-but-for-analysis|but-for analysis]] page covers how the sales line itself is supported.",
+      "Disputes about the period are often resolved as questions of policy wording before any expert testifies. One federal appeals court, for instance, tied the end of the period to when the insured could resume operations, and declined to tie it to rebuilding at the original site. What is left for the economist is arithmetic that has to follow the ruling. Testimony is vulnerable when it includes a view on what the policy means, or when the end date is adopted from the client without another witness behind it. A schedule by week avoids both problems, because it holds the measured loss steady while the legal and construction questions are decided. The [[/methods/lost-profits-but-for-analysis|but-for analysis]] page covers how the sales line itself is supported. The [[/guides/admissibility-checklist-lost-profits-valuation|admissibility checklist]] lists what a court can ask of each input.",
     relevantServices: ["lost-profits-and-commercial-damages", "business-valuation", "expert-rebuttal-and-report-review"],
     faqs: [
       {

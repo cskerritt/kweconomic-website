@@ -474,7 +474,7 @@ export const guides: Guide[] = [
       "Federal courts apply the Daubert framework, a reliability-based gatekeeping test that considers testability, peer review, error rate, controlling standards, and general acceptance. State courts vary: many apply Daubert or a close variant, some retain the narrower Frye general-acceptance test, and several use hybrids. For economic testimony the frameworks rarely exclude the discipline; they exclude inputs the record does not support. Attorneys confirm the governing framework against primary sources.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "federal-framework",
@@ -521,6 +521,7 @@ export const guides: Guide[] = [
     ],
     sources: refsToSources(["DAUBERT", "KUMHO_TIRE", "GE_JOINER", "FRYE", "FRE_702"]),
     related: [
+      { title: "Admissibility Checklist for Lost Profits and Valuation Opinions", href: "/guides/admissibility-checklist-lost-profits-valuation" },
       { title: "Expert Witness Testimony Guide", href: "/knowledge/expert-witness-testimony-guide" },
       { title: "Daubert vs. Frye for Economic Damages Testimony", href: "/insights/daubert-vs-frye-expert-testimony-standards" },
       { title: "Building a Daubert-Ready Economic Damages Report", href: "/white-papers/daubert-ready-economic-damages-report" },
@@ -741,13 +742,80 @@ export const guides: Guide[] = [
       "Lost profits measure what a continuing business would have earned but for the wrongful act over a defined loss period. Lost business value measures what the business or the owner's interest was worth on a valuation date when the act destroyed it. Both rest on projected cash flows, so claiming both for the same period counts the loss twice. This guide explains when each measure applies, where the boundary lies, and how the proof and the discounting differ.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-24",
     sections: [
       {
         id: "two-measures",
         heading: "Two measures of the same harm",
         bodyHtml:
           "<p>A business harmed by a breach, a tort, or a fraud can lose profits for a period and then recover, or it can be destroyed. The first harm is measured as <a href=\"/services/lost-profits-and-commercial-damages\">lost profits</a>: the difference between the profits the business would have earned and the profits it did earn, over a loss period, net of avoided costs and mitigation. The second is measured as lost business value: what the business was worth on the date it was destroyed, developed through a <a href=\"/services/business-valuation\">valuation</a> under the standard of value the framework requires. The measures answer different questions, and the choice depends on what happened to the business.</p>",
+      },
+      {
+        id: "which-measure-fits",
+        heading: "Which measure fits which facts?",
+        bodyHtml:
+          "<p>Start with what happened to the business, not with which figure is larger. The table sets the common situations beside the measure that usually fits, the point at which the loss stops, and the overlap to remove. Which remedies the law allows is for counsel. The <a href=\"/compare/lost-profits-vs-business-valuation\">comparison page</a> sets out how the two calculations differ in form.</p>",
+        table: {
+          heading: "Lost profits or lost business value, by situation",
+          caption: "Common commercial losses matched to lost profits or lost business value, with where the loss stops, the evidence that usually decides it, and the overlap to remove",
+          columns: ["What happened", "Measure that usually fits", "Where the loss stops", "Evidence that usually decides it", "Overlap to remove"],
+          rows: [
+            {
+              label: "Business was interrupted and recovered",
+              cells: [
+                "Lost profits",
+                "The date sales returned to the level they would have reached",
+                "Results before and after, and the reasons for the gap",
+                "Sales made up later",
+              ],
+            },
+            {
+              label: "Business declined, then closed",
+              cells: [
+                "Lost profits to the closing date, then value at that date",
+                "The valuation date",
+                "Records that show why it closed, and its value apart from the wrong",
+                "Profits after the valuation date, already inside the value",
+              ],
+            },
+            {
+              label: "Business closed at once or was taken",
+              cells: [
+                "Business value",
+                "The valuation date",
+                "History, forecasts made before the event, and market evidence",
+                "Any separate claim for later profits, and what the assets brought when sold",
+              ],
+            },
+            {
+              label: "Business survives but is permanently smaller",
+              cells: [
+                "Lost profits, or the drop in value",
+                "The end of the projection, or the valuation date",
+                "Whether the change is lasting and what caused it",
+                "The same future years counted in both",
+              ],
+            },
+            {
+              label: "One contract, license, or other asset was lost",
+              cells: [
+                "Profits under it, or its market value",
+                "The end of its term, or the date it was lost",
+                "Its terms, renewal history, and any offers to buy it",
+                "Income from the asset and a price for the asset",
+              ],
+            },
+            {
+              label: "Business never opened",
+              cells: [
+                "Value of the venture, or lost profits if they can be proved",
+                "The valuation date, or the last year the evidence supports",
+                "Signed contracts, comparable start-ups, and financing terms",
+                "Startup spending claimed on top of the profits it would have produced",
+              ],
+            },
+          ],
+        },
       },
       {
         id: "when-lost-profits-applies",
@@ -782,6 +850,11 @@ export const guides: Guide[] = [
     ],
     faqs: [
       {
+        question: "Can the market value of a lost contract be claimed when its profits are too uncertain?",
+        answer:
+          "Some courts allow it. A federal appeals court applying New York law rejected a start-up channel's lost profits as unproven but treated the market value of its lost supply agreements as a separate category of damages that had to be considered on its own evidence. A price a buyer had agreed to pay can support that value, because the buyer has already weighed the uncertainty.",
+      },
+      {
         question: "Can a plaintiff choose the larger of the two?",
         answer:
           "The measure follows the facts: whether the business survived or was destroyed. Where the facts are contested, the report can present both measures with the boundary stated, but they cannot be combined for the same period.",
@@ -797,7 +870,7 @@ export const guides: Guide[] = [
           "Possibly, if it can be valued with reasonable certainty from evidence such as investment rounds, comparable transactions, or contracts in hand. The analysis is demanding, and the report addresses the risks the business faced directly.",
       },
     ],
-    sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS", "TREASURY_YIELD", "AAEFE_JLE"]),
+    sources: refsToSources(["SCHONFELD_HILLIARD", "AICPA_SSVS1", "NACVA_STANDARDS", "TREASURY_YIELD", "AAEFE_JLE"]),
     related: [
       { title: "Lost Profits and Commercial Damages", href: "/services/lost-profits-and-commercial-damages" },
       { title: "Lost Profits and But-For Analysis", href: "/methods/lost-profits-but-for-analysis" },
@@ -2875,6 +2948,176 @@ export const guides: Guide[] = [
       { title: "Gross vs. Net Earnings", href: "/compare/gross-vs-net-earnings" },
       { title: "Fringe Benefits Valuation", href: "/methods/fringe-benefits-valuation" },
       { title: "Employment and Wage-Loss Damages", href: "/services/employment-and-wage-loss-damages" },
+    ],
+  },
+  // Admissibility checklist (2026-12-24). The one topic on which the site cites
+  // the evidence rule by number (owner decision, 2026-12-24). It adds the 2023
+  // amendment and a requirement-by-requirement table for commercial opinions;
+  // the Daubert and Frye pages own the frameworks themselves.
+  {
+    slug: "admissibility-checklist-lost-profits-valuation",
+    title: "Admissibility Checklist for Lost Profits and Business Valuation Opinions",
+    metaTitle: "Lost Profits Admissibility Checklist",
+    metaDescription:
+      "A checklist that applies each requirement of Rule 702, as amended in 2023, to lost profits models and business valuations, with what the report should show.",
+    tldr:
+      "Under Rule 702 as amended in 2023, the party offering an expert must show the court that it is more likely than not that each requirement is met: a qualified witness, help to the fact finder, sufficient facts or data, reliable methods, and an opinion that reflects a reliable application of those methods to the case. For a lost profits model or a business valuation that means the base period, the projections, the comparables, the causation analysis, and the discount rate each need support that the court can find in the report. The checklist below takes them one at a time.",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    sections: [
+      {
+        id: "what-the-2023-amendment-changed",
+        heading: "What did the 2023 amendment to Rule 702 change?",
+        bodyHtml:
+          "<p>It put the burden and the standard of proof into the text of the rule. The proponent must demonstrate to the court that it is more likely than not that the requirements are met. The amendment also reworded the last requirement, which now asks whether the expert's opinion reflects a reliable application of the principles and methods to the facts of the case.</p><p>The advisory committee explained why. Many courts had held that the sufficiency of an expert's basis and the application of the expert's method were questions of weight for the jury. The committee called those rulings an incorrect application of the rules. It also set limits on its own point. The proponent does not have to prove that the opinion is correct, only that it is reliable. Once the court finds a requirement met, any remaining attack goes to weight, and where experts reach different conclusions because the facts are contested, the rule does not necessarily require the exclusion of either one.</p><p>For the frameworks behind the rule, and for the states that use a general acceptance test, see <a href=\"/guides/federal-vs-state-court-daubert\">Daubert and Frye in federal and state court</a>. This page is about applying the federal text to two kinds of commercial opinion.</p>",
+      },
+      {
+        id: "checklist",
+        heading: "The checklist, requirement by requirement",
+        bodyHtml:
+          "<p>Each row takes one requirement of the rule and asks how a <a href=\"/services/lost-profits-and-commercial-damages\">lost profits</a> model and a <a href=\"/services/business-valuation\">business valuation</a> meet it. The last column says where a reader should be able to find the answer. If the answer is only in the expert's head, or appears for the first time at the hearing, treat the item as open.</p>",
+        table: {
+          heading: "Rule 702 checklist for lost profits and valuation opinions",
+          caption: "Each Rule 702 requirement applied to a lost profits model and to a business valuation, with what the report should show",
+          columns: ["Requirement and question", "In a lost profits model", "In a business valuation", "What the report should show"],
+          rows: [
+            {
+              label: "Qualified: is this the witness's field?",
+              cells: [
+                "Training and work in projecting revenue and cost, not only knowledge of the industry",
+                "Training in valuation methods and standards for the kind of interest at issue",
+                "Education, publications, and testimony list, with opinions borrowed from others marked as theirs",
+              ],
+            },
+            {
+              label: "Helpful: does it answer the legal question?",
+              cells: [
+                "Net profit over the period and for the wrong that counsel has pleaded",
+                "The standard of value and the date the law or the agreement sets",
+                "Counsel's legal instructions, quoted, with the measure matched to each claim",
+              ],
+            },
+            {
+              label: "Sufficient facts: is the base representative?",
+              cells: [
+                "Several years of results, or a stated reason for a shorter base",
+                "Normalized earnings, with each adjustment tied to a record",
+                "The result with other base periods, and why the chosen one was preferred",
+              ],
+            },
+            {
+              label: "Sufficient facts: who made the projections?",
+              cells: [
+                "Forecasts made before the dispute, tested against history and capacity",
+                "Management's forecast at the valuation date, with its purpose and past accuracy",
+                "What the expert did to test the forecast, beyond receiving it",
+              ],
+            },
+            {
+              label: "Sufficient facts: are the comparables comparable?",
+              cells: [
+                "Yardstick businesses matched on size, market, product, and stage",
+                "Guideline companies and transactions matched on size, growth, margin, and risk",
+                "The selection rule, the candidates rejected, and the differences that remain",
+              ],
+            },
+            {
+              label: "Reliable method: is cause separated from everything else?",
+              cells: [
+                "Other causes of the decline identified, and measured or ruled out",
+                "Value effects of the alleged wrong kept apart from market movement",
+                "A list of the other causes considered and how each was handled",
+              ],
+            },
+            {
+              label: "Reliable method: can someone else repeat it?",
+              cells: [
+                "A named method, such as before-and-after or yardstick, with working files",
+                "Recognized approaches, with a reason for any approach left out",
+                "Formulas, data, and sources sufficient to reproduce each figure",
+              ],
+            },
+            {
+              label: "Reliable application: are avoided costs deducted?",
+              cells: [
+                "Costs that would have risen with the lost sales, tested by account",
+                "Cash flow after the reinvestment and working capital that growth would need",
+                "The classification of each cost and the evidence for the judgment calls",
+              ],
+            },
+            {
+              label: "Reliable application: does the rate fit the cash flow?",
+              cells: [
+                "A rate that reflects the risk of these profits, with risk counted once",
+                "A rate built for the same cash flow, date, and capital structure",
+                "The source of each component, and the result at other supported rates",
+              ],
+            },
+            {
+              label: "Reliable application: is anything counted twice?",
+              cells: [
+                "Profits after the date of a claimed loss of value left out",
+                "A discount or premium not already in the comparables or the rate",
+                "A reconciliation of the schedules, by period and by claim",
+              ],
+            },
+          ],
+        },
+      },
+      {
+        id: "what-courts-have-looked-at",
+        heading: "What have courts looked at in these opinions?",
+        bodyHtml:
+          "<p>Published decisions show the same few faults. The Fifth Circuit set aside an award that rested on the average return of other indoor sports arenas, because the only evidence that they were comparable was common ownership. The Eighth Circuit upheld the exclusion of an economist who assigned the whole of a price difference between two markets to one event when the record showed other causes at work. The Seventh Circuit upheld the exclusion of a growth projection whose author, when asked for his method, pointed to his expertise. California's high court, applying state law, upheld the exclusion of a lost profits opinion that compared a small company with the leaders of its industry.</p><p>Exclusion is not automatic when an input is debatable. The Seventh Circuit reversed the exclusion of an accountant's business interruption opinion where the dispute was over the period used to select a growth rate, and treated that choice as one for cross-examination. That decision came before the 2023 amendment. More recently the Federal Circuit, sitting with all its judges, held that a patent damages expert's reading of license agreements was not based on sufficient facts or data. Counsel should read the two together with the committee note when deciding whether a dispute over data is about weight or admissibility.</p>",
+      },
+      {
+        id: "how-each-side-uses-it",
+        heading: "How do the proponent and the opponent use the checklist?",
+        bodyHtml:
+          "<p>The proponent works through it before the report is served, while records can still be requested and a weak input replaced. For each row, note the page of the report and the exhibit that answers it. An open row is a reason to change the model or narrow the opinion. The same notes become the outline of the response if a motion is filed, because the proponent has to show the court where each requirement is met.</p><p>The opponent works from the other end. Ask first whether the fault goes to a requirement of the rule or only to the persuasiveness of the result. A projection with no source is a different matter from a projection whose source is disputed. Then ask whether correcting the fault would remove the opinion or only change the figure, since a court may allow the rest of an opinion to stand. The guide to <a href=\"/guides/how-to-rebut-an-economic-damages-report\">rebutting a damages report</a> covers the report that answers on the merits, which is needed whether or not a motion succeeds.</p>",
+      },
+      {
+        id: "state-courts",
+        heading: "Does the checklist work in state court?",
+        bodyHtml:
+          "<p>As a method of preparation, yes. As a statement of law, only where the state has adopted the same test. States differ on the framework and on the proof they require for lost profits, which is a separate rule of damages law. Whether a state has taken up the 2023 wording is something to check and not assume. An opinion can be admissible and still fail to prove the loss with reasonable certainty. For businesses without a track record, the <a href=\"/guides/lost-profits-for-a-new-business\">new business guide</a> explains the evidence that takes the place of history. Counsel confirms the governing rule for the court in question.</p>",
+      },
+    ],
+    faqs: [
+      {
+        question: "Who has the burden of proof on a Rule 702 motion?",
+        answer:
+          "The party offering the expert, even though the other side usually files the motion. That party has to show the court that each requirement is more likely than not satisfied. The advisory committee also noted that the rule does not make a court enter a finding on reliability when nobody has objected.",
+      },
+      {
+        question: "Does relying on management's projections make a lost profits opinion inadmissible?",
+        answer:
+          "Not by itself. Evidence rules let an expert use facts supplied by others if experts in the field would reasonably rely on them. The difficulty comes when the expert adopts a forecast without testing it. Comparing the forecast with earlier results, with capacity, with orders in hand, and with what the company told its lenders shows that the expert did independent work.",
+      },
+      {
+        question: "Can a court exclude part of a valuation and allow the rest?",
+        answer:
+          "A court can rule on each opinion separately, so a report should let one be removed without losing the others. If the market approach is struck because the transactions were not comparable, the income approach should stand on its own support. A single blended figure, with weights that are not explained, is harder to rescue than three conclusions shown side by side.",
+      },
+      {
+        question: "Is a Rule 702 challenge the same as an argument that lost profits are speculative?",
+        answer:
+          "They overlap but are decided under different law. One asks whether the witness may give the opinion. The other asks whether the evidence proves the loss with the certainty the governing damages rule requires, and it can be raised after the opinion has been admitted. A well-supported model helps with both, and counsel should prepare for each on its own terms.",
+      },
+      {
+        question: "When should the checklist be run?",
+        answer:
+          "Three times: when the scope is set, so that missing records can be requested; when the draft is complete, so that a weak input can be fixed or dropped; and when the opposing report arrives, so that both reports are judged by the same questions. Running it only after a motion is filed leaves few choices, because the report has already been served.",
+      },
+    ],
+    sources: refsToSources(["FRE_702", "FRE_703", "DAUBERT", "KUMHO_TIRE", "GE_JOINER", "ELEVEN_LINE", "BLUE_DANE", "ZENITH_WHTV", "SARGON", "MANPOWER_ISOP", "ECOFACTOR_GOOGLE"]),
+    related: [
+      { title: "Daubert vs. Frye in Federal and State Court", href: "/guides/federal-vs-state-court-daubert" },
+      { title: "Building a Daubert-Ready Economic Damages Report", href: "/white-papers/daubert-ready-economic-damages-report" },
+      { title: "How to Rebut an Economic Damages Report", href: "/guides/how-to-rebut-an-economic-damages-report" },
+      { title: "Yardstick and Before-and-After Methods", href: "/methods/yardstick-and-before-and-after-methods" },
+      { title: "Expert Rebuttal and Report Review", href: "/services/expert-rebuttal-and-report-review" },
     ],
   },
 ];
