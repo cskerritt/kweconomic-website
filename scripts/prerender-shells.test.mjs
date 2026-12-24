@@ -261,7 +261,7 @@ const ROUTES = [
   { route: "/case-types/intellectual-property-infringement/american-samoa", pattern: "/case-types/:typeSlug/:stateSlug", Page: CaseTypeState },
   { route: "/case-types/intellectual-property-infringement/guam", pattern: "/case-types/:typeSlug/:stateSlug", Page: CaseTypeState },
   { route: "/attorneys/trial/intellectual-property-infringement", pattern: "/attorneys/:stage/:caseTypeSlug", Page: JourneyStage },
-  { route: `/jurisdictions/${jurisdictionTables[0].slug}`, pattern: "/jurisdictions/:tableSlug", Page: JurisdictionReference },
+  ...jurisdictionTables.slice(0, 1).map((t) => ({ route: `/jurisdictions/${t.slug}`, pattern: "/jurisdictions/:tableSlug", Page: JurisdictionReference })),
   { route: "/jurisdictions/federal/district-of-delaware", pattern: "/jurisdictions/federal/:districtSlug", Page: FederalDistrict },
   { route: "/credentials/forensic-economist", pattern: "/credentials/:slug", Page: CredentialHub },
   { route: "/credentials/forensic-economist/new-jersey", pattern: "/credentials/:credSlug/:stateSlug", Page: CredentialState },

@@ -123,7 +123,9 @@ export async function loadRouteData(server) {
     whitePapers, attorneyStages: ATTORNEY_STAGES, federalDistricts, jurisdictionTables, releasedStateSlugs: released.releasedStates(),
     serviceCaseStatePath: released.serviceCaseStatePath, citiesByState, serviceCityCities: geoLinks.serviceCityCities,
   };
+  if (!Array.isArray(jurisdictionTables)) throw new Error("routes: jurisdictionTables did not load as an array");
   for (const [name, value] of Object.entries(data)) {
+    if (name === "jurisdictionTables") continue; // may be empty: a held table has no page
     if (!["serviceCityCities", "citiesByState", "serviceCaseStatePath"].includes(name) && (!Array.isArray(value) || value.length === 0)) {
       throw new Error(`routes: ${name} did not load as a non-empty array`);
     }

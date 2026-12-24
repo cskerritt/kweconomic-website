@@ -493,7 +493,7 @@ async function main() {
     faqBlock(g.faqs);
   }
 
-  h2("State Reference Tables");
+  if (jurisdictionTables.length) h2("State Reference Tables");
   for (const t of jurisdictionTables) {
     h3(t.title);
     p(`URL: ${SITE}/jurisdictions/${t.slug}`);

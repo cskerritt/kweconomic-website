@@ -5,6 +5,8 @@ import { guides } from "../guides";
 import { methods } from "../methods";
 import { comparisons } from "../comparisons";
 import { knowledgeGuides } from "../knowledge";
+import { caseTypes } from "../caseTypes";
+import { faqs } from "../faqs";
 
 const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 // Hosts a row may cite: the state's own official code, court, or legislature site (olls.info is where the Colorado
@@ -13,6 +15,14 @@ const ISO_DATE = /^\d{4}-\d{2}-\d{2}$/;
 // law-firm page or a commercial case or code site is not a source for a row.
 const OFFICIAL_HOST =
   /(^|\.)(gov|us)$|^(static\.case\.law|www\.law\.cornell\.edu|malegislature\.gov|sdlegislature\.gov|njlaw\.rutgers\.edu|olls\.info|code\.dccouncil\.gov)$/;
+
+it("no editorial entry, case type, or FAQ links a state table that has no page", () => {
+  const published = new Set(jurisdictionTables.map((t) => t.slug));
+  const text = JSON.stringify([guides, methods, comparisons, knowledgeGuides, caseTypes, faqs]);
+  for (const [, slug] of text.matchAll(/\/jurisdictions\/([a-z0-9-]+)/g)) {
+    if (slug !== "federal") expect(published.has(slug), slug).toBe(true);
+  }
+});
 
 describe.each(jurisdictionTables.map((t) => [t.slug, t] as const))("state table %s", (_slug, table) => {
   it("gives every row at least one official or published source and the date it was read", () => {

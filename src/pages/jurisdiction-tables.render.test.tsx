@@ -36,8 +36,9 @@ describe("state reference table pages", () => {
     expect(render("/jurisdictions/no-such-table", "/jurisdictions/:tableSlug", JurisdictionReference)).not.toContain("<table");
   });
 
-  it("the jurisdictions hub links every table", () => {
+  it("the jurisdictions hub links every table, and prints the tables heading only when there is one", () => {
     const hub = render("/jurisdictions", "/jurisdictions", JurisdictionsHubPage);
+    expect(hub.includes("State-by-State Reference Tables")).toBe(jurisdictionTables.length > 0);
     for (const t of jurisdictionTables) expect(hub).toContain(`href="/jurisdictions/${t.slug}"`);
   });
 });

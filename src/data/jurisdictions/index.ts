@@ -1,12 +1,10 @@
 import { states } from "../states";
-import { newBusinessRule } from "./newBusinessRule";
-import { prejudgmentInterest } from "./prejudgmentInterest";
 import type { JurisdictionTable } from "./types";
 
 export type { JurisdictionRow, JurisdictionTable, RowSource } from "./types";
 
 /** The state-by-state reference tables, one page each at /jurisdictions/<slug> (JurisdictionReference.tsx). */
-export const jurisdictionTables: JurisdictionTable[] = [newBusinessRule, prejudgmentInterest];
+export const jurisdictionTables: JurisdictionTable[] = [];
 
 /** The jurisdictions a table can cover: the 50 states and the District of Columbia, in states.ts order by name. */
 export const tableStates = states.filter((s) => s.type !== "territory").sort((a, b) => a.name.localeCompare(b.name));
