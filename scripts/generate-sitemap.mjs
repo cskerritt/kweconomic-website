@@ -79,7 +79,7 @@ async function loadDataModules() {
     appType: "custom",
   });
   const load = (p) => server.ssrLoadModule(p);
-  const [readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates, caseTypeData, jurisdictions] =
+  const [readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates, caseTypeData, jurisdictions, circuits, commercial] =
     await Promise.all([
       load("/src/data/contentReadiness.ts"),
       load("/src/data/insights.ts"),
@@ -95,9 +95,11 @@ async function loadDataModules() {
       load("/src/data/serviceCaseTypeStates.ts"),
       load("/src/data/caseTypes.ts"),
       load("/src/data/jurisdictions/index.ts"),
+      load("/src/data/courts/circuits.ts"),
+      load("/src/data/courts/commercial-courts.ts"),
     ]);
   await server.close();
-  return { readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates, caseTypeData, jurisdictions };
+  return { readiness, insights, guides, comparisons, knowledge, whitePapers, methods, journeys, faqs, services, federal, serviceCaseStates, caseTypeData, jurisdictions, circuits, commercial };
 }
 
 const states = extractSlugs("states.ts");
@@ -223,6 +225,10 @@ states.forEach((st) => {
 // from. They ride the locations child with the /jurisdictions hub (sectionOf).
 for (const d of data.federal.federalDistricts) urls.add(`/jurisdictions/federal/${d.slug}`);
 // State-by-state reference tables, in the same child.
+// The federal circuit pages and the state business court pages (src/data/courts).
+for (const c of data.circuits.circuitCourts) urls.add(`/jurisdictions/federal/circuits/${c.slug}`);
+urls.add("/jurisdictions/commercial-courts");
+for (const c of data.commercial.commercialCourts) urls.add(`/jurisdictions/commercial-courts/${c.slug}`);
 for (const t of data.jurisdictions.jurisdictionTables) urls.add(`/jurisdictions/${t.slug}`);
 
 // Attorney journey pages: 4 stage index pages + 4 stages x every case type
@@ -240,6 +246,9 @@ const setDate = (route, date) => {
 };
 for (const p of data.insights.insightPosts) setDate(`/insights/${p.slug}`, p.dateModified ?? p.publishedDate);
 for (const g of data.guides.guides) setDate(`/guides/${g.slug}`, g.dateModified);
+for (const c of data.circuits.circuitCourts) setDate(`/jurisdictions/federal/circuits/${c.slug}`, c.dateModified);
+setDate("/jurisdictions/commercial-courts", data.commercial.commercialCourtsHub.dateModified);
+for (const c of data.commercial.commercialCourts) setDate(`/jurisdictions/commercial-courts/${c.slug}`, c.dateModified);
 for (const t of data.jurisdictions.jurisdictionTables) setDate(`/jurisdictions/${t.slug}`, t.dateModified);
 for (const c of data.comparisons.comparisons) setDate(`/compare/${c.slug}`, c.dateModified);
 for (const k of data.knowledge.knowledgeGuides) setDate(`/knowledge/${k.slug}`, k.dateModified);

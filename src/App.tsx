@@ -54,6 +54,9 @@ const MethodsHubPage = lazy(() => import("@/pages/hubs/MethodsHubPage"));
 const JurisdictionsHubPage = lazy(() => import("@/pages/hubs/JurisdictionsHubPage"));
 const FederalDistrict = lazy(() => import("@/pages/templates/FederalDistrict"));
 const JurisdictionReference = lazy(() => import("@/pages/templates/JurisdictionReference"));
+const CommercialCourtsHubPage = lazy(() => import("@/pages/hubs/CommercialCourtsHubPage"));
+const CommercialCourtPage = lazy(() => import("@/pages/templates/CommercialCourtPage"));
+const CircuitCourtPage = lazy(() => import("@/pages/templates/CircuitCourtPage"));
 const AttorneysHubPage = lazy(() => import("@/pages/hubs/AttorneysHubPage"));
 
 /**
@@ -301,6 +304,10 @@ export default function App() {
         <Route path="/jurisdictions" element={<JurisdictionsHubPage />} />
         {/* One page per federal district court (wave 1, 2026-09-07). */}
         <Route path="/jurisdictions/federal/:districtSlug" element={<FederalDistrict />} />
+        {/* Federal circuits, and the state business courts (src/data/courts). */}
+        <Route path="/jurisdictions/federal/circuits/:circuitSlug" element={<CircuitCourtPage />} />
+        <Route path="/jurisdictions/commercial-courts" element={<CommercialCourtsHubPage />} />
+        <Route path="/jurisdictions/commercial-courts/:courtSlug" element={<CommercialCourtPage />} />
         {/* State-by-state reference tables (src/data/jurisdictions). */}
         <Route path="/jurisdictions/:tableSlug" element={<JurisdictionReference />} />
         <Route path="/attorneys" element={<AttorneysHubPage />} />

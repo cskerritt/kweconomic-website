@@ -3115,6 +3115,8 @@ export const guides: Guide[] = [
     ],
     sources: refsToSources(["FRE_702", "FRE_703", "DAUBERT", "KUMHO_TIRE", "GE_JOINER", "ELEVEN_LINE", "BLUE_DANE", "ZENITH_WHTV", "SARGON", "MANPOWER_ISOP", "ECOFACTOR_GOOGLE"]),
     related: [
+      { title: "Business Courts Compared", href: "/jurisdictions/commercial-courts", description: "Thresholds, decision maker, and expert disclosure in four state courts." },
+      { title: "Federal Districts by Circuit", href: "/jurisdictions", description: "Each circuit's own decisions on economic and damages testimony." },
       { title: "Daubert vs. Frye in Federal and State Court", href: "/guides/federal-vs-state-court-daubert" },
       { title: "Building a Daubert-Ready Economic Damages Report", href: "/white-papers/daubert-ready-economic-damages-report" },
       { title: "How to Rebut an Economic Damages Report", href: "/guides/how-to-rebut-an-economic-damages-report" },

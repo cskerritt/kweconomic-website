@@ -17,6 +17,8 @@ import { serviceCaseTypePairs } from "../src/data/services.ts";
 import { statePageCaseTypes } from "../src/data/caseTypes.ts";
 import { federalDistricts } from "../src/data/courts/federal-districts.ts";
 import { jurisdictionTables } from "../src/data/jurisdictions/index.ts";
+import { circuitCourts } from "../src/data/courts/circuits.ts";
+import { commercialCourts } from "../src/data/courts/commercial-courts.ts";
 import { releasedStates, serviceCaseStatePath, STATE_BATCHES } from "../src/data/serviceCaseTypeStates.ts";
 import { collectSitemapPageUrls, extractLocs } from "./lib/sitemap-urls.mjs";
 import {
@@ -472,7 +474,7 @@ describe("service x case type x state pages ride their own child (wave 2)", () =
 });
 
 describe("ungated sections stay complete", () => {
-  it("locations child lists the hub, every state, every city, the jurisdictions hub, every federal district, and every state table", () => {
+  it("locations child lists the hub, every state, every city, the jurisdictions hub, every federal district and circuit, the business courts, and every state table", () => {
     const expected = [
       "/locations",
       ...states.map((st) => `/locations/${st}`),
@@ -481,6 +483,9 @@ describe("ungated sections stay complete", () => {
       ),
       "/jurisdictions",
       ...federalDistricts.map((d) => `/jurisdictions/federal/${d.slug}`),
+      ...circuitCourts.map((c) => `/jurisdictions/federal/circuits/${c.slug}`),
+      "/jurisdictions/commercial-courts",
+      ...commercialCourts.map((c) => `/jurisdictions/commercial-courts/${c.slug}`),
       ...jurisdictionTables.map((t) => `/jurisdictions/${t.slug}`),
     ].sort();
     expect(childUrls["sitemap-locations.xml"].map(pathOf).sort()).toEqual(expected);
@@ -490,7 +495,7 @@ describe("ungated sections stay complete", () => {
     const rows = readFileSync(join(SRC_DATA, "courts", "state-courts.ts"), "utf-8").match(/abbreviation:\s*"/g) ?? [];
     expect(rows.length).toBe(94);
     expect(federalDistricts.length).toBe(rows.length);
-    const advertised = childUrls["sitemap-locations.xml"].map(pathOf).filter((u) => u.startsWith("/jurisdictions/federal/"));
+    const advertised = childUrls["sitemap-locations.xml"].map(pathOf).filter((u) => u.startsWith("/jurisdictions/federal/") && !u.startsWith("/jurisdictions/federal/circuits/"));
     expect(advertised.length).toBe(rows.length);
     expect(new Set(advertised).size).toBe(rows.length);
     expect(advertised).toContain("/jurisdictions/federal/district-of-new-jersey");

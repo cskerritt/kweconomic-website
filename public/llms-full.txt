@@ -2917,6 +2917,458 @@ A: Counsel answers that from the source of the claim and the forum. The table co
 Q: How current are the entries?
 A: Every row shows the date its sources were read. A statute can be amended and an opinion can be limited or overruled after that date, so the linked source should be opened again before a figure goes into a report or a proposed judgment.
 
+## State Business Courts
+
+### Business Courts: Thresholds and Expert Disclosure Compared
+URL: https://kweconomics.com/jurisdictions/commercial-courts
+
+Delaware, New York, New Jersey, and Texas each send business disputes to a different kind of court. They differ in the amount that must be in dispute, in whether a jury may decide, and in how an expert report is exchanged, and each of those changes how a damages or valuation expert plans the work.
+
+Four business courts side by side:
+- Delaware Court of Chancery - What it hears: Matters in equity: largely corporate, trust, estate, and other fiduciary matters, land, and commercial and contractual matters; Dollar threshold: No general dollar minimum. At least $1,000,000 for a technology dispute brought by consent solely for money damages; Who decides: A judge. Jury issues may be sent to the Superior Court; Expert disclosure: Set by stipulation and order under the court's guidelines. From February 15, 2027, a signed written report with listed contents unless stipulated or ordered otherwise
+- New York Commercial Division - What it hears: Listed commercial categories, such as contract, fiduciary duty, fraud, and business tort claims arising from business dealings; Dollar threshold: $50,000 to $500,000 by county or judicial district. None for derivative actions, commercial class actions, dissolutions, and certain arbitration applications; Who decides: A jury in an action for a sum of money only, unless waived. Otherwise generally the judge; Expert disclosure: Signed written report. All expert disclosure done within four months after fact discovery ends
+- New Jersey Chancery Division - What it hears: General equity matters. Company control, dissolution, and derivative disputes stay here and outside the Complex Business Litigation Program; Dollar threshold: None found for the Chancery Division. The separate Complex Business Litigation Program uses $200,000; Who decides: A judge, who may also decide legal claims ancillary to the equitable ones; Expert disclosure: Set by court rule and case order, which counsel should confirm. An opinion must be grounded in facts or data
+- Texas Business Court - What it hears: Governance, derivative, securities, and fiduciary claims, qualified transactions, and, since the 2025 act, intellectual property and trade secrets; Dollar threshold: More than $5 million, or any amount for governance and similar claims if a party is publicly traded; Who decides: A jury where the constitution requires one; otherwise the judge; Expert disclosure: Designation 90 days (party seeking relief) or 60 days (others) before discovery ends, unless ordered otherwise
+
+Q: Which of these business courts has no dollar threshold?
+A: The Delaware Court of Chancery has no general minimum, and none was found for New Jersey's Chancery Division. New York and Texas set thresholds, with exceptions for certain governance and derivative claims.
+
+Q: How should a report show the amount in controversy for a business court filing?
+A: By separating the underlying loss from interest, exemplary or punitive damages, and fees. New York and Texas both exclude those items from the threshold amount.
+
+Q: How many years of prior testimony must an expert list in each court?
+A: Four in New York's Commercial Division and under the Texas rules. Five under Delaware's amended rule, effective February 15, 2027. No New Jersey period is given here because the rule text could not be opened.
+
+Q: Can the same damages model be used in all four courts?
+A: The arithmetic can. The packaging changes: the disclosure list, the service date, whether the spreadsheet itself is produced, and whether the explanation is written for a judge or a jury.
+
+### Damages and Valuation Experts in the Delaware Court of Chancery
+URL: https://kweconomics.com/jurisdictions/commercial-courts/delaware-court-of-chancery
+
+The Delaware Court of Chancery is a court of equity. It hears corporate, trust, estate, and fiduciary matters and many commercial and contract disputes, and a judge decides them. A valuation or damages expert there works to a stipulated schedule, and from February 15, 2027 to an amended court rule that lists what a signed expert report must contain.
+
+Sections: What cases does the Court of Chancery hear?; Does a judge or a jury decide?; How are experts disclosed before February 15, 2027?; What changes on February 15, 2027?; What does this mean for a valuation or damages report?
+
+Sources, read 2026-12-24: Delaware Court of Chancery, Jurisdiction (https://courts.delaware.gov/chancery/jurisdiction.aspx); 10 Del. C. 341, 342, and 346, Delaware Code (Internet Archive copy captured October 17, 2026) (https://web.archive.org/web/20261017074522/https://delcode.delaware.gov/title10/c003/sc03/index.html); 10 Del. C. 369, Delaware Code (Internet Archive copy captured September 18, 2025) (https://web.archive.org/web/20250918062602/https://delcode.delaware.gov/title10/c003/sc04/index.html); Rules of the Court of Chancery of the State of Delaware (https://courts.delaware.gov/forms/download.aspx?id=160908); Order amending the Court of Chancery Rules, December 22, 2026, effective February 15, 2027 (https://courts.delaware.gov/forms/download.aspx?id=351108); Guidelines for Practitioners in the Court of Chancery (https://courts.delaware.gov/forms/download.aspx?id=99468); Delaware Uniform Rules of Evidence (https://courts.delaware.gov/forms/download.aspx?id=39388); Dell, Inc. v. Magnetar Global Event Driven Master Fund Ltd., 177 A.3d 1 (Del. 2017) (https://static.case.law/a3d/177/html/0001-01.html)
+
+Q: Is there a minimum amount in controversy in the Delaware Court of Chancery?
+A: The jurisdiction statutes read for this page set no general minimum. A technology dispute brought by consent solely for money damages must involve at least $1,000,000, or more if a court rule says so.
+
+Q: Does an expert in Chancery have to hand over the native spreadsheet?
+A: Under the amendment effective February 15, 2027, spreadsheets and data sets relied on are produced in native and fixed formats, including formulas, hidden columns, and algorithms, unless the parties stipulate or the court orders otherwise. Before that date the scheduling order or stipulation controls.
+
+Q: Are expert reports filed with the Court of Chancery?
+A: The court's filing rule calls for testifying expert reports and demonstratives used at a trial or hearing to be filed within ten days after it concludes. Counsel should confirm the current text and any confidentiality order.
+
+Q: Will a Chancery judge choose between the two experts' values?
+A: Not necessarily. In the Dell appraisal the trial court built its own discounted cash flow value between the two experts' figures, and the appeal turned partly on the market evidence it had set aside. A report that shows its sensitivities helps a court that works this way.
+
+### Damages Experts in the New York Commercial Division
+URL: https://kweconomics.com/jurisdictions/commercial-courts/new-york-commercial-division
+
+The Commercial Division is the part of the New York Supreme Court that handles complicated commercial cases. Each county or district sets its own dollar threshold, from $50,000 to $500,000. Its rules require a signed written report from a retained expert and give the parties four months after fact discovery to finish all expert disclosure, including depositions.
+
+Sections: What are the monetary thresholds?; Which cases qualify?; Does a judge or a jury decide?; What must an expert disclose, and when?; What does this mean for the damages schedule and report?
+
+Commercial Division monetary thresholds:
+- New York County - Threshold: $500,000
+- Nassau County - Threshold: $200,000
+- Kings County - Threshold: $150,000
+- Queens, Suffolk, and Westchester Counties; Eighth Judicial District - Threshold: $100,000
+- Bronx County - Threshold: $75,000
+- Albany and Onondaga Counties; Seventh Judicial District - Threshold: $50,000
+
+Sources, read 2026-12-24: Rules of the Commercial Division of the Supreme Court, 22 NYCRR 202.70 (Internet Archive copy captured April 27, 2026) (https://web.archive.org/web/20260427122026/https://ww2.nycourts.gov/rules/trialcourts/202.shtml); New York State Unified Court System, Commercial Division (Internet Archive copy captured October 28, 2026) (https://web.archive.org/web/20261028101856/https://www.nycourts.gov/commercial-division-ny-supreme-court); New York Civil Practice Law and Rules 4101, issues triable by a jury (https://www.nysenate.gov/legislation/laws/CVP/4101); New York Civil Practice Law and Rules 3101, scope of disclosure (https://www.nysenate.gov/legislation/laws/CVP/3101)
+
+Q: What is the threshold for the Commercial Division in Manhattan?
+A: $500,000 for New York County, excluding punitive damages, interest, costs, disbursements, and counsel fees, in the rule text read for this page. Counsel should confirm the figure in the court's current rule before filing.
+
+Q: Does interest count toward the Commercial Division threshold?
+A: No. The rule excludes interest from the amount in controversy, along with punitive damages, costs, disbursements, and counsel fees. A damages report should therefore state principal and prejudgment interest separately.
+
+Q: Is a written expert report required in every New York state case?
+A: The report requirement described here belongs to the Commercial Division. The general disclosure statute calls for a statement about the expert on request and leaves further disclosure to a court order on special circumstances.
+
+Q: Can the Commercial Division take a damages expert's direct testimony in writing?
+A: Yes, in a trial or evidentiary hearing without a jury. The court may require direct testimony of a party's own witness by affidavit, and the other side keeps the right to cross-examine.
+
+### Valuation Experts in the New Jersey Chancery Division
+URL: https://kweconomics.com/jurisdictions/commercial-courts/new-jersey-chancery-division
+
+New Jersey has two separate places for business disputes. The Chancery Division of the Superior Court hears equity matters, including fights over the control or dissolution of a company, and has no dollar threshold in the sources read here. The Complex Business Litigation Program is a different track for complex commercial and construction cases of at least $200,000, and it does not take traditional general equity cases.
+
+Sections: Is the Chancery Division the same as the Complex Business Litigation Program?; Can the Chancery Division award money without a jury?; How are expert reports and testimony handled?; What does this mean for a valuation or damages report?
+
+Chancery Division and Complex Business Litigation Program:
+- What is it? - Chancery Division, General Equity: A division of the Superior Court under the state constitution; Complex Business Litigation Program: A program for complex business, commercial, and construction cases
+- Typical disputes - Chancery Division, General Equity: Internal governance and control, dissolution among owners, receivership, derivative suits, and actions on restrictive covenants or trade secrets to protect a business; Complex Business Litigation Program: Merger and acquisition disputes, sales and secured transactions, business torts, intellectual property, complex construction
+- Amount - Chancery Division, General Equity: No threshold found in the sources read; Complex Business Litigation Program: At least $200,000 with self-designation; a motion may be made for a smaller case
+- Decision maker - Chancery Division, General Equity: A judge; Complex Business Litigation Program: Jury and non-jury matters
+
+Sources, read 2026-12-24: New Jersey Constitution (judicial article and right to jury trial) (https://www.njleg.state.nj.us/constitution); New Jersey Courts, Complex Business Litigation Program (Internet Archive copy captured November 24, 2026) (https://web.archive.org/web/20261124214724/https://www.njcourts.gov/courts/civil/complex-business-litigation); Complex Business Litigation Program Case Management Guidelines, Directive 01-19 (Internet Archive copy captured February 13, 2026) (https://web.archive.org/web/20260213101317/https://www.njcourts.gov/sites/default/files/forms/12369_cblp_case_mgmt_guidelines.pdf); Lyn-Anna Properties, Ltd. v. Harborview Development Corp., 145 N.J. 313 (1996) (https://static.case.law/nj/145/html/0313-01.html); Townsend v. Pierre, 221 N.J. 36 (2015) (https://static.case.law/nj/221/html/0036-01.html)
+
+Q: What is the dollar threshold for New Jersey's Complex Business Litigation Program?
+A: At least $200,000 in controversy, with the litigants designating the case as complex commercial or complex construction. A party may ask by motion to include a case below that amount.
+
+Q: Where does a New Jersey shareholder oppression or dissolution case go?
+A: The program guidelines exclude disputes over internal governance, control, and dissolution among owners from the Complex Business Litigation Program and leave general equity cases where they were. Counsel decides where to file a particular claim.
+
+Q: What is a net opinion in New Jersey?
+A: It is an expert conclusion without support in the factual record. New Jersey courts exclude it. For a damages expert the usual exposure is a growth rate or margin stated from experience with no document behind it.
+
+Q: Does the Chancery Division publish its own expert report deadline?
+A: None was found in a source that could be opened for this page. The court rules and the case management order govern, and counsel should give the expert the dates in writing at the start.
+
+### Damages Experts in the Texas Business Court
+URL: https://kweconomics.com/jurisdictions/commercial-courts/texas-business-court
+
+The Texas Business Court opened for filings on September 1, 2024. Most of its cases must involve more than $5 million, and the amount does not matter for governance and similar claims when a party is a publicly traded company. Juries remain available. The Texas Rules of Civil Procedure set the expert dates unless the scheduling order changes them.
+
+Sections: What cases does the Texas Business Court hear?; Does a judge or a jury decide?; When are experts designated and what must they produce?; How early is a damages figure due?; What does this mean for a damages or valuation report?
+
+Sources, read 2026-12-24: Texas House Bill 19, 88th Legislature, Regular Session (2023), enrolled text (https://capitol.texas.gov/tlodocs/88R/billtext/html/HB00019F.HTM); Texas House Bill 40, 89th Legislature, Regular Session (2025), enrolled text (https://capitol.texas.gov/tlodocs/89R/billtext/html/HB00040F.HTM); Texas Business Court, About the Court (https://www.txcourts.gov/businesscourt/about-the-court/); Local Rules of the Business Court of Texas, effective October 1, 2026 (https://www.txcourts.gov/media/1463407/tbc-local-rules-10126-with-signatures.pdf); Texas Rules of Civil Procedure (https://www.txcourts.gov/media/1463426/texas-rules-of-civil-procedure.pdf); E.I. du Pont de Nemours and Co. v. Robinson, 923 S.W.2d 549 (Tex. 1995) (https://static.case.law/sw2d/923/html/0549-01.html)
+
+Q: Is the Texas Business Court threshold $5 million or $10 million?
+A: The 2025 act lowered the $10 million figure, so both main groups of cases now use more than $5 million. Older articles and forms may still show $10 million.
+
+Q: Does the $5 million threshold apply if a party is a public company?
+A: Not for the governance, derivative, securities, and similar claims in the first group, which qualify at any amount when a party is publicly traded. The transaction and intellectual property group has no such exception in the acts read for this page.
+
+Q: Is a written expert report automatic in the Texas Business Court?
+A: The state rules call for a designation with listed contents and allow the court to order a report if the opinions are not already in tangible form. The scheduling order in the case may ask for more.
+
+Q: Who hears an appeal from the Texas Business Court?
+A: The Fifteenth Court of Appeals, under the 2023 act that created the court.
+
+## Federal Circuits
+
+### Economic and Damages Expert Testimony in the First Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/first-circuit
+
+The First Circuit has twice affirmed the admission of lost profits projections that were attacked as unsupported, in 2017 and again in 2026. In both, the expert had explained the assumptions and tied them to facts in the case, and the remaining weaknesses were left to cross-examination.
+
+First Circuit opinions on economic and damages testimony:
+- Packgen v. Berry Plastics Corp., 847 F.3d 80 (1st Cir. 2017), February 1, 2017 - Testimony at issue: A ten-year lost profits projection by an accountant and valuation analyst, built on a simulation of sales to refineries; Ruling: Admission affirmed. A market survey was not required, and the existence of other ways to gather facts did not make the facts used insufficient
+- ZipBy USA LLC v. Parzych, No. 24-1494 (1st Cir. 2026), March 20, 2026 - Testimony at issue: Lost profits resting in part on projections made before the pandemic; Ruling: Admission affirmed. The expert explained the assumptions and accounted for the pandemic, and what remained was for cross-examination
+
+Sections: What did the lost profits experts do that held up?; What should a lost profits report filed in this circuit show?; What later authority was checked?
+
+Sources, read 2026-12-24: Packgen v. Berry Plastics Corp., 847 F.3d 80 (1st Cir. 2017) (https://static.case.law/f3d/847/html/0080-01.html); ZipBy USA LLC v. Parzych, No. 24-1494 (1st Cir. 2026) (https://www.govinfo.gov/content/pkg/USCOURTS-ca1-24-01494/pdf/USCOURTS-ca1-24-01494-0.pdf); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: Does the First Circuit require a market survey for lost profits?
+A: Not in Packgen. The court affirmed a projection made without one and said that other available ways of gathering facts did not make the facts used insufficient.
+
+Q: Can a pre-pandemic forecast support damages in the First Circuit?
+A: It did in ZipBy, where the expert explained the assumptions behind the projections and accounted for the pandemic's effect.
+
+Q: Which First Circuit opinion applies the 2023 amendment to a lost profits expert?
+A: ZipBy USA LLC v. Parzych, decided March 20, 2026, states the more likely than not standard and affirms admission.
+
+Q: Is Puerto Rico part of the First Circuit?
+A: Yes. Appeals from the District of Puerto Rico go to the First Circuit, along with those from Maine, Massachusetts, New Hampshire, and Rhode Island.
+
+### Economic and Damages Expert Testimony in the Second Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/second-circuit
+
+Two Second Circuit decisions mark the ends of the range. Boucher vacated a lost earnings award because the expert assumed full-time work the plaintiff had never done. Schonfeld allowed an expert to value a lost income-producing asset even though the claim for the new venture's lost profits failed.
+
+Second Circuit opinions on economic and damages testimony:
+- Boucher v. U.S. Suzuki Motor Corp., 73 F.3d 18 (2d Cir. 1996), January 2, 1996 - Testimony at issue: Lost earnings that assumed full-time, year-round work and a 19 percent fringe benefit rate; Ruling: Admission was an abuse of discretion, because the work history was seasonal and intermittent. Lost earnings award vacated
+- Schonfeld v. Hilliard, 218 F.3d 164 (2d Cir. 2000), July 5, 2000 - Testimony at issue: Lost profits of a new cable venture, and the market value of the supply agreements it lost; Ruling: Lost profits claim failed for lack of reasonable certainty under New York law. Exclusion of the asset value testimony reversed
+
+Sections: How closely must an earnings projection follow work history?; When can an asset be valued if lost profits are too uncertain?; What later authority was checked?
+
+Sources, read 2026-12-24: Boucher v. U.S. Suzuki Motor Corp., 73 F.3d 18 (2d Cir. 1996) (https://static.case.law/f3d/73/html/0018-01.html); Schonfeld v. Hilliard, 218 F.3d 164 (2d Cir. 2000) (https://static.case.law/f3d/218/html/0164-01.html); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: Can an economist in the Second Circuit assume full-time work for a part-time worker?
+A: Only with support in the record. In Boucher the assumption contradicted a seasonal and intermittent work history, and the award that rested on it was vacated.
+
+Q: What is the difference between lost profits and lost asset value in Schonfeld?
+A: Lost profits measure income over future years. Asset value measures what a buyer would pay on the date of loss. The court rejected the first for lack of reasonable certainty and allowed expert proof of the second.
+
+Q: Did Schonfeld decide whether the lost profits expert was reliable?
+A: No. The claim failed on reasonable certainty under New York law, and the court left the reliability question on that testimony undecided.
+
+Q: Which federal courts send appeals to the Second Circuit?
+A: The Eastern, Northern, Southern, and Western Districts of New York, the District of Connecticut, and the District of Vermont.
+
+### Economic and Damages Expert Testimony in the Third Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/third-circuit
+
+The Third Circuit looks at where an economist's inputs come from. Elcock found it an abuse of discretion to admit a lost earnings model whose assumptions did not match the record. ZF Meritor affirmed exclusion of damages built on a business plan the expert could not explain, yet allowed the plaintiffs to submit alternate calculations.
+
+Third Circuit opinions on economic and damages testimony:
+- Elcock v. Kmart Corp., 233 F.3d 734 (3d Cir. 2000), October 10, 2000 - Testimony at issue: Lost earnings assuming total disability and earnings more than twice the actual pre-injury figure; Ruling: Admission was an abuse of discretion. Inviting the jury to adjust the figure did not cure it
+- ZF Meritor, LLC v. Eaton Corp., 696 F.3d 254 (3d Cir. 2012), September 28, 2012 - Testimony at issue: Antitrust damages resting on one page of a young company's internal projections; Ruling: Exclusion affirmed, because the assumptions behind the projections were relatively unknown. Denial of leave to submit alternate calculations reversed
+
+Sections: What went wrong between the vocational and economic opinions in Elcock?; When can a damages expert use a company's business plan?; What later authority was checked?
+
+Sources, read 2026-12-24: Elcock v. Kmart Corp., 233 F.3d 734 (3d Cir. 2000) (https://static.case.law/f3d/233/html/0734-01.html); ZF Meritor, LLC v. Eaton Corp., 696 F.3d 254 (3d Cir. 2012) (https://static.case.law/f3d/696/html/0254-01.html); Home Depot USA, Inc. v. Lafarge North America Inc., No. 22-1122 (3d Cir. 2023) (https://www.govinfo.gov/content/pkg/USCOURTS-ca3-22-01122/pdf/USCOURTS-ca3-22-01122-0.pdf); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: Can a Third Circuit jury simply correct an economist's bad assumption?
+A: Not as a substitute for a supported model. In Elcock the offer to let jurors adjust the figure did not cure assumptions that had no footing in the record.
+
+Q: Did ZF Meritor end the plaintiffs' damages claim?
+A: No. The original estimate stayed out, but the court of appeals reversed the refusal to let the plaintiffs submit alternate damages calculations.
+
+Q: May one judge adopt another judge's ruling on the same economist?
+A: Home Depot v. Lafarge vacated an exclusion that rested on rulings in related litigation and required a fresh decision on qualifications, reliability, and fit.
+
+Q: Are the Virgin Islands in the Third Circuit?
+A: Yes, together with Delaware, New Jersey, and Pennsylvania.
+
+### Economic and Damages Expert Testimony in the Fourth Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/fourth-circuit
+
+In the Fourth Circuit the line runs between an assumption nobody proved and an input the experts dispute. Tyger vacated cost items built on unproven assumptions. Bresler affirmed testimony whose interest rate and insurance cost inputs were contested, and weighed a late disclosure under five factors.
+
+Fourth Circuit opinions on economic and damages testimony:
+- Tyger Construction Co. v. Pensacola Construction Co., 29 F.3d 137 (4th Cir. 1994), July 8, 1994 - Testimony at issue: Excess construction cost, including a learning curve claim and a 48.96 percent factor; Ruling: Admission was an abuse of discretion because the record did not support the assumptions. Those items vacated
+- Bresler v. Wilmington Trust Co., 855 F.3d 178 (4th Cir. 2017), April 20, 2017 - Testimony at issue: Damages from life insurance funding, with disputed insurance costs and interest rates; Ruling: Admission affirmed. The dispute over variables went to weight, and late disclosure of a calculation was harmless
+
+Sections: How does Tyger treat a percentage applied to cost?; What happens if a calculation is disclosed late?; What later authority was checked?
+
+Sources, read 2026-12-24: Tyger Construction Co. v. Pensacola Construction Co., 29 F.3d 137 (4th Cir. 1994) (https://static.case.law/f3d/29/html/0137-01.html); Bresler v. Wilmington Trust Co., 855 F.3d 178 (4th Cir. 2017) (https://static.case.law/f3d/855/html/0178-01.html); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: What made the cost testimony in Tyger inadmissible?
+A: Its assumptions had no support in the evidence. The court vacated the damages items that depended on them.
+
+Q: Is a dispute over the interest rate a reason to exclude a Fourth Circuit damages expert?
+A: It was not in Bresler. The court treated disagreement over variables such as interest rates and insurance cost as a matter of weight.
+
+Q: Which factors decide whether a late damages disclosure is harmless in the Fourth Circuit?
+A: Surprise, the ability to cure it, disruption of the trial, the importance of the evidence, and the explanation for the failure to disclose.
+
+Q: Is the District of Columbia in the Fourth Circuit?
+A: No. It has its own circuit. The Fourth covers Maryland, Virginia, West Virginia, and the Carolinas.
+
+### Economic and Damages Expert Testimony in the Fifth Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/fifth-circuit
+
+The Fifth Circuit has rejected a growth rate the record made incredible and accepted a trade secret value anchored to what investors paid. Eymard, from 1986, told trial judges to take hold of expert testimony. Wellogix, from 2013, upheld a large award resting on venture capital evidence.
+
+Fifth Circuit opinions on economic and damages testimony:
+- Eymard v. Pan American World Airways, 795 F.2d 1230 (5th Cir. 1986), August 6, 1986 - Testimony at issue: Loss of inheritance assuming 8 percent real salary growth for almost 40 years and a 5 percent tax rate; Ruling: Award for loss of inheritance reversed as too speculative
+- Wellogix, Inc. v. Accenture, L.L.P., 716 F.3d 867 (5th Cir. 2013), May 15, 2013 - Testimony at issue: A $27.8 million trade secret value drawn from venture capital investment and projections; Ruling: $26.2 million compensatory award upheld, under a flexible approach to trade secret damages
+
+Sections: Why was the growth rate in Eymard rejected?; How can investment evidence support a trade secret value?; What later authority was checked?
+
+Sources, read 2026-12-24: Eymard v. Pan American World Airways, 795 F.2d 1230 (5th Cir. 1986) (https://static.case.law/f2d/795/html/1230-01.html); Wellogix, Inc. v. Accenture, L.L.P., 716 F.3d 867 (5th Cir. 2013) (https://static.case.law/f3d/716/html/0867-01.html); Jacked Up, L.L.C. v. Sara Lee Corp., No. 19-10391 (5th Cir. 2020) (unpublished) (https://www.govinfo.gov/content/pkg/USCOURTS-ca5-19-10391/pdf/USCOURTS-ca5-19-10391-0.pdf); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: What growth rate did the Fifth Circuit call incredible in Eymard?
+A: Eight percent a year after inflation, carried for almost 40 years, from an economist who had looked only at past income.
+
+Q: Can venture capital funding be used to value a trade secret in the Fifth Circuit?
+A: It was in Wellogix, where the court upheld the award and described the approach to trade secret damages as flexible. The report still has to connect the investment to the secret.
+
+Q: Must an expert in the Fifth Circuit verify projections prepared by someone else?
+A: Jacked Up affirmed exclusion where the expert had not. The opinion is unpublished, but checking the source and the past accuracy of a projection is sound practice in any court.
+
+Q: Which states make up the Fifth Circuit?
+A: Texas, Louisiana, and Mississippi. Alabama, Florida, and Georgia are in the Eleventh Circuit.
+
+### Economic and Damages Expert Testimony in the Sixth Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/sixth-circuit
+
+The Sixth Circuit has treated earning capacity as different from actual earnings and data disputes as different from unreliability. Andler reversed the exclusion of an expert who used full-time averages for a part-time worker. Scrap Metal affirmed an economist whose data were contested.
+
+Sixth Circuit opinions on economic and damages testimony:
+- Andler v. Clear Channel Broadcasting, Inc., 670 F.3d 717 (6th Cir. 2012), February 29, 2012 - Testimony at issue: Earning capacity of a part-time childcare worker measured by full-time averages from the Bureau of Labor Statistics; Ruling: Exclusion reversed. Earning capacity, under Ohio law, is not limited to actual pre-injury earnings, though a departure must be justified
+- In re Scrap Metal Antitrust Litigation, 527 F.3d 517 (6th Cir. 2008), May 15, 2008 - Testimony at issue: Class damages comparing prices during and after the alleged conspiracy; Ruling: Admission affirmed. The dispute over the data went to accuracy and weight
+
+Sections: Can the report use earnings the person never had?; When is a data problem a question for the jury?; What later authority was checked?
+
+Sources, read 2026-12-24: Andler v. Clear Channel Broadcasting, Inc., 670 F.3d 717 (6th Cir. 2012) (https://static.case.law/f3d/670/html/0717-01.html); In re Scrap Metal Antitrust Litigation, 527 F.3d 517 (6th Cir. 2008) (https://static.case.law/f3d/527/html/0517-01.html); Endless River Technologies, LLC v. TransUnion, LLC, Nos. 23-3087 and 23-3144 (6th Cir. 2025) (not recommended for publication) (https://www.govinfo.gov/content/pkg/USCOURTS-ca6-23-03087/pdf/USCOURTS-ca6-23-03087-1.pdf); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: Is earning capacity the same as past earnings in the Sixth Circuit?
+A: Not under Andler, which applied Ohio law. Capacity concerns what the person could have earned, and the expert must justify a figure above the actual history. Other states' law may differ.
+
+Q: Must a Sixth Circuit trial court hold a hearing on a damages expert?
+A: Scrap Metal said a hearing is not always required. A report that explains its method in writing matters more when the ruling may be made on the papers.
+
+Q: What did the valuation date have to do with Endless River?
+A: The expert valued the business at a date that did not fit the date it was assumed to begin operating. The court counted that conflict among the reasons the testimony should have been excluded.
+
+Q: How many federal districts are in the Sixth Circuit?
+A: Nine: two each in Kentucky, Michigan, and Ohio, and three in Tennessee.
+
+### Economic and Damages Expert Testimony in the Seventh Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/seventh-circuit
+
+The Seventh Circuit asks whether another expert could repeat the work. Zenith affirmed the exclusion of projections explained only by experience. Manpower reversed the exclusion of a forensic accountant whose method was sound and whose choice of base period was arguable.
+
+Seventh Circuit opinions on economic and damages testimony:
+- Zenith Electronics Corp. v. WH-TV Broadcasting Corp., 395 F.3d 416 (7th Cir. 2005), January 20, 2005 - Testimony at issue: Subscriber projections the witness explained by reference to his own expertise; Ruling: Exclusion affirmed. A method must be one that others can test
+- Manpower, Inc. v. Insurance Co. of the State of Pennsylvania, 732 F.3d 796 (7th Cir. 2013), October 16, 2013 - Testimony at issue: Business interruption loss projected from a short base period and its growth rate; Ruling: Exclusion reversed. The choice of base period went to weight, not to reliability of the method
+
+Sections: How does an expert avoid the problem in Zenith?; How should a base period be chosen after Manpower?; What later authority was checked?
+
+Sources, read 2026-12-24: Zenith Electronics Corp. v. WH-TV Broadcasting Corp., 395 F.3d 416 (7th Cir. 2005) (https://static.case.law/f3d/395/html/0416-01.html); Manpower, Inc. v. Insurance Co. of the State of Pennsylvania, 732 F.3d 796 (7th Cir. 2013) (https://static.case.law/f3d/732/html/0796-01.html); Chicago Joe's Tea Room, LLC v. Village of Broadview, No. 22-3194 (7th Cir. 2024) (https://www.govinfo.gov/content/pkg/USCOURTS-ca7-22-03194/pdf/USCOURTS-ca7-22-03194-0.pdf); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: Is industry experience enough to support a damages projection in the Seventh Circuit?
+A: Not alone, under Zenith. The expert has to show a method that others can test, with experience informing the choices within it.
+
+Q: Can a business interruption expert use a short base period?
+A: Manpower reversed an exclusion based on that choice and left it to cross-examination. The report should still explain why the period is representative.
+
+Q: Can a business owner or manager give a lost profits figure without being disclosed as an expert?
+A: Chicago Joe's affirmed exclusion where the lay witness was estimating a different business from the one he knew. Counsel decides whether a witness must be disclosed as an expert.
+
+Q: Which district courts are in the Seventh Circuit?
+A: Three in Illinois, two in Indiana, and two in Wisconsin.
+
+### Economic and Damages Expert Testimony in the Eighth Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/eighth-circuit
+
+The Eighth Circuit requires a damages model to separate the wrong from everything else that happened. Children's Broadcasting ordered a new damages trial because the expert left lawful competition out. S&H Farm Supply affirmed a projection taken from the dealer's own sales trend.
+
+Eighth Circuit opinions on economic and damages testimony:
+- Children's Broadcasting Corp. v. Walt Disney Co., 245 F.3d 1008 (8th Cir. 2001), April 10, 2001 - Testimony at issue: A discounted cash flow loss that did not account for a lawful competitor's entry or separate the alleged wrongs; Ruling: The testimony should have been excluded. New trial limited to damages
+- S&H Farm Supply, Inc. v. Bad Boy, Inc., No. 21-1121 (8th Cir. 2022), January 31, 2022 - Testimony at issue: A dealer's lost profits projected from its historical sales trend; Ruling: Admission affirmed. Challenges to the assumptions were for cross-examination
+
+Sections: Why must lawful competition be separated from the wrong?; When is a historical trend enough?; What later authority was checked?
+
+Sources, read 2026-12-24: Children's Broadcasting Corp. v. Walt Disney Co., 245 F.3d 1008 (8th Cir. 2001) (https://static.case.law/f3d/245/html/1008-01.html); S&H Farm Supply, Inc. v. Bad Boy, Inc., No. 21-1121 (8th Cir. 2022) (https://www.govinfo.gov/content/pkg/USCOURTS-ca8-21-01121/pdf/USCOURTS-ca8-21-01121-0.pdf); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: What did the damages expert leave out in Children's Broadcasting?
+A: The effect of a competitor's lawful entry into the market, and any separation among the wrongful acts alleged.
+
+Q: Why should a damages model give a separate figure for each claim?
+A: Because a jury may accept some claims and reject others. A single combined figure cannot be divided afterward, which was part of the difficulty in Children's Broadcasting.
+
+Q: Can a dealer's past sales prove lost profits in the Eighth Circuit?
+A: They supported the projection in S&H Farm Supply, where the court left objections to the assumptions for cross-examination.
+
+Q: Is Missouri in the Eighth Circuit?
+A: Yes. Both Missouri districts are, with those of Arkansas, Iowa, Minnesota, Nebraska, North Dakota, and South Dakota.
+
+### Economic and Damages Expert Testimony in the Ninth Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/ninth-circuit
+
+The Ninth Circuit draws the line between an opinion that is unreliable and one that is merely open to impeachment. It said so in Alaska Rent-A-Car in 2013 and applied it on October 30, 2026 in the Sunday Ticket case, reversing the exclusion of two economists and still affirming a new trial on damages.
+
+Ninth Circuit opinions on economic and damages testimony:
+- Alaska Rent-A-Car, Inc. v. Avis Budget Group, Inc., 738 F.3d 960 (9th Cir. 2013), March 6, 2013, amended June 19, 2013 - Testimony at issue: Lost profits of a car rental licensee, measured by comparison with other markets and companies; Ruling: Admission affirmed. Courts screen out unreliable opinions, not opinions that can be impeached
+- In re National Football League's Sunday Ticket Antitrust Litigation, No. 24-5493 (9th Cir. 2026), October 30, 2026 - Testimony at issue: Two economists' models of prices without the challenged agreements, one using college football as a yardstick; Ruling: Exclusion reversed, liability verdict reinstated, and the order for a new trial on damages affirmed
+
+Sections: How alike must a yardstick be?; Why was there still a new damages trial in the Sunday Ticket case?; What later authority was checked?
+
+Sources, read 2026-12-24: Alaska Rent-A-Car, Inc. v. Avis Budget Group, Inc., 738 F.3d 960 (9th Cir. 2013) (https://static.case.law/f3d/738/html/0960-01.html); In re National Football League's Sunday Ticket Antitrust Litigation, No. 24-5493 (9th Cir. 2026) (https://www.govinfo.gov/content/pkg/USCOURTS-ca9-24-5493/pdf/USCOURTS-ca9-24-5493-0.pdf); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: Did the Ninth Circuit restore the Sunday Ticket damages verdict?
+A: No. It reversed the exclusion of the economists and reinstated the liability verdict, and it affirmed the order for a new trial on damages.
+
+Q: What is a yardstick model in an antitrust damages case?
+A: A comparison with a market the challenged conduct did not affect. In the Sunday Ticket case one economist used college football telecasts as the comparison.
+
+Q: Is a weak comparison enough to exclude a damages expert in the Ninth Circuit?
+A: The two decisions here say weakness that can be shown on cross-examination is generally for the jury, while a comparison without reasonable similarity may be too speculative.
+
+Q: Are Hawaii and Guam in the Ninth Circuit?
+A: Yes, as are Alaska, Arizona, California, Idaho, Montana, Nevada, Oregon, Washington, and the Northern Mariana Islands.
+
+### Economic and Damages Expert Testimony in the Tenth Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/tenth-circuit
+
+Two Tenth Circuit decisions show both the limit on an expert and the limit on an exclusion order. TK-7 affirmed judgment against lost profits because the expert adopted someone else's market projections untested. Snyder, in 2025, held that excluding the expert did not by itself bar all other wage loss evidence.
+
+Tenth Circuit opinions on economic and damages testimony:
+- TK-7 Corp. v. Estate of Barbouti, 993 F.2d 722 (10th Cir. 1993), May 7, 1993 - Testimony at issue: Lost profits computed by a financial economist from another person's market projections; Ruling: Directed verdict affirmed under Oklahoma law. The plaintiffs had to prove the assumptions beneath the calculation
+- Snyder v. Beam Technologies, Inc., No. 24-1136 (10th Cir. 2025), August 5, 2025 - Testimony at issue: Lost wage evidence remaining after the damages expert was excluded; Ruling: Reversed in part. The Rule 702 order could not be used, without notice, to bar all lost wage evidence and witnesses
+
+Sections: What must an economist do with another person's projections?; Can wage loss be proved after the expert is excluded?; What later authority was checked?
+
+Sources, read 2026-12-24: TK-7 Corp. v. Estate of Barbouti, 993 F.2d 722 (10th Cir. 1993) (https://static.case.law/f2d/993/html/0722-01.html); Snyder v. Beam Technologies, Inc., No. 24-1136 (10th Cir. 2025) (https://www.govinfo.gov/content/pkg/USCOURTS-ca10-24-01136/pdf/USCOURTS-ca10-24-01136-0.pdf); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: Why did the lost profits claim fail in TK-7?
+A: The financial economist relied on another person's market projections without testing them, and the plaintiffs did not otherwise prove the assumptions.
+
+Q: Does excluding the damages expert end a wage claim in the Tenth Circuit?
+A: Not automatically. Snyder reversed an order that had used the expert ruling to bar all lost wage evidence and witnesses without notice.
+
+Q: Can counsel tell an economist what sales volume to assume?
+A: Counsel may supply an assumption, and the report should label it as one. TK-7 shows the risk: if no one proves the assumption at trial, the calculation has nothing under it.
+
+Q: Which states are in the Tenth Circuit?
+A: Colorado, Kansas, New Mexico, Utah, Wyoming, and Oklahoma, which has three districts.
+
+### Economic and Damages Expert Testimony in the Eleventh Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/eleventh-circuit
+
+The Eleventh Circuit has accepted outside benchmarks when the expert showed they fit. Maiz affirmed an economist who measured lost value with a broad real estate index. Brod, an earlier decision under Florida law, upheld lost profits for a business three months old, using industry data and an experienced operator's testimony.
+
+Eleventh Circuit opinions on economic and damages testimony:
+- Maiz v. Virani, 253 F.3d 641 (11th Cir. 2001), June 8, 2001 - Testimony at issue: Lost value of real estate investments estimated with a broad real estate investment trust index; Ruling: Admission affirmed under a three-part test: qualification, reliable method, and help to the trier of fact
+- G.M. Brod & Co. v. U.S. Home Corp., 759 F.2d 1526 (11th Cir. 1985), May 10, 1985 - Testimony at issue: Lost profits of a lodging manager with three months of operations, projected by an accountant and compared with industry data; Ruling: Testimony admissible and relevant under the yardstick theory. That part of the judgment affirmed
+
+Sections: When does an index stand in for a specific investment?; How were lost profits proved on three months of history?; What later authority was checked?
+
+Sources, read 2026-12-24: Maiz v. Virani, 253 F.3d 641 (11th Cir. 2001) (https://static.case.law/f3d/253/html/0641-01.html); G.M. Brod & Co. v. U.S. Home Corp., 759 F.2d 1526 (11th Cir. 1985) (https://static.case.law/f2d/759/html/1526-01.html); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: What is the Eleventh Circuit's three-part test for an expert?
+A: The witness must be qualified, the method must be reliable, and the testimony must help the trier of fact. Maiz applied it to an economist's estimate of lost value.
+
+Q: Can a business open for three months recover lost profits in the Eleventh Circuit?
+A: Brod affirmed such an award under Florida law, with support from an experienced operator and industry data. Each state's own rule on new businesses controls, and counsel should confirm it.
+
+Q: Is a real estate index acceptable evidence of lost investment value?
+A: It was in Maiz. The expert should show that the index matches the type of property, the period, and the kind of return claimed.
+
+Q: Which federal districts send appeals to the Eleventh Circuit?
+A: Nine: the Northern, Middle, and Southern Districts of Alabama, of Florida, and of Georgia.
+
+### Economic and Damages Expert Testimony in the D.C. Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/dc-circuit
+
+The D.C. Circuit has reversed damages that rested on speculative career scenarios and has twice examined a class damages model for what it said about people who were not harmed. Joy covers individual earnings. The two Rail Freight decisions cover statistical models.
+
+D.C. Circuit opinions on economic and damages testimony:
+- Joy v. Bell Helicopter Textron, Inc., 999 F.2d 549 (D.C. Cir. 1993), July 27, 1993 - Testimony at issue: Future earnings under four scenarios, including consulting income and real estate gains; Ruling: Damages reversed. Three of the scenarios were speculative, and it was no answer to let the jury weigh them
+- In re Rail Freight Fuel Surcharge Antitrust Litigation, 725 F.3d 244 (D.C. Cir. 2013), August 9, 2013 - Testimony at issue: A class damages model that also showed injury to shippers who could not have been injured; Ruling: Class certification vacated for the model to be examined
+- In re Rail Freight Fuel Surcharge Antitrust Litigation (MDL No. 1869), 934 F.3d 619 (D.C. Cir. 2019), August 16, 2019 - Testimony at issue: The model on remand, which showed only negative overcharges for 2,037 members, 12.7 percent of the class; Ruling: Denial of class certification affirmed
+
+Sections: How many career scenarios may an economist offer?; What is a false positive in a damages model?; What later authority was checked?
+
+Sources, read 2026-12-24: Joy v. Bell Helicopter Textron, Inc., 999 F.2d 549 (D.C. Cir. 1993) (https://static.case.law/f2d/999/html/0549-01.html); In re Rail Freight Fuel Surcharge Antitrust Litigation, 725 F.3d 244 (D.C. Cir. 2013) (https://static.case.law/f3d/725/html/0244-01.html); In re Rail Freight Fuel Surcharge Antitrust Litigation (MDL No. 1869), 934 F.3d 619 (D.C. Cir. 2019) (https://static.case.law/f3d/934/html/0619-01.html); 28 U.S.C. 41, number and composition of circuits (https://www.law.cornell.edu/uscode/text/28/41); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: What made the earnings scenarios in Joy speculative?
+A: They assumed consulting income and real estate gains without enough evidence that either would have happened. A scenario based on continuing the existing business could stand.
+
+Q: Can a damages model defeat class certification in the D.C. Circuit?
+A: Yes. In 2019 the court affirmed denial of certification where the plaintiffs' own model showed only negative overcharges for 2,037 members of the proposed class.
+
+Q: How can an economist test a pricing model for false positives?
+A: By running it on transactions the alleged conduct could not have affected. A model that finds overcharges there is picking up something else.
+
+Q: Do Maryland and Virginia federal cases go to the D.C. Circuit?
+A: No. They go to the Fourth Circuit. The D.C. Circuit's one regional trial court is the District Court for the District of Columbia.
+
+### Economic and Damages Expert Testimony in the Federal Circuit
+URL: https://kweconomics.com/jurisdictions/federal/circuits/federal-circuit
+
+The Federal Circuit is defined by subject matter, not by geography. It hears patent appeals from every federal district and appeals from the Court of Federal Claims, among others. Its recent decisions on damages experts ask whether the licenses in evidence say what the royalty opinion says they say.
+
+Federal Circuit opinions on economic and damages testimony:
+- EcoFactor, Inc. v. Google LLC, No. 23-1101 (Fed. Cir. 2025) (en banc), May 21, 2025 - Testimony at issue: A per-unit royalty the expert said earlier licensees had agreed to pay; Ruling: The licenses did not support that statement. New trial on damages ordered
+- Willis Electric Co. v. Polygroup Ltd., No. 24-2118 (Fed. Cir. 2026), February 17, 2026 - Testimony at issue: A reasonable royalty for a patent on pre-lit artificial trees; Ruling: Admission affirmed. The objections went to weight, not admissibility
+- Energy Capital Corp. v. United States, 302 F.3d 1314 (Fed. Cir. 2002), August 14, 2002 - Testimony at issue: Lost profits of a new lending venture, and the rate used to discount them; Ruling: No rule bars lost profits for a new venture. A risk-adjusted rate of 10.5 percent applied in place of a Treasury rate
+
+Sections: Which court's law governs a damages expert in a patent case?; What does EcoFactor require of a license-based royalty?; How should lost profits against the government be discounted?; What later authority was checked?
+
+Sources, read 2026-12-24: EcoFactor, Inc. v. Google LLC, No. 23-1101 (Fed. Cir. 2025) (en banc) (https://www.cafc.uscourts.gov/opinions-orders/23-1101.OPINION.5-21-2025_2518737.pdf); Willis Electric Co. v. Polygroup Ltd., No. 24-2118 (Fed. Cir. 2026) (https://www.govinfo.gov/content/pkg/USCOURTS-ca13-24-02118/pdf/USCOURTS-ca13-24-02118-0.pdf); Energy Capital Corp. v. United States, 302 F.3d 1314 (Fed. Cir. 2002) (https://static.case.law/f3d/302/html/1314-01.html); Jiaxing Super Lighting Electric Appliance Co. v. CH Lighting Technology Co., No. 23-1715 (Fed. Cir. 2025) (https://www.govinfo.gov/content/pkg/USCOURTS-ca13-23-01715/pdf/USCOURTS-ca13-23-01715-0.pdf); 28 U.S.C. 1295, jurisdiction of the Court of Appeals for the Federal Circuit (https://www.law.cornell.edu/uscode/text/28/1295); Federal Rule of Evidence 702, testimony by expert witnesses (https://www.law.cornell.edu/rules/fre/rule_702)
+
+Q: Which states are in the Federal Circuit?
+A: None. Its jurisdiction is by subject, so a patent case from any district goes there while other cases from the same district go to the regional circuit.
+
+Q: What did the royalty expert get wrong in EcoFactor?
+A: He told the jury that earlier licensees had agreed to a per-unit rate. The full court read the licenses, found they did not support that, and ordered a new trial on damages.
+
+Q: Does the Federal Circuit allow lost profits for a venture that never opened?
+A: Energy Capital rejected an automatic bar. The plaintiff still had to prove causation, foreseeability, and reasonable certainty on the evidence.
+
+Q: What discount rate did Energy Capital use?
+A: 10.5 percent, a risk-adjusted rate, in place of a 5.9 percent Treasury note rate. The court treated the choice as a question of fact in that case.
+
 ## Comparisons
 
 ### Forensic Economist vs. Forensic Accountant

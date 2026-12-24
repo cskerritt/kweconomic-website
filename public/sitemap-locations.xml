@@ -1,8 +1,26 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://kweconomics.com/jurisdictions</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/commercial-courts</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/commercial-courts/delaware-court-of-chancery</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/commercial-courts/new-jersey-chancery-division</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/commercial-courts/new-york-commercial-division</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/commercial-courts/texas-business-court</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/central-district-of-california</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/central-district-of-illinois</loc><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/dc-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/eighth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/eleventh-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/federal-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/fifth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/first-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/fourth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/ninth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/second-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/seventh-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/sixth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/tenth-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
+  <url><loc>https://kweconomics.com/jurisdictions/federal/circuits/third-circuit</loc><lastmod>2026-12-24</lastmod><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/district-court-for-the-northern-mariana-islands</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/district-court-of-guam</loc><changefreq>monthly</changefreq></url>
   <url><loc>https://kweconomics.com/jurisdictions/federal/district-court-of-the-virgin-islands</loc><changefreq>monthly</changefreq></url>

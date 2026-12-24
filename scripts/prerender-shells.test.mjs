@@ -87,6 +87,9 @@ import GuidesHubPage from "@/pages/hubs/GuidesHubPage";
 import ComparisonsHubPage from "@/pages/hubs/ComparisonsHubPage";
 import MethodsHubPage from "@/pages/hubs/MethodsHubPage";
 import JurisdictionsHubPage from "@/pages/hubs/JurisdictionsHubPage";
+import CommercialCourtsHubPage from "@/pages/hubs/CommercialCourtsHubPage";
+import CommercialCourtPage from "@/pages/templates/CommercialCourtPage";
+import CircuitCourtPage from "@/pages/templates/CircuitCourtPage";
 import JurisdictionReference from "@/pages/templates/JurisdictionReference";
 import AttorneysHubPage from "@/pages/hubs/AttorneysHubPage";
 import ExpertProfile from "@/pages/templates/ExpertProfile";
@@ -262,6 +265,9 @@ const ROUTES = [
   { route: "/case-types/intellectual-property-infringement/guam", pattern: "/case-types/:typeSlug/:stateSlug", Page: CaseTypeState },
   { route: "/attorneys/trial/intellectual-property-infringement", pattern: "/attorneys/:stage/:caseTypeSlug", Page: JourneyStage },
   { route: `/jurisdictions/${jurisdictionTables[0].slug}`, pattern: "/jurisdictions/:tableSlug", Page: JurisdictionReference },
+  { route: "/jurisdictions/commercial-courts", pattern: "/jurisdictions/commercial-courts", Page: CommercialCourtsHubPage },
+  { route: "/jurisdictions/commercial-courts/delaware-court-of-chancery", pattern: "/jurisdictions/commercial-courts/:courtSlug", Page: CommercialCourtPage },
+  { route: "/jurisdictions/federal/circuits/first-circuit", pattern: "/jurisdictions/federal/circuits/:circuitSlug", Page: CircuitCourtPage },
   { route: "/jurisdictions/federal/district-of-delaware", pattern: "/jurisdictions/federal/:districtSlug", Page: FederalDistrict },
   { route: "/credentials/forensic-economist", pattern: "/credentials/:slug", Page: CredentialHub },
   { route: "/credentials/forensic-economist/new-jersey", pattern: "/credentials/:credSlug/:stateSlug", Page: CredentialState },

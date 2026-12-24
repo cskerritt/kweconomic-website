@@ -1,6 +1,7 @@
 import { useParams, Link } from "react-router-dom";
 import { placeName, placeAttr } from "@/data/geo-prose.mjs";
 import { getFederalDistrict, siblingDistricts, federalCourtName, FEDERAL_SERVICE_SLUGS } from "@/data/courts/federal-districts";
+import { circuitPageFor } from "@/data/courts/circuits";
 import { states } from "@/data/states";
 import { pillarServices } from "@/data/services";
 import { statePageCaseTypes } from "@/data/caseTypes";
@@ -51,6 +52,7 @@ export default function FederalDistrict() {
   const federalPillars = pillarServices().filter((s) => (FEDERAL_SERVICE_SLUGS as readonly string[]).includes(s.slug));
   const author = retainableExperts()[0];
   const h1 = `Economic Damages Expert for the ${district.name}`;
+  const circuitPage = circuitPageFor(district.circuit);
   const lead = `${ORG_NAME} prepares economic damages reports and testimony for civil matters in ${federalCourtName(district.name)} (${district.abbreviation}), a federal trial court in the ${district.circuit} Circuit covering ${place}. The economist's method does not change with the venue; what changes is the form and timing of the written disclosure, and the report is built to meet it.`;
 
   const faqs = [
@@ -121,6 +123,9 @@ export default function FederalDistrict() {
         <h2 className="font-serif text-2xl text-navy mb-2">Related venues</h2>
         <ul className="list-disc ml-5 text-neutral-700 space-y-1">
           <li><Link to={`/locations/${state.slug}`} className={LINK}>{state.name} state courts and economists</Link></li>
+          {circuitPage && (
+            <li><Link to={`/jurisdictions/federal/circuits/${circuitPage.slug}`} className={LINK}>{circuitPage.name} decisions on economic experts</Link></li>
+          )}
           {siblings.map((d) => (
             <li key={d.slug}><Link to={`/jurisdictions/federal/${d.slug}`} className={LINK}>{d.name}</Link></li>
           ))}
