@@ -1216,14 +1216,13 @@ export const REFERENCES: Record<string, Reference> = {
     "Lawson Mardon Wheaton, Inc. v. Smith, 160 N.J. 383 (1999).",
     "https://static.case.law/nj/160/html/0383-01.html",
   ),
-  // The Court's latest word: a marketability discount turns on fairness and equity, and was refused here. The court's own
-  // copy (njcourts.gov, a_74_20.pdf) turns automated clients away, so the opinion was read in full at this address.
+  // The Court's latest word: a marketability discount turns on fairness and equity, and was refused here.
   SIPKO_KOGER: R(
     "SIPKO_KOGER",
     "live-verified",
     "case-law",
     "Sipko v. Koger, Inc., 251 N.J. 162 (2022).",
-    "https://hallapproved.com/nj/cases/supreme/2022/6480687/",
+    "https://www.njcourts.gov/system/files/court-opinions/2022/a_74_20.pdf",
   ),
   // New York: no minority discount in an appraisal or an elected buyout; a
   // discount for unmarketability may be applied; fault is not a fair value input.
