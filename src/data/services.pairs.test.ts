@@ -42,9 +42,9 @@ describe("serviceCaseTypePairs()", () => {
     }
   });
 
-  it("is the declared subset of the all-pairs grid: 72 of the 286 pillar x case-type combinations, never the 214 undeclared", () => {
-    // The 214 undeclared pairs are the 78 the six national case types add
-    // (2026-12-23: 13 pillars x 6; a national case type declares no pair,
+  it("is the declared subset of the all-pairs grid: 72 of the 299 pillar x case-type combinations, never the 227 undeclared", () => {
+    // The 227 undeclared pairs are the 91 the seven national case types add
+    // (2026-12-23: 13 pillars x 7; a national case type declares no pair,
     // because a pair publishes a page in every state) and 136 earlier ones: the 91 the audit found unreachable, the
     // three the case-type hubs reference through caseType.relevantServices
     // (services.test.ts, KNOWN_UNDECLARED_HUB_REFERENCES), the 20 the
@@ -61,9 +61,9 @@ describe("serviceCaseTypePairs()", () => {
     // out of the site: revisit the sitemap ceiling comment in
     // scripts/sitemap-index.test.mjs when it does.
     const grid = pillarServices().length * caseTypes.length;
-    expect(grid).toBe(286);
+    expect(grid).toBe(299);
     expect(pairs).toHaveLength(72);
-    expect(grid - pairs.length).toBe(214);
+    expect(grid - pairs.length).toBe(227);
     expect(declared.has("/services/transfer-pricing-expert-witness/case/divorce-and-marital-dissolution")).toBe(true);
     for (const path of [
       "/services/intellectual-property-damages/case/intellectual-property-infringement",

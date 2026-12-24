@@ -904,6 +904,7 @@ export const caseTypes: CaseType[] = [
       { title: "Trade Secret and Unfair Competition", href: "/case-types/trade-secret-and-unfair-competition", description: "customers and sales lost to a departing employee or a competitor" },
       { title: "Acquisition and Earn-Out Dispute", href: "/case-types/post-acquisition-and-earn-out-dispute", description: "price adjustments, earn-outs, and warranty claims after a business is sold" },
       { title: "Franchise and Dealer Termination", href: "/case-types/franchise-and-dealership-termination", description: "lost profits or lost business value when a franchise or dealership is ended early" },
+      { title: "Construction Delay and Disruption", href: "/case-types/construction-delay-and-disruption", description: "overhead, lost productivity, and concurrent causes on a construction project" },
     ],
     sources: refsToSources(["TREASURY_YIELD", "NAFE_JFE", "AAEFE", "FRE_702", "FRCP_26"]),
   },
@@ -2274,6 +2275,144 @@ export const caseTypes: CaseType[] = [
       { title: "Commercial Contract Dispute", href: "/case-types/commercial-contract-dispute", description: "breach of a supply, license, or service agreement" },
     ],
     sources: refsToSources(["MAY_MARINE", "PROTECTORS_USFG", "FRIEBURG_VAN_DALE", "POSTAL_INSTANT_PRESS", "MEINEKE_RLB", "SCHONFELD_HILLIARD", "WISCONSIN_DEALERSHIP_135", "DEALER_SUITS_1222", "PMPA_2805", "FTC_FRANCHISE_436_5", "FRE_702"]),
+  },
+  {
+    slug: "construction-delay-and-disruption",
+    name: "Construction Delay and Disruption",
+    shortName: "Construction Delay",
+    journeyTrialFocus: "explaining the cost of time",
+    category: "commercial",
+    nationalOnly: true,
+    hubDescription:
+      "Construction delay and disruption damages: field and home office overhead, Eichleay limits, lost productivity, and concurrent delay. Plaintiff and defense.",
+    titleBase: "Construction Delay and Disruption Economist",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    summaryShort:
+      "A construction delay and disruption claim prices two different harms: the cost of being on the job longer, and the cost of working less efficiently while there. Each needs its own evidence of cause, and time or cost that both sides contributed to has to be separated before it is priced.",
+    inShort: [
+      "Delay is a cost of time, such as field and home office overhead, and disruption is a cost of lost labor productivity, which can occur even on a job that finishes on schedule.",
+      "The job cost ledger, certified payroll, daily reports, schedule updates, and company-wide billings and overhead drive the numbers.",
+      "A scheduling expert usually supplies the days and their causes, counsel supplies the contract limits and the governing law, and the economist prices the result.",
+    ],
+    steps: [
+      "Obtain the compensable days and their causes from the scheduling analysis, and the contract clauses and damages rules to assume from counsel.",
+      "Price extended field costs from the job cost ledger, using the costs that were in fact running when the delay occurred.",
+      "Test whether home office overhead is recoverable on the terms the forum sets, and compute it only by a method that forum accepts.",
+      "Measure lost productivity against a less affected period of similar work, remove causes the other party did not create, and check that no labor cost is counted twice.",
+    ],
+    summary:
+      "The damages for construction delay are the costs of staying on a project longer than planned, and the damages for disruption are the extra labor and equipment used because the work was made harder. A contractor can have one without the other. A suspended job may lose months without losing efficiency, and an accelerated job may finish on time after spending far more labor than planned. Owners have delay losses too, such as added financing, rent, or lost use, unless the contract replaces them with a fixed daily sum. The economist measures each cost from the job's own records. Which days are compensable depends on the schedule evidence and the contract. A clause that limits delay damages, a notice requirement, or a rule about concurrent delay can end part of a claim before the arithmetic starts, and those are questions for counsel and the court.",
+    lossComponents:
+      "Field overhead is the most direct part of a delay claim: supervision, trailers, utilities, site equipment, and similar costs that continue for each added day. Home office overhead is less direct. The company's executives, accounting, and rent support every job, and a job that stops producing revenue no longer carries its planned share, which is why the claim is often described as unabsorbed overhead. Escalation covers wages and materials that rose because work moved to a later period. Disruption is measured in labor hours, comparing the hours used with the hours the same work should have taken, and then priced at actual rates. Idle or inefficient equipment follows the same logic. Subcontractor claims may pass through to the prime contractor and need the same tests. Profit on delay costs is a contract question: the standard suspension of work clause in federal contracts, for example, allows the added cost of performance but excludes profit.",
+    damagesExposure:
+      "The home office item draws the hardest questions. In federal contract cases the usual measure is the Eichleay formula, which assigns a daily share of company overhead to the delayed contract. The appeals court for those cases permits it only when strict conditions are met, including a government-caused delay of uncertain length and a contractor held on standby and unable to take replacement work. When they are met, the court treats the formula as the exclusive method. State courts are not bound to follow. New York's high court rejected the formula in a case where nothing showed that the delay had increased office costs at all. The productivity item is usually larger and depends on finding a fair baseline. Concurrent delay can reduce either one. Under federal decisions, a contractor recovers for a period both sides delayed only if the delay and its cost can be clearly apportioned.",
+    comparison: {
+      heading: "What each cost category needs to prove it",
+      caption: "Construction delay and disruption cost categories compared by what each measures, the evidence it rests on, how it is priced, and its usual limit",
+      columns: ["Cost category", "What it measures", "Evidence it rests on", "How it is priced", "Its usual limit"],
+      rows: [
+        {
+          label: "Extended field overhead",
+          cells: [
+            "Site costs that ran for longer",
+            "Job cost ledger, rental invoices, and staffing during the delay",
+            "Actual time-related cost for the affected period, by day or month",
+            "Only costs that vary with time, at the rate running when the delay occurred",
+          ],
+        },
+        {
+          label: "Home office overhead",
+          cells: [
+            "Company overhead the delayed job did not absorb, or added office cost, depending on the forum",
+            "Company-wide billings and overhead, bonding capacity, and bids during the delay",
+            "The Eichleay formula in federal contract cases when its conditions are met; elsewhere, a method the forum accepts",
+            "Standby and replacement-work requirements, and proof that the cost was caused by the delay",
+          ],
+        },
+        {
+          label: "Lost labor productivity",
+          cells: [
+            "Extra hours spent on the same quantity of work",
+            "Payroll by task, quantities installed, and daily reports",
+            "A measured mile where possible, or another comparison or estimate with support",
+            "Similarity of the work compared, and hours lost to the contractor's own causes",
+          ],
+        },
+        {
+          label: "Wage and material escalation",
+          cells: [
+            "Higher prices paid because work moved later",
+            "Purchase orders, wage agreements, and the planned and actual timing of the work",
+            "Actual price less the price at the planned date, for the quantity that moved",
+            "Price increases that would have applied without the delay",
+          ],
+        },
+        {
+          label: "Owner's loss from late completion",
+          cells: [
+            "Lost rent or use, and added financing and administration",
+            "Leases, loan records, and market rents",
+            "Net income or cost for the delayed period",
+            "Any agreed daily damages that take the place of actual loss",
+          ],
+        },
+      ],
+    },
+    records: [
+      "The bid estimate with its labor hours, production rates, and overhead allowance",
+      "Job cost reports by cost code and month, reconciled to the general ledger",
+      "Certified payroll and time cards that show crew, task, and location",
+      "Baseline schedule, monthly updates, and native schedule files",
+      "Daily reports, installed quantities, weather records, and requests for information",
+      "Change orders, releases, reservations of rights, and payments already made for time",
+      "Company financial statements, total billings, and home office overhead for the contract period",
+      "Bid logs, backlog, and bonding records during any suspension",
+    ],
+    economicImpact:
+      "The economist prices the schedule evidence rather than replacing it. Each delay period is matched to the site costs on the ledger in those weeks, because a crane that left the job in spring should not appear in a summer delay. Time-related costs are separated from costs that depend on quantity, and amounts already paid through change orders are taken out. For home office overhead, company-wide figures are cleaned of costs that belong to a job or that a contract disallows, and then allocated on the forum's method. Productivity is measured in hours per unit installed. The measured mile compares the contractor's own output in a period with little interference to its output during the disruption, on work that is similar in kind. If no clean period exists, the report explains why and says what weaker comparison is used. A total cost figure, meaning actual cost less bid, serves as a check on the size of the claim. Courts treat it as a last resort for damages, because it charges the other side with bidding errors and the contractor's own inefficiency.",
+    relevantServices: ["lost-profits-and-commercial-damages", "expert-rebuttal-and-report-review"],
+    relevantCredentials: ["Forensic Economist", "MBA", "PhD"],
+    faqs: [
+      {
+        question: "What is the difference between extended and unabsorbed home office overhead?",
+        answer:
+          "The terms overlap, and people often use one for the other. Extended overhead suggests that the office worked longer for the job. Unabsorbed overhead means that a delay cut the job's billings, leaving fixed office costs without the revenue that was meant to carry them. The distinction matters because evidence for one may not prove the other, and some courts want to see an actual increase in cost while others accept an allocation.",
+      },
+      {
+        question: "Does the Eichleay formula apply on private projects?",
+        answer:
+          "It may, but nothing makes it automatic. The formula was developed in federal contract appeals, and each state decides whether to accept it and on what proof. Private contracts sometimes set their own daily rate or waive the item altogether. The economist asks counsel which law governs, tests the job against the conditions for the formula, and looks for direct evidence of office cost to offer beside it.",
+      },
+      {
+        question: "What happens if no part of the job was free of disruption?",
+        answer:
+          "A true measured mile may not be possible. The economist can look for the least affected period or area, a similar task on the same job, or comparable work by the same contractor elsewhere, and should explain the weakness of each. A federal court rejected a comparison built on another company's crews. Industry productivity factors are a further step from the facts and need evidence that ties each factor to conditions recorded on the site.",
+      },
+      {
+        question: "Can a contractor that finished on time still have a damages claim?",
+        answer:
+          "Yes, for the cost of getting there. If the contractor added crews, worked overtime, or stacked trades to hold a date that should have been extended, the loss is in labor and equipment rather than in added days. Another possibility is a contractor that planned to finish early and was kept from doing so. That claim needs good evidence that the early plan was real, usually from the estimate and the schedule made at the start.",
+      },
+      {
+        question: "How are the costs of change orders kept out of a delay claim?",
+        answer:
+          "By following each change order to its cost codes and reading what it settled. Some pay only for the direct work and reserve time and impact, while others release everything. The economist removes the paid labor, markup, and any paid days from both the delay and the productivity calculations. Whether signing a change order gave up later impact costs is a legal question, so the affected amounts are listed separately.",
+      },
+      {
+        question: "How does the owner's own delay loss get measured?",
+        answer:
+          "By the use or income the owner did not have, less the costs it did not incur. For a rental building that is market rent for the units that would have been leased, net of operating costs and allowing for a normal lease-up. For a plant or school it may be the cost of temporary space. If the contract sets agreed daily damages, counsel must say whether they are the only recovery before any actual loss is computed.",
+      },
+    ],
+    relatedReading: [
+      { title: "Commercial Contract Dispute", href: "/case-types/commercial-contract-dispute", description: "breach claims where the loss is profit rather than added cost" },
+      { title: "Business Interruption", href: "/case-types/business-interruption", description: "income lost while a damaged building is repaired" },
+      { title: "How to Rebut an Economic Damages Report", href: "/guides/how-to-rebut-an-economic-damages-report" },
+      { title: "Prejudgment Interest in a Damages Claim", href: "/guides/prejudgment-interest-in-damages" },
+      { title: "What General Ledgers Add to a Lost Profits Claim", href: "/insights/what-general-ledgers-add-to-a-lost-profits-claim", description: "separating cost by account and by period" },
+    ],
+    sources: refsToSources(["NICON_US", "PJ_DICK_PRINCIPI", "WICKHAM_FISCHER", "ALL_STATE_BOILER", "BERLEY_NYC", "FAR_SUSPENSION_OF_WORK", "US_INDUSTRIES_BLAKE", "JAMES_NORTH_ALLEGHENY", "SOUTHERN_COMFORT", "SERVIDONE", "ESSEX_ELECTRO", "SOLLITT_US", "FRE_702"]),
   },
 ];
 

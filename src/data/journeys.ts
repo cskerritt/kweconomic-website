@@ -1162,6 +1162,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["WISCONSIN_DEALERSHIP_135", "FRIEBURG_VAN_DALE", "DEALER_SUITS_1222"]),
   },
+  {
+    stage: "considering",
+    caseTypeSlug: "construction-delay-and-disruption",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "A late project does not always have a damages claim, and a finished one may still have a large claim nobody has priced. Before retaining an economist, counsel should find out whether the contract allows compensation for time at all, whether notice was given, and whether signed change orders released the impact. If those hurdles can be cleared, the next question is where the money went. A short look at the job cost report often answers it: overruns concentrated in labor point to disruption, and steady monthly site costs over added months point to delay. An early estimate for each keeps the parties from arguing over a single overrun figure that mixes the two.",
+    checklist: [
+      "Collect the notice letters, time extension requests, and reservations made during the job",
+      "Compare labor hours to the estimate by cost code before looking at the total overrun",
+      "Find out whether the schedule was updated monthly and who holds the native files",
+      "Ask counsel about any clause that bars or limits delay damages, and its exceptions",
+      "Secure daily reports and foremen's notes before the project office closes",
+    ],
+    questionsToAsk: [
+      "Does the overrun look like added time, lost productivity, or a low bid?",
+      "Is there a stretch of work that went well enough to use as a baseline?",
+      "Which costs would you expect to have already been paid through change orders?",
+      "Would a home office overhead claim be worth pursuing on this company's figures?",
+    ],
+    timeline: "Two weeks for a first allocation of the overrun among time, productivity, and other causes, given job cost reports and payroll. Contract claim deadlines can expire while the project is still under way.",
+    requiredDocuments: [
+      "The contract, general conditions, and signed change orders",
+      "The bid estimate and the final or latest job cost report",
+      "Notices, claims, and responses exchanged during the project",
+      "Schedule updates and a list of the events said to have caused the delay",
+    ],
+    pitfalls: [
+      "Presenting actual cost less bid as the claim and leaving the other side to find the bid error",
+      "Waiting until final payment to learn that a release covered the impact costs",
+      "Assuming that every day past the completion date is a day the other side must pay for",
+    ],
+    faqs: [
+      {
+        question: "Is an economist needed as well as a scheduling expert on a delay claim?",
+        answer:
+          "It depends on what is disputed. If the parties agree on daily site costs and argue only over the number of days, the scheduling expert may be enough. An economist adds value when company-wide overhead, labor productivity, escalation, or an owner's lost income has to be measured. The two should start from the same list of delay events, so the days one identifies are the days the other prices.",
+      },
+      {
+        question: "What does a contract clause barring delay damages do to the claim?",
+        answer:
+          "It may defeat the claim for time, subject to exceptions that vary by state and by contract. New York's high court, for instance, has listed several, including delays the parties did not contemplate and delays caused by bad faith or gross negligence. Whether disruption costs fall under the clause is a further legal question. The economist can keep delay and disruption in separate schedules so counsel can see what is left if one is barred.",
+      },
+    ],
+    sources: refsToSources(["CORINNO_CIVETTA", "US_INDUSTRIES_BLAKE", "SERVIDONE"]),
+  },
   // ── Retaining stage ───────────────────────────────────────────
   {
     stage: "retaining",
@@ -2285,6 +2332,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["FTC_FRANCHISE_436_5", "MAY_MARINE", "FRCP_26"]),
   },
+  {
+    stage: "retaining",
+    caseTypeSlug: "construction-delay-and-disruption",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "Retain the scheduling expert and the economist as a pair. If they work apart, the days in one report will not match the costs in the other, and the opposing side will exhibit the difference. Their instructions should name the same delay events, use the same data date for the schedule, and settle how concurrent periods will be labeled. The economist's own scope should say which cost categories are included and which forum's rule governs home office overhead. For a contractor, someone from the job must be available to explain cost codes, since the same code may hold work from several areas. For an owner or a surety, expect to work from an audit of the contractor's records and plan the access request early.",
+    checklist: [
+      "Give both experts one agreed list of events, dates, and affected activities",
+      "State the governing law on home office overhead and any contractual daily rate",
+      "Clear conflicts for the owner, designer, contractor, major subcontractors, sureties, and lender",
+      "Agree on treatment of subcontractor claims that pass through the prime contractor",
+      "Name the project manager or cost engineer who will explain the cost codes",
+    ],
+    questionsToAsk: [
+      "How will your cost periods line up with the scheduling expert's delay windows?",
+      "What would make you decide against using a measured mile on this job?",
+      "Which company overhead accounts would you remove before any allocation?",
+      "How will you handle labor hours that no one coded to a task?",
+    ],
+    timeline: "One to two weeks for scope and data requests. The productivity work is slowest, because payroll, quantities, and daily reports have to be matched by task, and it often has to wait for the schedule analysis to define the affected periods.",
+    requiredDocuments: [
+      "The scheduling expert's event list and preliminary delay windows",
+      "Payroll, job cost, and quantity data in native form, with a cost code dictionary",
+      "Company overhead ledgers and total billings for the full contract period",
+      "Contract provisions on overhead, equipment rates, audit rights, and claims",
+    ],
+    pitfalls: [
+      "Letting the scheduling and cost experts label concurrent delay differently",
+      "Accepting a rental-rate manual for equipment the contractor owns without asking whether the contract allows it",
+      "Leaving subcontractor costs to arrive as lump sums with no support",
+    ],
+    faqs: [
+      {
+        question: "Can an owner's economist audit the contractor's overhead claim?",
+        answer:
+          "Often, if the contract grants audit rights or the records are produced in discovery. The review looks at which accounts are in the overhead pool, whether some costs were also billed to the job, and how total billings were measured. It also asks what other work the company won during the delay. The request should cover the full contract period, since a partial period can distort the allocation.",
+      },
+      {
+        question: "Who should measure lost productivity, the economist or an industry expert?",
+        answer:
+          "They may share it. An industry expert can say whether two tasks are truly alike and which site conditions slowed the crews. The economist can assemble the hours and quantities, test whether the difference is larger than ordinary variation, and price the result. One qualified witness may be able to do both. The report should show who made each judgment, so that neither is left defending the other's.",
+      },
+    ],
+    sources: refsToSources(["SOLLITT_US", "WICKHAM_FISCHER", "FRCP_26"]),
+  },
   // ── Preparing for Deposition ──────────────────────────────────
   {
     stage: "preparing-deposition",
@@ -3400,6 +3494,53 @@ export const journeys: JourneyStage[] = [
     ],
     sources: refsToSources(["FRIEBURG_VAN_DALE", "MAY_MARINE", "FRE_702"]),
   },
+  {
+    stage: "preparing-deposition",
+    caseTypeSlug: "construction-delay-and-disruption",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "Causation is usually the center of these depositions. The economist will be shown a week of low productivity and asked how much of it came from the other party, how much from weather, and how much from a crew that was new to the work. An answer that everything beyond the baseline belongs to the claim is hard to defend. On home office overhead, the witness should be able to state the conditions the forum requires, say who supplied the evidence for each, and admit that the formula allocates cost rather than tracing it. Working through two or three daily reports from the baseline period, and as many from the disrupted one, is better preparation than rereading the summary tables.",
+    checklist: [
+      "Verify the measured mile period against daily reports for hidden interference",
+      "Quantify hours lost to weather, rework, turnover, and late subcontractors of the contractor's own",
+      "Match every month of field overhead to equipment and staff then on the site",
+      "Identify the source for each condition of any home office overhead claim",
+      "Compare the claimed hours with the total overrun to confirm the parts do not exceed the whole",
+    ],
+    questionsToAsk: [
+      "Why is this stretch of work a fair baseline for that one?",
+      "What did you do with the hours spent on corrective work?",
+      "Did the company win or bid other jobs while this one was suspended?",
+      "How does your number change if the scheduling expert's days are reduced?",
+    ],
+    timeline: "Two or more sessions over the three weeks before testimony, with the scheduling expert present for at least one, so both can work through the overlap between days and dollars.",
+    requiredDocuments: [
+      "The report, the productivity data set, and a key to the cost codes",
+      "Daily reports and photographs for the baseline and the affected periods",
+      "The scheduling expert's report and any opposing analysis of critical delay",
+      "Bid logs, backlog reports, and overhead ledgers used for home office costs",
+    ],
+    pitfalls: [
+      "Averaging two methods that produce different answers instead of explaining the difference",
+      "Using another contractor's crews as the baseline",
+      "Claiming field supervision in extended overhead and again in the labor productivity rate",
+    ],
+    faqs: [
+      {
+        question: "How should the economist answer questions about concurrent delay?",
+        answer:
+          "By stating who decided which days overlapped and what the cost records show for them. The scheduling evidence identifies the overlap. The economist can then report the cost of each period separately and say whether the expense can be divided between causes. If it cannot, the answer should be candid, because the governing law may deny recovery for time that is left entangled. A percentage split needs a basis in the record.",
+      },
+      {
+        question: "What makes a measured mile comparison vulnerable at deposition?",
+        answer:
+          "Differences the report did not mention. The usual ones are easier work in the baseline period, a more experienced crew, a sample too short to be typical, or interference that also touched the good period. The tasks need not be identical, but the economist should know every material difference and have tested its effect. It helps to show that the result holds when the baseline is moved by a few weeks.",
+      },
+    ],
+    sources: refsToSources(["SOUTHERN_COMFORT", "JAMES_NORTH_ALLEGHENY", "ESSEX_ELECTRO", "LURIA_BROS"]),
+  },
   // ── Trial Testimony ───────────────────────────────────────────
   {
     stage: "trial",
@@ -4514,6 +4655,53 @@ export const journeys: JourneyStage[] = [
       },
     ],
     sources: refsToSources(["PROTECTORS_USFG", "SCHONFELD_HILLIARD", "MEINEKE_RLB"]),
+  },
+  {
+    stage: "trial",
+    caseTypeSlug: "construction-delay-and-disruption",
+    authorSlug: "christopher-skerritt",
+    datePublished: "2026-12-24",
+    dateModified: "2026-12-24",
+    intro:
+      "A construction case can bury a fact finder in schedules. The economist's testimony should reduce it to two questions: what did an extra day cost, and how many extra hours did the work take. A calendar with daily site cost marked on it answers the first. For the second, compare one task, such as hanging a floor of ductwork, before and during the interference. The larger claim can then be presented as many instances of the same comparison. Boards, arbitrators, and judges who hear these cases often will want the ledger behind the picture, so keep it close. Days that the scheduling evidence leaves in doubt should be easy to remove from the exhibit.",
+    checklist: [
+      "Prepare a calendar exhibit that prices each delay window separately",
+      "Choose one task with clean records to demonstrate the loss of productivity",
+      "Show home office overhead on its own page, with the facts supporting each condition",
+      "Present the contractor's own delays and inefficiencies openly, with the amounts removed",
+      "Coordinate exhibit numbers and dates with the scheduling expert's testimony",
+    ],
+    questionsToAsk: [
+      "Can you explain in a sentence why a stopped job still costs money?",
+      "What will you say if the tribunal accepts only some of the delay windows?",
+      "Which costs did you exclude, and how will you show that you looked for them?",
+      "How will you describe the overhead formula to someone who has never kept books?",
+    ],
+    timeline: "Two to three weeks before the hearing, after the scheduling expert's opinions are final and the parties have resolved any change orders still open.",
+    requiredDocuments: [
+      "The cost schedule for each delay window and the labor comparison for each task",
+      "Admitted daily reports, payroll, and quantity records for the example task",
+      "Rulings on notice, releases, and clauses that limit delay damages",
+      "Stipulations on daily rates or overhead, if any were reached",
+    ],
+    pitfalls: [
+      "Opening with the overall overrun, which invites the question of how much was the contractor's fault",
+      "Teaching critical path theory through the cost witness",
+      "Leaving the tribunal without a figure for the hours if it rejects the claimed baseline",
+    ],
+    faqs: [
+      {
+        question: "How is lost productivity explained to a jury without construction experience?",
+        answer:
+          "With one crew and one task. The economist shows how much the crew installed in a day when the area was open and how much it installed when other trades, missing drawings, or changed access got in the way. Jurors can see the difference in units and hours before any money is mentioned. The economist then says how the other possible causes were tested and what part of the gap remained.",
+      },
+      {
+        question: "What can the tribunal do if the overhead or productivity method is rejected?",
+        answer:
+          "It may award the costs proved another way or award nothing for that item, depending on the law and the record. That is why a supported alternative matters: direct evidence of office staff assigned to the delayed job, or a narrower comparison of hours. Courts have accepted reasonable estimates of labor loss, but an expert's bare opinion without supporting facts is not enough. The alternative should be disclosed in the report, not introduced at the hearing.",
+      },
+    ],
+    sources: refsToSources(["LURIA_BROS", "BERLEY_NYC", "SOLLITT_US", "PJ_DICK_PRINCIPI"]),
   },
 ];
 

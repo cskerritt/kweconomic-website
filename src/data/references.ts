@@ -1305,6 +1305,122 @@ export const REFERENCES: Record<string, Reference> = {
     "16 C.F.R. sec. 436.5 (disclosure items).",
     "https://www.law.cornell.edu/cfr/text/16/436.5",
   ),
+  // Construction delay and disruption (live-verified 2026-12-24). The Eichleay
+  // formula's three steps and its strict prerequisites; the formula may not be
+  // modified to fit a contract on which no work began.
+  NICON_US: R(
+    "NICON_US",
+    "live-verified",
+    "case-law",
+    "Nicon, Inc. v. United States, 331 F.3d 878 (Fed. Cir. 2003).",
+    "https://static.case.law/f3d/331/html/0878-01.html",
+  ),
+  // The standby, concurrency, and replacement-work questions in order.
+  PJ_DICK_PRINCIPI: R(
+    "PJ_DICK_PRINCIPI",
+    "live-verified",
+    "case-law",
+    "P.J. Dick Inc. v. Principi, 324 F.3d 1364 (Fed. Cir. 2003).",
+    "https://static.case.law/f3d/324/html/1364-01.html",
+  ),
+  // The formula is the exclusive means where its prerequisites are met; direct
+  // field costs are not overhead.
+  WICKHAM_FISCHER: R(
+    "WICKHAM_FISCHER",
+    "live-verified",
+    "case-law",
+    "Wickham Contracting Co. v. Fischer, 12 F.3d 1574 (Fed. Cir. 1994).",
+    "https://static.case.law/f3d/12/html/1574-01.html",
+  ),
+  ALL_STATE_BOILER: R(
+    "ALL_STATE_BOILER",
+    "live-verified",
+    "case-law",
+    "West v. All State Boiler, Inc., 146 F.3d 1368 (Fed. Cir. 1998).",
+    "https://static.case.law/f3d/146/html/1368-01.html",
+  ),
+  // New York: the formula cannot stand in for proof that overhead increased.
+  BERLEY_NYC: R(
+    "BERLEY_NYC",
+    "live-verified",
+    "case-law",
+    "Berley Industries, Inc. v. City of New York, 45 N.Y.2d 683 (1978).",
+    "https://static.case.law/ny-2d/45/html/0683-01.html",
+  ),
+  // Exceptions to a clause that bars damages for delay (New York law).
+  CORINNO_CIVETTA: R(
+    "CORINNO_CIVETTA",
+    "live-verified",
+    "case-law",
+    "Corinno Civetta Construction Corp. v. City of New York, 67 N.Y.2d 297 (1986).",
+    "https://static.case.law/ny-2d/67/html/0297-01.html",
+  ),
+  // Disruption distinguished from delay, and from a total cost claim.
+  US_INDUSTRIES_BLAKE: R(
+    "US_INDUSTRIES_BLAKE",
+    "live-verified",
+    "case-law",
+    "U.S. Industries, Inc. v. Blake Construction Co., 671 F.2d 539 (D.C. Cir. 1982).",
+    "https://static.case.law/f2d/671/html/0539-01.html",
+  ),
+  // The measured mile, and why the work compared need not be identical.
+  JAMES_NORTH_ALLEGHENY: R(
+    "JAMES_NORTH_ALLEGHENY",
+    "live-verified",
+    "case-law",
+    "James Corp. v. North Allegheny School District, 938 A.2d 474 (Pa. Commw. Ct. 2007).",
+    "https://static.case.law/a2d/938/html/0474-01.html",
+  ),
+  // A measured mile built on another contractor's crews, and an average of two
+  // methods, rejected.
+  SOUTHERN_COMFORT: R(
+    "SOUTHERN_COMFORT",
+    "live-verified",
+    "case-law",
+    "Southern Comfort Builders, Inc. v. United States, 67 Fed. Cl. 124 (2005).",
+    "https://static.case.law/fed-cl/67/html/0124-01.html",
+  ),
+  // Total cost method: four conditions, used with caution and as a last resort.
+  SERVIDONE: R(
+    "SERVIDONE",
+    "live-verified",
+    "case-law",
+    "Servidone Construction Corp. v. United States, 931 F.2d 860 (Fed. Cir. 1991).",
+    "https://static.case.law/f2d/931/html/0860-01.html",
+  ),
+  // Concurrent delay: recovery only on a clear apportionment.
+  ESSEX_ELECTRO: R(
+    "ESSEX_ELECTRO",
+    "live-verified",
+    "case-law",
+    "Essex Electro Engineers, Inc. v. Danzig, 224 F.3d 1283 (Fed. Cir. 2000).",
+    "https://static.case.law/f3d/224/html/1283-01.html",
+  ),
+  // Critical path proof, concurrency, and extended field and home office overhead.
+  SOLLITT_US: R(
+    "SOLLITT_US",
+    "live-verified",
+    "case-law",
+    "George Sollitt Construction Co. v. United States, 64 Fed. Cl. 229 (2005).",
+    "https://static.case.law/fed-cl/64/html/0229-01.html",
+  ),
+  // Lost productivity is usually proved by expert opinion, which needs support.
+  LURIA_BROS: R(
+    "LURIA_BROS",
+    "live-verified",
+    "case-law",
+    "Luria Bros. & Co. v. United States, 369 F.2d 701 (Ct. Cl. 1966).",
+    "https://static.case.law/f2d/369/html/0701-01.html",
+  ),
+  // Cost of performance, excluding profit; no adjustment to the extent another
+  // cause, including the contractor's own fault, would have delayed the work.
+  FAR_SUSPENSION_OF_WORK: R(
+    "FAR_SUSPENSION_OF_WORK",
+    "live-verified",
+    "gov",
+    "FAR 52.242-14, Suspension of Work.",
+    "https://www.acquisition.gov/far/52.242-14",
+  ),
 };
 
 /**
