@@ -707,12 +707,12 @@ export const REFERENCES: Record<string, Reference> = {
     "NASA Jet Propulsion Laboratory. Site information.",
     "https://www.jpl.nasa.gov/",
   ),
-  LASC_CH2: R(
-    "LASC_CH2",
+  LASC_FILING_LOCATOR: R(
+    "LASC_FILING_LOCATOR",
     "live-verified",
     "gov",
-    "Superior Court of California, County of Los Angeles. Local Rules, Chapter 2 (effective January 1, 2022).",
-    "https://www.lacourt.ca.gov/courtrules/CurrentCourtRulesPDF/Chap2.pdf",
+    "Superior Court of California, County of Los Angeles. Filing Court Locator.",
+    "https://www.lacourt.ca.gov/filinglocatornet/ui/filingsearch.aspx?CaseTypeCode=CIV",
   ),
   CACD_LOCATIONS: R(
     "CACD_LOCATIONS",
@@ -812,6 +812,13 @@ export const REFERENCES: Record<string, Reference> = {
     "Port of Hueneme. Official website.",
     "https://www.portofhueneme.org/",
   ),
+  CAED_LOCAL_RULES: R(
+    "CAED_LOCAL_RULES",
+    "live-verified",
+    "gov",
+    "U.S. District Court, Eastern District of California. Local Rules (effective February 23, 2026).",
+    "https://www.caed.uscourts.gov/caednew/assets/File/EDCA%20LOCAL%20RULES%20EFF_%2002-23-26.pdf",
+  ),
   CAED_JURISDICTION: R(
     "CAED_JURISDICTION",
     "live-verified",
@@ -847,12 +854,12 @@ export const REFERENCES: Record<string, Reference> = {
     "U.S. District Court, Eastern District of Washington. Richland.",
     "https://www.waed.uscourts.gov/locations/richland",
   ),
-  ILCD_LOCATIONS: R(
-    "ILCD_LOCATIONS",
+  ILCD_ROCK_ISLAND: R(
+    "ILCD_ROCK_ISLAND",
     "live-verified",
     "gov",
-    "U.S. District Court, Central District of Illinois. Court locations.",
-    "https://www.ilcd.uscourts.gov/court-info/court-locations",
+    "U.S. District Court, Central District of Illinois. Rock Island court location.",
+    "https://www.ilcd.uscourts.gov/court-info/court-locations/rock-island",
   ),
   ECU_HEALTH: R(
     "ECU_HEALTH",

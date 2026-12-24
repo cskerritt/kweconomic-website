@@ -11,10 +11,10 @@ export const californiaPages: LocationPage[] = [
       "For university faculty and founders, patents, consulting and equity may exceed salary. Those items are uncertain and should be valued apart from the wage loss, not folded into it.",
     ],
     groups: ["arts, design, entertainment, sports, and media", "healthcare support", "community and social service", "legal"],
-    courtsHeading: "A courthouse that does not take new unlimited civil cases",
+    courtsHeading: "Check where a Los Angeles County case is filed",
     courts: [
-      "The Pasadena Courthouse at 300 East Walnut Street belongs to the Northeast District of the Los Angeles Superior Court. Local Rule 2.3, in the version effective January 1, 2022 that the court publishes, says that an unlimited civil action may not be filed in that district. A case that could have been filed there goes to the North Central or Central District.",
-      "The same rule sends unlimited personal injury and wrongful death actions to the Stanley Mosk Courthouse or, in the north county, to the Antelope Valley. Check the court's filing locator for later changes.",
+      "Pasadena is in Los Angeles County, whose Superior Court sits at many locations. This page does not say which of them takes a new civil case from Pasadena. Before filing, use the court's filing court locator for the case type and the address, and then confirm the result with the clerk, because the locator itself says that a district shown for an address is not necessarily the one a case must be assigned to.",
+      "The locator also warns that a mailing address may name a nearby community and not the city or unincorporated area where the event happened. That matters around Pasadena, so record the actual location as well as the postal address.",
       "Federal civil cases are in the Central District of California, with two courthouses in downtown Los Angeles.",
     ],
     faqs: [
@@ -29,7 +29,7 @@ export const californiaPages: LocationPage[] = [
       { title: "Reasonable royalty analysis", href: "/methods/reasonable-royalty-analysis", description: "For patents that come out of laboratory work" },
       { title: "Wrongful termination", href: "/case-types/wrongful-termination", description: "For research and technical staff" },
     ],
-    refs: ["CALTECH_ABOUT", "JPL_SITE", "QCEW_06037", "BLS_OES", "LASC_CH2", "CACD_LOCATIONS"],
+    refs: ["CALTECH_ABOUT", "JPL_SITE", "QCEW_06037", "BLS_OES", "LASC_FILING_LOCATOR", "CACD_LOCATIONS"],
   },
   {
     state: "california", slug: "santa-rosa",
@@ -216,7 +216,7 @@ export const californiaPages: LocationPage[] = [
     courtsHeading: "Mooney Boulevard, Porterville and Fresno",
     courts: [
       "The Tulare County Superior Court lists its Visalia courthouse at the County Civic Center, 221 South Mooney Boulevard, with other courthouses in Porterville and Dinuba.",
-      "In the Eastern District of California, Tulare County falls under the Fresno court with Fresno, Inyo, Kern, Kings, Madera, Mariposa, Merced and Tuolumne counties.",
+      "The Local Rules of the Eastern District of California send actions arising in Tulare County to the court sitting in Fresno, along with those from Fresno, Inyo, Kern, Kings, Madera, Mariposa, Merced and Tuolumne counties.",
     ],
     faqs: [
       { question: "What records support a dairy's loss?", answer: "Milk statements by month, herd test data, cull and purchase receipts, feed bills and lender reports. Production per cow before and after the event is the key comparison." },
@@ -230,6 +230,6 @@ export const californiaPages: LocationPage[] = [
       { title: "Lost profits but-for analysis", href: "/methods/lost-profits-but-for-analysis", description: "For milk income during herd recovery" },
       { title: "Fringe benefits valuation", href: "/methods/fringe-benefits-valuation", description: "For on-farm housing" },
     ],
-    refs: ["QCEW_06107", "BLS_OES", "TULARE_LOCATIONS", "CAED_JURISDICTION"],
+    refs: ["QCEW_06107", "BLS_OES", "TULARE_LOCATIONS", "CAED_LOCAL_RULES"],
   },
 ];

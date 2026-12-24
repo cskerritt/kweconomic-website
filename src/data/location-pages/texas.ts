@@ -42,7 +42,7 @@ export const texasPages: LocationPage[] = [
     groups: ["production", "installation, maintenance, and repair", "construction and extraction", "educational instruction and library"],
     courtsHeading: "State and federal court in the same city",
     courts: [
-      "Six state district courts are composed of McLennan County alone: the 19th, 54th, 74th, 170th, 414th and 474th. The 474th is the newest number, so older local materials may omit it. The county courts at law are created separately in Chapter 25 of the Government Code.",
+      "The 19th, 54th, 74th, 170th, 414th and 474th District Courts are composed of McLennan County alone. The 474th is the newest number, so older local materials may omit it. The county courts at law are created separately in Chapter 25 of the Government Code.",
       "The Waco Division of the Western District of Texas sits at 800 Franklin Avenue. It takes in thirteen counties, from Somervell and Hill in the north to Milam and Robertson in the south, so a case tried in Waco may concern a wage earner from a rural county with a very different job market.",
     ],
     faqs: [
@@ -72,7 +72,7 @@ export const texasPages: LocationPage[] = [
     groups: ["computer and mathematical", "management", "transportation and material moving", "installation, maintenance, and repair"],
     courtsHeading: "Denton is heard in Denton, or in Sherman and Plano",
     courts: [
-      "Twelve numbered district courts serve Denton County alone, reaching from the 16th to the 481st. The 393rd gives preference to family law matters. County Court at Law No. 2 has its own statutory grant over civil penalties and forfeitures, a reminder that the county courts there do not all hear the same things.",
+      "Denton County has its own numbered district courts, not shared with a neighboring county. The 393rd gives preference to family law matters. County Court at Law No. 2 has its own statutory grant over civil penalties and forfeitures, a reminder that the county courts there do not all hear the same things.",
       "Denton is not in the Northern District with Dallas and Fort Worth. It belongs to the Sherman Division of the Eastern District of Texas, whose courthouses are in Sherman and Plano. No federal courthouse sits in Denton.",
     ],
     faqs: [
@@ -214,9 +214,9 @@ export const texasPages: LocationPage[] = [
       "Cross-border family businesses may keep accounts in two currencies. The report should state the exchange rate and date used, and stay with one currency throughout.",
     ],
     groups: ["healthcare support", "protective service", "educational instruction and library", "office and administrative support"],
-    courtsHeading: "Thirteen district courts in one county",
+    courtsHeading: "District courts that serve one county",
     courts: [
-      "Hidalgo County has thirteen district courts of its own. The 430th gives preference to family violence and criminal matters and the 449th to juvenile matters. County courts at law also have civil jurisdiction under their own statute, so docket choice is broader than in most Texas counties.",
+      "Hidalgo County has district courts of its own, not shared with a neighboring county. The 430th gives preference to family violence and criminal matters and the 449th to juvenile matters. County courts at law also have civil jurisdiction under their own statute, so docket choice is broader than in most Texas counties.",
       "The McAllen Division of the Southern District of Texas covers only Hidalgo and Starr counties. The courthouse is at 1701 West Business Highway 83.",
     ],
     faqs: [
@@ -245,8 +245,8 @@ export const texasPages: LocationPage[] = [
     groups: ["installation, maintenance, and repair", "construction and extraction", "healthcare practitioners and technical", "food preparation and serving"],
     courtsHeading: "District judges who serve six counties",
     courts: [
-      "Three Victoria district courts, the 24th, 135th and 267th, are shared with Calhoun, DeWitt, Goliad, Jackson and Refugio counties. The statute for the 24th sets terms that rotate from county to county. The 377th belongs to Victoria County alone but gives preference to criminal cases.",
-      "The Victoria Division of the Southern District of Texas is in the Martin Luther King, Jr. Federal Building at 312 South Main Street. The court's page lists a senior district judge there along with judges whose case managers are at other offices, so confirm where the assigned judge will hold a hearing.",
+      "The 24th, 135th and 267th District Courts are shared with Calhoun, DeWitt, Goliad, Jackson and Refugio counties. The statute for the 24th sets terms that rotate from county to county. The 377th belongs to Victoria County alone but gives preference to criminal cases.",
+      "The Victoria Division of the Southern District of Texas is in the Martin Luther King, Jr. Federal Building at 312 South Main Street. Some judges listed for the division have case managers at other offices, so confirm where the assigned judge will hold a hearing.",
     ],
     faqs: [
       { question: "Is a move assumed when local work is scarce?", answer: "Not by the economist. The report can price both cases, staying and moving, with the cost of a move shown. Whether a move was reasonable is a fact question." },
@@ -303,8 +303,8 @@ export const texasPages: LocationPage[] = [
     groups: ["architecture and engineering", "construction and extraction", "installation, maintenance, and repair", "management"],
     courtsHeading: "Island courts, mainland counties",
     courts: [
-      "Galveston County has five general district courts, the 10th, 56th, 122nd, 212th and 405th, and the 306th, where all juvenile matters in the county are filed.",
-      "The Galveston Division of the Southern District of Texas sits at 601 Rosenberg Street. It also takes Brazoria, Chambers and Matagorda counties. The court's page lists one district judge and one magistrate judge there.",
+      "The 10th, 56th, 122nd, 212th and 405th District Courts hear general matters in Galveston County, and all juvenile matters in the county are filed in the 306th.",
+      "The Galveston Division of the Southern District of Texas sits at 601 Rosenberg Street. It also takes Brazoria, Chambers and Matagorda counties.",
     ],
     faqs: [
       { question: "How is casual dock work projected?", answer: "By average annual hours over several years, tested against the port's activity and the person's seniority. A weekly rate multiplied by fifty-two assumes ships that did not call." },
@@ -383,7 +383,7 @@ export const texasPages: LocationPage[] = [
     laborHeading: "Ranch income, oilfield yards and training commands",
     labor: [
       "Livestock production in Tom Green County is above its national share, oilfield services are about twelve times it, and tank and structural metal shops support both. Farming, repair, healthcare and food service are the overrepresented occupation groups.",
-      "Ranch income is a poor guide to a rancher's labor. Schedule F profit can fall below zero in a drought because of herd purchases, feed and depreciation. The loss of the owner's work is better measured by the cost of hiring someone to do it, with any fall in herd income shown apart so that the same dollars are not counted twice.",
+      "Ranch income is a poor guide to a rancher's labor. Schedule F profit can fall below zero in a drought because of herd purchases, feed and depreciation. The loss of the owner's work can be measured by the cost of hiring someone to do it, which is one accepted measure, with any fall in herd income shown apart so that the same dollars are not counted twice.",
       "Goodfellow Air Force Base is a training installation. Students are at the start of a career, so a projection built on their pay in training would need a reasoned path of promotion, not a flat line.",
     ],
     groups: ["installation, maintenance, and repair", "farming, fishing, and forestry", "healthcare practitioners and technical", "food preparation and serving"],
@@ -418,7 +418,7 @@ export const texasPages: LocationPage[] = [
     courtsHeading: "File in Fort Worth, appear on Lamar Street",
     courts: [
       "The Wichita Falls Division of the Northern District of Texas is at 1000 Lamar Street, but the court states that the location is occupied only while court is in session. Papers filed in person or by mail for a Wichita Falls case go to the Fort Worth division.",
-      "State cases have a choice that depends on size. The 30th, 78th and 89th District Courts are composed of Wichita County. The county courts at law hear civil cases up to a statutory amount, and a case that exceeds it can be moved to district court on motion. A revised damages figure can therefore affect the forum. Part of the city is in Clay County.",
+      "State cases have a choice that depends on size. The 30th, 78th and 89th District Courts are composed of Wichita County. The county courts at law hear civil cases up to a statutory amount, and a case that exceeds it may be transferred to district court on a party's motion. A revised damages figure can therefore affect the forum.",
     ],
     faqs: [
       { question: "Could a supplemental report change the court?", answer: "It could raise the question, since the county courts at law have a ceiling on the amount in controversy. Interest, exemplary damages, penalties, fees and costs are excluded from that amount under the statute. Counsel should decide the consequence." },
@@ -426,7 +426,7 @@ export const texasPages: LocationPage[] = [
       { question: "What happens to pay when a base contract changes hands?", answer: "Workers may be rehired by the new contractor at different benefits. Compare both contracts before assuming that pay simply continued." },
     ],
     links: [
-      { title: "Texas state page", href: "/locations/texas", description: "State rules for Wichita and Clay counties" },
+      { title: "Texas state page", href: "/locations/texas", description: "State rules for a Wichita County case" },
       { title: "Northern District of Texas", href: "/jurisdictions/federal/northern-district-of-texas", description: "The district that directs local filings to Fort Worth" },
       { title: "Age-earnings profile", href: "/methods/age-earnings-profile", description: "For trainees with little work history" },
       { title: "Product liability", href: "/case-types/product-liability", description: "For aircraft component and machine shop claims" },

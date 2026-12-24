@@ -7,13 +7,13 @@ export const otherPages: LocationPage[] = [
     laborHeading: "Hanford contractors and irrigated farms",
     labor: [
       "Remediation services in Benton County are more than thirty times the national share, and tree fruit growing is higher still. Food processing, wineries and industrial construction follow. Farming, science, engineering and construction are the four overrepresented occupation groups.",
-      "The Hanford Site says about thirteen thousand workers are involved in the cleanup. For one of them, seniority and pension service may carry over from one contractor to the next, or may not, and that depends on plan documents. An expected completion date for a facility is a better limit on a job than an ordinary retirement age if transfer was unlikely.",
+      "For a Hanford cleanup worker, seniority and pension service may carry over from one contractor to the next, or may not, and that depends on plan documents. An expected completion date for a facility is a better limit on a job than an ordinary retirement age if transfer was unlikely.",
       "Orchard and packing work is seasonal. Weekly hours over a full year, including time with other growers, show annual earnings; a harvest week does not.",
     ],
     groups: ["farming, fishing, and forestry", "life, physical, and social science", "architecture and engineering", "construction and extraction"],
     courtsHeading: "One superior court bench for two counties",
     courts: [
-      "Washington law gives Benton and Franklin counties seven superior court judges jointly. Kennewick is in Benton County and Pasco, across the river, is in Franklin, so the same judges may sit in either county's cases.",
+      "Under Washington law, Benton and Franklin counties share their superior court judges. Kennewick is in Benton County and Pasco, across the river, is in Franklin, so the same judges may sit in either county's cases.",
       "The Eastern District of Washington has a courthouse at 825 Jadwin Avenue in Richland, a neighbor of Kennewick, in addition to Spokane and Yakima.",
     ],
     faqs: [
@@ -42,7 +42,7 @@ export const otherPages: LocationPage[] = [
     courtsHeading: "The river divides the courts",
     courts: [
       "The Circuit Court of Rock Island County hears state cases on the Illinois side. Davenport and Bettendorf are in Iowa and have a separate state court system.",
-      "Federal court follows the same line. Rock Island is a place of holding court in the Central District of Illinois, with Peoria, Springfield and Urbana; Davenport is in the Southern District of Iowa.",
+      "Federal court follows the same line. Rock Island is a place of holding court in the Central District of Illinois, and the district lists a clerk's office for it at 1701 4th Avenue in Rock Island. Davenport is in the Southern District of Iowa. The hearing notice controls where a judge will sit.",
     ],
     faqs: [
       { question: "How are taxes figured for someone who lives in Iowa and works in Illinois?", answer: "Residence, work location and any agreement between the states all matter. Use the filed state returns and not an assumed rate, and first confirm that the forum allows an after-tax analysis." },
@@ -56,7 +56,7 @@ export const otherPages: LocationPage[] = [
       { title: "Product liability", href: "/case-types/product-liability", description: "For machinery made or used in the area" },
       { title: "Mitigation and offsets", href: "/methods/mitigation-and-offsets", description: "For layoff, recall and replacement work" },
     ],
-    refs: ["MOS_ROCK_ISLAND", "QCEW_17161", "BLS_OES", "COURT_ILLINOIS", "USC_28_93", "ILCD_LOCATIONS", "CENSUS_CBSA_2023"],
+    refs: ["MOS_ROCK_ISLAND", "QCEW_17161", "BLS_OES", "COURT_ILLINOIS", "USC_28_93", "ILCD_ROCK_ISLAND", "CENSUS_CBSA_2023"],
   },
   {
     state: "north-carolina", slug: "greenville",

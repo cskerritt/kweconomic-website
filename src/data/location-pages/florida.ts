@@ -6,7 +6,7 @@ export const floridaPages: LocationPage[] = [
     opening: "Pensacola has two very different large employers: a naval air station that trains the Navy's aviators, and a credit union operations center. A loss analysis there is likely to involve federal pay, military pay or a corporate office career, on top of the beach trade that visitors see.",
     laborHeading: "Naval training, a credit union campus and the beach",
     labor: [
-      "Naval Air Station Pensacola reports more than sixteen thousand military and seven thousand civilian personnel, with the Naval Aviation Schools Command and the headquarters for Navy education and training among its tenants. Federal jobs in Escambia County are more than twice the national share.",
+      "Naval Air Station Pensacola has both military and civilian personnel, with the Naval Aviation Schools Command and the headquarters for Navy education and training among its tenants. Federal jobs in Escambia County are more than twice the national share.",
       "Credit unions and banks employ about six times the national share in the county, and Navy Federal Credit Union has a Greater Pensacola operations group. Those jobs come with career ladders, incentive pay and transfer options, so an injured employee's path should be read from the employer's own grades.",
       "A student aviator is the hardest projection. Training may lead to flight pay, another specialty or an early discharge. Evidence of standing in the program does more than an average officer's pay table.",
     ],
