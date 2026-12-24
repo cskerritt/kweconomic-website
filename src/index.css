@@ -367,3 +367,28 @@
   .kw-map-lift { animation: none; transform: none; }
   html { scroll-behavior: auto; }
 }
+
+/* Home illustration. The complete plate is present at rest. Only the
+   decorative ink moves on interaction; the page and controls stay still. */
+@layer components {
+  .kw-exhibit {
+    overflow: hidden;
+    border-radius: 1rem;
+    border: 1px solid rgb(234 199 141 / 0.48);
+    box-shadow: 0 24px 56px rgb(5 13 29 / 0.32);
+    background: var(--color-navy-dark);
+    width: 100%;
+    max-width: 38rem;
+    margin-inline: auto;
+  }
+  .kw-exhibit-art {
+    overflow: hidden;
+    background: radial-gradient(ellipse at 50% 90%, #234b60, #11233b 72%);
+    border-bottom: 2px solid #d3a660;
+  }
+  .kw-exhibit-art img { display: block; width: 100%; height: auto; }
+  @media (prefers-reduced-motion: no-preference) and (hover: hover) {
+    .kw-exhibit-art img { transition: transform 400ms var(--kw-ease); }
+    .kw-exhibit:is(:hover, :focus-within) .kw-exhibit-art img { transform: scale(1.025); }
+  }
+}

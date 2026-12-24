@@ -119,7 +119,17 @@ export function serviceSchema(args: {
     areaServed: args.areaServed ?? { "@type": "Country", name: "United States" },
     url: args.url,
     ...(args.offers ? { offers: args.offers } : {}),
-    ...(args.dateModified ? { dateModified: args.dateModified } : {}),
+    // dateModified describes the page (a CreativeWork), not the Service.
+    ...(args.dateModified
+      ? {
+          mainEntityOfPage: {
+            "@type": "WebPage",
+            "@id": `${args.url}#webpage`,
+            url: args.url,
+            dateModified: args.dateModified,
+          },
+        }
+      : {}),
   };
 }
 

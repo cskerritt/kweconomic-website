@@ -1,0 +1,36 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="600" height="126" viewBox="0 0 600 126" fill="none">
+  <defs>
+    <linearGradient id="area" x2="0" y2="1">
+      <stop stop-color="#dfb970" stop-opacity=".43"/>
+      <stop offset="1" stop-color="#f1ca83" stop-opacity="0"/>
+    </linearGradient>
+    <pattern id="grid" width="44" height="22" patternUnits="userSpaceOnUse" x="36" y="13">
+      <path d="M0 22V0H44" stroke="#a9d4e3" stroke-width=".8" opacity=".44"/>
+      <path d="M0 4V0H4" stroke="#cfdbce" stroke-width="1.4"/>
+    </pattern>
+    <pattern id="hatch" width="6" height="6" patternUnits="userSpaceOnUse">
+      <path d="M0 6 6 0" stroke="#f5d090" opacity=".54"/>
+    </pattern>
+    <path id="forecast" d="M36 101C83 101 85 72 124 72S169 85 212 85 248 42 300 42 338 55 388 55 482 20 564 20"/>
+    <path id="trail" d="M36 101C102 100 121 95 167 95S238 78 300 78 356 87 403 87 492 58 564 58"/>
+    <g id="point" stroke="#ffdc95">
+      <circle r="6" fill="#102138"/><circle r="2" fill="#ffe0ab"/>
+    </g>
+  </defs>
+  <path fill="url(#grid)" d="M23 9h554v106H23z"/>
+  <path d="M36 101C83 101 85 72 124 72S169 85 212 85 248 42 300 42 338 55 388 55 482 20 564 20V115H36z" fill="url(#area)"/>
+  <path d="M300 42C352 42 338 55 388 55S482 20 564 20V58C492 58 450 87 403 87S362 78 300 78z" fill="url(#hatch)"/>
+  <g stroke="#8ed6d4" stroke-width=".9">
+    <use href="#trail" stroke-width="2"/>
+    <use href="#trail" y="5" opacity=".78"/><use href="#trail" y="10" opacity=".56"/><use href="#trail" y="15" opacity=".38"/>
+  </g>
+  <path d="M124 61V115M212 74v41m88-102v102m88-71v71m176-102v102" stroke="#ffe5a8" stroke-dasharray="2 4" opacity=".8"/>
+  <use href="#forecast" stroke="#ffdb92" stroke-width="2.5"/>
+  <use href="#point" x="124" y="72"/><use href="#point" x="212" y="85"/>
+  <use href="#point" x="300" y="42"/><use href="#point" x="388" y="55"/>
+  <use href="#point" x="564" y="20"/>
+  <g stroke="#f7daa8">
+    <circle cx="300" cy="42" r="11" opacity=".65"/>
+    <path d="M35 26h38m-38 6h24M35 38h16m483 63h30m-18-6h18M14 63h8m-4-4v8m560-4h8m-4-4v8"/>
+  </g>
+</svg>

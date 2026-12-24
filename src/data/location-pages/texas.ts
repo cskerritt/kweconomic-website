@@ -284,7 +284,7 @@ export const texasPages: LocationPage[] = [
     links: [
       { title: "Texas state page", href: "/locations/texas", description: "Texas rules for Grayson County" },
       { title: "Eastern District of Texas", href: "/jurisdictions/federal/eastern-district-of-texas", description: "See how the Sherman Division is organized" },
-      { title: "Commercial contract disputes", href: "/case-types/commercial-contract-dispute", description: "For plant and utility projects" },
+      { title: "Construction delay and disruption", href: "/case-types/construction-delay-and-disruption", description: "For plant and utility projects" },
       { title: "Extended home office overhead", href: "/methods/extended-home-office-overhead", description: "For contractors held on a delayed site" },
       { title: "Workers compensation", href: "/case-types/workers-compensation", description: "For factory floor injuries" },
     ],

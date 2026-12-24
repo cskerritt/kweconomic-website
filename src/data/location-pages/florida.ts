@@ -84,7 +84,7 @@ export const floridaPages: LocationPage[] = [
       { title: "Florida state page", href: "/locations/florida", description: "State law for Twentieth Circuit claims" },
       { title: "Middle District of Florida", href: "/jurisdictions/federal/middle-district-of-florida", description: "Fort Myers is one of its five courthouses" },
       { title: "Business interruption", href: "/case-types/business-interruption", description: "Because Hurricane Ian distorts the baseline years" },
-      { title: "Commercial contract disputes", href: "/case-types/commercial-contract-dispute", description: "For specialty trade contractors" },
+      { title: "Construction delay and disruption", href: "/case-types/construction-delay-and-disruption", description: "For specialty trade contractors" },
       { title: "Period of restoration analysis", href: "/methods/period-of-restoration-analysis", description: "For fixing the start and end of a storm closure" },
     ],
     refs: ["NHC_IAN", "QCEW_12071", "BLS_OES", "FL_26_021", "FLMD_LOCATIONS", "FLMD_RULE_104"],

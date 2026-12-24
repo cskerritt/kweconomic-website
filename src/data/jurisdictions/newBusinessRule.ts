@@ -152,6 +152,5 @@ export const newBusinessRule: JurisdictionTable = {
   related: [
     { title: "Lost Profits for a New Business", href: "/guides/lost-profits-for-a-new-business", description: "The evidence and the projection when there is no track record." },
     { title: "Lost Profits: But-For Analysis", href: "/methods/lost-profits-but-for-analysis", description: "How the but-for world is built and compared with actual results." },
-    { title: "Prejudgment Interest by State", href: "/jurisdictions/prejudgment-interest", description: "The rule and rate basis for past losses in each state." },
   ],
 };

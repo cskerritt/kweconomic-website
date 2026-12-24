@@ -26,6 +26,9 @@ const NATIONAL = [
   "business-interruption",
   "wage-and-hour-class-action",
   "post-acquisition-and-earn-out-dispute",
+  "shareholder-oppression",
+  "franchise-and-dealership-termination",
+  "construction-delay-and-disruption",
 ];
 const national = caseTypes.filter((c) => c.nationalOnly);
 const nationalJourneys = journeys.filter((j) => NATIONAL.includes(j.caseTypeSlug));
@@ -87,8 +90,9 @@ describe("national case-type hubs", () => {
     const back = (slug: string) => (caseTypes.find((c) => c.slug === slug)!.relatedReading ?? []).map((r) => r.href);
     expect(back("intellectual-property-infringement")).toContain("/case-types/trade-secret-and-unfair-competition");
     expect(back("commercial-contract-dispute")).toEqual(
-      expect.arrayContaining(["/case-types/business-interruption", "/case-types/trade-secret-and-unfair-competition", "/case-types/post-acquisition-and-earn-out-dispute"]),
+      expect.arrayContaining(["/case-types/business-interruption", "/case-types/trade-secret-and-unfair-competition", "/case-types/post-acquisition-and-earn-out-dispute", "/case-types/franchise-and-dealership-termination", "/case-types/construction-delay-and-disruption"]),
     );
+    expect(back("partnership-and-shareholder-dispute")).toContain("/case-types/shareholder-oppression");
     expect(back("employment-discrimination")).toContain("/case-types/wage-and-hour-class-action");
     expect(guides.find((g) => g.slug === "trade-secret-damages-explained")!.related!.map((r) => r.href)).toContain("/case-types/trade-secret-and-unfair-competition");
     for (const c of national) for (const s of c.relevantServices) expect(nationalCaseTypesForService(s), `${s} -> ${c.slug}`).toContain(c);
