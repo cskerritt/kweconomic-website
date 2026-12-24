@@ -1,4 +1,5 @@
 import { Link } from "react-router-dom";
+import { ArrowDown, ArrowRight } from "lucide-react";
 import { pillarServices } from "@/data/services";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import ServiceCard from "@/components/ServiceCard";
@@ -73,42 +74,53 @@ export default function ServicesHub() {
         <BreadcrumbNav items={[{ label: "Services" }]} />
       </div>
 
-      {/* Hero */}
-      <section className="relative isolate overflow-hidden bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-16 md:py-24">
+      {/* Keep both destinations in the initial HTML. The native fragment
+          targets a focusable heading even before React loads. */}
+      <section className="relative isolate overflow-hidden bg-gradient-to-br from-navy via-navy to-navy-dark text-white py-10 lg:py-16">
         <div className="kw-aurora" aria-hidden="true" />
         <div className="kw-grid" aria-hidden="true" />
-        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="max-w-3xl">
-            <p className="kw-eyebrow text-amber-light">
-              What We Do
-            </p>
+        <div className="relative z-10 max-w-7xl mx-auto px-4 sm:px-6 lg:px-8 grid items-center gap-8 lg:grid-cols-12 lg:gap-12">
+          <div className="max-w-3xl lg:col-span-7">
+            <p className="kw-eyebrow text-amber-light">What We Do</p>
             <h1 className="font-serif text-4xl md:text-5xl font-bold leading-tight mb-6">
               Forensic Economics and Damages Services
             </h1>
             <p className="text-lg text-neutral-300 leading-relaxed">{LEAD}</p>
+            <div className="mt-7 flex flex-col sm:flex-row sm:flex-wrap gap-3">
+              <a
+                href="#all-services"
+                className="kw-press group inline-flex min-h-11 items-center justify-center gap-2 rounded-lg bg-amber-dark px-5 py-3 font-semibold text-white hover:bg-amber-darker active:bg-amber-darker"
+              >
+                Browse all {pillars.length} services
+                <ArrowDown aria-hidden="true" className="w-4 h-4 motion-safe:transition-transform motion-safe:group-hover:translate-y-1" />
+              </a>
+              <Link
+                to="/contact"
+                className="kw-press group inline-flex min-h-11 items-center justify-center gap-2 rounded-lg border border-white/40 px-5 py-3 font-semibold text-white hover:bg-white/10"
+              >
+                Request a consultation
+                <ArrowRight aria-hidden="true" className="w-4 h-4 motion-safe:transition-transform motion-safe:group-hover:translate-x-1" />
+              </Link>
+            </div>
+          </div>
+          <div className="lg:col-span-5">
+            <Picture
+              src="/images/legal-team-discussion.jpg"
+              alt="Legal team reviewing an economic damages report"
+              width={1200}
+              height={800}
+              className="w-full aspect-[3/1] lg:aspect-[3/2] object-cover rounded-2xl shadow-xl"
+              loading="eager"
+            />
           </div>
         </div>
       </section>
 
-      {/* Team image break */}
-      <section className="py-12 md:py-16 bg-neutral-50">
-        <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <Picture
-            src="/images/legal-team-discussion.jpg"
-            alt="Legal team reviewing an economic damages report"
-            width={1200}
-            height={400}
-            className="rounded-2xl shadow-xl w-full object-cover max-h-80"
-            loading="lazy"
-          />
-        </div>
-      </section>
-
       {/* Services Grid */}
-      <section className="py-16 md:py-24">
+      <section className="py-10 md:py-14" aria-labelledby="all-services">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
-          <div className="text-center mb-12">
-            <h2 className="font-serif text-3xl md:text-4xl font-bold text-navy mb-4">
+          <div className="text-center mb-8">
+            <h2 id="all-services" tabIndex={-1} className="font-serif text-3xl md:text-4xl font-bold text-navy mb-4">
               All Services
             </h2>
             <p className="text-neutral-600 max-w-2xl mx-auto">
