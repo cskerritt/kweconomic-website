@@ -158,6 +158,34 @@ for (const hub of HUBS) {
   });
 }
 
+describe("service discovery before hydration", () => {
+  const html = render("/services", ServicesHub);
+  const hero = withoutJsonLd(html).match(/<section\b[^>]*>([^]*?)<\/section>/)?.[1] ?? "";
+
+  it("offers the complete list and a consultation directly from the hero", () => {
+    expect(hero).toContain('href="#all-services"');
+    expect(hero).toContain(`Browse all ${pillarServices().length} services`);
+    expect(hero).toMatch(/<a [^>]*href="\/contact"[^>]*>Request a consultation/);
+    expect(html.match(/id="all-services"/g)).toHaveLength(1);
+    expect(html).toMatch(/<h2 [^>]*id="all-services"[^>]*tabindex="-1"[^>]*>All Services<\/h2>/i);
+  });
+
+  it("reserves the hero photograph's intrinsic dimensions with a WebP source", () => {
+    expect(hero).toContain("/images/legal-team-discussion.webp");
+    const image = hero.match(/<img\b[^>]*>/)?.[0] ?? "";
+    expect(image).toContain('width="1200"');
+    expect(image).toContain('height="800"');
+    expect(image).not.toContain('loading="lazy"');
+  });
+
+  it("links directly to every service in the same order as the CollectionPage", () => {
+    const page = graphOf(html).find((node) => node["@type"] === "CollectionPage")!;
+    const items = (page.mainEntity as JsonLd).itemListElement as JsonLd[];
+    const links = [...withoutJsonLd(html).matchAll(/<a [^>]*href="(\/services\/[^"]+)"/g)];
+    expect(links.map(([, href]) => SITE_URL + href)).toEqual(items.map((item) => item.url));
+  });
+});
+
 describe("grid headings added above the card lists", () => {
   const GRID_HEADINGS: [string, ComponentType, string][] = [
     ["/case-types", CaseTypesHubPage, "Browse case types"],
