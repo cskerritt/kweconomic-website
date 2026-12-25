@@ -275,7 +275,7 @@ export const guides: Guide[] = [
       "Household services are the unpaid work an injured person can no longer perform at home. The loss is measured as the hours no longer performed, established from the household's account and time-use data, multiplied by the cost of replacing that work with paid labor in the local market, and projected over life expectancy as the household changes. This guide describes what counts, how hours and rates are established, and which records support the claim.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-25",
     sections: [
       {
         id: "what-counts",
@@ -1097,7 +1097,7 @@ export const guides: Guide[] = [
       "Worklife expectancy is the number of years a person is expected to remain in the labor force from a given age, and it sets the horizon of a lost earnings projection. The economist reads it from published worklife tables for the person's age, sex, education, and labor force status, decides whether to apply it as a single figure or year by year, adjusts it only where the record supports an adjustment, and states the choice so that the other side can test it. This guide explains each of those decisions and where opposing reports go wrong.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-07",
-    dateModified: "2026-09-07",
+    dateModified: "2026-12-25",
     sections: [
       {
         id: "what-it-measures",
@@ -1174,7 +1174,7 @@ export const guides: Guide[] = [
       "Compensation is wages plus the benefits the employer pays for, and a lost earnings claim that stops at wages understates the loss. Fringe benefits are the employer's cost of health coverage, retirement contributions, legally required payroll contributions, and paid leave, valued from the person's own plan documents where they exist and from published employer cost data where they do not, added to both the but-for and the post-event streams, and carried over the worklife horizon. This guide explains what counts, where the value comes from, and the double-counting errors that show up in opposing reports.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-07",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-25",
     sections: [
       {
         id: "what-counts",
@@ -2636,7 +2636,7 @@ export const guides: Guide[] = [
       "A self-employed plaintiff's economic claim starts from a figure that is not earnings at all. The net income on a sole proprietor's schedule, or the distributions from a closely held company, combine what the owner's labor earned with what the owner's capital, the equipment, the goodwill, and the employees earned, and only the first is a lost earnings claim. The economist separates the return on the owner's labor from the return on the business, documents it from the business's records rather than from a single return, and then measures the loss along the path the business actually took after the injury: it hired a replacement for the owner's work, it declined while the owner worked less, or it closed. Each path has its own measure, the cost of the replacement labor, the lost profits, or the lost value of the business, and the report has to choose the one the record supports and avoid counting the same dollar twice. This guide explains the separation, the records, the three post-injury paths, the treatment of self-employment taxes and benefits, the worklife horizon for an owner, and what each side should expect to see.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-26",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-25",
     sections: [
       {
         id: "why-business-income-is-not-earnings",

@@ -141,7 +141,7 @@ Finally, look for what is missing. Undocumented promotions, benefits added on to
     sources: refsToSources(["FRE_702", "DAUBERT", "KUMHO_TIRE", "GE_JOINER", "FRYE", "FRCP_26", "NAFE_ETHICS"]),
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-25",
     title: "Economic Expert Witness Testimony",
     metaTitle: "Economic Expert Witness Testimony by Issue",
     metaDescription: "Match the economic question in your case to the records an expert needs. Compare earnings, future care, lost profits, valuation and rebuttal testimony.",

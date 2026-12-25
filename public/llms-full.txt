@@ -1484,7 +1484,34 @@ A: Only with training in valuation methods. Valuation has its own standards and 
 
 URL: https://kweconomics.com/calculators
 
-The interactive examples use fictional assumptions, annual growth and midyear discounting.
+Compare fictional scenarios and print a side-by-side exhibit. Recurring flows use midyear discounting. Dated care purchases use the beginning of the purchase year.
+
+### Life Care Plan Present Value Calculator
+URL: https://kweconomics.com/calculators/life-care-plan
+
+Price recurring services, a single payment and equipment purchases on one timeline. Enter all prices in first-year dollars and use zero for any cost you want to exclude.
+
+For each year, increase first-year prices by the selected growth rate for each elapsed year. Discount recurring care from midyear and each purchase or one-time payment from the start of its year. An immediate purchase has no discount. The total adds the three present values.
+
+Confirm the recommended items, units, start dates and replacement intervals with the plan author. Check local prices and the supported care horizon. This illustration uses one growth rate and a fixed duration. Price categories with different growth rates in separate runs, excluding shared costs from the other runs.
+
+### Household Services Loss Calculator
+URL: https://kweconomics.com/calculators/household-services
+
+Compare the unpaid work one person could do before and after an event. Use a separate replacement rate and end date for family care such as child supervision.
+
+For each activity, subtract the hours still performed from the original weekly hours. Multiply by weeks per year and the hourly replacement price. Increase prices starting in year two and discount each annual difference from midyear. More hours after the event reduce the result, which can be negative.
+
+Match each task to local replacement prices. Employee wages and a provider’s full charge may differ. Check the hours against household schedules and time-use studies. Count simultaneous tasks once and exclude care already covered in another loss category. Review who benefits from the work before entering the hours.
+
+### Worklife Expectancy Calculator
+URL: https://kweconomics.com/calculators/worklife-expectancy
+
+Estimate expected years of labor force activity during a selected period. Enter the probability of being alive and in the labor force in each year of two periods, with and without the event.
+
+Add the annual activity probabilities for each path to estimate active years. Activity includes people looking for work. Multiply each year’s pay by its activity probability and by the chance of employment if active. Subtract the second path from the first and discount each difference from midyear. Pay grows from year two.
+
+All example probabilities are fictional. This two-period illustration uses no demographic table and covers only the selected horizon. Support the probabilities with worklife evidence and the pay paths with vocational findings. Each probability already includes survival. Do not apply mortality or shorten the horizon a second time for the same risk.
 
 ### Economic Damages Calculator
 URL: https://kweconomics.com/calculators/economic-damages
@@ -1530,6 +1557,24 @@ Model a continuing business interruption. Enter annual sales with and without th
 Subtract sales with the disruption from sales without it. Subtract costs saved, then add incremental costs counted only once. Apply the selected growth rate to the resulting annual difference.
 
 Use unadjusted revenue amounts. Continuing expenses shared by both scenarios cancel. Reconcile orders, units sold, margins and actual invoices. A loss that ends partway through a year or differs by month needs a dated schedule. Check for overlap with any loss of business value.
+
+### Pension and Retirement Loss Calculator
+URL: https://kweconomics.com/calculators/retirement-benefits
+
+Enter the employer contributions earned in the first year of work and the annual pension amounts expected at retirement. Use zero for a plan that does not apply. Combine the two only for distinct benefits.
+
+Subtract replacement contributions from original contributions and grow that gap each working year. After retirement, switch to the annual pension difference and apply only the pension adjustment. Discount each difference from midyear. A zero duration excludes that period. The rate grid varies contribution growth while holding the pension adjustment fixed.
+
+Review vesting, matching limits, service credits, retirement dates, survivor elections and plan statements. Exclude employee deferrals already counted in wages. Do not include both a pension and the contributions funding that same pension. Payment years are fixed here. Survival and plan probabilities require separate analysis.
+
+### Self-Employed Income Loss Calculator
+URL: https://kweconomics.com/calculators/self-employed-income
+
+Compare two first-year operating statements for the same business. Remove the returns attributed to capital and other owners. Enter outside replacement earnings separately.
+
+For each path subtract operating expenses and the estimated return to capital and other owners from receipts. Deduct outside earnings from the difference. Project the signed pretax gap at one growth rate and discount each year from its midpoint.
+
+Use consistent accounting periods. Normalize one-time items and exclude the subject owner’s own pay from operating costs. Include replacement labor only once. Test capital returns and the value of owner work against financial records and market pay. A business loss alone cannot establish a change in earning capacity. Avoid overlap with a lost profits or business value claim.
 
 ## Methodologies
 

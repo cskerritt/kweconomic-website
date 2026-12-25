@@ -1,6 +1,7 @@
 import { Link, useParams } from "react-router-dom";
-import { ArrowRight, ChartNoAxesCombined, BriefcaseBusiness, House, TrendingDown, Scale } from "lucide-react";
-import { calculators, type Calculator } from "@/data/calculators";
+import { ArrowRight, ChartNoAxesCombined, BriefcaseBusiness, House, TrendingDown, Scale, CalendarClock, HeartPulse, Clock, Landmark, Store } from "lucide-react";
+import type { Tool as Calculator } from "@/lib/toolkit";
+import { allCalculators as calculators } from "@/data/calculators";
 import { ORG_NAME } from "@/lib/brand";
 import { ORG_ID, ORG_URL, WEBSITE_ID, breadcrumbSchema, collectionPageSchema, graphSchema } from "@/lib/schema";
 import { usePageMeta } from "@/hooks/use-page-meta";
@@ -10,19 +11,24 @@ import SchemaOrg from "@/components/SchemaOrg";
 import NotFound from "@/pages/NotFound";
 
 const name = "Economic Damages Calculators";
-const overview = "Compare lost earnings, medical costs, household support, employment losses and lost profits. Test assumptions and see the annual calculation for each.";
+const overview = "Compare ten economic damages calculators for care plans, household services, worklife, pensions and income. Test assumptions and print a comparison exhibit.";
 const path = "/calculators";
 const symbols = { injury: Scale, sensitivity: ChartNoAxesCombined, support: House, employment: BriefcaseBusiness, profits: TrendingDown };
+
+const advancedIcons: Record<string, typeof Scale> = {
+  "life-care-plan": HeartPulse, "household-services": Clock, "worklife-expectancy": CalendarClock,
+  "retirement-benefits": Landmark, "self-employed-income": Store,
+};
 
 function MoreTools({ current }: { current?: Calculator }) {
   return (
     <nav aria-label="Economic calculators" className="grid gap-4 md:grid-cols-2">
-      {calculators.filter((c) => c.id !== current?.id).map((c) => {
-        const Icon = symbols[c.id];
+      {calculators.filter((c) => c.slug !== current?.slug).map((c) => {
+        const Icon = "id" in c ? symbols[c.id] : advancedIcons[c.slug] ?? Scale;
         return (
-          <Link key={c.slug} to={path + "/" + c.slug} className="kw-lift group flex gap-4 items-start p-5 rounded-xl border border-neutral-200 hover:border-neutral-300 hover:shadow-raised">
+          <Link key={c.slug} to={path + "/" + c.slug} className="kw-lift group flex gap-3 items-start p-4 sm:p-5 rounded-xl border border-neutral-200 hover:border-neutral-300 hover:shadow-raised">
             <Icon className="mt-1 text-amber-dark shrink-0" size={24} aria-hidden="true" />
-            <span className="grow">
+            <span className="min-w-0 grow [overflow-wrap:anywhere]">
               <span className="block text-lg text-navy font-semibold mb-1">{c.name}</span>
               <span className="block text-neutral-700">{c.question}</span>
             </span>
@@ -37,7 +43,7 @@ function MoreTools({ current }: { current?: Calculator }) {
 function ContactPanel() {
   return (
     <section className="mt-10 rounded-xl bg-neutral-50 p-6 md:flex md:items-center gap-6">
-      <div className="grow">
+      <div className="min-w-0 grow [overflow-wrap:anywhere]">
         <h2 className="font-serif text-2xl text-navy mb-2">Which assumptions need support?</h2>
         <p className="text-neutral-700">Discuss the disputed issue and deadline with an economist. Keep names and confidential records out of the initial inquiry.</p>
       </div>
@@ -47,6 +53,12 @@ function ContactPanel() {
 }
 
 function Explanation({ tool }: { tool: Calculator }) {
+  const extra = "sources" in tool ? tool.sources : tool.source ? [tool.source] : [];
+  const citations = new Map([
+    ["https://www.nationalacademies.org/read/13163/chapter/10", "Allen, Hall and Lazear (2011), Reference Guide on Estimation of Economic Damages"],
+    ["https://www.nasa.gov/wp-content/uploads/2020/11/ceh_appn.pdf#page=14", "NASA Cost Estimating Handbook, Appendix N, p. 14, midyear discounting"],
+  ]);
+  for (const [label, url] of extra) citations.set(url, label);
   return (
     <div className="mt-10 space-y-8 text-neutral-700">
       <section className="border-l-4 border-amber bg-neutral-50 rounded-r-xl p-5">
@@ -56,9 +68,13 @@ function Explanation({ tool }: { tool: Calculator }) {
       <section className="space-y-3">
         <h2 className="font-serif text-2xl text-navy">Calculation method</h2>
         <p>{tool.formula}</p>
+        {"fields" in tool ? (
+          <p>The valuation date is the beginning of the first year. Enter 4 for 4%. Calculations retain unrounded values until display. The annual table shows the original projected amounts and their values at the valuation date.</p>
+        ) : <>
         <p>The valuation date is the start of year one. For each future year <i>t</i>, the model grows the first-year difference by the annual growth rate, then discounts it from the middle of that year. Enter 4 for 4%. In the equation, this becomes 0.04.</p>
         <p className="bg-neutral-50 rounded-lg p-4 text-navy leading-loose"><strong>Present value for year t</strong> = first-year amount × (1 + growth rate)<sup>t − 1</sup> ÷ (1 + discount rate)<sup>t − 0.5</sup></p>
         <p>Add the discounted amounts to any past difference. The midyear convention approximates flows spread throughout the year. Specific payment dates can produce different results.</p>
+        </>}
       </section>
       <section>
         <h2 className="font-serif text-2xl text-navy mb-2">What to verify before relying on a figure</h2>
@@ -69,9 +85,7 @@ function Explanation({ tool }: { tool: Calculator }) {
         <h2 className="font-serif text-2xl text-navy mb-3">Related testimony and sources</h2>
         <ul className="list-disc pl-5 space-y-2">
           {tool.reading.map(([label, href]) => <li key={href}><Link className="kw-link" to={href}>{label}</Link></li>)}
-          <li><a className="kw-link" href="https://www.nationalacademies.org/read/13163/chapter/10">Allen, Hall and Lazear (2011), Reference Guide on Estimation of Economic Damages</a></li>
-          <li><a className="kw-link" href="https://www.nasa.gov/wp-content/uploads/2020/11/ceh_appn.pdf#page=14">NASA Cost Estimating Handbook, Appendix N, p. 14, midyear discounting</a></li>
-          {tool.source && <li><a href={tool.source[1]} className="kw-link">{tool.source[0]}</a></li>}
+          {[...citations].map(([href, label]) => <li key={href}><a className="kw-link" href={href} rel="noopener noreferrer">{label}</a></li>)}
         </ul>
       </section>
     </div>
@@ -97,7 +111,7 @@ export default function Calculators() {
           <p className="kw-eyebrow text-amber-dark">Economic testimony</p>
           <h1 className="font-serif text-3xl md:text-4xl text-navy mb-3">{title}</h1>
           <p className="kw-lead text-lg text-neutral-700 mb-6 max-w-3xl">{tool.answer}</p>
-          <ScenarioWorkbench key={tool.id} tool={tool} />
+          <ScenarioWorkbench key={tool.slug} tool={tool} />
           <Explanation tool={tool} />
           <ContactPanel />
           <h2 className="font-serif text-2xl text-navy mb-4 mt-10">Other calculators</h2>
@@ -114,7 +128,7 @@ export default function Calculators() {
           <MoreTools />
           <section className="mt-8">
             <h2 className="font-serif text-2xl text-navy mb-3">Comparing two scenarios</h2>
-            <p className="text-neutral-700">Start with a fictional example. Change one assumption at a time, then compare the annual amounts with the present value. Check which records support the change. Each tool runs in this browser without requiring a name, email address or file upload.</p>
+            <p className="text-neutral-700">Start with a fictional example. Select Hold as baseline, change one assumption, and compare the results side by side. Print the exhibit to retain both sets of inputs and the method. Check which records support the change. Each tool runs in this browser without requiring a name, email address or file upload.</p>
             <p className="mt-3 text-neutral-700">For help identifying the evidence behind an estimate, see <Link to="/knowledge/expert-witness-testimony-guide#testimony-topics" className="kw-link">economic testimony by issue</Link> and the <Link to="/methods" className="kw-link">economics methods library</Link>.</p>
           </section>
           <ContactPanel />

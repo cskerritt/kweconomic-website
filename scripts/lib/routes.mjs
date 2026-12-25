@@ -110,7 +110,7 @@ export async function loadRouteData(server) {
   const [
     { states }, services, { caseTypes }, { credentials }, { team }, { journeys },
     { guides }, { knowledgeGuides }, { insightPosts }, { methods }, { comparisons },
-    { whitePapers }, { ATTORNEY_STAGES }, cityIndex, geoLinks, { federalDistricts }, released, { jurisdictionTables }, { circuitCourts }, { commercialCourts }, { calculators },
+    { whitePapers }, { ATTORNEY_STAGES }, cityIndex, geoLinks, { federalDistricts }, released, { jurisdictionTables }, { circuitCourts }, { commercialCourts }, { allCalculators: calculators },
   ] = await Promise.all([
     load("/src/data/states.ts"), load("/src/data/services.ts"), load("/src/data/caseTypes.ts"),
     load("/src/data/credentials.ts"), load("/src/data/team.ts"), load("/src/data/journeys.ts"),

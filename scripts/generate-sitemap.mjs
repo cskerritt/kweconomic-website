@@ -112,7 +112,7 @@ const serviceSlugs = pillarServiceSlugs(
 const caseTypes = extractSlugs("caseTypes.ts");
 const credentials = extractSlugs("credentials.ts");
 const methods = extractSlugs("methods.ts");
-const calculators = extractSlugs("calculators.ts");
+const calculators = ["calculators.ts", "care-scenarios.ts", "income-scenarios.ts"].flatMap(extractSlugs);
 const team = extractSlugs("team.ts");
 const guides = extractSlugs("guides.ts");
 const comparisons = extractSlugs("comparisons.ts");
@@ -259,8 +259,8 @@ for (const c of data.caseTypeData.caseTypes) {
   if (c.hubDateModified) setDate(`/case-types/${c.slug}`, c.hubDateModified);
 }
 for (const p of data.insights.insightPosts) setDate(`/insights/${p.slug}`, p.dateModified ?? p.publishedDate);
-setDate("/calculators", "2026-12-24");
-for (const slug of calculators) setDate(`/calculators/${slug}`, "2026-12-24");
+setDate("/calculators", "2026-12-25");
+for (const slug of calculators) setDate(`/calculators/${slug}`, "2026-12-25");
 for (const g of data.guides.guides) setDate(`/guides/${g.slug}`, g.dateModified);
 for (const c of data.circuits.circuitCourts) setDate(`/jurisdictions/federal/circuits/${c.slug}`, c.dateModified);
 setDate("/jurisdictions/commercial-courts", data.commercial.commercialCourtsHub.dateModified);

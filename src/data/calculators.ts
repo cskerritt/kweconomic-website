@@ -1,3 +1,5 @@
+import { careScenarios } from "./care-scenarios";
+import { incomeScenarios } from "./income-scenarios";
 import type { ScenarioId } from "@/lib/economic-scenarios";
 
 export interface Calculator {
@@ -155,3 +157,5 @@ export const calculators: Calculator[] = [
 export const calculatorByArticle = new Map(
   calculators.flatMap((c) => c.reading.filter(([, href]) => href.endsWith("#worked-example")).map(([, path]) => [path.split("#")[0], c] as const)),
 );
+
+export const allCalculators = [...careScenarios, ...calculators, ...incomeScenarios];

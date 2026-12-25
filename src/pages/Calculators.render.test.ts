@@ -1,7 +1,7 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
 import { renderRoute, visibleText } from "@/test-utils/markup";
-import { calculatorByArticle, calculators } from "@/data/calculators";
+import { allCalculators, calculatorByArticle, calculators } from "@/data/calculators";
 import { calculateScenario, scenarioFields } from "@/lib/economic-scenarios";
 import Calculators from "./Calculators";
 import PillarGuide from "./templates/PillarGuide";
@@ -9,14 +9,35 @@ import MethodologyExplainer from "./templates/MethodologyExplainer";
 
 describe("economic calculators in the initial HTML", () => {
   const hub = renderRoute("/calculators", "/calculators", Calculators);
-  it("connects all five distinct topics and includes a real consultation link", () => {
-    expect(new Set(calculators.map((x) => x.slug)).size).toBe(5);
+  it("connects all ten distinct topics and includes a real consultation link", () => {
+    expect(new Set(allCalculators.map((x) => x.slug)).size).toBe(10);
     expect(new Set(calculators.map((x) => x.id)).size).toBe(5);
     expect(hub).toContain('"@type":"CollectionPage"');
     expect(hub).toContain('href="/contact"');
     expect(hub.match(/<h1\b/g)).toHaveLength(1);
-    for (const tool of calculators) expect(hub).toContain('href="/calculators/' + tool.slug + '"');
+    for (const tool of allCalculators) expect(hub).toContain('href="/calculators/' + tool.slug + '"');
   });
+
+  for (const tool of allCalculators) {
+    it(tool.slug + " offers comparisons and a complete example in the first response", () => {
+      const path = "/calculators/" + tool.slug;
+      const html = renderRoute(path, "/calculators/:slug", Calculators);
+      expect(html.match(/<h1\b/g)).toHaveLength(1);
+      expect(html).toContain('id="economic-exhibit"');
+      expect(html).toContain('"@type":"WebApplication"');
+      expect(html).not.toMatch(/<form\b|type="(email|tel|file|submit|password)"/);
+      expect(html).toContain("Hold as baseline");
+      expect(html).toContain("Print exhibit");
+      expect(html).toContain("Selected rates");
+      expect(html).toContain('href="/contact"');
+      if ("fields" in tool) {
+        expect(html.match(/<input\b/g)).toHaveLength(tool.fields.length);
+        for (const f of tool.fields) expect(html).toContain('for="amount-' + f.key + '"');
+        for (const [, url] of tool.sources) expect(html).toContain(url);
+        expect(visibleText(html)).toContain(tool.example);
+      }
+    });
+  }
 
   for (const c of calculators) {
     it(c.slug + " shows the illustrative totals, labels, rates and schedule before hydration", () => {
@@ -64,7 +85,7 @@ describe("economic calculators in the initial HTML", () => {
   });
 
   it("keeps values out of network requests, tracking, storage and links", () => {
-    for (const f of ["src/components/ScenarioWorkbench.tsx", "src/lib/economic-scenarios.ts"]) {
+    for (const f of ["src/components/ScenarioWorkbench.tsx", "src/lib/economic-scenarios.ts", "src/components/ScenarioComparison.tsx", "src/lib/toolkit.ts", "src/data/care-scenarios.ts", "src/data/income-scenarios.ts"]) {
       expect(readFileSync(f, "utf-8")).not.toMatch(/fetch\(|XMLHttpRequest|sendBeacon|analytics|gtag|sessionStorage|localStorage|indexedDB|URLSearchParams|location\.|document\.cookie|console\.|<form\b|<iframe\b/);
     }
   });

@@ -43,7 +43,7 @@ export const methods: Methodology[] = [
     name: "Present Value and Discounting",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-05",
+    dateModified: "2026-12-25",
     metaDescription: "Present value reduces future losses to one sum: personal-loss streams discounted at low-risk yields, lost-profits streams at a rate reflecting their risk.",
     summary:
       "Present value converts a projected stream of future losses into the single sum that, invested today at a stated rate, would replace those losses as they come due. The economist selects a discount rate matched to the horizon and to the kind of stream being valued, states how it interacts with the growth rate applied to the loss stream, and shows the arithmetic so the result can be reproduced.",
@@ -99,7 +99,7 @@ export const methods: Methodology[] = [
     name: "Worklife Expectancy",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-25",
     metaDescription: "Worklife expectancy is the expected years of labor force activity for a person's age, sex, education, and status, from published tables, not a retirement age.",
     summary:
       "Worklife expectancy is the number of additional years a person of a given age, sex, education, and labor force status is expected to be employed or actively seeking work over the rest of a lifetime. It sets the horizon for a lost earnings projection and is drawn from published tables built on labor force transition data rather than from an assumed retirement age.",
@@ -210,7 +210,7 @@ export const methods: Methodology[] = [
     name: "Fringe Benefits Valuation",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-25",
     metaDescription: "Fringe benefits are valued at the employer's cost from plan documents, or from published employer cost data where none exist, and added to the earnings streams.",
     summary:
       "Fringe benefits are the part of compensation paid in something other than wages: employer contributions to health insurance and retirement plans, legally required payroll contributions, paid leave, and similar items. The economist values the benefits the person actually received or would have received and adds them to the earnings projection, so that lost compensation is measured as a whole.",
@@ -271,7 +271,7 @@ export const methods: Methodology[] = [
     name: "Household Services Methodology",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-25",
     metaDescription: "Household services are valued as lost hours by task, from the household's account and time-use data, at local replacement wages, projected over life expectancy.",
     summary:
       "Household services are the unpaid work a person performs for the household: cooking, cleaning, shopping, home and yard maintenance, household management, transportation, and care of children or other family members. The economist measures the hours the person can no longer perform, or that a decedent would have performed, and values them at the cost of replacing that work with paid labor in the local market.",

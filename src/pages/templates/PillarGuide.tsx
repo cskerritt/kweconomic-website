@@ -1,3 +1,4 @@
+import CalculatorExample from "@/components/CalculatorExample";
 import { Link, useParams } from "react-router-dom";
 import { guides } from "@/data/guides";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -69,6 +70,7 @@ export default function PillarGuide() {
           </section>
         ))}
 
+        <CalculatorExample path={"/guides/" + slug} />
         {calculator && (
           <p className="mb-8 rounded-xl border border-neutral-200 p-4">
             Test your assumptions in the <Link className="kw-link" to={"/calculators/" + calculator.slug}>{calculator.title}</Link>.
