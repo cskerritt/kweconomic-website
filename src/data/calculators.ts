@@ -44,6 +44,7 @@ export const calculators: Calculator[] = [
     formula: "Multiply each pay amount by one plus its benefit rate. Subtract actual or projected post-injury compensation from compensation without the injury. The same two benefit rates apply to both periods.",
     caution: "Check wages against payroll records and benefit amounts against the actual plans. A fixed benefit percentage can misstate pension vesting or a flat insurance premium. Work capacity and the duration of any restriction require separate support.",
     reading: [
+      ["How an economist evaluates personal injury damages", "/services/personal-injury-economic-damages/process"],
       ["Union wages and fringe contributions", "/guides/how-lost-earnings-are-calculated#worked-example"],
       ["Retirement benefits", "/guides/fringe-benefits-in-a-lost-earnings-claim#worked-example"],
       ["Earnings scenarios for a child", "/guides/economic-damages-for-a-minor-plaintiff#worked-example"],
@@ -66,6 +67,7 @@ export const calculators: Calculator[] = [
     formula: "The cost grows once per year starting in year two. Each year's amount is then discounted from its midpoint. The exact net discount rate is (1 + discount rate) ÷ (1 + growth rate) − 1.",
     caution: "A single growth rate is a simplification. For medical expenses, check the service, frequency and local price first. Separate one-time purchases and replacement cycles from recurring care. Historical price indexes do not establish a future rate.",
     reading: [
+      ["Life care plan cost projection and present value", "/services/life-care-plan-cost-projection"],
       ["Medical cost sensitivity", "/methods/net-discount-rate-sensitivity#worked-example"],
       ["Present value for attorneys", "/guides/present-value-explained-for-attorneys"],
       ["Review an opposing report", "/guides/how-to-rebut-an-economic-damages-report#worked-example"],
@@ -91,6 +93,7 @@ export const calculators: Calculator[] = [
     formula: "Multiply after-tax income by one minus the personal share. Add the value of replacement services. Both components grow at the selected rate over the same period.",
     caution: "Confirm the required loss measure with counsel. Personal maintenance and personal consumption can include different expenses. Household size and composition can change over time. The example share is fictional. Do not count the same hired help in both components.",
     reading: [
+      ["Wrongful death economic loss analysis", "/services/wrongful-death-economic-loss"],
       ["Personal consumption and maintenance", "/methods/personal-consumption-tables#worked-example"],
       ["Wrongful death damages", "/guides/wrongful-death-damages-explained"],
       ["How household work is valued", "/methods/household-services-methodology"],
@@ -121,6 +124,7 @@ export const calculators: Calculator[] = [
     formula: "For each period, subtract replacement wages and benefits from the original wages and benefits. The past amount stays separate. Only future differences receive growth and discount adjustments.",
     caution: "Use pay records and plan statements to match each offset to its period. The model assumes gross compensation and a constant growth rate on the gap. Reinstatement, the duration of front pay, tax treatment and the appropriate offsets depend on the evidence and instructions.",
     reading: [
+      ["How an economist evaluates employment damages", "/services/employment-and-wage-loss-damages/process"],
       ["Reconciling back and front pay", "/methods/mitigation-and-offsets#worked-example"],
       ["Employment mitigation", "/guides/mitigation-in-employment-cases"],
       ["Front pay and reinstatement", "/guides/front-pay-vs-reinstatement"],
@@ -147,6 +151,7 @@ export const calculators: Calculator[] = [
     formula: "Subtract sales with the disruption from sales without it. Subtract costs saved, then add incremental costs counted only once. Apply the selected growth rate to the resulting annual difference.",
     caution: "Use unadjusted revenue amounts. Continuing expenses shared by both scenarios cancel. Reconcile orders, units sold, margins and actual invoices. A loss that ends partway through a year or differs by month needs a dated schedule. Check for overlap with any loss of business value.",
     reading: [
+      ["Lost profits and commercial damages analysis", "/services/lost-profits-and-commercial-damages"],
       ["Business interruption and restoration", "/methods/period-of-restoration-analysis#worked-example"],
       ["Lost profits and business value", "/compare/lost-profits-vs-diminished-business-value"],
       ["Intellectual property and royalties", "/methods/reasonable-royalty-analysis#worked-example"],

@@ -1,7 +1,8 @@
 import { Link } from "react-router-dom";
 
 // Each example isolates one assumption that can be compared on the linked tool.
-const illustrations: Record<string, [string, string, string]> = {
+type Example = [slug: string, title: string, body: string];
+const illustrations: Record<string, Example> = {
   "/guides/household-services-in-personal-injury": [
     "household-services", "Household services calculator",
     "If two hours of weekly meal preparation resume, how much of the original loss remains? Hold the original hours as a baseline, then add two hours to the work still performed.",
@@ -36,15 +37,60 @@ const illustrations: Record<string, [string, string, string]> = {
   ],
 };
 
+// Give the three services in the December comparison their examples on
+// the separate process routes so the measured pillar pages stay unchanged.
+const serviceExamples: Record<string, Example[]> = {
+  "/services/personal-injury-economic-damages/process": [
+    ["economic-damages", "Economic damages calculator",
+      "What if the worker returns at the same pay but receives fewer benefits? Hold pay constant and change the benefit rate after the injury."],
+  ],
+  "/services/lost-earnings-and-earning-capacity/process": [
+    ["worklife-expectancy", "Worklife expectancy calculator",
+      "Change the chance of labor force participation in the later years. Compare the expected years of work and the resulting earnings gap."],
+  ],
+  "/services/employment-and-wage-loss-damages/process": [
+    ["employment-damages", "Employment damages calculator",
+      "Keep the past wage gap fixed. Compare immediate reinstatement with another year at a lower salary."],
+    ["retirement-benefits", "Pension and retirement loss calculator",
+      "For a separate pension loss, compare two starting dates while keeping the annual benefit and number of payments fixed."],
+  ],
+  "/services/wrongful-death-economic-loss": [
+    ["wrongful-death-support", "Wrongful death support calculator",
+      "How much income would have remained for the household? Compare two personal spending shares using the same after-tax income."],
+  ],
+  "/services/life-care-plan-cost-projection": [
+    ["life-care-plan", "Life care plan cost calculator",
+      "Compare equipment replacement every four years with replacement every five years. Review which purchases fall within the plan period."],
+    ["discount-rate-sensitivity", "Discount rate sensitivity calculator",
+      "For a recurring annual expense, compare present values at different discount rates while holding price growth fixed."],
+  ],
+  "/services/household-services-valuation": [
+    ["household-services", "Household services calculator",
+      "If a person resumes two hours of household work each week, how much replacement help would still be needed?"],
+  ],
+  "/services/business-valuation": [
+    ["self-employed-income", "Self-employed income loss calculator",
+      "Separate income attributable to the owner’s work from the return on capital. Compare the owner’s labor income before and after an interruption."],
+  ],
+  "/services/lost-profits-and-commercial-damages": [
+    ["lost-profits", "Commercial lost profits calculator",
+      "Hold the sales shortfall constant and change the expenses avoided during an interruption. Compare the resulting profit losses."],
+  ],
+};
+
 export default function CalculatorExample({ path }: { path: string }) {
   const item = illustrations[path];
-  if (!item) return null;
-  const [slug, title, body] = item;
+  const examples = item ? [item] : serviceExamples[path];
+  if (!examples) return null;
   return (
     <section className="mb-8 rounded-xl bg-neutral-50 border-l-4 border-amber p-5">
       <h2 className="font-serif text-2xl text-navy mb-2">Test one assumption</h2>
-      <p className="mb-3 text-neutral-700">{body}</p>
-      <Link className="kw-link" to={"/calculators/" + slug}>{title}</Link>
+      {examples.map(([slug, title, body]) => (
+        <div key={slug} className="mt-5 first-of-type:mt-0">
+          <p className="mb-3 text-neutral-700">{body}</p>
+          <Link className="kw-link" to={"/calculators/" + slug}>{title}</Link>
+        </div>
+      ))}
     </section>
   );
 }

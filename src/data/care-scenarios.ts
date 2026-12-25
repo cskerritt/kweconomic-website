@@ -226,6 +226,7 @@ export const careScenarios: AdvancedTool[] = [
       ["Worklife expectancy methodology", "/methods/worklife-expectancy"],
       ["Choosing a worklife table", "/guides/how-worklife-expectancy-is-chosen"],
       ["Lost earnings and earning capacity", "/services/lost-earnings-and-earning-capacity"],
+      ["Steps in a lost earnings analysis", "/services/lost-earnings-and-earning-capacity/process"],
     ],
     sources: [
       ["Bureau of Labor Statistics, worklife and labor force activity", "https://www.bls.gov/opub/mlr/1983/10/rpt2full.pdf"],

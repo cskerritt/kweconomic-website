@@ -1,8 +1,10 @@
-import { useState, useSyncExternalStore } from "react";
+import { useEffect, useRef, useState, useSyncExternalStore } from "react";
 import { ArrowDown, RotateCcw } from "lucide-react";
 import { differenceAtCents, fieldsFor, evaluateTool, type Tool, type Estimate, type Result } from "@/lib/toolkit";
 import type { DisplayUnit } from "@/lib/advanced-tool";
 import ScenarioComparison from "@/components/ScenarioComparison";
+import { recordCalculatorAction } from "@/lib/public-metrics";
+import { createScenarioEdits } from "./scenario-edits";
 
 const dollars = new Intl.NumberFormat("en-US", { style: "currency", currency: "USD" });
 const money = (n: number) => dollars.format(Math.abs(n) < 0.005 ? 0 : n);
@@ -175,6 +177,12 @@ export default function ScenarioWorkbench({ tool }: { tool: Tool }) {
   const hydrated = useSyncExternalStore(subscribe, client, server);
   const result = evaluateTool(tool, raw);
   const customized = fields.some((f) => raw[f.key] !== defaults[f.key]);
+  // The parent keys this workbench by slug. Only a committed edit can count,
+  // never a valid example on load, comparison, reset or hydration.
+  const edits = useRef(createScenarioEdits(recordCalculatorAction));
+  useEffect(() => {
+    edits.current.rendered(customized && result.ok);
+  }, [raw, customized, result.ok]);
   const headings = [...new Set(fields.map((f) => f.group))];
   const groups = headings.map((heading) => [heading, fields.filter((f) => f.group === heading)] as const);
   return (
@@ -203,7 +211,12 @@ export default function ScenarioWorkbench({ tool }: { tool: Tool }) {
                       <input id={id} type="text" inputMode={f.unit === "years" ? "numeric" : f.min < 0 ? "text" : "decimal"}
                         className="kw-field" autoComplete="off" spellCheck={false}
                         value={raw[f.key]} aria-invalid={!!message} aria-describedby={[message && id + "-error", f.help && id + "-help"].filter(Boolean).join(" ") || undefined}
-                        onChange={(e) => setRaw({ ...raw, [f.key]: e.target.value })} />
+                        onChange={(e) => {
+                          const input = e.nativeEvent as InputEvent;
+                          const autofill = typeof CSS !== "undefined" && CSS.supports("selector(:autofill)") && e.currentTarget.matches(":autofill");
+                          edits.current.changed(input.isTrusted, input.inputType, autofill);
+                          setRaw({ ...raw, [f.key]: e.target.value });
+                        }} />
                       <div>
                       {f.help && <p id={id + "-help"} className="mt-1 text-sm text-neutral-600">{f.help}</p>}
                       {message && <p id={id + "-error"} className="mt-1 text-sm text-red-800">{message}</p>}

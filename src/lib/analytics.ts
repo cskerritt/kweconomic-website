@@ -202,7 +202,8 @@ export function trackPageView(path: string): void {
   if (!window.gtag) return;
   window.gtag("event", "page_view", {
     page_path: path,
-    page_location: window.location.href,
+    // Keep query strings and fragments out of the explicit GA4 page location.
+    page_location: window.location.href.split(/[?#]/, 1)[0],
     page_title: document.title,
   });
 }

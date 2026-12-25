@@ -79,7 +79,7 @@ export function buildPrivacySections(flags: PrivacyFlags): LegalSection[] {
   const cookiesTurnstile = flags.turnstile
     ? `Cloudflare Turnstile loads on pages with forms to block automated spam. Cloudflare receives your IP address and browser signals to tell people from automated traffic, and it may set its own strictly necessary cookies or browser storage to do so.`
     : null;
-  const choices = `We do not load analytics for browsers that send a Global Privacy Control (GPC) or Do Not Track (DNT) signal. These signals also turn off calculator counts.
+  const choices = `We do not load analytics for browsers that send a Global Privacy Control (GPC) or Do Not Track (DNT) signal. These signals also turn off calculator counts. The same choices apply to all these first-party counts.
 
 You can turn analytics off for this browser with the control below. The choice is stored in your browser and is forgotten if you clear the site's storage. If storage is blocked, your choice lasts until you reload or leave the site.
 
@@ -113,7 +113,7 @@ When you submit a form, we store the IP address and browser user-agent with that
       content: [
         `The site itself sets no cookies.`,
         cookiesAnalytics,
-        `We count calculator page views and the contact or consultation requests that follow them. Your browser sends our site the calculator name when you open a calculator. If you go directly to our contact or consultation pages in the same tab, it can send that name again with your first request. This link lasts up to 30 minutes and ends when you reload, visit an unrelated page or submit successfully. The counts are grouped by calculator and time period. They exclude calculator inputs, results and contact details. The counter uses no cookies or visitor identifiers. You can turn it off below.`,
+        `We count calculator page views, first edits and the first valid customized result. We also count service page views, contact, fee schedule, phone and email clicks, and starts and accepted requests on our public contact and consultation pages. Your browser can send the calculator name or a service category with a request made in the same tab. We separate direct visits from those that pass through a service page. This link lasts up to 30 minutes and ends when you reload, visit an unrelated page or submit successfully. Counts are grouped by source and time period. They exclude calculator inputs, results and contact details. The counter uses no cookies or visitor identifiers. You can turn it off below.`,
         `The site uses your browser's local storage for two things: a flag remembering that you unlocked a white paper, which holds no identifier, and your analytics opt-out preference if you set one. For the length of a browsing session it also keeps the scroll position of each page you leave, so a reload or the Back button returns you to the same place. None of this is sent to us.`,
         cookiesTurnstile,
         `This site has no advertising pixels, no session recording, and no cross-site tracking.`,

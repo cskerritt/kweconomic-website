@@ -76,6 +76,10 @@ function ReportContentsCard() {
           </li>
         ))}
       </ul>
+      <p className="mt-5 text-sm text-neutral-700">
+        Compare two sets of assumptions and print an example with our{" "}
+        <Link to="/calculators" className="kw-link font-semibold">economic damages calculators</Link>.
+      </p>
       <div className="border-t border-neutral-200 mt-5 pt-4 flex items-center justify-between text-xs">
         <span className="text-neutral-600">Same schedules in every venue, plaintiff or defense.</span>
         <Link to="/methods" className="kw-label text-amber-dark hover:underline">

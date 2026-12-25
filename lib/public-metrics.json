@@ -1,0 +1,15 @@
+{
+  "origin": "https://kweconomics.com",
+  "tools": [
+    "economic-damages",
+    "discount-rate-sensitivity",
+    "wrongful-death-support",
+    "employment-damages",
+    "lost-profits",
+    "life-care-plan",
+    "household-services",
+    "worklife-expectancy",
+    "retirement-benefits",
+    "self-employed-income"
+  ]
+}

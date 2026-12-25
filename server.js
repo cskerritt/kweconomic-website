@@ -1,3 +1,4 @@
+import { publicCounts, publicEvent } from "./lib/public-metrics.server.mjs";
 import { createServer } from "http";
 import { readFileSync, existsSync, statSync, appendFileSync, mkdirSync } from "fs";
 import { join, dirname, extname } from "path";
@@ -449,6 +450,11 @@ export async function requestHandler(req, res) {
     return;
   }
 
+  // Empty, same-origin engagement counters. Successes are server-only.
+  if (url.pathname === "/api/public-metrics") {
+    return publicEvent(req, res, url, SECURITY_HEADERS);
+  }
+
   // Handle CORS preflight for API routes
   if (req.method === "OPTIONS" && url.pathname.startsWith("/api/")) {
     res.writeHead(204, API_CORS_HEADERS);
@@ -526,6 +532,8 @@ export async function requestHandler(req, res) {
       await persistRawSubmission(submissionId, apiRoute.type, data, { forwarded: true });
       res.writeHead(200, API_CORS_HEADERS);
       res.end(JSON.stringify({ success: true }));
+      // Never count rejected, quarantined or replayed delivery callbacks.
+      publicCounts.accepted(apiRoute.type, req.headers);
       // Only accepted requests reach here. Quarantine deliberately has the
       // same HTTP response. Never attach the source to the lead or email.
       if (apiRoute.type === "consultation" || apiRoute.type === "contact") {
@@ -660,6 +668,7 @@ const server = createServer(requestHandler);
 // unaffected.
 if (!process.env.VITEST) {
   server.listen(PORT, () => {
+    publicCounts.start();
     calculatorCounts.start();
     console.log(`${ORG_NAME} server running on port ${PORT}`);
     console.log(
@@ -695,6 +704,7 @@ if (!process.env.VITEST) {
   const shutdown = (signal) => {
     console.log(`${signal} received, shutting down gracefully`);
     server.close(() => {
+      publicCounts.stop();
       calculatorCounts.stop();
       process.exit(0);
     });

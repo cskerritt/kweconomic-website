@@ -1,5 +1,6 @@
 import { useParams, Navigate, Link } from "react-router-dom";
 import SchemaOrg from "@/components/SchemaOrg";
+import CalculatorExample from "@/components/CalculatorExample";
 import { graphSchema, organizationSchema, serviceSchema, breadcrumbSchema, faqPageSchema, ORG_URL } from "@/lib/schema";
 import { getServiceBySlug, isPillarService } from "@/data/services";
 import { caseTypes, getCaseType, nationalCaseTypesForService } from "@/data/caseTypes";
@@ -230,6 +231,8 @@ export default function ServicePillar() {
                 )}
               </section>
             )}
+
+            <CalculatorExample path={`/services/${service.slug}`} />
 
             {/* Case Types */}
             <section>
