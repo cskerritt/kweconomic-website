@@ -83,8 +83,7 @@ export default function Privacy({ flags = PRIVACY_BUILD_FLAGS }: { flags?: Priva
                       {para.trim()}
                     </p>
                   ))}
-                  {/* The opt-out control exists only in a build that loads analytics. */}
-                  {sec.heading === PRIVACY_CHOICES_HEADING && flags.analytics && <AnalyticsOptOut />}
+                  {sec.heading === PRIVACY_CHOICES_HEADING && <AnalyticsOptOut />}
                 </div>
               </div>
             ))}

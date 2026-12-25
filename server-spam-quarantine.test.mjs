@@ -43,6 +43,8 @@ if (!existsSync(distIndex)) {
 }
 
 const { requestHandler, saveSubmission } = await import("./server.js");
+const { calculatorCounts } = await import("./lib/calculator-counts.server.mjs");
+const counter = vi.spyOn(calculatorCounts, "record").mockImplementation(() => {});
 const rawSubs = await import("./lib/raw-submissions.server.mjs");
 const { sendLeadEmail } = await import("./lib/lead-mailer.server.mjs");
 
@@ -72,7 +74,7 @@ async function post(path, body) {
   ipCounter += 1;
   const res = await fetch(`${baseOrigin}${path}`, {
     method: "POST",
-    headers: { "Content-Type": "application/json", "x-forwarded-for": `198.51.100.${ipCounter}` },
+    headers: { "Content-Type": "application/json", origin: "https://kweconomics.com", "x-kw-calculator": "life-care-plan", "x-forwarded-for": `198.51.100.${ipCounter}` },
     body: JSON.stringify(body),
   });
   const text = await res.text();
@@ -82,6 +84,24 @@ async function post(path, body) {
 const CONTACT_PHONE = "555-123-4567";
 
 describe("server anti-spam quarantine branch", () => {
+  it("counts an empty same-site view without touching forms and provides no public read path", async () => {
+    const url = baseOrigin + "/api/calculator-view";
+    const headers = { origin: "https://kweconomics.com", "x-kw-calculator": "lost-profits" };
+    expect((await fetch(url, { method: "POST", headers })).status).toBe(204);
+    await fetch(url, { method: "POST", headers, body: "ignored" });
+    await fetch(url + "?ignored", { method: "POST", headers });
+    expect((await fetch(url)).status).toBe(405);
+    expect((await fetch(url, { method: "OPTIONS" })).headers.get("access-control-allow-origin")).toBeNull();
+    expect(counter).toHaveBeenCalledExactlyOnceWith("view", "lost-profits");
+    expect(rawSubs.insertRawSubmission).not.toHaveBeenCalled();
+    expect(sendLeadEmail).not.toHaveBeenCalled();
+  });
+
+  it("does not count invalid forms", async () => {
+    expect((await post("/api/consultation", {})).status).toBe(400);
+    expect(counter).not.toHaveBeenCalled();
+  });
+
   it("quarantines a filled-honeypot contact: 200, stored with _spam, no side effects", async () => {
     const { status, body } = await post("/api/contact", {
       name: "Real Looking Name",
@@ -104,6 +124,7 @@ describe("server anti-spam quarantine branch", () => {
     // can never leave a quarantined row in a replayable forwarded=false state)
     expect(inserted.forwarded).toBe(true);
 
+    expect(counter).not.toHaveBeenCalled();
     expect(sendLeadEmail).not.toHaveBeenCalled();
   });
 
@@ -123,6 +144,7 @@ describe("server anti-spam quarantine branch", () => {
     expect(inserted.payload._spam.reasons.length).toBeGreaterThanOrEqual(2);
     expect(inserted.payload._spam.reasons).toContain("name-consonant-run");
     expect(inserted.forwarded).toBe(true);
+    expect(counter).not.toHaveBeenCalled();
     expect(sendLeadEmail).not.toHaveBeenCalled();
   });
 
@@ -138,6 +160,7 @@ describe("server anti-spam quarantine branch", () => {
     expect(status).toBe(200);
     const inserted = rawSubs.insertRawSubmission.mock.calls[0][0];
     expect(inserted.payload._spam).toBeUndefined();
+    expect(counter).toHaveBeenCalledExactlyOnceWith("contact", "life-care-plan");
     expect(inserted.forwarded).toBe(true); // the email is the delivery; nothing replays
     expect(sendLeadEmail).toHaveBeenCalledTimes(1);
     expect(sendLeadEmail.mock.calls[0][0]).toBe("contact");
@@ -153,6 +176,9 @@ describe("server anti-spam quarantine branch", () => {
     expect(status).toBe(200);
     const inserted = rawSubs.insertRawSubmission.mock.calls[0][0];
     expect(inserted.type).toBe("consultation");
+    expect(counter).toHaveBeenCalledExactlyOnceWith("consultation", "life-care-plan");
+    expect(JSON.stringify(inserted)).not.toContain("life-care-plan");
+    expect(JSON.stringify(sendLeadEmail.mock.calls)).not.toContain("life-care-plan");
     expect(inserted.payload._spam).toBeUndefined();
     expect(sendLeadEmail).toHaveBeenCalledTimes(1);
     expect(sendLeadEmail.mock.calls[0][0]).toBe("consultation");
@@ -170,6 +196,7 @@ describe("server anti-spam quarantine branch", () => {
     expect(status).toBe(200);
     const inserted = rawSubs.insertRawSubmission.mock.calls[0][0];
     expect(inserted.payload._spam.reasons).toEqual(["honeypot"]);
+    expect(counter).not.toHaveBeenCalled();
     expect(sendLeadEmail).not.toHaveBeenCalled();
   });
 });

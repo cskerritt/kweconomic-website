@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { markFormReady } from "@/lib/form-ready";
+import { calculatorAttribution } from "@/lib/calculator-attribution";
 import { Link } from "react-router-dom";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { Phone, Mail, MapPin, Clock } from "lucide-react";
@@ -67,15 +68,19 @@ export default function Contact() {
     }
     setStatus("sending");
     try {
+      const attribution = calculatorAttribution();
       const res = await fetch("/api/contact", {
         method: "POST",
+        mode: "same-origin",
         headers: {
           "Content-Type": "application/json",
           Accept: "application/json",
+          ...attribution.headers,
         },
         body: JSON.stringify(data),
       });
       if (res.ok) {
+        attribution.complete();
         setStatus("sent");
         form.reset();
       } else {

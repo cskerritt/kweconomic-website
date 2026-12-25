@@ -1,5 +1,6 @@
 import { useState } from "react";
 import { markFormReady } from "@/lib/form-ready";
+import { calculatorAttribution } from "@/lib/calculator-attribution";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { Phone, Mail, MapPin, Clock, CheckCircle } from "lucide-react";
 import { isEmail, isPhone } from "@/lib/validation";
@@ -105,12 +106,19 @@ export default function ScheduleConsultation() {
     }
     setStatus("sending");
     try {
+      const attribution = calculatorAttribution();
       const res = await fetch("/api/consultation", {
         method: "POST",
-        headers: { "Content-Type": "application/json", Accept: "application/json" },
+        mode: "same-origin",
+        headers: {
+          "Content-Type": "application/json",
+          Accept: "application/json",
+          ...attribution.headers,
+        },
         body: JSON.stringify(data),
       });
       if (res.ok) {
+        attribution.complete();
         setStatus("sent");
         form.reset();
       } else {
