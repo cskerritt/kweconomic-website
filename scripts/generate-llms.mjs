@@ -144,7 +144,7 @@ async function main() {
     { caseTypes, caseTypeSectionHeadings },
     { credentials },
     { methods },
-    { calculators },
+    { allCalculators: calculators },
     { guides },
     { comparisons },
     { states },
@@ -480,7 +480,7 @@ async function main() {
 
   h2("Economic damages calculators");
   p(`URL: ${SITE}/calculators`);
-  p("The interactive examples use fictional assumptions, annual growth and midyear discounting.");
+  p("Compare fictional scenarios and print a side-by-side exhibit. Recurring flows use midyear discounting. Dated care purchases use the beginning of the purchase year.");
   for (const c of calculators) {
     h3(c.title);
     p(`URL: ${SITE}/calculators/${c.slug}`);

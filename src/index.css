@@ -392,3 +392,19 @@
     .kw-exhibit:is(:hover, :focus-within) .kw-exhibit-art img { transform: scale(1.025); }
   }
 }
+
+/* Isolate a requested comparison while preserving the normal print layout on all other pages. */
+@media print {
+  body:has(#economic-exhibit) *:not(:has(#economic-exhibit), #economic-exhibit, #economic-exhibit *) { display: none !important; }
+  body:has(#economic-exhibit) :has(#economic-exhibit) {
+    margin: 0 !important; padding: 0 !important; border: none !important; box-shadow: none !important;
+    display: block !important; max-width: none !important; min-height: 0 !important; background: white !important;
+  }
+  #economic-exhibit { color: black; print-color-adjust: exact; }
+  #economic-exhibit p, #economic-exhibit .text-sm { font-size: 10pt; line-height: 1.3; }
+  #economic-exhibit h2 { font-size: 16pt; }
+  #exhibit-inputs > div { padding-block: 0.18rem; grid-template-columns: 1.6fr 1fr 1fr; }
+  #exhibit-inputs .text-xs { font-size: 8pt; line-height: 1.12; }
+  #economic-exhibit .mt-5, #economic-exhibit .mt-3 { margin-top: 0.45rem; }
+  #economic-exhibit .my-4 { margin-block: 0.4rem; }
+}

@@ -6,6 +6,7 @@ import { getGuideBySlug } from "@/data/knowledge";
 import NextSteps from "@/components/NextSteps";
 import AuthorByline from "@/components/AuthorByline";
 import FAQBlock from "@/components/FAQBlock";
+import TestimonyReview from "@/components/TestimonyReview";
 import TestimonyTopics from "@/components/TestimonyTopics";
 import SourcesBlock from "@/components/SourcesBlock";
 import { renderTextWithLinks } from "@/lib/richtext";
@@ -151,10 +152,12 @@ export default function KnowledgeArticle() {
               {guide.testimonyGroups && (
                 <>
                   <p className="mb-6 text-neutral-700">
-                    <Link className="kw-link" to="/calculators">Try the five economic damages calculators</Link>{" "}
-                    to compare a change in wages, household support, costs or profit with its effect on present value.
+                    <Link className="kw-link" to="/calculators">Compare economic damages scenarios</Link>{" "}
+                    with ten interactive tools, or{" "}
+                    <a href="#testimony-review" className="kw-link">prepare for disclosure, deposition and rebuttal</a> by checking the evidence behind an assumption.
                   </p>
                   <TestimonyTopics groups={guide.testimonyGroups} />
+                  <TestimonyReview />
                 </>
               )}
 
