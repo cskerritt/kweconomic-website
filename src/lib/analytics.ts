@@ -56,8 +56,26 @@ export function hasPrivacySignal(): boolean {
   return false;
 }
 
-/** True when this browser has stored the analytics opt-out. False on any storage error. */
+// If storage is blocked the preference must still apply to the current document.
+let optedOutInMemory = false;
+const optOutListeners = new Set<() => void>();
+
+/** Drop in-flight attribution immediately on opt-out here or in another tab. */
+export function onAnalyticsOptOut(clear: () => void): () => void {
+  function onStorage(event: StorageEvent) {
+    if (event.key === ANALYTICS_OPT_OUT_KEY && event.newValue === "1") clear();
+  }
+  optOutListeners.add(clear);
+  window.addEventListener("storage", onStorage);
+  return () => {
+    optOutListeners.delete(clear);
+    window.removeEventListener("storage", onStorage);
+  };
+}
+
+/** True for a stored opt-out or a choice made while storage was blocked. */
 export function isAnalyticsOptedOut(): boolean {
+  if (optedOutInMemory) return true;
   try {
     return typeof localStorage !== "undefined" && localStorage.getItem(ANALYTICS_OPT_OUT_KEY) === "1";
   } catch {
@@ -95,9 +113,11 @@ export function setAnalyticsOptOut(optOut: boolean): void {
   try {
     if (optOut) localStorage.setItem(ANALYTICS_OPT_OUT_KEY, "1");
     else localStorage.removeItem(ANALYTICS_OPT_OUT_KEY);
+    optedOutInMemory = false;
   } catch {
-    // Storage blocked (private mode, cookie settings): the in-page flag below still applies to this visit.
+    optedOutInMemory = optOut;
   }
+  if (optOut) for (const clear of optOutListeners) clear();
   setGaDisabled(optOut);
   if (optOut) expireGaCookies();
 }

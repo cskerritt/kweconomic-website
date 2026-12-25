@@ -1,6 +1,7 @@
 import { Routes, Route, useLocation, useNavigationType } from "react-router-dom";
 import { lazy, Suspense, useEffect, type ReactNode } from "react";
-import { initAnalytics, trackPageView } from "@/lib/analytics";
+import { initAnalytics, onAnalyticsOptOut, trackPageView } from "@/lib/analytics";
+import { clearCalculatorAttribution, trackCalculatorRoute } from "@/lib/calculator-attribution";
 import Loading from "@/components/Loading";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -249,8 +250,10 @@ function AnalyticsTracker() {
   const { pathname } = useLocation();
   useEffect(() => {
     initAnalytics();
+    return onAnalyticsOptOut(clearCalculatorAttribution);
   }, []);
   useEffect(() => {
+    trackCalculatorRoute(pathname);
     trackPageView(pathname);
   }, [pathname]);
   return null;

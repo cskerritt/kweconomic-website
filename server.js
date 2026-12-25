@@ -7,6 +7,7 @@ import { randomUUID } from "node:crypto";
 import { validateRoute } from "./validation.server.mjs";
 import { verifyTurnstile, turnstileStartupState } from "./turnstile.server.mjs";
 import * as rawSubs from "./lib/raw-submissions.server.mjs";
+import { calculatorCounts, calculatorSource } from "./lib/calculator-counts.server.mjs";
 import { checkSpam } from "./lib/spam-heuristics.server.mjs";
 import { sendLeadEmail, DEFAULT_LEAD_RECIPIENTS } from "./lib/lead-mailer.server.mjs";
 import { SUBMISSIONS_FILE, resolveMode, scheduleRetention } from "./lib/submission-retention.server.mjs";
@@ -434,6 +435,20 @@ export async function requestHandler(req, res) {
     }
   }
 
+  // Write-only first-party counter. No form parsing, tracking identifiers,
+  // cross-origin preflight, submission rate bucket or public reporting endpoint.
+  if (url.pathname === "/api/calculator-view") {
+    if (req.method === "POST" && !url.search && !req.headers["transfer-encoding"] &&
+        (!req.headers["content-length"] || req.headers["content-length"] === "0")) {
+      calculatorCounts.record("view", calculatorSource(req.headers));
+    }
+    res.writeHead(req.method === "POST" ? 204 : 405, {
+      Allow: "POST", "Cache-Control": "no-store", "X-Robots-Tag": "noindex", ...SECURITY_HEADERS,
+    });
+    res.end();
+    return;
+  }
+
   // Handle CORS preflight for API routes
   if (req.method === "OPTIONS" && url.pathname.startsWith("/api/")) {
     res.writeHead(204, API_CORS_HEADERS);
@@ -511,6 +526,11 @@ export async function requestHandler(req, res) {
       await persistRawSubmission(submissionId, apiRoute.type, data, { forwarded: true });
       res.writeHead(200, API_CORS_HEADERS);
       res.end(JSON.stringify({ success: true }));
+      // Only accepted requests reach here. Quarantine deliberately has the
+      // same HTTP response. Never attach the source to the lead or email.
+      if (apiRoute.type === "consultation" || apiRoute.type === "contact") {
+        calculatorCounts.record(apiRoute.type, calculatorSource(req.headers));
+      }
       queueLeadEmail(apiRoute.type, data);
       return;
     } catch (err) {
@@ -640,6 +660,7 @@ const server = createServer(requestHandler);
 // unaffected.
 if (!process.env.VITEST) {
   server.listen(PORT, () => {
+    calculatorCounts.start();
     console.log(`${ORG_NAME} server running on port ${PORT}`);
     console.log(
       CANONICAL_HOST
@@ -673,7 +694,10 @@ if (!process.env.VITEST) {
   // new connections and let in-flight requests finish before exiting.
   const shutdown = (signal) => {
     console.log(`${signal} received, shutting down gracefully`);
-    server.close(() => process.exit(0));
+    server.close(() => {
+      calculatorCounts.stop();
+      process.exit(0);
+    });
     // Failsafe if connections don't drain promptly.
     setTimeout(() => process.exit(0), 10_000).unref?.();
   };

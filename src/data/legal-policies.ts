@@ -40,7 +40,7 @@ const PHONE_DISPLAY = ORG_PHONE_DISPLAY;
 // print them as machine-readable <time> so a crawler can read them either way.
 export const PRIVACY_EFFECTIVE_DATE: EffectiveDate = { iso: "2025-01-01", label: "January 1, 2025" };
 /** When the privacy policy text last changed (printed under the effective date). */
-export const PRIVACY_LAST_REVISED: EffectiveDate = { iso: "2026-09-18", label: "September 18, 2026" };
+export const PRIVACY_LAST_REVISED: EffectiveDate = { iso: "2026-12-25", label: "December 25, 2026" };
 export const TERMS_EFFECTIVE_DATE: EffectiveDate = { iso: "2025-01-01", label: "January 1, 2025" };
 
 /** The paragraph /privacy opens with, before the sections. */
@@ -79,13 +79,9 @@ export function buildPrivacySections(flags: PrivacyFlags): LegalSection[] {
   const cookiesTurnstile = flags.turnstile
     ? `Cloudflare Turnstile loads on pages with forms to block automated spam. Cloudflare receives your IP address and browser signals to tell people from automated traffic, and it may set its own strictly necessary cookies or browser storage to do so.`
     : null;
-  const choices = flags.analytics
-    ? `We do not load analytics for browsers that send a Global Privacy Control (GPC) or Do Not Track (DNT) signal. No action is needed beyond turning the signal on in your browser.
+  const choices = `We do not load analytics for browsers that send a Global Privacy Control (GPC) or Do Not Track (DNT) signal. These signals also turn off calculator counts.
 
-You can also turn analytics off for this browser with the control below. The choice is stored in your browser, so it applies to this browser only and is forgotten if you clear the site's storage.
-
-You can configure your browser to refuse or delete cookies. This site works the same without them.`
-    : `We do not track visitors across sites, so Global Privacy Control (GPC) and Do Not Track (DNT) signals do not change how the site behaves; if analytics is later enabled it is not loaded for browsers sending them.
+You can turn analytics off for this browser with the control below. The choice is stored in your browser and is forgotten if you clear the site's storage. If storage is blocked, your choice lasts until you reload or leave the site.
 
 You can configure your browser to refuse or delete cookies. This site works the same without them.`;
   // Providers are named only when they are live. The optional Supabase copy of
@@ -117,6 +113,7 @@ When you submit a form, we store the IP address and browser user-agent with that
       content: [
         `The site itself sets no cookies.`,
         cookiesAnalytics,
+        `We count calculator page views and the contact or consultation requests that follow them. Your browser sends our site the calculator name when you open a calculator. If you go directly to our contact or consultation pages in the same tab, it can send that name again with your first request. This link lasts up to 30 minutes and ends when you reload, visit an unrelated page or submit successfully. The counts are grouped by calculator and time period. They exclude calculator inputs, results and contact details. The counter uses no cookies or visitor identifiers. You can turn it off below.`,
         `The site uses your browser's local storage for two things: a flag remembering that you unlocked a white paper, which holds no identifier, and your analytics opt-out preference if you set one. For the length of a browsing session it also keeps the scroll position of each page you leave, so a reload or the Back button returns you to the same place. None of this is sent to us.`,
         cookiesTurnstile,
         `This site has no advertising pixels, no session recording, and no cross-site tracking.`,

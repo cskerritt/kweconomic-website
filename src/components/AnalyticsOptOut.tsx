@@ -23,7 +23,7 @@ const getServerSnapshot = () => "";
 
 /**
  * The analytics opt-out control in the privacy policy's "Your Choices" section.
- * Privacy.tsx renders it only when the build has Google Analytics configured.
+ * Applies to first-party counts and, when enabled, Google Analytics.
  */
 export default function AnalyticsOptOut() {
   const snapshot = useSyncExternalStore(subscribe, getSnapshot, getServerSnapshot);

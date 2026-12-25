@@ -45,15 +45,13 @@ describe("privacy policy: build-conditional statements", () => {
     for (const s of privacySections) expect(visibleText(html)).toContain(s.heading);
   });
 
-  it("with analytics not configured: says no analytics or advertising cookies, names no Google cookie, and shows no opt-out control", () => {
+  it("with analytics not configured: says no analytics or advertising cookies, names no Google cookie, and still offers the first-party opt-out", () => {
     const html = render(OFF);
     const text = visibleText(html);
     expect(text).toContain("This site does not currently use analytics or advertising cookies.");
-    expect(text).toContain(
-      "We do not track visitors across sites, so Global Privacy Control (GPC) and Do Not Track (DNT) signals do not change how the site behaves; if analytics is later enabled it is not loaded for browsers sending them.",
-    );
+    expect(text).toContain("These signals also turn off calculator counts.");
     expect(text).not.toMatch(/Google Analytics|_ga\b|website analytics \(Google\)/);
-    expect(html).not.toContain("<button");
+    expect(html).toContain("Turn analytics off for this browser");
   });
 
   it("with analytics configured: describes the GA4 cookies, the switched-off advertising features, GPC / DNT, and renders the opt-out control", () => {
@@ -89,7 +87,7 @@ describe("privacy policy: substance that holds in every build", () => {
   it("prints the effective date and the last revised date", () => {
     const html = render(OFF);
     expect(html).toMatch(/Effective Date: <time dateTime="2025-01-01">January 1, 2025<\/time>/i);
-    expect(html).toMatch(/Last revised: <time dateTime="2026-09-18">September 18, 2026<\/time>/i);
+    expect(html).toMatch(/Last revised: <time dateTime="2026-12-25">December 25, 2026<\/time>/i);
   });
 
   it("carries every required section, in order", () => {
@@ -130,6 +128,9 @@ describe("privacy policy: substance that holds in every build", () => {
       const text = allText(flags);
       expect(text).toContain("we store the IP address and browser user-agent with that submission for spam and abuse prevention");
       expect(text).toContain("The site itself sets no cookies.");
+      expect(text).toContain("The counter uses no cookies or visitor identifiers.");
+      expect(text).toContain("They exclude calculator inputs, results and contact details.");
+      expect(text).toContain("This link lasts up to 30 minutes");
       expect(text).toContain("a flag remembering that you unlocked a white paper, which holds no identifier");
       expect(text).toContain("no advertising pixels, no session recording, and no cross-site tracking");
       expect(text).toContain("We do not sell personal information, and we do not share it for cross-context behavioral advertising.");
