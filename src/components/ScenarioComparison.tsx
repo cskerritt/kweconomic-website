@@ -63,19 +63,30 @@ export default function ScenarioComparison({ tool, raw, pinned, setPinned, resul
               <p className="text-sm mb-3">Active years without and after the event · A {format(other.steps[0].value, "number")} and {format(other.steps[1].value, "number")} · B {format(result.steps[0].value, "number")} and {format(result.steps[1].value, "number")}</p>
             )}
             {pinned && !changed.length && <p className="mb-4 text-neutral-700 print:hidden">Baseline held. Change an input above to see the difference.</p>}
-            <div className="rounded-xl border border-neutral-200" id="exhibit-inputs">
-              <div className="grid grid-cols-[1.2fr_1fr_1fr] gap-2 px-3 py-2 bg-neutral-50 text-sm font-semibold rounded-t-xl">
-                <span>Assumption</span><span className="text-right">{first}</span><span className="text-right">{second}</span>
-              </div>
-              {fields.map((f) => {
-                const differs = changed.includes(f);
-                return (
-                  <div key={f.key} className={(all || differs || !changed.length && f.key === "discount" ? "grid" : "hidden print:grid") + " grid-cols-[1.2fr_1fr_1fr] gap-2 px-3 py-2 text-sm border-t border-neutral-200 break-inside-avoid [overflow-wrap:anywhere]"}>
-                    <div><span className="block text-xs text-neutral-600">{f.group}</span>{f.label}</div>
-                    {[current, raw].map((v,i) => <span key={i} className="text-right tabular-nums">{format(Number(v[f.key]), f.unit)}</span>)}
-                  </div>
-                );
-              })}
+            <div className="rounded-xl border border-neutral-200">
+              <table id="exhibit-inputs" className="w-full table-fixed text-right text-xs sm:text-sm print:text-sm [overflow-wrap:anywhere]">
+                <caption className="sr-only">Assumptions used to calculate each scenario</caption>
+                <thead className="bg-neutral-50">
+                  <tr>
+                    <th scope="col" className="w-[38%] px-1 py-2 text-left font-semibold sm:px-3 print:w-[44%] print:py-1">Assumption</th>
+                    <th scope="col" className="px-1 py-2 font-semibold sm:px-3 print:py-1">{first}</th>
+                    <th scope="col" className="px-1 py-2 font-semibold sm:px-3 print:py-1">{second}</th>
+                  </tr>
+                </thead>
+                <tbody>
+                  {fields.map((f) => {
+                    const visible = all || changed.includes(f) || (!changed.length && f.key === "discount");
+                    return (
+                      <tr key={f.key} className={(visible ? "" : "hidden print:table-row ") + "border-t border-neutral-200 break-inside-avoid"}>
+                        <th scope="row" className="px-1 py-2 text-left font-normal sm:px-3 print:py-[0.18rem]">
+                          <span className="block text-xs text-neutral-600">{f.group}</span>{f.label}
+                        </th>
+                        {[current, raw].map((v,i) => <td key={i} className="px-1 py-2 tabular-nums sm:px-3 print:py-[0.18rem]">{format(Number(v[f.key]), f.unit)}</td>)}
+                      </tr>
+                    );
+                  })}
+                </tbody>
+              </table>
             </div>
             <div className="hidden print:block mt-5">
               <h3 className="font-semibold">Calculation method</h3>

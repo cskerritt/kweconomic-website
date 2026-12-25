@@ -64,8 +64,17 @@ export interface ServiceHandoff {
 export interface PillarContent {
   /** Meta description of the pillar page (140-160 characters, states the offer and the audience). */
   metaDescription: string;
-  /** ISO date of the last copy revision; rendered in the byline and the Service JSON-LD. */
+  /** Revision date for the service material shared with related templates. */
   dateModified: string;
+  /** A worked example on the national page only. Never stamp the regional or transaction pages with this date. */
+  nationalExample?: {
+    revised: string;
+    question: string;
+    answer: string;
+    illustration: string;
+    records: string;
+    extraSources?: Source[];
+  };
   /** Hand-authored, service-specific questions attorneys ask (never templated from the short name). */
   faqs: Faq[];
   /** Guides, methods, and comparisons that support the service (hrefs must resolve to existing slugs). */
@@ -80,6 +89,12 @@ export interface PillarContent {
 
 /** A pillar service with its page content. */
 export type PillarService = Service & PillarContent;
+
+/** The national page changes when either the shared content or its example changes. */
+export function nationalServiceDate(service: PillarService): string {
+  const revision = service.nationalExample?.revised;
+  return revision && revision > service.dateModified ? revision : service.dateModified;
+}
 
 /** Any entry in the taxonomy: pillars carry the page content, cross-sells do not. */
 export type ServiceEntry = Service & Partial<PillarContent>;
@@ -297,6 +312,13 @@ export const services: ServiceEntry[] = [
     ],
     metaDescription: "Wrongful death economic loss analysis for plaintiff and defense counsel nationwide: net lost earnings, personal consumption, household services, and support.",
     dateModified: "2026-09-02",
+    nationalExample: {
+      revised: "2026-12-25",
+      question: "Can you add lost support to the same lost earnings?",
+      answer: "Adding both in full would count some income twice. Trace how much of the earnings would have supported the household. Ask counsel which measure applies before combining any loss schedules.",
+      illustration: "Suppose all take-home pay left after the earner’s personal spending went to the household. A personal share of 20% leaves 80% for support. A share of 25% leaves 75%. The difference is five percentage points of take-home pay. Neither share is a benchmark.",
+      records: "Compare pay records, household spending and the dates dependents were expected to leave home. Separate shared costs, such as rent, from spending that would have ended at death.",
+    },
     faqs: [
       {
         question: "Which losses does a wrongful death economic analysis measure?",
@@ -569,6 +591,13 @@ export const services: ServiceEntry[] = [
     ],
     metaDescription: "Household services valuation for plaintiff and defense counsel nationwide: replacement cost of the household work an injured or deceased person no longer does.",
     dateModified: "2026-09-02",
+    nationalExample: {
+      revised: "2026-12-25",
+      question: "Does the care plan already cover the missing household work?",
+      answer: "Compare tasks and hours for the same dates. If a care plan already prices a specific task, count those hours once across both schedules. A general reference to home care alone does not establish overlap.",
+      illustration: "Someone who prepared meals for eight hours a week can still manage three. The gap is five hours. If a care plan already covers two of those hours each week for 26 weeks, the separate household schedule adds three hours a week for that period, or 78 hours.",
+      records: "Match the household’s account of who cooked before and after the injury to the aide’s task list. If coverage ends after week 26, reassess the next period separately.",
+    },
     faqs: [
       {
         question: "How are the lost hours of household work determined?",
@@ -1122,6 +1151,14 @@ export const services: ServiceEntry[] = [
     ],
     metaDescription: "Lost profits and commercial damages for plaintiff and defense counsel nationwide: but-for revenue and costs, causation, mitigation, and the period of loss.",
     dateModified: "2026-10-06",
+    nationalExample: {
+      revised: "2026-12-25",
+      question: "How much of a canceled order was lost profit?",
+      answer: "Start with the sales the business would have made, then subtract the costs it actually saved. A budget may allocate rent to an order even when the business continued paying the full lease.",
+      illustration: "Suppose canceling an order saves costs equal to 35% of its price. With no substitute sales, lost profit is 65% of the price. Now suppose those savings included materials costing 15% of the price. If the business still had to buy them and could not return, reuse or sell them, savings fall to 20% and lost profit rises to 80%.",
+      records: "Match the canceled order to supplier invoices, return credits and inventory records. Check whether the business used the released capacity for another order before treating the margin as lost.",
+      extraSources: refsToSources(["NASEM_ECONOMIC_DAMAGES_2025"]),
+    },
     faqs: [
       {
         question: "How are lost profits measured?",

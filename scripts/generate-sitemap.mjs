@@ -272,12 +272,11 @@ for (const w of data.whitePapers.whitePapers) setDate(`/white-papers/${w.slug}`,
 for (const m of data.methods.methods) setDate(`/methods/${m.slug}`, m.dateModified);
 for (const j of data.journeys.journeys) setDate(`/attorneys/${j.stage}/${j.caseTypeSlug}`, j.dateModified);
 setDate("/resources/faq", data.faqs.FAQ_DATE_MODIFIED);
-// A service entry that records dateModified stamps its pillar page, the three
-// engagement-detail variants, and its declared case-type pages; undated
-// entries (the norm today) stay without lastmod rather than taking the build date.
+// Only the national page includes the worked example. Keep the shared
+// service date for the engagement-detail, case-type and state pages.
 for (const s of data.services.pillarServices()) {
   if (!s.dateModified) continue;
-  setDate(`/services/${s.slug}`, s.dateModified);
+  setDate(`/services/${s.slug}`, data.services.nationalServiceDate(s));
   for (const v of ["cost", "process", "timeline"]) setDate(`/services/${s.slug}/${v}`, s.dateModified);
   for (const ct of s.caseTypes ?? []) {
     setDate(`/services/${s.slug}/case/${ct}`, s.dateModified);

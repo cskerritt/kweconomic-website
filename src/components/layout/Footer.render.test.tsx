@@ -30,3 +30,11 @@ describe("footer sister-practice links (the vocational site's pattern, 2026-11-1
     }
   });
 });
+
+describe("calculator discovery in the public footer", () => {
+  it("links once from Resources without relying on an open menu", () => {
+    const resources = html.slice(html.indexOf(">Resources</h3>"), html.indexOf(">Company</h3>"));
+    expect(html.split('href="/calculators"')).toHaveLength(2);
+    expect(resources).toMatch(/<a[^>]*href="\/calculators"[^>]*>Economic Damages Calculators<\/a>/);
+  });
+});

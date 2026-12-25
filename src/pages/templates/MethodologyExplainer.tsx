@@ -1,3 +1,4 @@
+import PresentValueExhibit from "@/components/PresentValueExhibit";
 import CalculatorExample from "@/components/CalculatorExample";
 import { Link, useParams } from "react-router-dom";
 import { truncateAtWord } from "@/lib/text";
@@ -79,6 +80,7 @@ export default function MethodologyExplainer() {
           </ol>
         </section>
       )}
+      {slug === "present-value-and-discounting" && <PresentValueExhibit />}
       {m.dataSources.length > 0 && (
         <section id="data-sources" className="mb-6">
           <h2 className="font-serif text-2xl text-navy mb-2">Data sources</h2>

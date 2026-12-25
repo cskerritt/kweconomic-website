@@ -569,7 +569,7 @@ describe("lastmod is emitted only where derivable", () => {
     }
   });
 
-  it("a pillar that records dateModified stamps its pillar, variant, and declared case-type pages", () => {
+  it("dates national examples independently while variants and case-type pages keep their shared service dates", () => {
     const blocks = serviceEntries(servicesSource).filter((e) => e.pillar);
     let stamped = 0;
     for (const { slug } of blocks) {
@@ -577,7 +577,9 @@ describe("lastmod is emitted only where derivable", () => {
       const date = block.match(/dateModified:\s*"(\d{4}-\d{2}-\d{2})"/)?.[1];
       if (!date) continue;
       stamped++;
-      expect(servicesXml, slug).toContain(`<loc>${BASE}/services/${slug}</loc><lastmod>${date}</lastmod>`);
+      const exampleDate = block.match(/nationalExample:\s*\{\s*revised:\s*"(\d{4}-\d{2}-\d{2})"/)?.[1];
+      const nationalDate = exampleDate && exampleDate > date ? exampleDate : date;
+      expect(servicesXml, slug).toContain(`<loc>${BASE}/services/${slug}</loc><lastmod>${nationalDate}</lastmod>`);
       for (const v of ["cost", "process", "timeline"]) {
         expect(servicesXml, `${slug}/${v}`).toContain(`<loc>${BASE}/services/${slug}/${v}</loc><lastmod>${date}</lastmod>`);
       }

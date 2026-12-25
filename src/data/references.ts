@@ -981,6 +981,15 @@ export const REFERENCES: Record<string, Reference> = {
     "Fed. R. Civ. P. 26.",
     "https://www.law.cornell.edu/rules/frcp/rule_26",
   ),
+  // December 25, 2026. The publisher lists pages 749-830. Its chapter and
+  // the NCBI Bookshelf text (NBK621604) identify the guide and its authors.
+  NASEM_ECONOMIC_DAMAGES_2025: R(
+    "NASEM_ECONOMIC_DAMAGES_2025",
+    "live-verified",
+    "org",
+    "Allen, M. A., Brain, C., & Lacerda, F. (2025). Reference guide on estimation of economic damages. In National Academies of Sciences, Engineering, and Medicine and Federal Judicial Center, Reference manual on scientific evidence (4th ed., pp. 749-830). The National Academies Press.",
+    "https://www.nationalacademies.org/read/26919/chapter/10",
+  ),
   // BLS program pages (browser-confirmed; bls.gov blocks non-browser fetches)
   BLS_CPS: R(
     "BLS_CPS",
