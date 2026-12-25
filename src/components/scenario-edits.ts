@@ -7,6 +7,18 @@ export function createScenarioEdits(record: (action: "calculator_start" | "calcu
   let started = false;
   let complete = false;
   return {
+    // A cached page keeps the workbench mounted across visits. End only its
+    // measurement state, leaving the scenario and pinned comparison intact.
+    watchPageHide() {
+      const endVisit = () => {
+        pending = false;
+        started = false;
+        complete = false;
+      };
+      const target = window;
+      target.addEventListener("pagehide", endVisit);
+      return () => target.removeEventListener("pagehide", endVisit);
+    },
     changed(trusted: boolean, inputType: string | undefined, autofill: boolean) {
       pending = !complete && trusted && !autofill && manualEdit.test(inputType ?? "");
     },

@@ -1,8 +1,8 @@
 import { trackPublicRoute, watchPublicMetrics } from "@/lib/public-metrics";
 import { Routes, Route, useLocation, useNavigationType } from "react-router-dom";
 import { lazy, Suspense, useEffect, type ReactNode } from "react";
-import { initAnalytics, onAnalyticsOptOut, trackPageView } from "@/lib/analytics";
-import { clearCalculatorAttribution, trackCalculatorRoute } from "@/lib/calculator-attribution";
+import { initAnalytics, trackPageView } from "@/lib/analytics";
+import { trackCalculatorRoute, watchCalculatorAttribution } from "@/lib/calculator-attribution";
 import Loading from "@/components/Loading";
 import Header from "@/components/layout/Header";
 import Footer from "@/components/layout/Footer";
@@ -252,7 +252,7 @@ function AnalyticsTracker() {
   useEffect(watchPublicMetrics, []);
   useEffect(() => {
     initAnalytics();
-    return onAnalyticsOptOut(clearCalculatorAttribution);
+    return watchCalculatorAttribution();
   }, []);
   useEffect(() => {
     trackCalculatorRoute(pathname);

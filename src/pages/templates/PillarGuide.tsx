@@ -1,3 +1,4 @@
+import HouseholdWorksheet from "@/components/HouseholdWorksheet";
 import CalculatorExample from "@/components/CalculatorExample";
 import { Link, useParams } from "react-router-dom";
 import { guides } from "@/data/guides";
@@ -45,6 +46,8 @@ export default function PillarGuide() {
   if (!guide) return <NotFound />;
 
   const tocItems = guide.sections?.map((s) => ({ id: s.id, label: s.heading })) ?? [];
+  const showWorksheet = slug === "household-services-in-personal-injury";
+  if (showWorksheet) tocItems.push({ id: "household-worksheet", label: "Household hours worksheet" });
   const idx = guides.findIndex((g) => g.slug === slug);
   const prev = idx > 0 ? { label: guides[idx - 1].title, href: `/guides/${guides[idx - 1].slug}` } : undefined;
   const next = idx < guides.length - 1 ? { label: guides[idx + 1].title, href: `/guides/${guides[idx + 1].slug}` } : undefined;
@@ -70,6 +73,7 @@ export default function PillarGuide() {
           </section>
         ))}
 
+        {showWorksheet && <HouseholdWorksheet />}
         <CalculatorExample path={"/guides/" + slug} />
         {calculator && (
           <p className="mb-8 rounded-xl border border-neutral-200 p-4">

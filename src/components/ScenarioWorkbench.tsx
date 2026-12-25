@@ -180,6 +180,7 @@ export default function ScenarioWorkbench({ tool }: { tool: Tool }) {
   // The parent keys this workbench by slug. Only a committed edit can count,
   // never a valid example on load, comparison, reset or hydration.
   const edits = useRef(createScenarioEdits(recordCalculatorAction));
+  useEffect(() => edits.current.watchPageHide(), []);
   useEffect(() => {
     edits.current.rendered(customized && result.ok);
   }, [raw, customized, result.ok]);

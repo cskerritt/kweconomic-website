@@ -1,5 +1,5 @@
 import slugs from "../../lib/calculator-slugs.json";
-import { hasPrivacySignal, isAnalyticsExcludedPath, isAnalyticsOptedOut } from "./analytics";
+import { hasPrivacySignal, isAnalyticsExcludedPath, isAnalyticsOptedOut, onAnalyticsOptOut } from "./analytics";
 import { SITE_URL } from "./brand";
 
 // First-party totals only. Never read calculator state, query strings, referrers or
@@ -21,6 +21,23 @@ export function clearCalculatorAttribution(): void {
   timer = undefined;
   visit = undefined;
   onTool = false;
+}
+
+// A page restored from the back/forward cache skips the normal route effect.
+// Match the public counter lifecycle. A restored form has no prior source.
+export function watchCalculatorAttribution() {
+  const unsubscribe = onAnalyticsOptOut(clearCalculatorAttribution);
+  const restore = (event: PageTransitionEvent) => {
+    if (event.persisted) trackCalculatorRoute(window.location.pathname);
+  };
+  window.addEventListener("pagehide", clearCalculatorAttribution);
+  window.addEventListener("pageshow", restore);
+  return () => {
+    unsubscribe();
+    window.removeEventListener("pagehide", clearCalculatorAttribution);
+    window.removeEventListener("pageshow", restore);
+    clearCalculatorAttribution();
+  };
 }
 
 async function countView(slug: string) {

@@ -62,14 +62,24 @@ const optOutListeners = new Set<() => void>();
 
 /** Drop in-flight attribution immediately on opt-out here or in another tab. */
 export function onAnalyticsOptOut(clear: () => void): () => void {
+  function suspend() {
+    setGaDisabled(true);
+    clear();
+  }
   function onStorage(event: StorageEvent) {
-    if (event.key === ANALYTICS_OPT_OUT_KEY && event.newValue === "1") clear();
+    if (event.key === ANALYTICS_OPT_OUT_KEY && event.newValue === "1") suspend();
+  }
+  // A cached tab can miss the storage event while it is suspended.
+  function onRestore(event: PageTransitionEvent) {
+    if (event.persisted && (hasPrivacySignal() || isAnalyticsOptedOut())) suspend();
   }
   optOutListeners.add(clear);
   window.addEventListener("storage", onStorage);
+  window.addEventListener("pageshow", onRestore);
   return () => {
     optOutListeners.delete(clear);
     window.removeEventListener("storage", onStorage);
+    window.removeEventListener("pageshow", onRestore);
   };
 }
 
@@ -117,8 +127,10 @@ export function setAnalyticsOptOut(optOut: boolean): void {
   } catch {
     optedOutInMemory = optOut;
   }
+  // Clearing a site preference must still respect the browser and the current route.
+  const excluded = typeof window !== "undefined" && isAnalyticsExcludedPath(window.location?.pathname || "/");
+  setGaDisabled(optOut || hasPrivacySignal() || isAnalyticsOptedOut() || excluded);
   if (optOut) for (const clear of optOutListeners) clear();
-  setGaDisabled(optOut);
   if (optOut) expireGaCookies();
 }
 
