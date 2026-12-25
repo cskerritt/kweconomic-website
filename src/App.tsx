@@ -1,3 +1,4 @@
+import { trackPublicRoute, watchPublicMetrics } from "@/lib/public-metrics";
 import { Routes, Route, useLocation, useNavigationType } from "react-router-dom";
 import { lazy, Suspense, useEffect, type ReactNode } from "react";
 import { initAnalytics, onAnalyticsOptOut, trackPageView } from "@/lib/analytics";
@@ -248,12 +249,14 @@ function ScrollToTop() {
 /** Loads GA4 once (only if VITE_GA_MEASUREMENT_ID is set, and never for a GPC/DNT browser or after an opt-out: src/lib/analytics.ts) and reports an SPA page_view per navigation. */
 function AnalyticsTracker() {
   const { pathname } = useLocation();
+  useEffect(watchPublicMetrics, []);
   useEffect(() => {
     initAnalytics();
     return onAnalyticsOptOut(clearCalculatorAttribution);
   }, []);
   useEffect(() => {
     trackCalculatorRoute(pathname);
+    trackPublicRoute(pathname);
     trackPageView(pathname);
   }, [pathname]);
   return null;

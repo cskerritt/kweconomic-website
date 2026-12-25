@@ -1,3 +1,4 @@
+import { publicFormMetrics, startPublicForm } from "@/lib/public-metrics";
 import { useState } from "react";
 import { markFormReady } from "@/lib/form-ready";
 import { calculatorAttribution } from "@/lib/calculator-attribution";
@@ -69,10 +70,12 @@ export default function Contact() {
     setStatus("sending");
     try {
       const attribution = calculatorAttribution();
+      const metrics = publicFormMetrics("contact");
       const res = await fetch("/api/contact", {
         method: "POST",
         mode: "same-origin",
         headers: {
+          ...metrics.headers,
           "Content-Type": "application/json",
           Accept: "application/json",
           ...attribution.headers,
@@ -80,6 +83,7 @@ export default function Contact() {
         body: JSON.stringify(data),
       });
       if (res.ok) {
+        metrics.complete();
         attribution.complete();
         setStatus("sent");
         form.reset();
@@ -322,6 +326,7 @@ export default function Contact() {
                 id="contact-form"
                 method="post"
                 ref={markFormReady}
+                onInputCapture={startPublicForm}
                 onSubmit={handleSubmit}
                 className="bg-white rounded-xl border border-neutral-200 p-6 lg:p-8 space-y-5"
               >

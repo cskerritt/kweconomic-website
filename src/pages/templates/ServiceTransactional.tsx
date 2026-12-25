@@ -1,6 +1,7 @@
 import { useParams, Link } from "react-router-dom";
 import { pillarServices, type PillarService } from "@/data/services";
 import Breadcrumbs from "@/components/Breadcrumbs";
+import CalculatorExample from "@/components/CalculatorExample";
 import AuthorByline from "@/components/AuthorByline";
 import ContactCTA from "@/components/ContactCTA";
 import RelatedContent from "@/components/RelatedContent";
@@ -128,6 +129,9 @@ export default function ServiceTransactional({ variant }: { variant: Variant }) 
           <section id="billing" className="mb-6">
             <h2 className="font-serif text-2xl text-navy mb-2">How {name} is billed</h2>
             <p className="text-neutral-700">{s.cost.billingStructure}</p>
+            <Link to="/contact" data-kw-fee="request" className="kw-link inline-flex items-center min-h-11 mt-2 font-semibold">
+              Request the written fee schedule
+            </Link>
           </section>
           <section id="range" className="mb-6">
             <h2 className="font-serif text-2xl text-navy mb-2">What sets the scope</h2>
@@ -159,6 +163,7 @@ export default function ServiceTransactional({ variant }: { variant: Variant }) 
               ))}
             </ol>
           </section>
+            <CalculatorExample path={`/services/${s.slug}/process`} />
         </>
       )}
 
