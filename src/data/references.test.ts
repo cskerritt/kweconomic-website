@@ -15,6 +15,7 @@ const ECONOMICS_KEYS: Record<string, ReferenceTier> = {
   FRYE: "anchor",
   FRE_702: "anchor",
   FRCP_26: "anchor",
+  NASEM_ECONOMIC_DAMAGES_2025: "live-verified",
   BLS_CPS: "anchor",
   BLS_OES: "anchor",
   BLS_ECEC: "anchor",

@@ -2,7 +2,7 @@ import { useParams, Navigate, Link } from "react-router-dom";
 import SchemaOrg from "@/components/SchemaOrg";
 import CalculatorExample from "@/components/CalculatorExample";
 import { graphSchema, organizationSchema, serviceSchema, breadcrumbSchema, faqPageSchema, ORG_URL } from "@/lib/schema";
-import { getServiceBySlug, isPillarService } from "@/data/services";
+import { getServiceBySlug, isPillarService, nationalServiceDate } from "@/data/services";
 import { caseTypes, getCaseType, nationalCaseTypesForService } from "@/data/caseTypes";
 import { credentials, type Credential } from "@/data/credentials";
 import { states } from "@/data/states";
@@ -121,6 +121,8 @@ export default function ServicePillar() {
   }
 
   const notes = CONSULTATION_NOTES[service.slug];
+  const example = service.nationalExample;
+  const dateModified = nationalServiceDate(service);
   const serviceUrl = `${ORG_URL}/services/${service.slug}`;
   const work = workPhrase(service.shortName);
   const name = proseName(service.shortName);
@@ -138,7 +140,7 @@ export default function ServicePillar() {
             url: serviceUrl,
             name: service.name,
             description: service.metaDescription,
-            dateModified: service.dateModified,
+            dateModified,
           }),
           faqPageSchema(service.faqs, serviceUrl),
           breadcrumbSchema([
@@ -164,7 +166,7 @@ export default function ServicePillar() {
           <h1 className="font-serif text-4xl lg:text-5xl text-navy font-bold mb-4">
             {service.name}
           </h1>
-          <AuthorByline dateModified={service.dateModified} />
+          <AuthorByline dateModified={dateModified} />
           <p className="text-lg text-neutral-600 max-w-3xl mb-4">
             {service.description}
           </p>
@@ -229,6 +231,15 @@ export default function ServicePillar() {
                     {notes.link.label}
                   </Link>
                 )}
+              </section>
+            )}
+
+            {example && (
+              <section aria-labelledby="economic-question">
+                <h2 id="economic-question" className="font-serif text-2xl font-bold text-navy mb-4">{example.question}</h2>
+                <p className="text-neutral-700 mb-4">{example.answer}</p>
+                <p className="text-neutral-700 mb-4"><strong>Fictional example.</strong> {example.illustration}</p>
+                <p className="text-neutral-700"><strong>Records to check.</strong> {example.records}</p>
               </section>
             )}
 
@@ -333,7 +344,7 @@ export default function ServicePillar() {
 
             <ContactCTA context={service.shortName} />
 
-            <SourcesBlock sources={service.sources} />
+            <SourcesBlock sources={example?.extraSources ? [...service.sources, ...example.extraSources] : service.sources} />
           </div>
 
           {/* Sidebar - 1/3 */}

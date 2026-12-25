@@ -402,6 +402,13 @@ async function main() {
     h3(s.name);
     p(`Page: ${SITE}/services/${s.slug}`);
     p(s.description);
+    if (s.nationalExample) {
+      const { question, answer, illustration, records } = s.nationalExample;
+      p(question);
+      p(answer);
+      p(`Fictional example. ${illustration}`);
+      p(`Records to check. ${records}`);
+    }
     if (s.caseTypes && s.caseTypes.length) {
       p(`Common case types: ${expandCaseTypes(s.caseTypes)}`);
       // One URL per declared pair, so every pair hub is addressable from the

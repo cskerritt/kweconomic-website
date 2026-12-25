@@ -126,8 +126,7 @@ function Dropdown({
         onClick={() => setOpen((prev) => !prev)}
         className="text-sm hover:text-amber-light transition-colors flex items-center gap-1 py-4"
         aria-expanded={open}
-        aria-haspopup="true"
-        aria-controls={menuId}
+        aria-controls={open ? menuId : undefined}
       >
         {label} <ChevronDown className={`w-3 h-3 motion-safe:transition-transform ${open ? "rotate-180" : ""}`} />
       </button>
@@ -181,13 +180,36 @@ export default function Header() {
     return () => window.removeEventListener("scroll", onScroll);
   }, []);
 
-  // Lock body scroll while the mobile drawer is open so the (scrollable) menu
-  // doesn't scroll the page underneath it.
+  // The drawer is unmounted on navigation. Its scroll lock and listeners
+  // must also end when the desktop layout takes over or focus moves away.
+  const mobileToggle = useRef<HTMLButtonElement>(null);
   useEffect(() => {
     if (!mobileOpen) return;
+    const desktop = window.matchMedia("(min-width: 64rem)"); // Tailwind lg
+    const toggle = mobileToggle.current;
+    const drawer = document.getElementById("mobile-nav");
+    const close = () => setTracker((cur) => ({ open: false, path: cur.path }));
+    const onLayoutChange = () => {
+      if (desktop.matches) close();
+    };
+    const onEscape = (event: KeyboardEvent) => {
+      if (event.key !== "Escape" || desktop.matches) return;
+      close();
+      toggle?.focus();
+    };
+    const onFocus = (event: FocusEvent) => {
+      if (event.target !== toggle && !drawer?.contains(event.target as Node)) close();
+    };
+
     const prev = document.body.style.overflow;
     document.body.style.overflow = "hidden";
+    document.addEventListener("keydown", onEscape);
+    document.addEventListener("focusin", onFocus);
+    desktop.addEventListener("change", onLayoutChange);
     return () => {
+      desktop.removeEventListener("change", onLayoutChange);
+      document.removeEventListener("focusin", onFocus);
+      document.removeEventListener("keydown", onEscape);
       document.body.style.overflow = prev;
     };
   }, [mobileOpen]);
@@ -260,10 +282,11 @@ export default function Header() {
             </a>
             <button
               className="kw-press inline-flex size-11 items-center justify-center rounded-lg hover:bg-white/10"
+              ref={mobileToggle}
               onClick={() => setMobileOpen(!mobileOpen)}
               aria-label="Toggle menu"
               aria-expanded={mobileOpen}
-              aria-controls="mobile-nav"
+              aria-controls={mobileOpen ? "mobile-nav" : undefined}
             >
               {mobileOpen ? <X className="w-6 h-6" /> : <Menu className="w-6 h-6" />}
             </button>

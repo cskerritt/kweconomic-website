@@ -53,6 +53,7 @@ const resourceLinks = [
   { name: "Case Studies", href: "/case-studies", external: false },
   { name: "Credentials", href: "/credentials", external: false },
   { name: "Methods", href: "/methods", external: false },
+  { name: "Economic Damages Calculators", href: "/calculators", external: false },
   { name: "Comparisons", href: "/compare", external: false },
   { name: "Attorney Resources", href: "/attorneys", external: false },
   { name: "Jurisdictions", href: "/jurisdictions", external: false },

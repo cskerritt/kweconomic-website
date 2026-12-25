@@ -1,11 +1,26 @@
 import { describe, expect, it } from "vitest";
 import { readFileSync } from "node:fs";
+import { createElement } from "react";
+import { renderToStaticMarkup } from "react-dom/server";
 import { renderRoute, visibleText } from "@/test-utils/markup";
 import { allCalculators, calculatorByArticle, calculators } from "@/data/calculators";
 import { calculateScenario, scenarioFields } from "@/lib/economic-scenarios";
+import { evaluateTool, fieldsFor } from "@/lib/toolkit";
+import ScenarioComparison from "@/components/ScenarioComparison";
 import Calculators from "./Calculators";
 import PillarGuide from "./templates/PillarGuide";
 import MethodologyExplainer from "./templates/MethodologyExplainer";
+
+function expectContactLinks(html: string) {
+  const links = [...html.matchAll(/<a\b[^>]*href="([^"]+)"[^>]*>([^<]+)<\/a>/g)];
+  const targets = (label: string) => links.filter(m => m[2] === label).map(m => m[1]);
+  expect(targets("Request a consultation")).toEqual(["/schedule-consultation"]);
+  expect(targets("Ask a general question")).toEqual(["/contact"]);
+}
+
+function assumptionTable(html: string) {
+  return html.match(/<table\b[^>]*id="exhibit-inputs"[^>]*>[\s\S]*?<\/table>/)?.[0] ?? "";
+}
 
 describe("economic calculators in the initial HTML", () => {
   const hub = renderRoute("/calculators", "/calculators", Calculators);
@@ -13,7 +28,7 @@ describe("economic calculators in the initial HTML", () => {
     expect(new Set(allCalculators.map((x) => x.slug)).size).toBe(10);
     expect(new Set(calculators.map((x) => x.id)).size).toBe(5);
     expect(hub).toContain('"@type":"CollectionPage"');
-    expect(hub).toContain('href="/contact"');
+    expectContactLinks(hub);
     expect(hub.match(/<h1\b/g)).toHaveLength(1);
     for (const tool of allCalculators) expect(hub).toContain('href="/calculators/' + tool.slug + '"');
   });
@@ -29,7 +44,17 @@ describe("economic calculators in the initial HTML", () => {
       expect(html).toContain("Hold as baseline");
       expect(html).toContain("Print exhibit");
       expect(html).toContain("Selected rates");
-      expect(html).toContain('href="/contact"');
+      expectContactLinks(html);
+      const table = assumptionTable(html);
+      const count = fieldsFor(tool).length;
+      expect(table).toContain("<caption");
+      expect(table).toContain("Assumptions used to calculate each scenario");
+      expect(table.match(/<th scope="col"[^>]*>([^<]*)<\/th>/g)?.map(th => th.replace(/<[^>]+>/g, "")))
+        .toEqual(["Assumption", "No discount", "Present value"]);
+      expect(table.match(/<th scope="row"/g)).toHaveLength(count);
+      expect(table.match(/<td\b/g)).toHaveLength(count * 2);
+      expect(table.match(/hidden print:table-row/g)).toHaveLength(count - 1);
+      expect(html).toContain('aria-controls="exhibit-inputs"');
       if ("fields" in tool) {
         expect(html.match(/<input\b/g)).toHaveLength(tool.fields.length);
         for (const f of tool.fields) expect(html).toContain('for="amount-' + f.key + '"');
@@ -66,12 +91,31 @@ describe("economic calculators in the initial HTML", () => {
       expect(model.firstYear).toBe({ injury: 41000, sensitivity: 12000, support: 60000, employment: 22000, profits: 100000 }[c.id]);
       expect(model.past).toBe({ injury: 33500, employment: 41000, sensitivity: 0, support: 0, profits: 0 }[c.id]);
       expect(html).toContain(model.total.toLocaleString("en-US", { style: "currency", currency: "USD" }));
-      expect(html.match(/scope="row"/g)).toHaveLength(3 + years + 1);
+      expect(html.replace(assumptionTable(html), "").match(/scope="row"/g)).toHaveLength(3 + years + 1);
       expect(html).toContain("Selected rates");
       expect(html).toContain("Fictional example");
       expect(html).toContain('type="button"');
     });
   }
+
+  it("preserves baseline and current column labels and values when an assumption changes", () => {
+    const tool = allCalculators[0];
+    const fields = fieldsFor(tool);
+    const pinned = Object.fromEntries(fields.map(f => [f.key, String(f.initial)]));
+    const raw = { ...pinned, discount: "5" };
+    pinned.discount = "3";
+    const html = renderToStaticMarkup(createElement(ScenarioComparison, {
+      tool, raw, pinned, result: evaluateTool(tool, raw), enabled: true, setPinned: () => {},
+      format: (value, unit) => String(value) + (unit === "percent" ? "%" : ""),
+    }));
+    const table = assumptionTable(html);
+    expect(table).toContain("A · Baseline</th>");
+    expect(table).toContain("B · Current</th>");
+    const shown = [...table.matchAll(/<tr class="([^"]*)">([\s\S]*?)<\/tr>/g)]
+      .filter(row => !row[1].includes("hidden"));
+    expect(shown).toHaveLength(1);
+    expect(shown[0][2]).toMatch(/<td[^>]*>3%<\/td><td[^>]*>5%<\/td>/);
+  });
 
   it("links each new worked example directly to its related calculator", () => {
     expect(calculatorByArticle.size).toBe(10);

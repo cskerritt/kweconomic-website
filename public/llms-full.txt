@@ -116,6 +116,14 @@ Page: https://kweconomics.com/services/wrongful-death-economic-loss
 
 The economic loss to survivors when a wage earner or homemaker dies: the decedent's lost earnings and fringe benefits net of personal consumption, the household services the decedent would have provided, and the financial support that would have flowed to dependents. Which elements are recoverable, and whether the loss is measured to the estate or to the survivors, vary by state, so the analysis is structured to the framework counsel identifies and every assumption is stated so it can be examined.
 
+Can you add lost support to the same lost earnings?
+
+Adding both in full would count some income twice. Trace how much of the earnings would have supported the household. Ask counsel which measure applies before combining any loss schedules.
+
+Fictional example. Suppose all take-home pay left after the earner’s personal spending went to the household. A personal share of 20% leaves 80% for support. A share of 25% leaves 75%. The difference is five percentage points of take-home pay. Neither share is a benchmark.
+
+Records to check. Compare pay records, household spending and the dates dependents were expected to leave home. Separate shared costs, such as rent, from spending that would have ended at death.
+
 Common case types: Wrongful Death, Medical Malpractice, Motor Vehicle Accident, Product Liability
 
 Case-type pages: https://kweconomics.com/services/wrongful-death-economic-loss/case/wrongful-death, https://kweconomics.com/services/wrongful-death-economic-loss/case/medical-malpractice, https://kweconomics.com/services/wrongful-death-economic-loss/case/motor-vehicle-accident, https://kweconomics.com/services/wrongful-death-economic-loss/case/product-liability
@@ -215,6 +223,14 @@ A: Yes, and it usually should. Where the return-to-work date, the post-injury ca
 Page: https://kweconomics.com/services/household-services-valuation
 
 Replacement-cost valuation of the household production an injured or deceased person can no longer provide: meal preparation, cleaning, home and vehicle maintenance, shopping, child care, and care of other household members. The hours are drawn from national time-use data adjusted to the person's household composition and pre-injury role, and each category is priced at the local wage for the occupation that would replace it, then projected and discounted over the period of loss.
+
+Does the care plan already cover the missing household work?
+
+Compare tasks and hours for the same dates. If a care plan already prices a specific task, count those hours once across both schedules. A general reference to home care alone does not establish overlap.
+
+Fictional example. Someone who prepared meals for eight hours a week can still manage three. The gap is five hours. If a care plan already covers two of those hours each week for 26 weeks, the separate household schedule adds three hours a week for that period, or 78 hours.
+
+Records to check. Match the household’s account of who cooked before and after the injury to the aide’s task list. If coverage ends after week 26, reassess the next period separately.
 
 Common case types: Personal Injury, Wrongful Death, Traumatic Brain Injury, Spinal Cord Injury, Motor Vehicle Accident, Medical Malpractice, Workers' Compensation, Product Liability
 
@@ -415,6 +431,14 @@ A: By documenting every input. The report ties each normalizing adjustment to a 
 Page: https://kweconomics.com/services/lost-profits-and-commercial-damages
 
 Lost profits and related commercial damages for contract, business-tort, and business-interruption matters. The analysis builds the but-for revenue and cost path from the company's own history, its market, and the terms of the disputed relationship, links each claimed loss to the conduct at issue, addresses mitigation, and reasons through the period of loss so the damages figure answers the causation question as well as the amount.
+
+How much of a canceled order was lost profit?
+
+Start with the sales the business would have made, then subtract the costs it actually saved. A budget may allocate rent to an order even when the business continued paying the full lease.
+
+Fictional example. Suppose canceling an order saves costs equal to 35% of its price. With no substitute sales, lost profit is 65% of the price. Now suppose those savings included materials costing 15% of the price. If the business still had to buy them and could not return, reuse or sell them, savings fall to 20% and lost profit rises to 80%.
+
+Records to check. Match the canceled order to supplier invoices, return credits and inventory records. Check whether the business used the released capacity for another order before treating the margin as lost.
 
 Common case types: Commercial Contract Dispute, Partnership and Shareholder Dispute, Fraud and Embezzlement, Intellectual Property Infringement
 

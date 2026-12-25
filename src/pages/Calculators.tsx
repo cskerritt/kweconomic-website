@@ -47,7 +47,10 @@ function ContactPanel() {
         <h2 className="font-serif text-2xl text-navy mb-2">Which assumptions need support?</h2>
         <p className="text-neutral-700">Discuss the disputed issue and deadline with an economist. Keep names and confidential records out of the initial inquiry.</p>
       </div>
-      <Link className="kw-press inline-flex min-h-11 items-center px-5 py-3 bg-amber-dark text-white font-semibold rounded-lg shrink-0 mt-4 md:mt-0 hover:bg-amber-darker active:bg-amber-darker" to="/contact">Request a consultation</Link>
+      <div className="mt-4 flex flex-col items-center gap-1 md:mt-0 md:shrink-0">
+        <Link className="kw-press inline-flex min-h-11 items-center justify-center px-4 py-3 text-center bg-amber-dark text-white font-semibold rounded-lg hover:bg-amber-darker active:bg-amber-darker" to="/schedule-consultation">Request a consultation</Link>
+        <Link className="kw-link inline-flex min-h-11 items-center text-center text-sm font-semibold" to="/contact">Ask a general question</Link>
+      </div>
     </section>
   );
 }

@@ -55,6 +55,7 @@ describe("ServicePillar", () => {
     describe(service.slug, () => {
       const { html, title, description } = render(service.slug);
       const text = visibleText(html);
+      const expectedDate = [service.dateModified, service.nationalExample?.revised ?? ""].sort()[1];
 
       it("publishes the pillar title and the hand-authored meta description", () => {
         // The shared builder: "<name> Expert" on the full name where it fits
@@ -82,14 +83,14 @@ describe("ServicePillar", () => {
         expect(ld).toMatch(/"@type":\s*"FAQPage"/);
         expect(faqLdStrings(html).length).toBe(service.faqs.length * 2);
         expect(ld).toContain('"@id":"https://kweconomics.com/#org"');
-        expect(ld).toContain(`"dateModified":"${service.dateModified}"`);
+        expect(ld).toContain(`"dateModified":"${expectedDate}"`);
       });
 
       it("carries the byline with the last-updated date and a references block", () => {
         // AuthorByline's wording is that component's business; the pillar's
         // contract is the editorial-team link and the machine-readable date.
         expect(html).toContain('href="/team"');
-        expect(html).toContain(`<time dateTime="${service.dateModified}">`);
+        expect(html).toContain(`<time dateTime="${expectedDate}">`);
         expect(html).toContain('id="sources-heading"');
         // React writes an ampersand in an attribute as &amp; (the Uniform
         // Trade Secrets Act page carries a query string).
