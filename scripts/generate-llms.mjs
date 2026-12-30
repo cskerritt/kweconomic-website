@@ -222,7 +222,7 @@ async function main() {
   const ABOUT =
     `${COMPANY} is a forensic economics, forensic accounting, and business valuation practice serving plaintiff and defense attorneys in all 50 states, the District of Columbia, and U.S. territories. Its economists measure economic damages for litigation - lost earnings and earning capacity, wrongful death economic loss, household services, the present value of a life care plan, employment and wage-loss damages, lost profits and commercial damages, and the value of business interests - and prepare fraud and asset-tracing, transfer pricing, intellectual property damages, marital financial, and rebuttal analyses. Every report states the question asked, the records relied on, and the assumption behind each figure, and the economists are available for deposition and trial testimony on their own work.`;
   const CREDENTIALS_NOTE =
-    "Reference pages on how a forensic economist is qualified to testify on damages: graduate training in economics, finance, and business, the professional standards of the national forensic economics associations, and a record of reports and testimony. No state licenses forensic economists. These pages describe the qualification and how courts weigh it; they do not list the roster and make no claim that the practice or any named person holds an association membership.";
+    "Review the professional role, verify degrees with the awarding institution and check any claimed association membership for the relevant period. Check the method and evidence for each opinion separately. Confirm any licensing or appearance requirements for the work and forum. These guides make no claim that the practice or any named person holds an association membership.";
   const SISTER_NOTE =
     `${COMPANY} is part of the Kincaid Wolstein family of expert practices. Employability and post-injury work-capacity opinions and life care plan authorship are performed by sister practices in the same group; this site links to them from its services pages and does not offer those services itself. When a matter needs both, the economist builds the loss on the sister practice's opinion so the reports reconcile.`;
 
@@ -259,7 +259,7 @@ async function main() {
   llms.push(CREDENTIALS_NOTE);
   llms.push("");
   for (const c of credentials) {
-    llms.push(`- ${c.name} (${c.abbreviation}): ${SITE}/credentials/${c.slug}`);
+    llms.push(`- ${c.guideTitle}: ${SITE}/credentials/${c.slug}`);
   }
   llms.push("");
   llms.push("## Team");
@@ -477,11 +477,12 @@ async function main() {
   h2("Credentials and Standards");
   p(CREDENTIALS_NOTE);
   for (const c of credentials) {
-    h3(`${c.name} (${c.abbreviation})`);
+    h3(c.guideTitle);
     p(`URL: ${SITE}/credentials/${c.slug}`);
-    if (c.issuer) p(`Body: ${c.issuer}`);
+    if (c.association) p(`Association: ${c.association}`);
     p(c.scope);
-    if (c.admissibilityHistory) p(`How courts weigh it: ${c.admissibilityHistory}`);
+    if (c.degreeVerification) p(c.degreeVerification);
+    if (c.admissibilityHistory) p(c.admissibilityHistory);
     faqBlock(c.faqs);
   }
 

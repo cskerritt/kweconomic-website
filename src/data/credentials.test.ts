@@ -118,20 +118,20 @@ describe("credential x state headings", () => {
     expect(credentialStateHeadings(getCredential("forensic-economist")!, "District of Columbia")).toEqual({
       title: `Vetting a Forensic Economist in DC | ${ORG_NAME}`,
       h1: "Forensic Economist Qualifications for District of Columbia Damages Cases",
-      description: "What the forensic economist qualification establishes, how District of Columbia courts weigh it, and how to retain a forensic economist there.",
+      description: "What the forensic economist role involves, which records to check and how to evaluate a damages opinion in the District of Columbia.",
     });
     expect(credentialStateHeadings(getCredential("forensic-economist")!, "Texas").title).toBe(`Vetting a Forensic Economist in Texas | ${ORG_NAME}`);
     expect(credentialStateHeadings(getCredential("nafe-member")!, "Texas")).toEqual({
       title: `What NAFE Membership Means in Texas | ${ORG_NAME}`,
       h1: "NAFE Membership and Texas Damages Testimony",
-      description: "What NAFE membership establishes, how Texas courts weigh it, and how to retain a forensic economist there.",
+      description: "What NAFE membership establishes, which records to check and how to evaluate a damages opinion in Texas.",
     });
     expect(credentialStateHeadings(getCredential("aaefe-member")!, "New Jersey").h1).toBe("AAEFE Membership and New Jersey Damages Testimony");
     expect(credentialStateHeadings(getCredential("aaefe-member")!, "South Carolina").title).toBe(`What AAEFE Membership Means in South Carolina | ${ORG_NAME}`);
     const degree = credentialStateHeadings(getCredential("graduate-economics-degree")!, "New York");
     expect(degree.title).toBe(`Forensic Economist Degrees in New York | ${ORG_NAME}`);
-    expect(degree.h1).toBe("Graduate Economics Credentials for New York Damages Cases");
-    expect(degree.description).toBe("What graduate economics and MBA degrees establish, how New York courts weigh it, and how to retain a forensic economist there.");
+    expect(degree.h1).toBe("Graduate Degree Review for New York Damages Cases");
+    expect(degree.description).toBe("Check the graduate degree, field, awarding institution and training relevant to a damages opinion in New York.");
     // The full place name wherever it fits, territories included.
     expect(credentialStateHeadings(getCredential("graduate-economics-degree")!, "American Samoa").title).toBe(
       `Forensic Economist Degrees in American Samoa | ${ORG_NAME}`,
@@ -178,7 +178,7 @@ describe("credential x state paragraph", () => {
       expect(c.stateAngle, c.slug).toMatch(/\{place\}/);
       expect(c.stateAngle.length, c.slug).toBeGreaterThan(300);
       expect(c.stateLead, c.slug).toMatch(/\.$/);
-      expect(c.whatItEstablishes, c.slug).toMatch(/establish(es)?$/);
+      expect(c.whatItEstablishes, c.slug).toMatch(/(establish(es)?|involves)$/);
       for (const st of states) {
         const text = credentialStateAngle(c, st.name);
         const label = `${c.slug}/${st.slug}`;

@@ -8,11 +8,8 @@ import { placeTitle } from "@/lib/page-titles.mjs";
 /**
  * KW Economics credentials.
  *
- * One family of four pages, membership- and education-based rather than
- * certification-based, because no state licenses forensic economists and no
- * single certification defines the field. Each page explains what the
- * credential establishes about a damages expert, what it does not establish,
- * and how courts weigh it. Copy is written from the economist's standpoint.
+ * These guides distinguish a professional role, two association membership
+ * topics and a category of degrees. Verify local requirements separately.
  *
  * Copy rules: citation-free prose (no statute, rule, or case cites), hyphens
  * only, no invented statistics, no LCP or vocational vocabulary, and NEVER a
@@ -25,19 +22,15 @@ import { placeTitle } from "@/lib/page-titles.mjs";
  * so an empty list guarantees that no person is attached to the credential
  * anywhere on the site. `sources` come from the registry in references.ts only.
  *
- * `category` is the schema.org credentialCategory. Nothing here is a
- * certification or a license: the forensic-economist page describes a
- * professional qualification, the association pages describe memberships, and
- * the degree page describes academic degrees.
+ * The category selects the page type. Only academic degrees use credential
+ * markup. The other topics are an occupation or an association term.
  *
  * Build scripts (scripts/prerender.mjs, scripts/generate-sitemap.mjs,
  * scripts/generate-extra-sitemaps.mjs) read this file as text and pair
  * `slug:` with `name:` and `abbreviation:` in file order, so keep those as the
  * first three fields of every entry and never spell `slug:`/`name:` elsewhere.
  *
- * `stateReciprocity` is "na" for every state: these are national credentials
- * and no state licensure applies. Templates render "na" as
- * "Recognized nationally; no state licensure applies".
+ * The legacy reciprocity field is unused. No eligibility follows from it.
  *
  * The state tier (credentialStateHeadings, credentialStateAngle) is keyed on
  * `category`, so the qualification, membership, and degree pages each carry
@@ -55,17 +48,17 @@ export interface Credential {
    * SERP and to end with an answer rather than a cut-off sentence. The hub
    * template wraps both in a template literal so the prerender parity guard
    * can slot them. */
+  guideTitle: string;
   metaTitle: string;
   metaDescription: string;
   /** Verb phrase for the state-tier description: "What {whatItEstablishes},
-   * how {State} courts weigh it, ...". Names the qualification, membership,
-   * or degree by what it is, never by a role. */
+   * which records to check, ...". Names the role, membership or degree under review. */
   whatItEstablishes: string;
   /** ISO dates for the byline. `dateModified` moves when the copy changes. */
   datePublished: string;
   dateModified: string;
   /** One sentence on what the credential adds to a state's qualification
-   * inquiry; rendered after the state's expertStandard in the state lead. */
+   * inquiry. Shared by the visible lead and the credential description. */
   stateLead: string;
   /** The credential x state paragraph. `{place}` renders as placeName(state)
    * ("the District of Columbia") and `{placeAttr}` as placeAttr(state)
@@ -73,8 +66,10 @@ export interface Credential {
    * membership credentials this describes verification and the ethics
    * statement only, never the roster. */
   stateAngle: string;
-  issuer?: string;
-  issuerUrl?: string;
+  association?: string;
+  associationUrl?: string;
+  /** Verification prompt for a family of degrees without a single institution. */
+  degreeVerification?: string;
   scope: string;
   requirements: string[];
   admissibilityHistory: string;
@@ -84,10 +79,14 @@ export interface Credential {
   sources: Source[];
 }
 
-/** Every state, district, and territory slug mapped to "na" (no state licensure). */
+/** Every state, district, and territory slug mapped to "na" (no eligibility assertion). */
 function nationalOnly(): Record<string, "na"> {
   return Object.fromEntries(states.map((s) => [s.slug, "na" as const]));
 }
+
+// The credential description must also be visible on each jurisdiction page.
+const graduateDegreeScope =
+  "A degree title alone does not identify the full field of study or the methods used in an opinion. To evaluate a damages opinion, ask which coursework and applied experience support the method, which records support the inputs and how the economist checked the result.";
 
 export const credentials: Credential[] = [
   {
@@ -95,205 +94,208 @@ export const credentials: Credential[] = [
     name: "Forensic Economics Expert Witness",
     abbreviation: "Forensic Economist",
     category: "Professional Qualification",
+    guideTitle: "Economic damages expert",
     metaTitle: "Forensic Economist Qualifications | KW Economics",
     metaDescription:
-      "What a forensic economist measures, the training and published methods the role rests on, and how courts decide who may testify on damages. No license applies.",
-    whatItEstablishes: "the forensic economist qualification establishes",
+      "Review the role of a forensic economist, trace a damages estimate to its records and ask how disputed assumptions change the result.",
+    whatItEstablishes: "the forensic economist role involves",
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     stateLead:
-      "The forensic economist qualification is what that inquiry examines: graduate training in economics, finance, or business, a published damages method applied to the record, and a record of reports and testimony.",
+      "A forensic economist can explain how income, costs and timing affect a damages estimate. Ask which training and experience support the particular analysis.",
     stateAngle:
-      "For a matter venued in {place}, counsel verify the qualification the same way in every venue, because no state licenses forensic economists and there is no {placeAttr} register to check. The elements are the economist's graduate training, the published method behind each component of the report, and the testimony record, and each can be examined directly: the CV, the report's stated sources, and the transcripts of prior depositions. In {place}, the same elements are what the court weighs when the opinion is challenged, so a report that ties every input to the record and names its data sources answers the qualification question before it is asked.",
+      "For an earnings review in {place}, take one projected wage and find the record behind it. Compare the job duties with the occupation in the wage table and check whether the selected area covers the workplace. Ask how the result would change if the worker stayed in the documented role. Request the dollar difference attributable to that single assumption.",
     scope:
-      "A forensic economist measures economic loss for litigation: the earnings, benefits, household services, business income, or asset value that a person or company lost because of an injury, a death, a wrongful employment action, a breach of contract, or a fraud, reduced to present value as of the date of trial or settlement. The role is defined by training and method rather than by a license. Its foundation is graduate study in economics, finance, or business, applied through a damages methodology that the profession has published and tested in peer-reviewed journals, and proven through reports that hold up at deposition and under cross-examination. The economist does not diagnose an injury, rate an impairment, or decide what work a person can still do; those opinions come from physicians and other retained experts, and the economist converts them into dollars with stated assumptions and identified data sources.",
+      "A forensic economist estimates how a disputed event may have changed income, costs or business results. Start by asking which two scenarios the expert compared, what supports each assumption and which questions fall outside the assignment.",
     requirements: [
-      "Graduate training in economics, finance, or business - an MBA, a master's degree, or a doctorate with coursework in microeconomic theory, statistics or econometrics, and financial mathematics",
-      "Command of the applied damages methodology: worklife expectancy, wage growth, fringe benefit valuation, household services, present value discounting, and mitigation and offsets",
-      "Working knowledge of the published literature and professional standards, including the peer-reviewed journals of the forensic economics associations",
-      "Experience preparing damages reports and testifying at deposition and trial for both plaintiff and defense",
-      "Adherence to a professional ethics statement that requires the same methods regardless of which side retains the economist",
+      "Ask for the specific loss period, valuation date and financial measure. Compare amounts expressed on the same basis.",
+      "Trace each earnings figure to pay records or a documented alternative. Ask how the expert chose the occupation and labor market.",
+      "Request a second calculation that changes one disputed assumption while holding the others fixed. Identify opinions supplied by other professionals.",
     ],
     admissibilityHistory:
-      "Economic damages testimony is evaluated under the reliability standards that federal courts and most state courts apply to expert opinion: the court asks whether the witness is qualified by education and experience, whether the method is one the profession recognizes and has tested, and whether it was applied to the facts of the case rather than to assumptions the record does not support. Forensic economists have a long history of admission on lost earnings, wrongful death, household services, and present value questions. When an opinion is limited or excluded, the reason is typically an input without record support, such as an unsupported work-capacity or life expectancy assumption, rather than any doubt about the discipline itself.",
+      "For federal testimony, ask counsel to examine the fit between the proposed opinion, the underlying data and the method as applied. Check the governing forum and any requirements for the work before retention.",
     stateReciprocity: nationalOnly(),
     expertSlugs: ["christopher-skerritt"],
     faqs: [
       {
         question: "Is forensic economist a licensed title?",
         answer:
-          "No. No state licenses forensic economists and no single certification defines the field. Qualification is established in each case from the witness's education, training, published methods, and testimony history, which is why these pages document those elements rather than a license number.",
+          "A job title alone gives no answer about licensing. Describe the work and jurisdiction, then ask counsel to identify any applicable license, registration or disclosure requirements. Verify each claimed license with the relevant authority.",
       },
       {
-        question: "What education does a forensic economist need?",
+        question: "How can counsel test an earnings estimate?",
         answer:
-          "Graduate training in economics, finance, or business is the norm. The specific degree matters less than whether the coursework covered the tools that damages work relies on: the microeconomics of wages and labor supply, statistics, financial mathematics, and the interpretation of government data series on earnings, benefits, and time use.",
+          "In a fictional one-year comparison, projected wages of $80,000 less alternative earnings of $55,000 yield a $25,000 difference. Raising alternative earnings to $60,000 reduces it to $20,000. This illustration excludes benefits, taxes, growth and discounting.",
       },
       {
-        question: "How does a forensic economist differ from a forensic accountant?",
+        question: "Which questions should counsel ask before retention?",
         answer:
-          "The two overlap in commercial damages. A forensic economist projects what would have happened absent the wrongful act, using economic theory, wage and market data, and discounting. A forensic accountant reconstructs what did happen from books, records, and transactions. Lost earnings and wrongful death work is economic; fraud tracing is accounting; lost profits and business valuation draw on both, and one practice can offer both when it has the training for each.",
+          "Identify the disputed amount, assignment boundaries, records available, timing and expected testimony. Ask the expert to explain experience with the proposed method and how someone else could reproduce the calculation.",
       },
       {
-        question: "Can a forensic economist testify about what work an injured person can do?",
+        question: "Who supplies the assumptions about future work?",
         answer:
-          "No. The economist takes the work-capacity opinion from the treating physicians and the retained rehabilitation expert and prices its consequences: the wage difference, the lost benefits, the shortened worklife. Keeping that boundary clear is one of the first things opposing counsel tests at deposition, and a report that respects it is far harder to challenge.",
+          "Ask which assumptions came from employment records, counsel or another professional. Request separate calculations if the parties dispute the hours or duties a person could perform.",
       },
     ],
-    sources: refsToSources(["NAFE_ETHICS", "NAFE_JFE", "BLS_CPS"]),
+    sources: refsToSources(["NASEM_ECONOMIC_DAMAGES_2025", "FJC_DAMAGE_GUIDE_3E", "FRE_702", "BLS_OES"]),
   },
   {
     slug: "nafe-member",
     name: "National Association of Forensic Economics Member",
     abbreviation: "NAFE",
     category: "Professional Membership",
+    guideTitle: "NAFE membership",
     metaTitle: "What NAFE Membership Establishes | KW Economics",
     metaDescription:
-      "What NAFE membership establishes about a damages expert: a peer-reviewed literature and an ethics statement, not a certification. How to verify it.",
+      "Verify a claimed NAFE membership for the relevant period, then check the assumptions, records and methods supporting the economic opinion.",
     whatItEstablishes: "NAFE membership establishes",
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     stateLead:
-      "NAFE membership adds a published ethics statement and a peer-reviewed literature that counsel can hold any report against; it does not replace that inquiry, and it is not a certification.",
+      "Check whether a claimed NAFE membership was current for the year in question. Review the evidence behind the economic opinion separately.",
     stateAngle:
-      "NAFE membership means the same thing in {place} as anywhere else, because the association is national and no state recognizes or requires it: the economist has joined the field's professional body and agreed to its ethics statement. What that gives counsel in a matter venued in {place} is a written standard to test a report against, including an opposing report: disclosed data and assumptions, a method the economist would apply the same way for either side, and fees that do not depend on the outcome. Membership is verified with the association for the year in question rather than from a CV line, and the affiliations of the economist assigned to a matter venued in {place} are confirmed at engagement.",
-    issuer: "National Association of Forensic Economics",
-    issuerUrl: "https://nafe.net/",
+      "For a report in {place}, ask whether the claimed membership was verified with the association for the relevant year. Request the applicable ethics statement at engagement and choose one assumption to trace. For example, if a projection includes overtime, locate the time records and compare the estimate with one that excludes those hours.",
+    association: "National Association of Forensic Economics",
+    associationUrl: "https://nafe.net/",
     scope:
-      "The National Association of Forensic Economics is the principal professional association for economists who work in litigation. It publishes the Journal of Forensic Economics, the peer-reviewed journal in which the methods used for lost earnings, worklife expectancy, discounting, and household services were developed and debated, and it maintains a Statement of Ethical Principles and Principles of Professional Practice that addresses engagement, compensation, diligence, disclosure of data and methods, and consistency of method regardless of which party retains the economist. Membership signals that an economist participates in that professional discourse and has agreed to its ethics statement. It is not a certification: the association does not examine members, review their reports, or attest to their competence, and a membership line on a CV should be read alongside the education and testimony record that actually qualifies the witness.",
+      "A NAFE membership entry describes a claimed affiliation with the National Association of Forensic Economics. Confirm its status for the relevant period. Assess the economist’s training and the calculation independently.",
     requirements: [
-      "Professional work in forensic economics or a related field - the association is open to economists, accountants, and other practitioners who prepare or review economic damages analyses",
-      "Agreement to the association's Statement of Ethical Principles and Principles of Professional Practice",
-      "Current dues and good standing with the association, confirmed with the association rather than from a CV line",
-      "No examination or peer review of work product is involved, so membership documents affiliation rather than tested competence",
+      "Ask for the membership period and any status or category stated by the association.",
+      "Compare the claimed period with the dates of the engagement and report. Request confirmation from the association if needed.",
+      "Identify the professional guidance the economist relied on. Ask for the applicable version and the work showing how it was followed.",
     ],
     admissibilityHistory:
-      "Courts do not require association membership to admit economic testimony, and membership alone does not establish that an opinion is reliable. What the association contributes to admissibility is indirect. The methods published in its peer-reviewed journal are the kind of tested, criticized, and refined approaches a court looks for when it asks whether a technique has been vetted by the profession, and an economist whose report follows the ethics statement - disclosing data, assumptions, and method, and applying the same approach for plaintiff and defense - has already answered most of the questions a reliability challenge raises.",
+      "Membership alone cannot establish whether a calculation fits the evidence. For a proposed earnings opinion, ask the expert to identify the records and explain how the conclusion changes when an input is disputed.",
     stateReciprocity: nationalOnly(),
     expertSlugs: [],
     faqs: [
       {
         question: "Does NAFE membership mean an economist is certified?",
         answer:
-          "No. NAFE is a membership association, not a certifying body. It does not examine applicants or audit reports. Membership shows that the economist has joined the field's professional community and agreed to its ethics statement; it does not test or attest to competence.",
+          "Treat membership as an affiliation. For any separate certification claim, request its exact title, issuer and current status.",
       },
       {
-        question: "Why does the NAFE ethics statement matter in a damages case?",
+        question: "Why review the ethics statement cited in a report?",
         answer:
-          "Because it sets out, in the profession's own words, what a reliable damages analysis looks like: disclosed data and assumptions, methods the economist would apply the same way for either side, fees that do not depend on the outcome, and opinions offered only within the economist's competence. Counsel can hold any report, including an opposing one, up against those principles directly.",
+          "Use the cited version to develop focused questions about sources, assumptions and disclosure. Ask the economist to show where each relevant point is addressed in the work.",
       },
       {
-        question: "How do I verify that an expert is a NAFE member?",
+        question: "How can I check a membership claim?",
         answer:
-          "Ask the expert for the membership year and confirm it with the association. A CV line is a representation, not a record, and membership can lapse. This site does not represent that any particular person is a current member; ask us directly about the affiliations of the economist assigned to your matter and we will answer specifically.",
+          "Request dates and the stated category, then compare them with confirmation from the association. A historical reference may describe a different period.",
       },
       {
-        question: "What is the Journal of Forensic Economics?",
+        question: "How can I test a disputed overtime assumption?",
         answer:
-          "The association's peer-reviewed journal. It is where much of the worklife expectancy, discounting, wage growth, and household services literature that damages reports rely on was published, refined, and criticized, which is why reports cite it when they explain their method and why courts treat those methods as tested.",
+          "Suppose a fictional projection includes 100 overtime hours at $30 per hour. Removing that component reduces the one-year wage estimate by $3,000 before other adjustments. Ask which records support both the hours and the rate.",
       },
     ],
-    sources: refsToSources(["NAFE", "NAFE_ETHICS", "NAFE_JFE"]),
+    sources: refsToSources(["NAFE", "BLS_OES"]),
   },
   {
     slug: "aaefe-member",
     name: "American Academy of Economic and Financial Experts Member",
     abbreviation: "AAEFE",
     category: "Professional Membership",
+    guideTitle: "AAEFE membership",
     metaTitle: "What AAEFE Membership Establishes | KW Economics",
     metaDescription:
-      "What AAEFE membership establishes about a damages expert: participation in the academy's journal and meetings, not a certification. How to verify it.",
+      "Review a claimed AAEFE affiliation and check whether the method, expenses and comparison period fit the commercial damages question.",
     whatItEstablishes: "AAEFE membership establishes",
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     stateLead:
-      "AAEFE membership adds a curated damages literature, the academy's peer-reviewed journal, that a report's method can be measured against; it does not replace that inquiry, and it is not a certification.",
+      "An AAEFE affiliation and the basis for an economic opinion are separate questions. Check the membership period and ask how a cited method applies to the record.",
     stateAngle:
-      "AAEFE membership carries no {placeAttr} recognition and needs none: the academy is a national association of economists, finance academics, and accountants who serve as experts, and membership signals participation in its journal and meetings rather than a tested qualification. Its value in a matter venued in {place} runs through the literature. When a discount rate approach, a valuation method, or a lost profits framework in a report can be traced to the academy's journal, the method has a published, criticized, and refined basis, and an opposing report that departs from that literature can be measured against it. Membership is confirmed with the academy directly, and the affiliations of the economist assigned to a matter venued in {place} are stated at engagement.",
-    issuer: "American Academy of Economic and Financial Experts",
-    issuerUrl: "https://aaefe.org/",
+      "For an opinion in {place}, ask at engagement whether membership was confirmed with the academy for the relevant period. If the economist cites a journal article, locate the analysis in the original paper. Compare its industry, observation period and treatment of expenses with the proposed calculation. Ask which differences could affect the estimate.",
+    association: "American Academy of Economic and Financial Experts",
+    associationUrl: "https://aaefe.org/",
     scope:
-      "The American Academy of Economic and Financial Experts is a professional association of economists, finance academics, and accountants who serve as experts in litigation. It publishes the Journal of Legal Economics, a peer-reviewed journal on the measurement of damages in personal injury, wrongful death, employment, and commercial matters, including the discount rate, valuation, and lost profits questions that arise in business disputes, and it holds meetings at which practitioners present and critique methods. Like NAFE membership, academy membership signals participation in the field's professional discourse and is not a certification or an examination. Its value to counsel is the literature it curates: an economist who can point to the academy's journal for the method in a report has a published basis for it, and an opposing report that departs from that literature can be measured against it.",
+      "Verify a claimed affiliation with the American Academy of Economic and Financial Experts for the period at issue. Assess a cited financial method by tracing its data and testing whether its assumptions fit the business under review.",
     requirements: [
-      "Professional or academic work in economics, finance, or accounting applied to litigation - the academy draws members from practice and from universities",
-      "Application to the academy and payment of dues under the terms the academy sets; confirm the current criteria with the academy directly",
-      "Engagement with the academy's meetings and journal, which is where members present, publish, and review damages methods",
-      "No examination, so membership documents affiliation and access to the literature rather than a tested qualification",
+      "Confirm the claimed membership dates and category with the academy. Compare them with the version of the bylaws relevant to the period.",
+      "Locate the cited article and identify its industry, observation period and definition of profit.",
+      "Ask which costs the business avoided, which continued and how those amounts reconcile to its financial records.",
     ],
     admissibilityHistory:
-      "Academy membership is not a prerequisite for admission and does not by itself establish the reliability of an opinion. Its relevance to admissibility runs through the literature: an economist who can show that a discount rate approach, a valuation method, or a lost profits framework has been published, criticized, and refined in the academy's journal has a ready answer to whether the method has been tested and accepted by peers. The qualification inquiry still turns on the individual witness's training and experience and on the fit between the method and the facts of the case.",
+      "Review the proposed expert’s experience with the disputed measure and the supporting evidence. A claimed association affiliation cannot establish that a particular damages calculation is appropriate.",
     stateReciprocity: nationalOnly(),
     expertSlugs: [],
     faqs: [
       {
         question: "How does AAEFE differ from NAFE?",
         answer:
-          "Both are membership associations for economists and financial experts in litigation, and many practitioners belong to both. NAFE publishes the Journal of Forensic Economics and maintains a formal ethics statement; the academy publishes the Journal of Legal Economics and convenes practitioners and academics around damages and valuation questions. Neither examines or certifies its members.",
+          "They are separate associations. Confirm the full organization name, membership category and dates with the relevant association before attributing an affiliation.",
       },
       {
         question: "Is AAEFE membership a certification?",
         answer:
-          "No. The academy does not test applicants or review their reports. Membership shows participation in the field; it does not attest to competence, and it should be weighed with the expert's education, methods, and testimony history.",
+          "A membership entry describes an affiliation. Verify any claimed certification independently with its stated issuer.",
       },
       {
-        question: "Are your economists AAEFE members?",
+        question: "Can this page confirm an individual’s affiliation?",
         answer:
-          "Membership is an individual affiliation, and we confirm it per economist at engagement rather than advertising it. Our analyses follow the published standards of the forensic economics associations regardless of any individual membership, and we will tell you exactly which affiliations the economist assigned to your matter holds.",
+          "This guide describes what to verify. Request current documentation for the proposed expert and check the relevant period with the academy.",
+      },
+      {
+        question: "How could avoided costs affect a lost profits estimate?",
+        answer:
+          "In a fictional example, $50,000 in lost sales less $18,000 in avoided costs yields $32,000 before other adjustments. If avoided costs were $23,000, the estimate would be $27,000. Ask for the records supporting both amounts.",
       },
     ],
-    sources: refsToSources(["AAEFE", "NAFE_ETHICS"]),
+    sources: refsToSources(["AAEFE_BYLAWS_2021", "AAEFE_ABOUT", "NASEM_ECONOMIC_DAMAGES_2025"]),
   },
   {
     slug: "graduate-economics-degree",
     name: "Graduate Economics and Business Degrees",
     abbreviation: "MBA / M.A. / Ph.D.",
     category: "Academic Degree",
+    guideTitle: "Graduate degrees in economics or business",
     metaTitle: "Graduate Degrees of a Forensic Economist | KW Economics",
     metaDescription:
-      "What graduate economics, finance, and MBA degrees establish about a damages expert, which methods each covers, and how courts weigh education with experience.",
+      "Distinguish degree title, field and institution. Review which coursework and applied experience support the proposed damages method.",
     whatItEstablishes: "graduate economics and MBA degrees establish",
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
-    stateLead:
-      "A graduate degree in economics, finance, or business is the first element of that inquiry: it establishes training in the methods the opinion uses, and experience and the testimony record establish that the economist applies them reliably.",
+    stateLead: graduateDegreeScope,
     stateAngle:
-      "Education is examined the same way in {place} as in any other venue: the question is whether the degree covered the tools the opinion actually uses. A master's or doctorate in economics supplies the theory of wages, labor supply, and market behavior behind a lost earnings or lost profits analysis, and an MBA or a master's in finance supplies the financial mathematics, valuation, and financial statement analysis behind a business valuation or a divorce financial analysis. For a matter venued in {place}, counsel can read the degree against the report: an opinion on present value, worklife, or household services sits squarely inside an economics degree, while a valuation opinion should be backed by valuation training or recognized valuation credentials as well. The degree is confirmed from the transcript or the institution, and it is weighed together with the economist's testimony record rather than on its own.",
-    issuer: "Accredited Colleges and Universities",
-    scope:
-      "Graduate degrees in economics, finance, and business are the educational foundation of damages work. A master's or doctorate in economics supplies the theory of wages, labor supply, and market behavior that lost earnings and lost profits analyses rest on, together with the statistics and econometrics needed to use government data series correctly. An MBA or a master's in finance supplies financial mathematics, valuation, and the reading of financial statements that business valuation, lost profits, and divorce financial analyses require. Courts weigh education together with experience rather than in isolation: a doctorate does not qualify a witness to testify outside the methods they actually practice, and a master's-level economist with a record of applied damages work and testimony is routinely accepted. What matters is that the degree covered the tools the opinion uses and that the economist can explain them from first principles under cross-examination.",
+      "For a lost earnings opinion in {place}, ask the economist to explain the choice of occupation and wage area. Would the same wage series fit a worker who changed duties or moved to a different market? Ask for the duties, work location and earnings history that support the comparison. If a promotion is proposed, request a second calculation that keeps the documented job and isolates the effect of the proposed change.",
+    degreeVerification: "Confirm the exact degree title, field of study, awarding institution and year. Check whether the coursework covered the method used in this opinion.",
+    scope: graduateDegreeScope,
     requirements: [
-      "A master's or doctoral degree in economics, finance, business administration, or a closely related quantitative field from an accredited institution",
-      "Graduate coursework in microeconomic theory, statistics or econometrics, and financial mathematics - the tools that worklife, growth, discounting, and valuation methods draw on",
-      "For business valuation and lost profits work, training in financial statement analysis and valuation methods, whether through the degree or through recognized valuation credentials",
-      "Continuing study of the peer-reviewed damages literature after the degree, since applied damages methods are learned largely from the literature and from practice rather than from degree coursework",
+      "Record the exact degree awarded. Examples include Master of Business Administration (MBA), Master of Arts (M.A.) and Doctor of Philosophy (Ph.D.).",
+      "Confirm the field or concentration separately. Check whether the transcript or program record identifies economics, finance, business or another discipline.",
+      "Verify the institution and date of award through an appropriate academic record. A program catalog describes a course of study and cannot establish an individual award.",
+      "Ask the economist to connect a particular course or project to the method at issue, then explain how that method was applied.",
     ],
     admissibilityHistory:
-      "Education is the first element courts examine when an economic expert is challenged, and the inquiry is practical: does the witness's training cover the method offered? A graduate degree in economics, finance, or business ordinarily settles that question for lost earnings, present value, and household services opinions. Where challenges succeed, it is usually because the opinion strayed into a field the degree does not reach, such as medical prognosis, work capacity, or accounting reconstruction, or because the witness could not explain the mechanics of the method from the underlying theory. Experience testifying and a record of reports that have survived scrutiny weigh alongside the degree.",
+      "Ask counsel to check the forum’s requirements and the fit of the proposed testimony. A degree alone cannot establish whether the underlying facts and method support a particular opinion.",
     stateReciprocity: nationalOnly(),
     expertSlugs: ["christopher-skerritt"],
     faqs: [
       {
         question: "Does a forensic economist need a Ph.D.?",
         answer:
-          "No. A doctorate is common among academic forensic economists and helps where the dispute turns on theory or econometrics, but master's-level economists and MBA-trained analysts with applied damages experience are routinely qualified. Courts look at whether the education covers the methods actually used in the report.",
+          "Check the assignment and the governing requirements before specifying a degree. Examine the proposed expert’s relevant coursework, practice and experience with the calculation.",
       },
       {
-        question: "How does an MBA support damages work?",
+        question: "How can an MBA be relevant to a damages opinion?",
         answer:
-          "An MBA covers financial mathematics, valuation, financial statement analysis, and the economics of firms and markets. Those are the tools of business valuation, lost profits, and commercial damages, and they also underpin the present value and fringe benefit calculations in injury and death cases.",
+          "For a business loss, ask which coursework covered accounting or finance and how the expert separated continuing expenses from avoided costs. Verify the field and applied experience separately.",
       },
       {
-        question: "Do courts weigh education or experience more heavily?",
+        question: "How should counsel compare education and experience?",
         answer:
-          "Both, and together. The degree establishes that the witness was trained in the discipline; testimony history and prior reports establish that the witness applies it reliably. An expert who is strong on one and weak on the other is more exposed to challenge than one with a balanced record.",
+          "Identify the disputed method, then request a training example and an example of applying it. Ask what data each example used, what was tested and what limits the expert observed.",
       },
       {
-        question: "Can an economist with an economics degree testify on business valuation?",
+        question: "What does an earnings comparison illustrate?",
         answer:
-          "Only with training in valuation methods. Valuation has its own standards and its own body of methods, the income, market, and asset approaches, and an economist offering a valuation opinion should be able to show coursework or recognized valuation credentials that cover them, not general economic training alone.",
+          "Suppose annual pay would have been $72,000 with a disputed promotion and $65,000 without it. The fictional one-year difference attributable to the promotion is $7,000 before other adjustments. Ask what supports the promotion date and amount.",
       },
     ],
-    sources: refsToSources(["NAFE_JFE", "AICPA_SSVS1", "BLS_OES"]),
+    sources: refsToSources(["PENN_ECON_PHD", "WHARTON_PROGRAMS", "NASEM_ECONOMIC_DAMAGES_2025", "FRE_702"]),
   },
 ];
 
@@ -322,7 +324,7 @@ export function credentialStateAngle(cred: Credential, stateName: string): strin
 export function credentialStateHeadings(cred: Credential, stateName: string): { title: string; h1: string; description: string } {
   const attr = placeAttr(stateName);
   const state = states.find((s) => s.name === stateName) ?? { name: stateName, abbreviation: attr };
-  const description = `What ${cred.whatItEstablishes}, how ${attr} courts weigh it, and how to retain a forensic economist there.`;
+  const description = `What ${cred.whatItEstablishes}, which records to check and how to evaluate a damages opinion in ${placeName(stateName)}.`;
   switch (cred.category) {
     case "Professional Membership":
       return {
@@ -333,8 +335,8 @@ export function credentialStateHeadings(cred: Credential, stateName: string): { 
     case "Academic Degree":
       return {
         title: placeTitle("Forensic Economist Degrees", state, ORG_NAME),
-        h1: `Graduate Economics Credentials for ${attr} Damages Cases`,
-        description,
+        h1: `Graduate Degree Review for ${attr} Damages Cases`,
+        description: `Check the graduate degree, field, awarding institution and training relevant to a damages opinion in ${placeName(stateName)}.`,
       };
     default:
       return {

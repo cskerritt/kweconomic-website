@@ -200,7 +200,7 @@ describe("grid headings added above the card lists", () => {
     ["/methods", MethodsHubPage, "All methods"],
     ["/guides", GuidesHubPage, "All guides"],
     ["/compare", ComparisonsHubPage, "All comparisons"],
-    ["/credentials", CredentialsHubPage, "The credentials"],
+    ["/credentials", CredentialsHubPage, "The credentials and role to review"],
     ["/white-papers", WhitePapersHub, "Available white papers"],
   ];
   for (const [path, Page, heading] of GRID_HEADINGS) {
@@ -348,4 +348,16 @@ describe("/compare cards", () => {
       expect(m[1], m[0].slice(0, 120)).not.toMatch(/<a\b/);
     }
   });
+});
+
+it("links the same four educational topics in visible copy and the credential index graph", () => {
+  const html = render("/credentials", CredentialsHubPage);
+  expect(html).not.toMatch(/No state licenses|there is no license|does not rest on a state license/i);
+  const page = graphOf(html).find((n) => n["@type"] === "CollectionPage") as JsonLd;
+  const entries = (page.mainEntity as JsonLd).itemListElement as JsonLd[];
+  expect(entries.map((v) => v.name)).toEqual(credentials.map((v) => v.guideTitle));
+  for (const credential of credentials) {
+    expect(withoutJsonLd(html)).toContain(credential.guideTitle);
+    expect(html).toContain(`href="/credentials/${credential.slug}"`);
+  }
 });

@@ -16,7 +16,13 @@ function linkLabel(url: string): string {
   }
 }
 
-export default function SourcesBlock({ sources }: { sources: Source[] }) {
+interface SourcesBlockProps {
+  sources: Source[];
+  wrapLinks?: boolean;
+  typeLabelsByUrl?: Readonly<Record<string, string>>;
+}
+
+export default function SourcesBlock({ sources, wrapLinks = false, typeLabelsByUrl }: SourcesBlockProps) {
   if (!sources.length) return null;
 
   // A block reads as an APA bibliography only when every entry carries an APA
@@ -40,11 +46,12 @@ export default function SourcesBlock({ sources }: { sources: Source[] }) {
                 href={s.url}
                 target="_blank"
                 rel="noopener"
-                className="whitespace-nowrap kw-link"
+                className={wrapLinks ? "kw-link" : "whitespace-nowrap kw-link"}
+                style={wrapLinks ? { whiteSpace: "normal", overflowWrap: "anywhere" } : undefined}
               >
                 {linkLabel(s.url)}
-              </a>
-              <span className="ml-2 kw-label text-neutral-500">{TYPE_LABEL[s.type]}</span>
+              </a>{wrapLinks && <wbr />}
+              <span className="ml-2 kw-label text-neutral-500">{typeLabelsByUrl?.[s.url] ?? TYPE_LABEL[s.type]}</span>
             </li>
           ))}
         </ul>
@@ -53,7 +60,7 @@ export default function SourcesBlock({ sources }: { sources: Source[] }) {
           {sources.map((s) => (
             <li key={s.url}>
               <a href={s.url} target="_blank" rel="noopener" className="kw-link">{s.title}</a>
-              <span className="ml-2 kw-label text-neutral-500">{TYPE_LABEL[s.type]}</span>
+              <span className="ml-2 kw-label text-neutral-500">{typeLabelsByUrl?.[s.url] ?? TYPE_LABEL[s.type]}</span>
             </li>
           ))}
         </ol>
