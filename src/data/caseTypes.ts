@@ -3,7 +3,8 @@ import type { RelatedItem } from "@/components/RelatedContent";
 import { refsToSources } from "./references";
 import { expertInquiryOf } from "./regulations/state-regs";
 import type { CourtSelection } from "./courts/state-courts";
-import { LOCAL_TRADE_SECRET_LAW_UNSTATED, placePossessive, prosePlace } from "./geo-prose.mjs";
+import { ALABAMA_WRONGFUL_DEATH, LOCAL_TRADE_SECRET_LAW_UNSTATED, placeAttr, placeName, placePossessive, prosePlace } from "./geo-prose.mjs";
+import { states } from "./states";
 
 /**
  * KW Economics case types.
@@ -101,8 +102,8 @@ export interface CaseTypeFraming {
   sections: { components: string; concentration: string; method: string; framework: string };
   /** Lead of the service x case type x state page with `{org}`, `{work}`,
    * `{matter}`, `{place}`, and `{attr}` slots, in place of the shared "what
-   * the loss claim consists of ... a present value built to <state> damages
-   * rules" lead (src/pages/templates/ServiceCaseTypeState.tsx and
+   * the claim consists of ... the <state> rules counsel
+   * confirms" lead (src/pages/templates/ServiceCaseTypeState.tsx and
    * scripts/prerender.mjs, through caseTypePairStateLead). */
   pairStateLead: string;
   /** The courts answer of the state-tier courts FAQ and the service x case
@@ -117,7 +118,7 @@ export interface CaseTypeFraming {
    * type x state page (the courts section and the FAQ that repeats it), in
    * place of the state's own text (src/data/regulations/state-regs.ts
    * expertStandard), whose closing sentence says how an economic damages
-   * report meets the inquiry. `{inquiry}` is the state's inquiry alone
+   * report addresses the inquiry. `{inquiry}` is the state's inquiry alone
    * (expertInquiryOf), `{place}` the place name (caseTypeExpertStandard). */
   expertStandard: string;
   /** The close of the service x case type x state framework FAQ, with an
@@ -332,7 +333,7 @@ export const caseTypes: CaseType[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     summaryShort:
-      "A personal injury economic claim consists of the earnings and fringe benefits the injury has taken away, the household work the person can no longer do, and the present value of the future care the record supports, each tied to the person's own records.",
+      "A personal injury economic claim consists of the lost earnings and fringe benefits the record attributes to the injury, the household work the person can no longer do, and the present value of the future care the record supports, each tied to the person's own records.",
     inShort: [
       "The claim consists of past and future lost earnings, lost fringe benefits, household services, and the present value of future care.",
       "Tax, wage, benefit, and personnel records set the base; the medical and work-capacity opinions in the record set the post-injury path.",
@@ -345,7 +346,7 @@ export const caseTypes: CaseType[] = [
       "Discount every future stream to present value at a stated rate and show the sensitivity of the total to the contested assumptions.",
     ],
     summary:
-      "Personal injury matters range from orthopedic injuries with a defined recovery to permanent impairments that end a career. The economic claim is built from the injured person's earnings history, the work the injury has taken away or reduced, the fringe benefits that came with that work, the household work the person can no longer do, and the cost of the future care the treating providers or a life care plan have identified. The economist's job is to state each of those components, tie it to the record, and reduce the future stream to a present value the court can use.",
+      "Personal injury matters range from orthopedic injuries with a defined recovery to permanent impairments that end a career. The economic claim is built from the injured person's earnings history, the lost or reduced work the record attributes to the injury, the fringe benefits that came with that work, the household work the person can no longer do, and the cost of the future care the treating providers or a life care plan have identified. The economist's job is to state each of those components, tie it to the record, and reduce the future stream to a present value the court can use.",
     lossComponents:
       "The claim typically consists of past lost earnings from the date of injury to the date of analysis, future lost earnings or reduced earning capacity across the person's expected worklife, lost fringe benefits such as employer retirement contributions and health insurance, the replacement cost of household services the person can no longer perform, and the present value of future medical and care costs when a life care plan or treating recommendations exist. The records that drive the number are tax returns, W-2s and pay stubs, personnel and union files, benefit plan documents, and the medical or work-capacity opinions that define what the person can do after the injury.",
     damagesExposure:
@@ -452,9 +453,9 @@ export const caseTypes: CaseType[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     summaryShort:
-      "A medical malpractice economic claim measures the earnings, benefits, household services, and care costs the injury added to the outcome the patient would have had with proper care, as the causation opinions in the record define it.",
+      "A medical malpractice economic claim measures the earnings, benefits, household services, and care costs the record attributes to the injury against the outcome the patient would have had absent the alleged negligence, as the causation opinions in the record define it.",
     inShort: [
-      "The loss is the difference between two paths: the outcome proper care would have produced and the outcome the injury produced.",
+      "The loss is the difference between two paths: the outcome the patient would have had absent the alleged negligence and the outcome the injury produced.",
       "The medical causation and apportionment opinions define the but-for path; the earnings, benefit, and care records define each component.",
       "Each component is projected over the life or worklife expectancy the medical evidence supports and discounted to present value.",
     ],
@@ -465,7 +466,7 @@ export const caseTypes: CaseType[] = [
       "Discount the streams to present value and present the loss under each apportionment or life expectancy scenario the physicians offer.",
     ],
     summary:
-      "Medical malpractice matters present the economic loss questions of a personal injury or wrongful death case with one added layer: the loss must be measured against the outcome the patient would have had with proper care, not against perfect health. The economist works from the medical causation opinions in the record to define the but-for path and then measures the earnings, benefits, household services, and care costs the injury has added to it.",
+      "Medical malpractice matters present the economic loss questions of a personal injury or wrongful death case with one added layer: the loss must be measured against the outcome the patient would have had absent the alleged negligence, not against perfect health. The economist works from the medical causation opinions in the record to define the but-for path and then measures the earnings, benefits, household services, and care costs the record attributes to the injury.",
     lossComponents:
       "The claim consists of lost earnings and earning capacity attributable to the injury, lost fringe benefits, the replacement cost of household services the patient can no longer perform, the present value of the incremental future care documented in a life care plan or the treating recommendations, and, where the patient has died, the survivor and estate components of a wrongful death analysis. The records that drive the analysis are the earnings and benefit history, the medical opinions that separate the injury from the underlying condition, and the care plan that distinguishes incremental care from the care the underlying condition would have required.",
     damagesExposure:
@@ -486,7 +487,7 @@ export const caseTypes: CaseType[] = [
           "The structure is the same as any wrongful death analysis, with earnings, consumption, household services, and support to dependents. The difference is that the decedent's life and worklife expectancy may already have been shortened by the condition being treated, and the analysis must use the expectancy the medical evidence supports rather than population averages alone.",
       },
       {
-        question: "Are the costs of the negligent treatment itself part of the economic claim?",
+        question: "Are the costs of the treatment at issue itself part of the economic claim?",
         answer:
           "Past medical expenses are usually documented from billing records and presented by counsel. The economist's work concerns the future: the incremental care the injury requires, priced from the life care plan or treating recommendations, and grown and discounted over the horizon the medical evidence supports.",
       },
@@ -524,7 +525,7 @@ export const caseTypes: CaseType[] = [
     lossComponents:
       "The claim is made up of past lost earnings while the person was out of work, future lost earnings or reduced earning capacity where the injury limits the work the person can return to, lost fringe benefits, the replacement cost of household services during recovery and afterward, and the present value of future care costs when a life care plan or treating recommendations exist. For a fatal crash the analysis becomes a wrongful death loss to the survivors. The drivers are the earnings and benefit history, the employer's records on the period out of work and any accommodation, and the medical and work-capacity opinions in the record.",
     damagesExposure:
-      "In moderate injury the exposure is concentrated in the period out of work and any future surgery or treatment, and the numbers can usually be built directly from the records. Once an injury prevents a return to the prior occupation, the future earnings gap across the remaining worklife becomes the dominant figure, and in catastrophic injury the present value of attendant care and equipment in the life care plan can exceed the earnings loss. Policy limits often frame the practical range, so counsel commonly ask for a report that presents each component separately for settlement evaluation and for trial.",
+      "In moderate injury the exposure is concentrated in the period out of work and any future surgery or treatment, and the numbers can usually be built directly from the records. Once an injury prevents a return to the prior occupation, the future earnings gap across the remaining worklife becomes the dominant figure, and in catastrophic injury the present value of attendant care and equipment in the life care plan can exceed the earnings loss. The report presents each component separately so each can be examined on its own.",
     economicImpact:
       "The economist documents the earnings history, the date the person left work, and any return to work at full or reduced capacity, and builds the but-for and post-injury paths from those facts. Future earnings are projected over a worklife expectancy with wage growth, fringe benefits are valued from plan documents or published employer cost data, household services from time-use data and local replacement rates, and future care from the life care plan with medical cost growth. Each stream is discounted to present value with the rate assumption stated. Where the return-to-work date or the post-injury capacity is disputed, the report presents the alternative scenarios so the number tracks whatever the fact finder concludes.",
     relevantServices: ["personal-injury-economic-damages", "lost-earnings-and-earning-capacity", "wrongful-death-economic-loss", "household-services-valuation", "life-care-plan-cost-projection"],
@@ -562,7 +563,7 @@ export const caseTypes: CaseType[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     summaryShort:
-      "A traumatic brain injury economic claim measures the earnings, benefits, and household contributions the injury has taken away and reduces the care plan to present value, with the supervision hours and the residual work capacity stated so they can be tested.",
+      "A traumatic brain injury economic claim measures the lost earnings, benefits, and household contributions the record attributes to the injury and reduces the care plan to present value, with the supervision hours and the residual work capacity stated so they can be tested.",
     inShort: [
       "The claim consists of lost earnings and earning capacity, lost fringe benefits, household services and family supervision, and the present value of the care plan.",
       "The earnings history, the neuropsychological and work-capacity opinions, and a life care plan with frequencies and durations drive the number.",
@@ -575,7 +576,7 @@ export const caseTypes: CaseType[] = [
       "Discount every future stream to present value at a stated rate and show the total under each supervision and work-capacity scenario.",
     ],
     summary:
-      "Traumatic brain injury matters carry some of the largest economic claims in personal injury litigation because cognitive and behavioral effects can end a career even when physical function returns. The economist's task is to measure the earnings, benefits, and household contributions the injury has taken away and to reduce the care costs in the life care plan to present value, with every assumption stated so it can be tested.",
+      "Traumatic brain injury matters can involve long loss periods because cognitive and behavioral effects can end a career even when physical function returns. The economist's task is to measure the lost earnings, benefits, and household contributions the record attributes to the injury and to reduce the care costs in the life care plan to present value, with every assumption stated so it can be tested.",
     lossComponents:
       "The claim consists of lost earnings and earning capacity, often a total loss when the person cannot return to competitive work or a partial loss when they can work only with supports or at a lower level; lost fringe benefits; the replacement cost of household services, including the supervision and management of daily affairs that family members now provide; and the present value of the care plan, which in serious injury includes attendant care, therapy, medication, and case management over a lifetime. The drivers are the earnings history, the neuropsychological and work-capacity opinions in the record, and a life care plan that specifies each item's frequency and duration.",
     damagesExposure:
@@ -635,7 +636,7 @@ export const caseTypes: CaseType[] = [
       "Discount every future stream to present value at a stated rate and present home-based and facility-based care scenarios when the plan offers both.",
     ],
     summary:
-      "Spinal cord injury matters involve permanent loss of function that typically ends the person's prior occupation and creates lifetime care and equipment costs. The economic claim brings together lost earnings and benefits, the household work the person can no longer do, and the present value of the life care plan, and the economist's role is to build each component from the record and reduce it to a number the court can rely on.",
+      "Spinal cord injury matters involve permanent loss of function that typically ends the person's prior occupation and creates lifetime care and equipment costs. The economic claim brings together lost earnings and benefits, the household work the person can no longer do, and the present value of the life care plan, and the economist's role is to build each component from the record and reduce it to a present value with every assumption stated.",
     lossComponents:
       "The claim consists of lost earnings and earning capacity, measured as a total loss when the person cannot return to work or as the gap between the prior path and a sedentary or part-time alternative when they can; lost fringe benefits; the replacement value of household services across the person's life; and the present value of the life care plan, which for spinal cord injury is dominated by attendant care, wheelchair and equipment replacement cycles, supplies, home and vehicle modifications, and periodic hospitalization for complications. The drivers are the earnings and benefit history, the work-capacity opinions in the record, and a life care plan with frequencies and replacement intervals stated for each item.",
     damagesExposure:
@@ -865,7 +866,7 @@ export const caseTypes: CaseType[] = [
     lossComponents:
       "The claim typically consists of lost profits on the contract itself, measured as the revenue that would have been earned less the costs that would have been incurred to earn it; lost profits on related business that depended on the contract, where the record supports the connection; reliance costs incurred in preparation for performance; and in some matters the diminished value of the business when the breach reduced its ongoing earnings capacity. The drivers are the contract and its performance history, historical financial statements and tax returns, budgets and projections prepared before the dispute, customer and pricing records, and the cost structure that determines what portion of lost revenue would have been profit.",
     damagesExposure:
-      "The size of the claim depends on the contract's remaining term, the profit margin the business would have realized, and how much of the lost volume was or could have been replaced. Incremental cost treatment is the usual battleground: whether a given cost would have been avoided when the revenue disappeared changes the margin and therefore the loss. For a new venture or a contract without a performance history, the reasonableness of the projected revenue is the central dispute, and the period over which lost profits are claimed is scrutinized against the contract's terms and the market.",
+      "The size of the claim depends on the contract's remaining term, the profit margin the business would have realized, and how much of the lost volume was or could have been replaced. Incremental cost treatment is the usual point of dispute: whether a given cost would have been avoided when the revenue disappeared changes the margin and therefore the loss. For a new venture or a contract without a performance history, the reasonableness of the projected revenue is the central dispute, and the period over which lost profits are claimed is scrutinized against the contract's terms and the market.",
     economicImpact:
       "The economist establishes the but-for revenue from the contract terms, the pre-dispute projections, and the business's own history, then identifies the incremental costs that would have been incurred to earn that revenue so that only the lost margin is claimed. Actual results after the breach are analyzed to separate the effect of the breach from market conditions and other causes, and mitigation revenue is credited. Past lost profits are brought forward and future lost profits are discounted to present value at a rate that reflects the risk of the earnings stream, with the rate stated and its effect shown. The report is organized so each element of the claim ties to a document and can be tested independently.",
     relevantServices: ["lost-profits-and-commercial-damages", "business-valuation", "fraud-and-asset-tracing", "transfer-pricing-expert-witness", "intellectual-property-damages", "expert-rebuttal-and-report-review"],
@@ -997,7 +998,7 @@ export const caseTypes: CaseType[] = [
         "The same four steps apply to a divorce and marital dissolution matter venued in {place}; the governing framework in {place} decides how each finding is applied.",
       stateFramework:
         "Whether {place} divides marital property equitably or as community property, which valuation date applies, how income available for support is defined, and how the goodwill of a professional practice is treated are questions of law that counsel confirms; the report presents each finding so it can be applied under either party's position.",
-      stateFrameworkQuestion: "How does {place}'s family-law framework shape the financial analysis?",
+      stateFrameworkQuestion: "How does {placePoss} family-law framework shape the financial analysis?",
       sections: {
         components: "What the financial analysis consists of",
         concentration: "Which figures move the result",
@@ -1009,7 +1010,7 @@ export const caseTypes: CaseType[] = [
       // The state's own inquiry, closed by the work a family-law analysis
       // shows (the shared closing sentence speaks of a damages report).
       expertStandard:
-        "{inquiry} A financial analysis for a divorce meets that inquiry by listing each normalization adjustment, valuation input, and tracing step with the record behind it.",
+        "{inquiry} A financial analysis for a divorce addresses that inquiry by listing each normalization adjustment, valuation input, and tracing step with the record behind it; the court decides admissibility.",
       pairStateFrameworkTail:
         "The report lists each normalization adjustment, valuation input, and tracing step with its source and shows the result under each spouse's position, so counsel can apply the {attr} rules to a documented figure.",
     },
@@ -1033,7 +1034,7 @@ export const caseTypes: CaseType[] = [
     damagesExposure:
       "The business valuation is usually the largest and most contested figure in the marital estate, and the valuation date, the standard of value, the treatment of personal and enterprise goodwill, and the normalization of owner compensation each move it materially. Income available for support for a self-employed spouse can differ substantially from the reported figure once personal expenses paid by the business and cash flow retained in it are considered, and the owner compensation adjustment has to be carried consistently into the valuation and the income determination, because the same stream of earnings appears in both. Tracing outcomes depend on the completeness of the account records and on how the governing framework, whether equitable distribution or community property, treats commingled funds and the appreciation of separate assets during the marriage.",
     economicImpact:
-      "The economist starts from the business's financial statements and normalizes them for owner compensation, personal expenses paid through the business, related-party dealings, and non-recurring items, listing each adjustment with its source. The business or practice is then valued as of the date the governing framework requires, under the income, market, and asset approaches as the facts support, with personal and enterprise goodwill addressed where the framework distinguishes them. Income available for support is determined from the same normalized statements, adding distributions, perquisites, and cash flow retained in the business beyond reported salary, so the valuation and the income figure reconcile. Separate property is traced through the account statements from the date of contribution to the current holding, with each step documented and commingled funds classified under the framework counsel identifies. Pensions and deferred compensation are reduced to present value with the mortality and discount assumptions stated. Where the question is what a spouse who is not working, or is working below prior earnings, could reasonably earn, employability and attainable occupations are a vocational discipline: the affiliated vocational practice prepares that opinion, and the economist applies it to the support calculation together with published wage data. The report presents the valuation, the income determination, and the tracing as separate sections so each can be examined and used on its own by either spouse or the court.",
+      "The economist starts from the business's financial statements and normalizes them for owner compensation, personal expenses paid through the business, related-party dealings, and non-recurring items, listing each adjustment with its source. The business or practice is then valued as of the date the governing framework requires, under the income, market, and asset approaches as the facts support, with personal and enterprise goodwill addressed where the framework distinguishes them. Income available for support is determined from the same normalized statements, adding distributions, perquisites, and cash flow retained in the business beyond reported salary, so the valuation and the income figure reconcile. Separate property is traced through the account statements from the date of contribution to the current holding, with each step documented and commingled funds classified under the framework counsel identifies. Pensions and deferred compensation are reduced to present value with the mortality and discount assumptions stated. Where the question is what a spouse who is not working, or is working below prior earnings, could reasonably earn, employability and attainable occupations are a vocational discipline: a vocational specialist, who may be from the affiliated vocational practice, prepares that opinion, and the economist applies it to the support calculation with published wage data. The report presents the valuation, the income determination, and the tracing as separate sections so each can be examined and used on its own by either spouse or the court.",
     relevantServices: ["divorce-and-marital-financial-analysis", "business-valuation", "fraud-and-asset-tracing", "transfer-pricing-expert-witness", "expert-rebuttal-and-report-review"],
     relevantCredentials: ["Forensic Economist", "MBA", "NAFE"],
     faqs: [
@@ -1060,7 +1061,7 @@ export const caseTypes: CaseType[] = [
       {
         question: "What if a spouse's earning capacity, rather than actual income, is at issue?",
         answer:
-          "Whether a spouse who is not working, or is working below prior earnings, could reasonably earn more is a question of employability and attainable occupations, which is a vocational discipline rather than an economic one. The affiliated vocational practice prepares that opinion, and the economist applies it to the support calculation with published wage data for the occupations and the area, so the income scenario rests on a stated foundation rather than an assumption.",
+          "Whether a spouse who is not working, or is working below prior earnings, could reasonably earn more is a question of employability and attainable occupations, which is a vocational discipline rather than an economic one. A vocational specialist, who may be from the affiliated vocational practice, prepares that opinion, and the economist applies it to the support calculation with published wage data for the occupations and the area, so the income scenario rests on a stated foundation rather than an assumption.",
       },
       {
         question: "Can the economist serve as a joint or court-appointed expert?",
@@ -1079,7 +1080,7 @@ export const caseTypes: CaseType[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     summaryShort:
-      "A fraud or embezzlement economic claim establishes how much was taken, over what period, by what mechanism, and where it went, and quantifies the loss in a form that supports a civil claim or a restitution figure.",
+      "A fraud or embezzlement economic claim asks whether the transaction record shows funds were diverted and, if so, how much, over what period, by what mechanism, and where they went, and quantifies any resulting loss.",
     inShort: [
       "The claim consists of the amounts diverted, the consequential losses the diversion caused, the cost of investigation, and the current value of assets the funds bought.",
       "Bank records, the general ledger, payroll and vendor files, and third-party records that confirm or contradict the internal books drive the number.",
@@ -1092,7 +1093,7 @@ export const caseTypes: CaseType[] = [
       "Separate the amounts established from records, the amounts estimated from patterns, and the amounts that could not be determined.",
     ],
     summary:
-      "Fraud and embezzlement matters require the economist to establish how much was taken, over what period, by what mechanism, and where it went, and then to quantify the loss to the business or the victim in a form that supports a civil claim or a restitution figure. The analysis is built from the transaction record and states what was found, what could not be determined, and the basis for every amount.",
+      "Fraud and embezzlement matters ask the economist to determine from the transaction record whether funds were diverted and, if so, how much, over what period, by what mechanism, and where they went, and then to quantify any loss to the business or the claimant. The analysis is built from the transaction record and states what was found, what could not be determined, and the basis for every amount.",
     lossComponents:
       "The claim consists of the amounts diverted, reconstructed transaction by transaction from bank records, the general ledger, payroll, vendor files, and supporting documents; the consequential losses the diversion caused, such as lost profits when funds were unavailable to the business, penalties and interest, or the cost of borrowing to replace the funds; the cost of investigating and remediating the scheme; and, where the assets were converted into property or other holdings, the current value of what the funds bought. The drivers are the completeness of the bank and accounting records, the accounting system's audit trail, and third-party records that confirm or contradict the internal books.",
     damagesExposure:
@@ -1347,10 +1348,10 @@ export const caseTypes: CaseType[] = [
         "Patent, copyright, and trademark damages are set by federal statute: a reasonable royalty at least, and lost profits where they are proven, for a patent, with recovery limited to six years before suit and, for unmarked products, to the period after notice; the defendant's profits, the owner's actual damages, and the costs of the action for a trademark; and actual damages and the infringer's profits for a copyright, or statutory damages the owner elects instead where the work was registered in time, before the infringement began or within three months after first publication. Those measures do not change with the state, though the regional circuit's decisions govern how the copyright and trademark measures are applied. A trade secret claim can be brought under the federal statute, and most states, the District of Columbia, Puerto Rico, and the U.S. Virgin Islands have also enacted a version of the Uniform Trade Secrets Act; {placePoss} own law can govern the contract and license claims, whether they are brought with an infringement claim or on their own, and counsel confirms which trade secret law applies and the measures it allows.",
       stateFrameworkQuestion: "Which damages rules apply to an intellectual property claim involving {placeP}?",
       pairStateLead:
-        "{org} prepares {work} for {matter} cases involving {placeP}: the measure each patent, trademark, copyright, or trade secret claim carries, the sales, cost, and license records that drive it, and a report built for the federal and {attr} courts that hear the claims. Plaintiff and defense.",
+        "{org} prepares {work} for {matter} cases involving {placeP}: the measure each patent, trademark, copyright, or trade secret claim carries, the sales, cost, and license records that drive it, and a report that states which court's rules counsel has identified as governing. Plaintiff and defense.",
       pairStateFrameworkQuestion: "Which damages rules shape {work} in an intellectual property case involving {placeP}?",
       pairStateFrameworkTail:
-        "The report presents each measure the claims support with its period, base, and apportionment, states every license, rate, and cost with its source, and shows the result under the alternatives the other side is likely to argue, so counsel can apply the federal statute or the {attr} law that governs each claim to a documented figure.",
+        "The report presents each measure the claims support with its period, base, and apportionment, states every license, rate, and cost with its source, and shows the result under the alternative assumptions the record supports, so counsel can apply the federal statute or the {attr} law that governs each claim to a documented figure.",
       // The federal courts first (exclusive for patent and copyright claims:
       // the place's district courts for a case filed there, another district
       // where venue lies, the Court of Federal Claims for a claim against the
@@ -1434,7 +1435,7 @@ export const caseTypes: CaseType[] = [
     lossComponents:
       "Depending on the right, the claim consists of a reasonable royalty for the use made of a patent, at the least, and the patentee's lost profits on sales it would have made, including price erosion, and for a design patent the infringer's total profit on the article of manufacture; the defendant's profits, the owner's actual damages, and the cost of corrective advertising for an infringed trademark; the copyright owner's actual damages and the infringer's profits not already counted in them, or, where the work was registered in time (before the infringement began, or within three months after first publication), statutory damages within the range the statute fixes, which the owner can elect instead; and the trade secret owner's actual loss and the misappropriator's unjust enrichment, or a reasonable royalty in their place. A license dispute adds the royalties owed under the contract's own terms. The drivers are the accused products' unit sales, revenue, prices, and costs, the owner's sales, margins, and capacity, the licenses to the rights in suit and to comparable technology, the marking, notice, and public disclosure records that set the damages period, the parties' forecasts and business plans from the date the infringement began, and the technical and survey experts' opinions on what the right covers and what it adds to the product.",
     damagesExposure:
-      "Which measure dominates depends on the right and on how the parties compete. Where the owner and the infringer sell competing products and few substitutes exist, lost profits on the diverted sales and price erosion can exceed any royalty; where the owner licenses rather than sells, or many substitutes share the market, the reasonable royalty usually carries the claim, and the royalty base, the comparability of the licenses, and the cost of the infringer's alternatives move it most. In a trademark or copyright claim for the infringer's profits, the costs the infringer can deduct and the share of profit it can attribute to factors other than the protected right are the usual battleground, and in a trade secret case the length of the protection period and the head start, and whether the owner's loss and the misappropriator's gain overlap, often decide the size of the award. Across every right, apportionment to the protected feature is the most contested input. Enhanced patent damages are for the court, and exemplary trade secret damages are for the court under the federal statute and the uniform act, though some state enactments, such as Texas's, give them to the fact finder; either way they turn on the defendant's conduct, not on the economic measure.",
+      "Which measure dominates depends on the right and on how the parties compete. Where the owner and the infringer sell competing products and few substitutes exist, lost profits on the diverted sales and price erosion can exceed any royalty; where the owner licenses rather than sells, or many substitutes share the market, the reasonable royalty usually carries the claim, and the royalty base, the comparability of the licenses, and the cost of the infringer's alternatives move it most. In a trademark or copyright claim for the infringer's profits, the costs the infringer can deduct and the share of profit it can attribute to factors other than the protected right are the usual points of dispute, and in a trade secret case the length of the protection period and the head start, and whether the owner's loss and the misappropriator's gain overlap, often decide the size of the award. Across every right, apportionment to the protected feature is the most contested input. Enhanced patent damages are for the court, and exemplary trade secret damages are for the court under the federal statute and the uniform act, though some state enactments, such as Texas's, give them to the fact finder; either way they turn on the defendant's conduct, not on the economic measure.",
     economicImpact:
       "The economist starts with the rights, the accused products, and the timeline: when the infringement or misappropriation began, when the owner gave notice or marked its products, when the information became public, and which part of the period is recoverable under the limitation rules each claim carries. The accused products' sales, prices, and costs are rebuilt from the accused party's records by product, period, and customer, and the owner's sales, margins, and capacity from its own. For a reasonable royalty, the economist reconstructs the hypothetical negotiation at the start of the infringement from the comparable licenses, read in full and adjusted for scope, form, and circumstances, from the profit the protected feature made possible, and from the cost of the user's next-best alternative, and settles the rate and the base within the bargaining range; for lost profits, the but-for market is rebuilt from demand, substitutes, and capacity, and the incremental profit is computed on the sales the owner would have made; for the infringer's profits, its claimed costs and the share owed to other factors are tested against its ledger. Each measure is apportioned to the protected right with the technical and survey experts' inputs stated, overlaps are removed, prejudgment interest is computed on the basis the court adopts, and the report shows the result under the opposing base, licenses, and alternatives.",
     workedExample: {
@@ -1534,7 +1535,7 @@ export const caseTypes: CaseType[] = [
       "Run each measure over the period counsel identifies for it, usually framed by the head start or the covenant's term, remove the overlap between claims, and present the total under each combination of findings.",
     ],
     summary:
-      "The damages in a trade secret and unfair competition case are the profits the owner lost because of the misconduct, plus any gain to the defendant that those lost profits do not already count, limited to the time the misconduct gave the defendant an advantage. A reasonable royalty is the alternative measure, and some states allow it only where neither can be proved. The case often begins with people rather than products: an employee or a sales team leaves, customers follow, and the complaint joins misappropriation, breach of a non-compete or non-solicitation covenant, and unfair competition. The economist's work is to separate the business that moved because of the wrong from the business that would have moved anyway, and to keep several legal theories from paying for the same loss.",
+      "The damages in a trade secret and unfair competition case are the profits the owner lost because of the alleged misconduct, plus any gain to the defendant that those lost profits do not already count, limited to the time the conduct, if proved, gave the defendant an advantage. A reasonable royalty is the alternative measure, and some states allow it only where neither can be proved. The case often begins with people rather than products: an employee or a sales team leaves, customers follow, and the complaint joins misappropriation, breach of a non-compete or non-solicitation covenant, and unfair competition. The economist's work is to separate the business that moved because of the wrong from the business that would have moved anyway, and to keep several legal theories from paying for the same loss.",
     lossComponents:
       "The owner's loss is usually lost profit on diverted customers: the revenue each account would have continued to produce, less the costs avoided by not serving it, for as long as the account would have stayed. Price concessions made to hold the remaining customers and the cost of repairing the damage can be added where the record ties them to the conduct. The defendant's side of the ledger is unjust enrichment, meaning the profit or the saved development cost attributable to the information and not already counted as the owner's loss. A reasonable royalty is the alternative measure, and the states differ on when it is open: some allow it in place of the other two, while others reserve it for cases in which neither loss nor gain can be proved. A breached covenant adds a contract measure, the profit the owner would have kept had the promise been performed, or a liquidated sum if the agreement sets one that the court will enforce. A deceptive marketing claim turns on sales lost because customers were misled, and in some cases on the defendant's profits.",
     damagesExposure:
@@ -1805,7 +1806,7 @@ export const caseTypes: CaseType[] = [
       "Report the class total with its margin of error, the result under narrower class and violation assumptions, and interest and penalties as separate steps.",
     ],
     summary:
-      "Damages in a wage and hour class action are the unpaid hours the class worked, priced at the rate the law requires, less what the employer already paid for them. The arithmetic for one employee in one week is simple. The difficulty is doing it for hundreds or thousands of people over several years, from records that were kept for payroll rather than for litigation and that may omit the very time in dispute. The economist joins the data, rebuilds the hours, tests whether they can be measured in common for the class or only one person at a time, and shows how the total moves with each assumption about violations. Whether employees were exempt, whether time was compensable, and whether a class should be certified are for the court and the fact finder. The kind of case matters to the model as well: in a federal overtime collective action employees join by written consent, and the limitation period generally runs back from each person's consent, while a class action under the class action rule or a state counterpart generally covers members who do not opt out, so counsel states which population and period each claim uses.",
+      "Damages in a wage and hour class action are, if liability is found, the hours found to be unpaid, priced at the rate the law requires, less what the employer already paid for them. The arithmetic for one employee in one week is simple. The difficulty is doing it for hundreds or thousands of people over several years, from records that were kept for payroll rather than for litigation and that may omit the very time in dispute. The economist joins the data, rebuilds the hours, tests whether they can be measured in common for the class or only one person at a time, and shows how the total moves with each assumption about violations. Whether employees were exempt, whether time was compensable, and whether a class should be certified are for the court and the fact finder. The kind of case matters to the model as well: in a federal overtime collective action employees join by written consent, and the limitation period generally runs back from each person's consent, while a class action under the class action rule or a state counterpart generally covers members who do not opt out, so counsel states which population and period each claim uses.",
     lossComponents:
       "Overtime claims price the hours above the threshold the law sets at the premium it requires, using the regular rate, which is generally all pay for the week divided by the hours worked, not only the posted hourly wage, so nondiscretionary bonuses, commissions, and shift differentials can raise it. A misclassification claim begins with people paid a salary or treated as contractors, for whom no hours may have been recorded, and has to estimate them before it can price them. An off-the-clock claim looks for work outside the recorded shift: logging in before punching in, security lines, closing duties, messages answered at home, or automatic meal deductions for meals that were interrupted. Meal and rest break claims depend most on state law. Some states prescribe breaks and attach extra pay to a missed one, others do not, and the count of violations, not the length of the break, may set the amount. Interest, liquidated damages, and statutory penalties are added on counsel's instructions.",
     damagesExposure:
@@ -2075,7 +2076,7 @@ export const caseTypes: CaseType[] = [
       "Apply or omit each discount as instructed, list any equitable adjustments separately, and check that no item is counted in both the price and a damages claim.",
     ],
     summary:
-      "When a minority owner proves that those in control acted oppressively, many states allow a court to order a buyout of the shares, and in some the company or the other owners can choose to buy. The economist's work is to state the price of that buyout and to show how it was reached. That means valuing the company, not the hypothetical sale of a small block of its stock, unless the governing law calls for something else. Whether the conduct was oppressive is for the court. So are the remedy and the standard of value. A request for fair value is not the same as a request for fair market value, and the comparison page on those two standards explains the difference. This page deals with what an oppression case adds: discounts in dispute, a contested date, and conduct that may have changed the company's own numbers.",
+      "When a minority owner proves that those in control acted oppressively, many states allow a court to order a buyout of the shares, and in some the company or the other owners can choose to buy. The economist's work is to state the price of that buyout and to show how it was reached. Under a fair value standard that often means valuing the company as a whole; whether any discount applies is for the court under the governing law. Whether the conduct was oppressive is for the court. So are the remedy and the standard of value. A request for fair value is not the same as a request for fair market value, and the comparison page on those two standards explains the difference. This page deals with what an oppression case adds: discounts in dispute, a contested date, and conduct that may have changed the company's own numbers.",
     lossComponents:
       "The buyout price is the main component. It starts with the value of the company as a going concern, drawn from earnings that have been restated to remove excess salaries, personal expenses, and transactions with the controlling owners' other businesses. The owner's percentage is applied to that value, and any discount the court permits is taken next. Alongside the price there may be separate claims: distributions that were declared for some owners and not others, wages or benefits lost when the minority owner was removed from a job, and money that should be returned to the company. Those claims need care. Some belong to the company rather than to the owner, and if the restated earnings already include the diverted money, a second award for the same years can pay for part of it twice.",
     damagesExposure:
@@ -2580,12 +2581,25 @@ export function caseTypeStateHeading(c: CaseType, place: string): string {
   return c.framing ? `${c.framing.stateHeadingStem} in ${place}` : `${c.name} Economic Damages Expert in ${place}`;
 }
 
+/** The District and the territories, whose damages rules are local, not a state's. */
+const NON_STATE_PLACES = new Set(states.filter((s) => s.type !== "state").map((s) => placeName(s.name)));
+
+/** The search window a state-tier meta description has to fit. */
+const STATE_DESCRIPTION_MAX = 160;
+
 /** State-tier meta description. */
 export function caseTypeStateDescription(c: CaseType, place: string): string {
   const text = c.framing?.stateDescription ?? c.venueFraming?.stateDescription;
-  return text
+  const description = text
     ? fillSlots(text, { place })
-    : `${c.name} economic damages in ${place}: loss components, state damages rules and venues, and how the number is built.`;
+    : `${c.name} economic damages in ${place}: loss components, ${NON_STATE_PLACES.has(place) ? "local" : "state"} damages rules and venues, and how the number is built.`;
+  if (description.length <= STATE_DESCRIPTION_MAX) return description;
+  // Only the longest place name ("the Northern Mariana Islands") overruns the
+  // window; the closing list then drops the item before its last.
+  const [head, list] = description.split(": ");
+  const items = list.split(", ");
+  items.splice(-2, 1);
+  return `${head}: ${items.join(items.length > 2 ? ", " : " ")}`;
 }
 
 /** State-tier lead paragraph under the H1. */
@@ -2593,7 +2607,11 @@ export function caseTypeStateLead(c: CaseType, orgName: string, place: string): 
   const text = c.framing?.stateLead ?? c.venueFraming?.stateLead;
   return text
     ? fillSlots(text, { org: orgName, place, attr: place.replace(/^the /, "") })
-    : `${orgName} prepares economic damages analyses for ${c.name.toLowerCase()} cases venued in ${place}: the components the loss claim consists of, the records that drive them, and a present value built to ${place}'s damages rules and venues. Plaintiff and defense.`;
+    : `${orgName} prepares economic damages analyses for ${c.name.toLowerCase()} cases venued in ${place}${
+        c.slug === "wrongful-death" && place === "Alabama"
+          ? `. ${ALABAMA_WRONGFUL_DEATH}`
+          : `: the components the claim consists of, the records that drive them, and how the analysis is presented for the ${placeAttr(place)} rules counsel confirms.`
+      } Plaintiff and defense.`;
 }
 
 /** "a"/"an" by first letter ("an employment discrimination case"). */
@@ -2627,7 +2645,7 @@ export function caseTypeStateFramework(c: CaseType, place: string, stateFramewor
 /**
  * The expert-standard paragraph of the state tier and the service x case
  * type x state page: the state's own text (`regulation.expertStandard`,
- * which closes on how an economic damages report meets the inquiry), or for
+ * which closes on how an economic damages report addresses the inquiry), or for
  * a framing or venue-framed entry its own paragraph around the state's
  * inquiry alone (src/data/regulations/state-regs.ts expertInquiryOf).
  */
@@ -2645,7 +2663,7 @@ export function caseTypePairStateFrameworkTail(c: CaseType, attr: string): strin
   const text = c.framing?.pairStateFrameworkTail ?? c.venueFraming?.pairStateFrameworkTail;
   return text
     ? fillSlots(text, { attr })
-    : `The report presents past and future amounts separately, states every rate and table with its source, and shows the result under the alternatives the other side is likely to argue, so counsel can apply the ${attr} rules to a documented figure.`;
+    : `The report presents past and future amounts separately, states every rate and table with its source, and shows the result under the alternative assumptions the record supports, so counsel can apply the ${attr} rules to a documented figure.`;
 }
 
 /**
@@ -2662,13 +2680,13 @@ export function caseTypePairStateFrameworkQuestion(c: CaseType, attr: string, pl
 /** The local FAQ question over the framework paragraph. */
 export function caseTypeStateFrameworkQuestion(c: CaseType, place: string): string {
   const text = c.framing?.stateFrameworkQuestion ?? c.venueFraming?.stateFrameworkQuestion;
-  return text ? fillSlots(text, { place }) : `How does ${place}'s damages framework shape the economic analysis?`;
+  return text ? fillSlots(text, { place }) : `How does ${placePossessive(place)} damages framework shape the economic analysis?`;
 }
 
 /** The state page's Service node description. */
 export function caseTypeStateServiceDescription(c: CaseType, place: string): string {
   return c.framing
-    ? fillSlots(c.framing.stateDescription, { place })
+    ? caseTypeStateDescription(c, place)
     : `Economic damages analysis for ${c.name.toLowerCase()} matters in ${place}.`;
 }
 
@@ -2682,7 +2700,11 @@ export function caseTypePairStateLead(c: CaseType, orgName: string, work: string
   const text = c.framing?.pairStateLead ?? c.venueFraming?.pairStateLead;
   return text
     ? fillSlots(text, { org: orgName, work, matter, place, attr })
-    : `${orgName} prepares ${work} for ${matter} cases venued in ${place}: what the loss claim consists of, the records that drive it, and a present value built to ${attr} damages rules and venues. Plaintiff and defense.`;
+    : `${orgName} prepares ${work} for ${matter} cases venued in ${place}${
+        place === "Alabama" && (c.slug === "wrongful-death" || /wrongful death/.test(work))
+          ? `. ${ALABAMA_WRONGFUL_DEATH}`
+          : `: what the claim consists of, the records that drive it, and how the analysis is presented for the ${attr} rules counsel confirms.`
+      } Plaintiff and defense.`;
 }
 
 /**

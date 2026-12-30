@@ -189,12 +189,12 @@ export const journeys: JourneyStage[] = [
       {
         question: "Why does the economist need the causation opinions before starting?",
         answer:
-          "Because the loss is the difference between two paths, and the but-for path in a malpractice case is not full health but the outcome proper care would have produced. Without a medical opinion on that outcome, the economist cannot state what earnings, care, and life expectancy the patient would have had regardless of the negligence.",
+          "Because the loss is the difference between two paths, and the but-for path in a malpractice case is not full health but the outcome the patient would have had absent the alleged negligence. Without a medical opinion on that outcome, the economist cannot state what earnings, care, and life expectancy the patient would have had regardless of the alleged negligence.",
       },
       {
         question: "Is the economic analysis different when the patient survived with a permanent injury rather than died?",
         answer:
-          "The structure differs, not the method. For a surviving patient the components are lost earnings and earning capacity, fringe benefits, household services, and incremental future care, each measured as the difference between the two paths. For a death the analysis becomes a wrongful death loss to the survivors, still measured against the outcome proper care would have produced. Both use the causation opinions to define the but-for path.",
+          "The structure differs, not the method. For a surviving patient the components are lost earnings and earning capacity, fringe benefits, household services, and incremental future care, each measured as the difference between the two paths. For a death the analysis becomes a wrongful death loss to the survivors, still measured against the outcome the patient would have had absent the alleged negligence. Both use the causation opinions to define the but-for path.",
       },
       {
         question: "Can a preliminary range be prepared before the causation opinions are written?",
@@ -709,7 +709,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What is the difference between quantifying the loss and tracing the funds?",
         answer:
-          "Quantifying the loss establishes how much was taken, when, and by what mechanism, and it supports a damages or restitution figure. Tracing follows the diverted funds forward to the accounts, purchases, and assets that received them, and it supports recovery. The two use the same records but answer different questions, and counsel should decide early whether both are needed.",
+          "Quantifying the loss determines from the transaction record whether funds were diverted and, if so, how much, when, and by what mechanism, and states any resulting loss. Tracing follows the funds at issue forward to the accounts, purchases, and assets that received them. The two use the same records but answer different questions, and counsel should decide early whether both are needed.",
       },
       {
         question: "Who should be involved before the forensic accountant is retained?",
@@ -818,7 +818,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "Can the economist review the documentation before a dispute becomes formal?",
         answer:
-          "Yes. A review during the examination can show whether the documentation supports the method it selected, where an examiner or an opposing expert is likely to press, and which records would answer the questions, and it can be done as consulting work before any decision about a testifying expert is made.",
+          "Yes. A review during the examination can show where the record supports the documentation and where it does not, and which records would answer the questions, and it can be done as consulting work before any decision about a testifying expert is made.",
       },
       {
         question: "What does a preliminary transfer pricing review cost relative to a full report?",
@@ -1323,7 +1323,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     intro:
-      "Retaining an economist in a medical malpractice matter requires coordinating the engagement with the causation and treating experts, because the economist's but-for path is defined by their opinion on the outcome proper care would have produced. The scope should state which components are claimed, whether the incremental future care will come from a life care plan or from treating recommendations, and how the pre-existing condition's own effect on earnings and life expectancy will be handled. The records request covers the earnings and benefit records and the medical opinions on both paths.",
+      "Retaining an economist in a medical malpractice matter requires coordinating the engagement with the causation and treating experts, because the economist's but-for path is defined by their opinion on the outcome the patient would have had absent the alleged negligence. The scope should state which components are claimed, whether the incremental future care will come from a life care plan or from treating recommendations, and how the pre-existing condition's own effect on earnings and life expectancy will be handled. The records request covers the earnings and benefit records and the medical opinions on both paths.",
     checklist: [
       "Run the conflict check on the patient, the providers, the institutions, and counsel",
       "Confirm the causation opinions on the expected outcome with proper care and share them with the economist",
@@ -1359,7 +1359,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "Which experts should be retained before the economist?",
         answer:
-          "The causation and treating experts who will describe the outcome proper care would have produced, and whoever will author the incremental care projection. The economist's but-for path is built from those opinions, so the economic report is sequenced after them. Retaining the economist at the same time is fine as long as the report deadline is set after the medical opinions are due.",
+          "The causation and treating experts who will describe the outcome the patient would have had absent the alleged negligence, and whoever will author the incremental care projection. The economist's but-for path is built from those opinions, so the economic report is sequenced after them. Retaining the economist at the same time is fine as long as the report deadline is set after the medical opinions are due.",
       },
       {
         question: "How is the engagement scoped when the pre-existing condition is disputed?",
@@ -1878,7 +1878,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the expert deal with records the suspected individual controlled?",
         answer:
-          "By confirming every amount against records the individual could not alter: bank statements, cancelled checks, and third-party documents. The internal books are used to map the mechanism, but the loss figure rests on the external records so it withstands the argument that the books were manipulated.",
+          "By confirming every amount against records the individual could not alter: bank statements, cancelled checks, and third-party documents. The internal books are used to map the mechanism, but the loss figure rests on the external records so it does not depend on the internal books.",
       },
       {
         question: "How does the engagement handle privilege and a possible criminal referral?",
@@ -2491,7 +2491,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     intro:
-      "Deposition preparation in a medical malpractice matter turns on the two paths and the apportionment between them. Opposing counsel will press the economist on whether the but-for path reflects the outcome proper care would have produced rather than full health, whether the underlying condition's own effect on earnings and life expectancy was accounted for, and whether the future care valued is incremental to the injury. The economist should be able to point to the causation and treating opinions for each input, explain what was taken as given, and show the result under alternative apportionment assumptions.",
+      "Deposition preparation in a medical malpractice matter turns on the two paths and the apportionment between them. Opposing counsel will press the economist on whether the but-for path reflects the outcome the patient would have had absent the alleged negligence rather than full health, whether the underlying condition's own effect on earnings and life expectancy was accounted for, and whether the future care valued is incremental to the injury. The economist should be able to point to the causation and treating opinions for each input, explain what was taken as given, and show the result under alternative apportionment assumptions.",
     checklist: [
       "Confirm the but-for path in the report matches the causation opinion on the expected outcome with proper care",
       "Verify that only incremental future care was valued and that each item ties to a plan line or treating recommendation",

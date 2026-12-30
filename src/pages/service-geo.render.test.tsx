@@ -432,11 +432,9 @@ describe("ServiceStateCity hero, meta, credentials sidebar, FAQ, and cross-link 
         it("names the work in the nearby-cities cross-link sentence and the local-context paragraph", () => {
           expect(text).toContain(`We also provide ${work} in these ${state.name} communities.`);
           expect(text).toContain(
-            service.slug === "transfer-pricing-expert-witness"
-              ? `are familiar with the forums and disclosure rules that apply to transfer pricing disputes involving ${placeAttr(state.name)} businesses.`
-              : service.slug === "intellectual-property-damages"
-                ? `and the report is built for the federal and ${placeAttr(state.name)} courts that hear intellectual property claims and for their disclosure rules.`
-                : `requirements that affect ${proseName(service.shortName)} engagements in ${place}.`,
+            service.slug === "intellectual-property-damages"
+              ? "and the report states which court's rules counsel has identified as governing."
+              : "; counsel confirms the court and disclosure requirements that apply.",
           );
         });
 
@@ -449,7 +447,11 @@ describe("ServiceStateCity hero, meta, credentials sidebar, FAQ, and cross-link 
           expect(text).toContain(`serves counsel throughout ${cityName} and the surrounding`);
           expect(text).toContain(`Other Services in ${cityName}`);
           expect(text).toContain(`offers complementary economic damages services for ${attr} cases.`);
-          expect(faqText(html)).toContain(`common to ${attr} matters.`);
+          expect(faqText(html)).toContain(
+            service.slug === "divorce-and-marital-financial-analysis"
+              ? `venued in ${cityName}, ${place}, for either spouse's counsel.`
+              : `venued in ${cityName}, ${place}, for plaintiff and defense counsel.`,
+          );
           expect(html).toContain(`How ${service.shortName.replace("&", "&amp;")} Work Is Built for ${attr} Cases`);
         });
 
@@ -582,7 +584,7 @@ describe("ServiceStateCity hero, meta, credentials sidebar, FAQ, and cross-link 
     expect(bvCityText).toContain("Civil claims arising in Hackensack are typically heard in the Superior Court, Law Division sitting in Bergen County.");
     expect(bvCityText).toContain("How Business Valuation Work Is Built for Hackensack Cases");
     expect(bvCityText).toContain(
-      "Our economists value the business from its own financial statements, tax returns, and governing agreements and from the Hackensack-area market it serves, and are familiar with the court system and disclosure requirements that affect business valuation engagements in New Jersey.",
+      "Our economists value the business from its own financial statements, tax returns, and governing agreements and from the Hackensack-area market it serves; counsel confirms the court and disclosure requirements that apply.",
     );
     expect(faqText(bvCity.html)).toContain("What data does a valuation of a business based in Hackensack rest on?");
     expect(faqText(bvCity.html)).not.toContain("How are Hackensack wage levels and cost of living handled in the analysis?");
@@ -590,7 +592,7 @@ describe("ServiceStateCity hero, meta, credentials sidebar, FAQ, and cross-link 
 
     const leCity = render("/services/lost-earnings-and-earning-capacity/new-jersey/hackensack", CITY_ROUTE, ServiceStateCity);
     expect(visibleText(leCity.html)).toContain(
-      "Our economists measure lost earnings, fringe benefits, and post-injury earning capacity against wage data for the Hackensack area and the plaintiff's own records,",
+      "Our economists measure lost earnings, fringe benefits, and post-injury earning capacity against wage data for the Hackensack area and the plaintiff's own records; counsel confirms",
     );
     expect(faqText(leCity.html)).toContain("How are Hackensack wage levels and cost of living handled in the analysis?");
 
@@ -636,8 +638,10 @@ describe("ServiceStateCity hero, meta, credentials sidebar, FAQ, and cross-link 
 // in/across/throughout. The H1 already reads "in the District of Columbia";
 // every other slot on the same page has to agree with it.
 describe("District of Columbia place name on the geo templates", () => {
-  it("placeName carries the article for the District alone", () => {
+  it("placeName carries the article for the District and the two plural island names", () => {
     expect(placeName(getStateBySlug("district-of-columbia")!.name)).toBe("the District of Columbia");
+    expect(placeName("U.S. Virgin Islands")).toBe("the U.S. Virgin Islands");
+    expect(placeName("Northern Mariana Islands")).toBe("the Northern Mariana Islands");
     expect(placeName("Texas")).toBe("Texas");
   });
 
@@ -685,7 +689,7 @@ describe("District of Columbia place name on the geo templates", () => {
     expect(description).not.toMatch(RAW_DC);
     expect(text).toContain("KW Economics provides wrongful death analysis for cases venued in Washington, the District of Columbia.");
     expect(text).toContain("Wrongful Death in the District of Columbia");
-    expect(text).toContain("requirements that affect wrongful death engagements in the District of Columbia.");
+    expect(text).toContain("the decedent's own records; counsel confirms the court and disclosure requirements that apply.");
     expect(faqText(html)).toContain("Does KW Economics provide wrongful death analysis in Washington, the District of Columbia?");
   });
 
@@ -704,7 +708,7 @@ describe("District of Columbia place name on the geo templates", () => {
       "Expert Services in the District of Columbia",
       "Cities We Serve in the District of Columbia",
       "accepts cases from attorneys across the District of Columbia.",
-      "familiar with the District of Columbia's civil and compensation forums",
+      "counsel confirms the disclosure requirements of the forum.",
       "Case Types We Support in the District of Columbia",
       "Expert Credentials in the District of Columbia",
       // Attributive slots keep the bare name.

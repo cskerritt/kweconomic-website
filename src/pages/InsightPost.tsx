@@ -219,7 +219,7 @@ export default function InsightPost() {
                     </Link>
                     <p className="text-xs text-neutral-500 mt-1">
                       In-depth guides on economic damages, expert testimony, and the
-                      methods behind a defensible damages figure.
+                      methods behind a documented damages figure.
                     </p>
                   </div>
                 </div>

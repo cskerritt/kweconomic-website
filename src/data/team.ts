@@ -26,7 +26,7 @@ export const team: TeamMember[] = [
       // /team/christopher-skerritt: a reader could not tell whether the
       // jurisdictions were experience, licensure, or availability, or which
       // credentials the economics work rests on).
-      "The jurisdictions listed above are the states in which he has served retaining counsel; the list describes experience, not licensure, since no state licenses forensic economists, and the practice accepts engagements in all 50 states, the District of Columbia, and U.S. territories. The rehabilitation counseling, life care planning, and Medicare set-aside designations listed above are background credentials from related disciplines; the work the practice is retained for, and the work he testifies to, is forensic economics.",
+      "The jurisdictions listed above are the states in which he has served retaining counsel; the list describes experience, not licensure. Forensic economics has no license of its own that we are aware of; counsel confirms any licensing rule that applies to the work in the forum. The practice accepts engagements in all 50 states, the District of Columbia, and U.S. territories. The rehabilitation counseling, life care planning, and Medicare set-aside designations listed above are background credentials from related disciplines; the work the practice is retained for, and the work he testifies to, is forensic economics.",
     ].join("\n\n"),
     // "Transfer Pricing" (2026-10-05) and "Intellectual Property Damages"
     // (2026-10-06) were added on the owner's instruction for this profile

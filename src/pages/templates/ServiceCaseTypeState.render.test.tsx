@@ -166,7 +166,7 @@ describe("ServiceCaseTypeState template", () => {
     for (const serviceSlug of ["divorce-and-marital-financial-analysis", "transfer-pricing-expert-witness"]) {
       const { html } = render(serviceSlug, "divorce-and-marital-dissolution", "new-york");
       const text = `${visibleText(html)} ${faqLdStrings(html).join(" ")}`;
-      expect(text).toContain("A financial analysis for a divorce meets that inquiry");
+      expect(text).toContain("A financial analysis for a divorce addresses that inquiry");
       expect(text).toContain("The report lists each normalization adjustment, valuation input, and tracing step with its source");
       expect(text, serviceSlug).not.toMatch(/damages report|lost earnings, household services|past and future amounts/);
     }

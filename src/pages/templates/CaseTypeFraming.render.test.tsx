@@ -89,7 +89,7 @@ describe("a divorce state page takes the family-law framing", () => {
       expect(text).not.toMatch(DAMAGES_FRAMING);
       // The state's expert standard closes on the family-law work, not on a
       // damages report (review fix 2026-10-05).
-      expect(text).toContain("A financial analysis for a divorce meets that inquiry");
+      expect(text).toContain("A financial analysis for a divorce addresses that inquiry");
       expect(`${text} ${faqLdStrings(html).join(" ")}`).not.toMatch(/damages report|An economic damages|lost earnings, household services/);
       expect(text).not.toMatch(/contributory negligence|comparative|prejudgment interest/);
       expect(jsonLdBlocks(html)).toContain(`"description":"${framing.stateDescription.replace("{place}", place)}"`);

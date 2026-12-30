@@ -106,7 +106,7 @@ export const services: ServiceEntry[] = [
     shortName: "Lost Earnings",
     titleName: "Lost Earnings and Earning Capacity",
     pillar: true,
-    description: "Past and future lost earnings and fringe benefits for a person whose injury has removed them from work or reduced what they can earn. The analysis builds from the earnings history, projects the but-for path over the person's expected worklife with wage growth, and discounts the future stream to present value. When the person can still work in a reduced capacity, the loss is framed as diminished earning capacity, with the post-injury path drawn from a vocational opinion or the treating record and offset against the but-for projection.",
+    description: "Past and future lost earnings and fringe benefits for a person who claims an injury has removed them from work or reduced what they can earn. The analysis builds from the earnings history, projects the but-for path over the person's expected worklife with wage growth, and discounts the future stream to present value. When the person can still work in a reduced capacity, the loss is framed as diminished earning capacity, with the post-injury path drawn from a vocational opinion or the treating record and offset against the but-for projection.",
     icon: "TrendingUp",
     keywords: ["lost earnings", "loss of earning capacity", "lost wages expert", "worklife expectancy", "fringe benefits loss", "present value of lost earnings"],
     caseTypes: ["personal-injury", "motor-vehicle-accident", "traumatic-brain-injury", "spinal-cord-injury", "medical-malpractice", "workers-compensation", "product-liability", "wrongful-death"],
@@ -128,7 +128,7 @@ export const services: ServiceEntry[] = [
       { step: "Records and data request", description: "We issue a records list covering tax returns, wage statements, employment and personnel files, benefit plan documents, and the medical or vocational opinions that define post-injury work capacity." },
       { step: "Analysis and modeling", description: "We establish the but-for earnings base, apply worklife expectancy and wage growth, model the post-injury earnings path, value fringe benefits, and discount future losses to present value with sensitivity ranges where assumptions are contested." },
       { step: "Draft report and counsel review", description: "We deliver a draft that states every assumption, data source, and calculation, then review it with counsel for completeness and factual accuracy before finalizing." },
-      { step: "Final report and testimony support", description: "We issue the final report in disclosure-ready form and provide deposition and trial testimony, rebuttal of opposing economic opinions, and updated calculations as new records arrive." },
+      { step: "Final report and testimony support", description: "We issue the final report and provide deposition and trial testimony, rebuttal of opposing economic opinions, and updated calculations as new records arrive." },
     ],
     timeline: [
       { phase: "Retention and records intake", duration: "About 1 week" },
@@ -164,7 +164,7 @@ export const services: ServiceEntry[] = [
     ],
     sources: refsToSources(["BLS_CPS", "BLS_ECEC", "SKOOG_CIECKA_KRUEGER_2011", "TREASURY_YIELD", "NAFE_ETHICS"]),
     handoff: {
-      text: "When the post-injury earnings path turns on what the injured person can still do and earn, that opinion is a vocational one: the affiliated vocational practice prepares it, and the economist builds the lost earnings analysis on it so the two reports reconcile at deposition and trial.",
+      text: "When the post-injury earnings path turns on what the injured person can still do and earn, that opinion is a vocational one: a vocational specialist, who may be from the affiliated vocational practice, prepares it, and the economist uses it as a stated input to the lost earnings analysis.",
       linkLabel: "Vocational assessment at the affiliated practice",
       href: VOC_SERVICE_URL,
     },
@@ -183,7 +183,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "motor-vehicle-accident": {
-        summary: "Motor vehicle accident claims span the full range of lost earnings work, from a documented period out of work after an orthopedic injury to a lifetime loss after a catastrophic crash. The economist documents the date the person left work, any return at full or reduced capacity, and the employer's records on accommodation, then builds the but-for and post-injury paths from those facts. Because policy limits often frame the practical range, counsel commonly ask for the past loss, the future loss, and the lost fringe benefits stated separately so the same report serves settlement evaluation and trial.",
+        summary: "Motor vehicle accident claims span the full range of lost earnings work, from a documented period out of work after an orthopedic injury to a lifetime loss after a catastrophic crash. The economist documents the date the person left work, any return at full or reduced capacity, and the employer's records on accommodation, then builds the but-for and post-injury paths from those facts. The report presents each component separately so each can be examined on its own.",
         faqs: [
           {
             question: "Is a lost earnings report worthwhile when the injured person has returned to work?",
@@ -196,7 +196,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "traumatic-brain-injury": {
-        summary: "Brain injury claims often present a large lost earnings figure because cognitive and behavioral effects can end a career even when physical function returns, and a young claimant's worklife is long. The economist builds the but-for path from the earnings history or, for a young person, from occupational data for the path they were on, and compares it with a post-injury path that may be no competitive work, work only with supports, or work at a lower level. The neuropsychological and work-capacity opinions in the record define that path; the report shows the loss under each opinion when they differ and states how the total moves with residual capacity.",
+        summary: "In a brain injury claim the lost earnings figure depends on whether cognitive and behavioral effects limit work even when physical function returns, and on the length of the remaining worklife. The economist builds the but-for path from the earnings history or, for a young person, from occupational data for the path they were on, and compares it with a post-injury path that may be no competitive work, work only with supports, or work at a lower level. The neuropsychological and work-capacity opinions in the record define that path; the report shows the loss under each opinion when they differ and states how the total moves with residual capacity.",
         faqs: [
           {
             question: "Can lost earnings be measured when the person is still working after a brain injury?",
@@ -222,7 +222,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "medical-malpractice": {
-        summary: "In a medical malpractice matter the lost earnings claim is measured against the outcome the patient would have had with proper care, not against perfect health. The economist takes the causation and prognosis opinions in the record as the baseline, states the but-for earnings path they support, and builds the injured path from actual post-injury earnings and the work-capacity opinions. The loss is the difference between the two paths, projected over the applicable worklife with growth and discounted to present value. Where the underlying condition would have limited work on its own, the apportionment between the injury and the condition is usually the assumption that most changes the total.",
+        summary: "In a medical malpractice matter the lost earnings claim is measured against the outcome the patient would have had absent the alleged negligence, not against perfect health. The economist takes the causation and prognosis opinions in the record as the baseline, states the but-for earnings path they support, and builds the injured path from actual post-injury earnings and the work-capacity opinions. The loss is the difference between the two paths, projected over the applicable worklife with growth and discounted to present value. Where the underlying condition would have limited work on its own, the apportionment between the injury and the condition is usually the assumption that most changes the total.",
         faqs: [
           {
             question: "How does the economist handle a pre-existing condition that affected work?",
@@ -301,7 +301,7 @@ export const services: ServiceEntry[] = [
       { step: "Retention and conflict check", description: "We confirm conflicts, identify the survivors and the damages framework that applies in the venue, establish the retainer, and set the report deadline." },
       { step: "Records and data request", description: "We request the decedent's tax returns, wage and benefit records, employment history, and household information, including the composition of the household and the services the decedent provided." },
       { step: "Analysis and modeling", description: "We project the decedent's but-for earnings and benefits over the expected worklife, deduct personal consumption where the framework requires it, value lost household services, and discount each survivor's loss to present value." },
-      { step: "Draft report and counsel review", description: "We deliver a draft with every assumption and source stated, organized by loss component and survivor, and review it with counsel before finalizing." },
+      { step: "Draft report and counsel review", description: "We deliver a draft with every assumption and source stated, organized by loss component and survivor, and review it with counsel for completeness and factual accuracy before finalizing." },
       { step: "Final report and testimony support", description: "We issue the final report and provide deposition and trial testimony, rebuttal of opposing opinions, and supplemental calculations if the framework or the record changes." },
     ],
     timeline: [
@@ -358,20 +358,20 @@ export const services: ServiceEntry[] = [
         ],
       },
       "medical-malpractice": {
-        summary: "A medical malpractice wrongful death analysis follows the same structure as any wrongful death claim, with earnings, personal consumption, household services, and support to dependents, and one added question: the decedent's life and worklife expectancy may already have been shortened by the condition being treated. The economist uses the expectancy the medical evidence supports rather than population averages alone, measures the loss against the outcome proper care would have produced, and, where the physicians disagree on how long the decedent would have lived with proper treatment, presents the loss under each opinion so the fact finder can attach the number to its finding.",
+        summary: "A medical malpractice wrongful death analysis follows the same structure as any wrongful death claim, with earnings, personal consumption, household services, and support to dependents, and one added question: the decedent's life and worklife expectancy may already have been shortened by the condition being treated. The economist uses the expectancy the medical evidence supports rather than population averages alone, measures the loss against the outcome the patient would have had absent the alleged negligence, and, where the physicians disagree on the decedent's life expectancy on that path, presents the loss under each opinion so the fact finder can attach the number to its finding.",
         faqs: [
           {
             question: "How does a shortened life expectancy change the wrongful death figure?",
             answer: "It shortens every stream: earnings, household services, and support to dependents all end at the expectancy the medical evidence supports. The economist states the expectancy applied and its source and shows the total under the alternatives in the record when the physicians disagree.",
           },
           {
-            question: "Are the medical expenses of the negligent treatment part of the economist's work?",
+            question: "Are the medical expenses of the treatment at issue part of the economist's work?",
             answer: "Past medical expenses are documented from billing records and usually presented by counsel. The economist's work concerns the economic loss to the survivors and the estate from the death itself, projected forward and discounted to present value.",
           },
         ],
       },
       "motor-vehicle-accident": {
-        summary: "A fatal crash turns the motor vehicle accident claim into a wrongful death loss to the survivors. The economist documents the decedent's earnings and benefits from tax returns and employer records, projects them over a worklife expectancy with wage growth, deducts personal consumption where the framework requires it, values the household services the decedent provided, and measures the support each dependent would have received. Because policy limits often frame the practical range, the report presents each component and each survivor's loss separately so the same analysis serves settlement evaluation and trial, and it can be restructured if the venue or the pleading changes which components are recoverable.",
+        summary: "A fatal crash turns the motor vehicle accident claim into a wrongful death loss to the survivors. The economist documents the decedent's earnings and benefits from tax returns and employer records, projects them over a worklife expectancy with wage growth, deducts personal consumption where the framework requires it, values the household services the decedent provided, and measures the support each dependent would have received. The report presents each component and each survivor's loss separately so each can be examined on its own, and it can be restructured if the venue or the pleading changes which components are recoverable.",
         faqs: [
           {
             question: "What records establish the decedent's earnings?",
@@ -384,7 +384,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "product-liability": {
-        summary: "When a product causes a death, the economic claim follows the wrongful death structure with the personal consumption deduction as the key assumption. Because product cases often involve children, homemakers, and retirees, the household services and support components frequently carry more of the loss than the earnings component, and the economist builds the analysis from the household's account and time-use data where wage records do not exist. Earnings for a child or student are projected from the educational path and occupational data, personal consumption from household expenditure data adjusted to the household, and each survivor's loss is discounted to present value.",
+        summary: "When a death is alleged to have been caused by a product, the economic claim follows the wrongful death structure with the personal consumption deduction as the key assumption. Because product cases often involve children, homemakers, and retirees, the household services and support components frequently carry more of the loss than the earnings component, and the economist builds the analysis from the household's account and time-use data where wage records do not exist. Earnings for a child or student are projected from the educational path and occupational data, personal consumption from household expenditure data adjusted to the household, and each survivor's loss is discounted to present value.",
         faqs: [
           {
             question: "How is the loss measured when the decedent was a child?",
@@ -403,7 +403,7 @@ export const services: ServiceEntry[] = [
     name: "Personal Injury Economic Damages",
     shortName: "Personal Injury",
     pillar: true,
-    description: "An integrated economic damages report for an injured person: lost earnings and fringe benefits, lost household services, and the present value of future medical and care costs supplied by treating providers or a life care plan. One report carries every economic component to a single present value with consistent growth, discount, and life expectancy assumptions, so counsel can present the damages as a whole and the jury sees one set of numbers.",
+    description: "An integrated economic damages report for an injured person: lost earnings and fringe benefits, lost household services, and the present value of future medical and care costs supplied by treating providers or a life care plan. One report carries every economic component to a single present value with consistent growth, discount, and life expectancy assumptions, so the components can be examined together under one set of assumptions.",
     icon: "Activity",
     keywords: ["economic damages expert", "personal injury economist", "future medical costs present value", "lost earnings and household services", "economic damages report"],
     caseTypes: ["personal-injury", "motor-vehicle-accident", "traumatic-brain-injury", "spinal-cord-injury", "medical-malpractice", "product-liability", "workers-compensation"],
@@ -424,7 +424,7 @@ export const services: ServiceEntry[] = [
       { step: "Retention and conflict check", description: "We confirm conflicts, identify which economic components are claimed and which other experts supply the underlying facts, establish the retainer, and set the report deadline." },
       { step: "Records and data request", description: "We request earnings and benefit records, household information, the life care plan or treating provider recommendations for future care, and the medical or vocational opinions that define post-injury work capacity." },
       { step: "Analysis and modeling", description: "We value each component on a consistent basis: earnings and benefits over the expected worklife, household services at replacement cost, and future medical costs with item-specific growth, all discounted to present value over the applicable life expectancy." },
-      { step: "Draft report and counsel review", description: "We deliver a draft organized by component with every assumption and source stated, then review it with counsel for consistency with the other experts' opinions." },
+      { step: "Draft report and counsel review", description: "We deliver a draft organized by component with every assumption and source stated, then review it with counsel for completeness and factual accuracy before finalizing." },
       { step: "Final report and testimony support", description: "We issue the final report and provide deposition and trial testimony, rebuttal of opposing economic reports, and recalculation when the life care plan or the medical record is updated." },
     ],
     timeline: [
@@ -442,7 +442,7 @@ export const services: ServiceEntry[] = [
       },
       {
         question: "Why put the components in one report instead of several?",
-        answer: "Because the components share assumptions. A worklife expectancy, a life expectancy, and a discount rate applied inconsistently across separate reports invite cross-examination on the inconsistency rather than on the merits. One report states each assumption once, applies it everywhere it belongs, and lets counsel present the damages as a whole or by component.",
+        answer: "Because the components share assumptions. A worklife expectancy, a life expectancy, and a discount rate applied inconsistently across separate reports produce figures that do not reconcile. One report states each assumption once, applies it everywhere it belongs, and lets counsel present the damages as a whole or by component.",
       },
       {
         question: "Who supplies the future medical costs?",
@@ -475,7 +475,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "motor-vehicle-accident": {
-        summary: "In a motor vehicle accident claim the integrated report scales to the injury. A moderate injury yields a bounded past earnings loss, household services during recovery, and the cost of future surgery or treatment; a catastrophic crash yields lifetime earnings and care losses in which the present value of attendant care and equipment can exceed the earnings loss. The economist builds each component from the record, applies consistent growth, discount, and life expectancy assumptions across all of them, and presents each component separately so the report supports settlement evaluation against policy limits as well as trial.",
+        summary: "In a motor vehicle accident claim the integrated report scales to the injury. A moderate injury yields a bounded past earnings loss, household services during recovery, and the cost of future surgery or treatment; a catastrophic crash yields lifetime earnings and care losses in which the present value of attendant care and equipment can exceed the earnings loss. The economist builds each component from the record, applies consistent growth, discount, and life expectancy assumptions across all of them, and presents each component separately so each can be examined on its own.",
         faqs: [
           {
             question: "Does the report cover household services during a temporary recovery?",
@@ -488,7 +488,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "traumatic-brain-injury": {
-        summary: "Brain injury claims are where the integrated report earns its place: future lost earnings across a long worklife, the value of the supervision and management of daily affairs that family members now provide, and the present value of attendant care, therapy, medication, and case management in the life care plan all rest on the same life expectancy and discount assumptions. The economist values each component from its own record, prices the plan item by item with category-specific medical cost growth, and presents the total under alternative supervision and work-capacity scenarios so the fact finder can match the number to its findings.",
+        summary: "In a brain injury claim several components rest on the same life expectancy and discount assumptions: future lost earnings across a long worklife, the value of the supervision and management of daily affairs that family members now provide, and the present value of attendant care, therapy, medication, and case management in the life care plan. The economist values each component from its own record, prices the plan item by item with category-specific medical cost growth, and presents the total under alternative supervision and work-capacity scenarios so the fact finder can match the number to its findings.",
         faqs: [
           {
             question: "How is family-provided supervision valued in the report?",
@@ -514,7 +514,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "medical-malpractice": {
-        summary: "In a medical malpractice claim every component of the integrated report is measured as the difference between two paths: the outcome the patient would have had with proper care and the outcome the injury produced. The economist takes the causation and prognosis opinions as the baseline, builds the but-for earnings and care profile from them, and measures only the incremental earnings loss, household services loss, and care cost the injury added. Where physicians disagree on life expectancy or apportionment, the report presents the total under each scenario so the fact finder can attach the number to its finding.",
+        summary: "In a medical malpractice claim every component of the integrated report is measured as the difference between two paths: the outcome the patient would have had absent the alleged negligence and the outcome the injury produced. The economist takes the causation and prognosis opinions as the baseline, builds the but-for earnings and care profile from them, and measures only the incremental earnings loss, household services loss, and care cost the injury added. Where physicians disagree on life expectancy or apportionment, the report presents the total under each scenario so the fact finder can attach the number to its finding.",
         faqs: [
           {
             question: "How does the report separate incremental care from care the condition would have required anyway?",
@@ -527,7 +527,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "product-liability": {
-        summary: "Product liability injuries such as burns, amputations, and neurological injuries produce large future earnings and care losses, while the injured person is often a consumer, child, homemaker, or retiree whose earnings history does not fit the injury. The integrated report is built from the components the record supports: earnings projected from the person's own path or educational trajectory, household services from the household's account and time-use data, and future care from the life care plan with category-specific cost growth, all carried to one present value on consistent assumptions. In a mass tort setting the economist applies one documented method across the claimants so each figure traces to its own record.",
+        summary: "Product liability claims can involve burns, amputations, and neurological injuries, and the injured person may be a child, homemaker, or retiree with little or no earnings history. The integrated report is built from the components the record supports: earnings projected from the person's own path or educational trajectory, household services from the household's account and time-use data, and future care from the life care plan with category-specific cost growth, all carried to one present value on consistent assumptions. In a mass tort setting the economist applies one documented method across the claimants so each figure traces to its own record.",
         faqs: [
           {
             question: "How is the report built for a homemaker or retiree with no wage records?",
@@ -580,7 +580,7 @@ export const services: ServiceEntry[] = [
       { step: "Retention and conflict check", description: "We confirm conflicts, establish whether the claim is a stand-alone valuation or a component of a larger damages report, establish the retainer, and set the deadline." },
       { step: "Records and data request", description: "We request household composition, the person's pre-injury role in the home, work schedules, medical restrictions bearing on household work, and any life care plan that projects attendant care." },
       { step: "Analysis and modeling", description: "We apply national time-use hours adjusted to the household, apportion the loss by category where the injury leaves some capacity intact, price each category at local replacement wages, and project and discount the loss over the applicable period." },
-      { step: "Draft report and counsel review", description: "We deliver a draft showing hours, wage rates, and present value by category, and review it with counsel and any coordinating expert for consistency." },
+      { step: "Draft report and counsel review", description: "We deliver a draft showing hours, wage rates, and present value by category, and review it with counsel for completeness and factual accuracy before finalizing." },
       { step: "Final report and testimony support", description: "We issue the final report and provide deposition and trial testimony and rebuttal of opposing household services opinions." },
     ],
     timeline: [
@@ -627,7 +627,7 @@ export const services: ServiceEntry[] = [
     // economist's (audit F08: the two practices' household-services pages did
     // not allocate the responsibility).
     handoff: {
-      text: "Which household tasks the injured person can no longer perform, and for how long, is a functional question answered from the medical record or by the affiliated vocational practice; the economist's work is the valuation that follows: the hours, the replacement wage for each task, and the present value of the loss.",
+      text: "Which household tasks the injured person can no longer perform, and for how long, is a functional question answered from the medical record or by a vocational specialist, who may be from the affiliated vocational practice; the economist's work is the valuation that follows: the hours, the replacement wage for each task, and the present value of the loss.",
       linkLabel: "Vocational and functional assessment at the affiliated practice",
       href: VOC_SERVICE_URL,
     },
@@ -636,8 +636,8 @@ export const services: ServiceEntry[] = [
         summary: "In a personal injury claim the household services loss is measured from the difference between the household work the person did before the injury and what they can do now. The economist draws the pre-injury hours from national time-use data for a person of the same age, sex, employment status, and household composition, adjusted to the household's own account, apportions the loss by category using the medical restrictions in the record, and prices each category at the local wage for the occupation that would replace it. The loss is projected over the period of limitation, or over life expectancy where the limitation is permanent, and discounted to present value.",
         faqs: [
           {
-            question: "Does a temporary injury support a household services claim?",
-            answer: "Yes, for the period of limitation. The hours the person could not perform during recovery are valued at replacement cost, and the claim ends when the record shows the person resumed the work. A permanent restriction extends the claim over the person's expected life.",
+            question: "How is a temporary limitation valued?",
+            answer: "Over the period of limitation. The hours the person could not perform during recovery are valued at replacement cost, and the claim ends when the record shows the person resumed the work. A permanent restriction extends the claim over the person's expected life.",
           },
           {
             question: "How is a partial loss apportioned?",
@@ -662,8 +662,8 @@ export const services: ServiceEntry[] = [
         summary: "After a brain injury the household services loss often extends beyond the physical tasks to the management of the household itself: bill paying, scheduling, supervising children, and the planning that family members now perform. The economist measures the hours lost by category from the household's account and time-use data, distinguishes the tasks the person can no longer do from those they can do with supervision, and prices each category at the local replacement wage. Where the life care plan also carries attendant care or supervision hours, the valuation reconciles the two so the same hours are not claimed twice.",
         faqs: [
           {
-            question: "Is household management a compensable household service?",
-            answer: "The planning, bill paying, and coordination of a household are household work and are counted when the record shows the person performed them and the injury has ended or limited that role. The hours are drawn from the household's account and time-use data and valued at the local rate for the service that would replace them.",
+            question: "Is household management counted as household work?",
+            answer: "The planning, bill paying, and coordination of a household are household work and are counted when the record shows the person performed them and the injury has ended or limited that role. The hours are drawn from the household's account and time-use data and valued at the local rate for the service that would replace them. Whether it is recoverable is a legal question for counsel.",
           },
           {
             question: "How does the valuation avoid double counting with the life care plan?",
@@ -672,7 +672,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "spinal-cord-injury": {
-        summary: "A spinal cord injury usually removes most or all of a person's household work permanently, so the household services loss runs across the person's expected life and is often a total loss in the physical categories. The economist draws the pre-injury hours from the household's account and time-use data, identifies any categories the person can still perform, prices each category at the local replacement wage, and projects the loss over the life expectancy the medical evidence supports with wage growth before discounting. Because the life care plan for spinal cord injury carries attendant care hours, the valuation reconciles the two so household tasks covered by attendant care are not counted twice.",
+        summary: "Where the medical record shows a spinal cord injury has permanently ended some or all of a person's household work, the loss runs across the person's expected life, and the report values only the categories the record shows are lost or reduced. The economist draws the pre-injury hours from the household's account and time-use data, identifies any categories the person can still perform, prices each category at the local replacement wage, and projects the loss over the life expectancy the medical evidence supports with wage growth before discounting. Because the life care plan for spinal cord injury carries attendant care hours, the valuation reconciles the two so household tasks covered by attendant care are not counted twice.",
         faqs: [
           {
             question: "Which household categories are typically lost after a spinal cord injury?",
@@ -693,16 +693,16 @@ export const services: ServiceEntry[] = [
           },
           {
             question: "Are a spouse's extra hours part of the claim?",
-            answer: "The claim measures the injured person's lost hours at the cost of replacing them with paid services, whoever actually performed the work. A spouse or family member taking on the tasks does not reduce the loss; it shows what was replaced and by whom.",
+            answer: "The claim measures the injured person's lost hours at the cost of replacing them with paid services, whoever actually performed the work. Whether family members taking on the tasks affects the recoverable amount is a question of the governing law that counsel confirms; the report shows the hours at replacement cost and who performed the work.",
           },
         ],
       },
       "medical-malpractice": {
-        summary: "In a medical malpractice claim the household services loss is measured against the outcome the patient would have had with proper care. The economist takes the causation and prognosis opinions as the baseline for what the patient could have done at home, measures the hours the injury removed by category from the household's account and time-use data, and values them at the local replacement wage over the period the medical evidence supports. Where the underlying condition would have limited household work on its own, only the incremental loss is valued, and the report shows the result under each apportionment opinion in the record.",
+        summary: "In a medical malpractice claim the household services loss is measured against the outcome the patient would have had absent the alleged negligence. The economist takes the causation and prognosis opinions as the baseline for what the patient could have done at home, measures the hours the injury removed by category from the household's account and time-use data, and values them at the local replacement wage over the period the medical evidence supports. Where the underlying condition would have limited household work on its own, only the incremental loss is valued, and the report shows the result under each apportionment opinion in the record.",
         faqs: [
           {
             question: "How is the incremental household services loss separated from the underlying condition?",
-            answer: "From the medical opinions that describe what the patient could have done with proper care. The economist values only the hours the injury removed beyond that baseline and states the apportionment applied, showing the result under each opinion when the physicians disagree.",
+            answer: "From the medical opinions that describe what the patient could have done absent the alleged negligence. The economist values only the hours the injury removed beyond that baseline and states the apportionment applied, showing the result under each opinion when the physicians disagree.",
           },
           {
             question: "Does the household services claim survive when the patient has died?",
@@ -711,7 +711,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "workers-compensation": {
-        summary: "The compensation system does not pay for lost household services, but a third-party action arising from the same work injury can reach them. The economist measures the hours of household work the injury has removed by category from the household's account and time-use data, apportions the loss using the work-capacity and medical restrictions already in the compensation record, and prices each category at the local replacement wage over the period of limitation or life expectancy. The component is presented alongside the earnings loss so the third-party claim is complete and the compensation lien and offset questions can be addressed from one set of numbers.",
+        summary: "Workers' compensation systems generally do not pay for lost household services as such; whether a third-party action arising from the same work injury can reach them is for counsel to confirm. Where it can, the economist measures the hours of household work the injury has removed by category from the household's account and time-use data, apportions the loss using the work-capacity and medical restrictions already in the compensation record, and prices each category at the local replacement wage over the period of limitation or life expectancy. The component is presented alongside the earnings loss so lien and offset questions can be addressed from one set of numbers.",
         faqs: [
           {
             question: "Can the compensation record support the household services claim?",
@@ -766,7 +766,7 @@ export const services: ServiceEntry[] = [
       { step: "Retention and conflict check", description: "We confirm conflicts, identify the plan or plans to be valued and the venue's discounting conventions, establish the retainer, and set the deadline." },
       { step: "Records and data request", description: "We obtain the life care plan with its item-level cost tables, the basis for its life expectancy, and any medical opinions that bear on the duration of care." },
       { step: "Analysis and modeling", description: "We assign growth rates by care category, apply the applicable life expectancy, discount each item to present value, and prepare sensitivity analysis across the reasonable range of growth and discount assumptions." },
-      { step: "Draft report and counsel review", description: "We deliver a draft that ties every valued item back to the plan and states each assumption, then review it with counsel and the plan's author so the plan and the valuation reconcile." },
+      { step: "Draft report and counsel review", description: "We deliver a draft that ties every valued item back to the plan and states each assumption, then review it with counsel for completeness and factual accuracy before finalizing." },
       { step: "Final report and testimony support", description: "We issue the final report and provide deposition and trial testimony, rebuttal of opposing present value opinions, and revaluation when the plan is updated." },
     ],
     timeline: [
@@ -803,7 +803,7 @@ export const services: ServiceEntry[] = [
     ],
     sources: refsToSources(["BLS_CPI_MEDICAL", "CDC_LIFE_TABLES", "TREASURY_YIELD", "NAFE_JFE", "JONES_LAUGHLIN_PFEIFER"]),
     handoff: {
-      text: "The life care plan itself is authored by the affiliated life care planning practice, which sets each item's frequency, duration, and unit cost from the medical record; the economist prices the finished plan to present value and does not alter its contents.",
+      text: "The life care plan is authored by a life care planner, who may be from the affiliated life care planning practice or another professional. The planner sets each item's frequency, duration, and unit cost from the medical record; the economist prices the finished plan to present value and does not alter its contents.",
       linkLabel: "Life care plan authorship at the affiliated practice",
       href: LCP_SERVICE_URL,
     },
@@ -843,7 +843,7 @@ export const services: ServiceEntry[] = [
           },
           {
             question: "Which life expectancy applies when the condition itself shortened it?",
-            answer: "The expectancy the medical evidence supports for the patient with proper care, which may be shorter than population tables. The economist applies that figure to the incremental care stream and shows the result under each opinion when the physicians disagree.",
+            answer: "The expectancy the medical evidence supports for the patient absent the alleged negligence, which may be shorter than population tables. The economist applies that figure to the incremental care stream and shows the result under each opinion when the physicians disagree.",
           },
         ],
       },
@@ -861,7 +861,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "product-liability": {
-        summary: "Product liability injuries such as burns, amputations, and neurological injuries produce life care plans with long horizons and heavy recurring items, and the injured person is often a child whose plan runs for a full life expectancy. The economist carries each item forward with category-specific medical cost growth, schedules replacements at the plan's intervals, and discounts the stream over the life expectancy the medical evidence supports. In a mass tort setting the same growth, discount, and life expectancy conventions are applied across the claimants' plans so the valuations are consistent in method and each traces to its own plan.",
+        summary: "Product liability claims can involve burns, amputations, and neurological injuries, and the injured person may be a child whose life care plan runs for a full life expectancy. The economist carries each item forward with category-specific medical cost growth, schedules replacements at the plan's intervals, and discounts the stream over the life expectancy the medical evidence supports. In a mass tort setting the same growth, discount, and life expectancy conventions are applied across the claimants' plans so the valuations are consistent in method and each traces to its own plan.",
         faqs: [
           {
             question: "How is a child's life care plan valued?",
@@ -874,7 +874,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "motor-vehicle-accident": {
-        summary: "After a catastrophic crash the present value of the life care plan can exceed the earnings loss, and the attendant care, equipment, and future surgery items in the plan drive the total. The economist reduces the plan to present value with category-specific medical cost growth over the life expectancy the medical evidence supports, presents the total under alternative care scenarios where the plan offers them, and states every assumption so the valuation can be examined item by item. Because policy limits often frame the practical range, the report shows the plan's present value by category so counsel can evaluate settlement against the components that carry the most weight.",
+        summary: "After a catastrophic crash the present value of the life care plan can exceed the earnings loss, and the attendant care, equipment, and future surgery items in the plan drive the total. The economist reduces the plan to present value with category-specific medical cost growth over the life expectancy the medical evidence supports, presents the total under alternative care scenarios where the plan offers them, and states every assumption so the valuation can be examined item by item. The report shows the plan's present value by category so each can be examined on its own.",
         faqs: [
           {
             question: "Which items in a crash injury life care plan usually drive the present value?",
@@ -914,7 +914,7 @@ export const services: ServiceEntry[] = [
       { step: "Retention and conflict check", description: "We confirm conflicts, identify the claims and the damages periods at issue, establish the retainer, and set the deadline." },
       { step: "Records and data request", description: "We request personnel and payroll records, compensation and benefit plan documents, comparator pay data where relevant, and the claimant's post-separation earnings and job search records." },
       { step: "Analysis and modeling", description: "We reconstruct the but-for compensation path, measure interim earnings, evaluate mitigation, bound the front pay period, value lost benefits, and discount future amounts to present value." },
-      { step: "Draft report and counsel review", description: "We deliver a draft that separates back pay, front pay, and benefits and states each assumption, then review it with counsel before finalizing." },
+      { step: "Draft report and counsel review", description: "We deliver a draft that separates back pay, front pay, and benefits and states each assumption, then review it with counsel for completeness and factual accuracy before finalizing." },
       { step: "Final report and testimony support", description: "We issue the final report and provide deposition and trial testimony, rebuttal of opposing damages opinions, and updated calculations as the trial date moves." },
     ],
     timeline: [
@@ -1004,7 +1004,7 @@ export const services: ServiceEntry[] = [
       { step: "Retention and conflict check", description: "We confirm conflicts, identify the interest to be valued, the valuation date, the standard of value, and the purpose, establish the retainer, and set the deadline." },
       { step: "Records and data request", description: "We request historical financial statements, tax returns, general ledger detail, ownership and governance documents, budgets and forecasts, and any prior valuations or buy-sell agreements." },
       { step: "Analysis and modeling", description: "We normalize the financial statements, analyze the industry and economic conditions at the valuation date, apply the income, market, and asset approaches as appropriate, reconcile the indications of value, and support any discounts applied." },
-      { step: "Draft report and counsel review", description: "We deliver a draft that documents the approaches, inputs, and reconciliation, and review it with counsel for factual accuracy before finalizing." },
+      { step: "Draft report and counsel review", description: "We deliver a draft that documents the approaches, inputs, and reconciliation, and review it with counsel for completeness and factual accuracy before finalizing." },
       { step: "Final report and testimony support", description: "We issue the final report and provide deposition and trial testimony and critique of opposing valuation reports." },
     ],
     timeline: [
@@ -1029,8 +1029,8 @@ export const services: ServiceEntry[] = [
         answer: "Several years of financial statements and tax returns, general ledger detail, the operating or shareholder agreement, ownership records, budgets and forecasts, compensation records for the owners, and any prior valuations or buy-sell offers. The records also support the normalizing adjustments for owner compensation, related-party transactions, and non-operating assets.",
       },
       {
-        question: "How does the valuation hold up on cross-examination?",
-        answer: "By documenting every input. The report ties each normalizing adjustment to a record, states the source and date of every market input, explains the discount rate and any valuation discounts from published data, and shows how the conclusion moves with the principal assumptions, so the opposing side can test the method rather than guess at it.",
+        question: "How can the valuation be tested on cross-examination?",
+        answer: "Each input is documented. The report ties each normalizing adjustment to a record, states the source and date of every market input, explains the discount rate and any valuation discounts from published data, and shows how the conclusion moves with the principal assumptions, so the opposing side can test the method rather than guess at it.",
       },
     ],
     related: [
@@ -1119,7 +1119,7 @@ export const services: ServiceEntry[] = [
     name: "Lost Profits and Commercial Damages",
     shortName: "Lost Profits",
     pillar: true,
-    description: "Lost profits and related commercial damages for contract, business-tort, and business-interruption matters. The analysis builds the but-for revenue and cost path from the company's own history, its market, and the terms of the disputed relationship, links each claimed loss to the conduct at issue, addresses mitigation, and reasons through the period of loss so the damages figure answers the causation question as well as the amount.",
+    description: "Lost profits and related commercial damages for contract, business-tort, and business-interruption matters. The analysis builds the but-for revenue and cost path from the company's own history, its market, and the terms of the disputed relationship, tests whether each claimed loss is attributable to the conduct at issue rather than to other causes, addresses mitigation, and reasons through the period of loss so the report addresses economic causation as well as amount.",
     icon: "LineChart",
     keywords: ["lost profits expert", "commercial damages economist", "but-for profits analysis", "business interruption damages", "breach of contract damages", "period of loss"],
     caseTypes: ["commercial-contract-dispute", "partnership-and-shareholder-dispute", "fraud-and-embezzlement", "intellectual-property-infringement"],
@@ -1140,7 +1140,7 @@ export const services: ServiceEntry[] = [
       { step: "Retention and conflict check", description: "We confirm conflicts, identify the conduct at issue and the theory of loss, establish the retainer, and set the deadline." },
       { step: "Records and data request", description: "We request financial statements, sales and cost detail by product or customer, contracts, budgets and forecasts prepared before the dispute, and industry and market data for the loss period." },
       { step: "Analysis and modeling", description: "We construct the but-for revenue and cost projection, separate incremental from fixed costs, link each loss element to the conduct, net mitigation and offsets, and discount future lost profits to present value." },
-      { step: "Draft report and counsel review", description: "We deliver a draft that states the causal link, the projection method, and every input, and review it with counsel before finalizing." },
+      { step: "Draft report and counsel review", description: "We deliver a draft that states the causal link, the projection method, and every input, and review it with counsel for completeness and factual accuracy before finalizing." },
       { step: "Final report and testimony support", description: "We issue the final report and provide deposition and trial testimony and rebuttal of opposing damages models." },
     ],
     timeline: [
@@ -1251,7 +1251,7 @@ export const services: ServiceEntry[] = [
     shortName: "Fraud & Tracing",
     titleName: "Fraud and Asset Tracing",
     pillar: true,
-    description: "Forensic accounting for embezzlement, misappropriation, and financial statement irregularities. The work reconstructs the flow of funds through bank, ledger, and payment records, traces diverted assets to where they came to rest, quantifies the loss for each scheme identified, and documents the evidence trail so it can support a civil claim, an insurance recovery, or a referral to authorities.",
+    description: "Forensic accounting for embezzlement, misappropriation, and financial statement irregularities. The work reconstructs the flow of funds through bank, ledger, and payment records, traces the funds at issue to where they came to rest, quantifies the amount for each pattern identified, and documents the evidence trail so either side, an insurer, or an investigating authority can examine it.",
     icon: "Search",
     keywords: ["forensic accountant", "embezzlement loss quantification", "asset tracing", "misappropriation investigation", "funds flow analysis", "financial statement irregularities"],
     caseTypes: ["fraud-and-embezzlement", "partnership-and-shareholder-dispute", "divorce-and-marital-dissolution", "commercial-contract-dispute"],
@@ -1271,8 +1271,8 @@ export const services: ServiceEntry[] = [
     process: [
       { step: "Retention and conflict check", description: "We confirm conflicts, identify the suspected conduct, the entities involved, and the period at issue, establish the retainer, and agree on the sequence of work." },
       { step: "Records and data request", description: "We request bank and credit card statements, general ledger and subledger detail, payroll and vendor files, corporate and personal tax returns, and the access and authorization records that show who controlled each account." },
-      { step: "Analysis and tracing", description: "We reconstruct the funds flow, identify the transactions that fall outside authorized activity, trace the diverted funds to their destination, and quantify the loss by scheme and period." },
-      { step: "Draft report and counsel review", description: "We deliver a draft with the tracing schedules, the supporting documents indexed to each transaction, and the loss by scheme, and review it with counsel before finalizing." },
+      { step: "Analysis and tracing", description: "We reconstruct the funds flow, identify the transactions that fall outside authorized activity, trace the funds at issue to their destination, and quantify the amount by pattern and period." },
+      { step: "Draft report and counsel review", description: "We deliver a draft with the tracing schedules, the supporting documents indexed to each transaction, and the amount by pattern, and review it with counsel for completeness and factual accuracy before finalizing." },
       { step: "Final report and testimony support", description: "We issue the final report and provide deposition and trial testimony, support for insurance or restitution claims, and rebuttal of opposing accounting analyses." },
     ],
     timeline: [
@@ -1281,7 +1281,7 @@ export const services: ServiceEntry[] = [
       { phase: "Draft and final report", duration: "1 to 2 weeks after the analysis" },
       { phase: "Deposition and trial support", duration: "As scheduled by counsel and the court" },
     ],
-    metaDescription: "Fraud investigation and asset tracing for plaintiff and defense counsel nationwide: funds-flow reconstruction, tracing of diverted assets, and loss by scheme.",
+    metaDescription: "Fraud investigation and asset tracing for plaintiff and defense counsel nationwide: funds-flow reconstruction, tracing of funds, and amounts by pattern.",
     dateModified: "2026-09-02",
     faqs: [
       {
@@ -1294,11 +1294,11 @@ export const services: ServiceEntry[] = [
       },
       {
         question: "What records does a fraud and tracing engagement need?",
-        answer: "Bank statements with check images and deposit detail for every account involved, the general ledger and sub-ledgers, payroll records, vendor files and invoices, expense reports, corporate and personal tax returns, and the access and authorization records that show who controlled each account. Third-party records obtained by subpoena are often decisive.",
+        answer: "Bank statements with check images and deposit detail for every account involved, the general ledger and sub-ledgers, payroll records, vendor files and invoices, expense reports, corporate and personal tax returns, and the access and authorization records that show who controlled each account. Third-party records are often needed to confirm the internal books.",
       },
       {
         question: "Does the report address intent?",
-        answer: "No. The report establishes what happened to the money, how, in what amounts, and where it went. Whether the conduct was fraudulent is a question for the fact finder on the whole record, and the report is written so that it supports a civil claim, an insurance recovery, or a referral to authorities without reaching that question.",
+        answer: "No. The report establishes what happened to the money, how, in what amounts, and where it went. Whether the conduct was fraudulent is a question for the fact finder on the whole record, and the report is written so that either side, an insurer, or an investigating authority can examine it; it does not reach that question.",
       },
     ],
     related: [
@@ -1430,11 +1430,11 @@ export const services: ServiceEntry[] = [
       },
       {
         question: "How does the report deal with the opposing transfer pricing expert?",
-        answer: "By showing the result under the other side's method, tested party, comparable set, and adjustments as well as under its own, and by explaining which of those choices it accepts and why the others do not hold. A tribunal deciding between two transfer pricing analyses can then see which choices drive the difference and attach its finding to the record rather than to an expert's conclusion.",
+        answer: "By showing the result under the other side's method, tested party, comparable set, and adjustments as well as under its own, and by explaining which of those choices the economist finds the record supports, and why. A tribunal deciding between two transfer pricing analyses can then see which choices drive the difference and attach its finding to the record rather than to an expert's conclusion.",
       },
       {
         question: "When should a transfer pricing economist be brought in?",
-        answer: "As early as the record allows. During an examination, a review before a notice of proposed adjustment can show whether the issue turns on the method, the comparables, or the facts; at the appeals stage it puts the economic position in a form an appeals officer can weigh; and in litigation it leaves time to rebuild the delineation and the comparables before the disclosure deadline rather than defending the documentation as written.",
+        answer: "As early as the record allows. During an examination, a review before a notice of proposed adjustment can show whether the issue turns on the method, the comparables, or the facts; at the appeals stage it sets out the economic analysis in a form an appeals officer can weigh; and in litigation it leaves time to rebuild the delineation and the comparables before the disclosure deadline.",
       },
     ],
     related: [
@@ -1453,11 +1453,11 @@ export const services: ServiceEntry[] = [
         faqs: [
           {
             question: "Does the analysis start from the group's own transfer pricing documentation?",
-            answer: "It starts by reading it, because the documentation shows the method the group applied and what it told the tax authority, but it does not adopt its conclusions. The economist tests the delineation against the agreements and the conduct, rebuilds the comparable set with stated screens, and shows where the documentation holds up and where an examiner or an opposing expert is likely to press.",
+            answer: "It starts by reading it, because the documentation shows the method the group applied and what it told the tax authority, but it does not adopt its conclusions. The economist tests the delineation against the agreements and the conduct, rebuilds the comparable set with stated screens, and shows where the record supports the documentation and where it does not.",
           },
           {
             question: "Can the economist help before a dispute reaches the Tax Court?",
-            answer: "Yes. An economic review during the examination or at the IRS Independent Office of Appeals can show whether the issue turns on the method, the comparables, or the facts, and puts the position in a form an appeals officer or a competent authority can weigh. The same analysis carries into a petition or a refund suit if the issue is not resolved.",
+            answer: "Yes. An economic review during the examination or at the IRS Independent Office of Appeals can show whether the issue turns on the method, the comparables, or the facts, and sets out the economic analysis in a form an appeals officer or a competent authority can weigh. The same analysis carries into a petition or a refund suit if the issue is not resolved.",
           },
         ],
       },
@@ -1475,11 +1475,11 @@ export const services: ServiceEntry[] = [
         ],
       },
       "partnership-and-shareholder-dispute": {
-        summary: "In an owner dispute the transfer pricing question is whether a controlling owner moved profit out of the company through purchases from, sales to, services from, or licenses from entities the owner holds separately. The economist identifies each related-party transaction from the ledger and the agreements, establishes the functions, assets, and risks on each side, measures the prices against comparable transactions or the returns of comparable independent companies, and quantifies the profit diverted year by year. The restated earnings then feed the valuation of the minority interest or the damages claim, and the report keeps the arm's length adjustment and the valuation coordinated so the same profit is counted once.",
+        summary: "In an owner dispute the transfer pricing question is whether a controlling owner moved profit out of the company through purchases from, sales to, services from, or licenses from entities the owner holds separately. The economist identifies each related-party transaction from the ledger and the agreements, establishes the functions, assets, and risks on each side, measures the prices against comparable transactions or the returns of comparable independent companies, and quantifies any departure from the arm's length result year by year. The restated earnings then feed the valuation of the minority interest or the damages claim, and the report keeps the arm's length adjustment and the valuation coordinated so the same profit is counted once.",
         faqs: [
           {
             question: "How is profit shifted to a controlling owner's affiliate measured?",
-            answer: "By comparing what the company paid to or received from the affiliate with what an independent party would have paid or received for the same goods, services, or rights, using comparable transactions where they exist and the returns of comparable independent companies where they do not. The difference, year by year, is the profit the related-party prices moved.",
+            answer: "By comparing what the company paid to or received from the affiliate with what an independent party would have paid or received for the same goods, services, or rights, using comparable transactions where they exist and the returns of comparable independent companies where they do not. The difference, if any, year by year, is the measure of profit the related-party prices moved.",
           },
           {
             question: "Is an arm's length price the measure of the minority owner's loss?",
@@ -1585,7 +1585,7 @@ export const services: ServiceEntry[] = [
       },
       {
         question: "How does the report deal with the opposing damages expert?",
-        answer: "By showing the result under the other side's royalty base, comparable licenses, apportionment, and alternatives as well as under its own, and by explaining which of those choices the record supports and why the others do not. Because courts decide many damages disputes in these cases as questions of admissibility before trial, the report ties every input to a document or to another expert's stated opinion, so a reliability challenge meets the evidence rather than a conclusion.",
+        answer: "By showing the result under the other side's royalty base, comparable licenses, apportionment, and alternatives as well as under its own, and by explaining which of those choices the economist finds the record supports, and why. Because courts decide many damages disputes in these cases as questions of admissibility before trial, the report ties every input to a document or to another expert's stated opinion, so the basis for each input can be examined; the court decides admissibility.",
       },
       {
         question: "When should an intellectual property damages expert be brought in?",
@@ -1626,12 +1626,12 @@ export const services: ServiceEntry[] = [
           },
           {
             question: "What happens to the damages when a licensee keeps selling after the license ends?",
-            answer: "The sales after termination are no longer priced by the contract, so the claim for them usually becomes one for infringement, measured by a reasonable royalty or by lost profits. The expired license is strong evidence of what a royalty would be, but the hypothetical negotiation can differ from it, since the license's terms reflected the circumstances when it was signed, and the report shows the post-termination damages under the license rate and under the measure the infringement claim supports.",
+            answer: "The sales after termination are no longer priced by the contract, so the claim for them usually becomes one for infringement, measured by a reasonable royalty or by lost profits. The expired license is often used as evidence of what a royalty would be, but the hypothetical negotiation can differ from it, since the license's terms reflected the circumstances when it was signed, and the report shows the post-termination damages under the license rate and under the measure the infringement claim supports.",
           },
         ],
       },
       "partnership-and-shareholder-dispute": {
-        summary: "In an owner dispute the intellectual property question is usually who took what: a departing partner, member, or shareholder who used the company's trade secrets, customer information, or technology in a competing venture, or a controlling owner who moved the company's patents, marks, or software into an entity the owner holds separately. The economist measures the company's actual loss from the diverted sales and customers, the competing venture's profits attributable to the information, and, where those are hard to isolate, a reasonable royalty for the use, net of any overlap, and coordinates the measure with any valuation of an owner's interest, so the same lost earnings are not counted both as damages and as a reduction in the value of the interest.",
+        summary: "In an owner dispute the intellectual property question is usually whether, and to what extent, the company's rights were used outside it: a claim that a departing partner, member, or shareholder used the company's trade secrets, customer information, or technology in a competing venture, or that a controlling owner moved the company's patents, marks, or software into an entity the owner holds separately. The economist measures the company's actual loss from the diverted sales and customers, the competing venture's profits attributable to the information, and, where those are hard to isolate, a reasonable royalty for the use, net of any overlap, and coordinates the measure with any valuation of an owner's interest, so the same lost earnings are not counted both as damages and as a reduction in the value of the interest.",
         faqs: [
           {
             question: "How are trade secret damages measured against a departing owner?",
@@ -1673,7 +1673,7 @@ export const services: ServiceEntry[] = [
       { step: "Retention and conflict check", description: "We confirm conflicts, identify which financial questions are at issue and the relevant dates, establish the retainer, and set the deadline." },
       { step: "Records and data request", description: "We request personal and business tax returns, financial statements, bank and investment statements, compensation records, and the account history needed to trace separate and marital funds." },
       { step: "Analysis and modeling", description: "We reconstruct income available for support, value business interests under the applicable standard of value, document the marital standard of living from actual spending, and trace contested assets to their source." },
-      { step: "Draft report and counsel review", description: "We deliver a draft organized by question with schedules that tie to source documents, and review it with counsel before finalizing." },
+      { step: "Draft report and counsel review", description: "We deliver a draft organized by question with schedules that tie to source documents, and review it with counsel for completeness and factual accuracy before finalizing." },
       { step: "Final report and testimony support", description: "We issue the final report and provide deposition and trial testimony, settlement conference support, and rebuttal of opposing financial analyses." },
     ],
     timeline: [
@@ -1703,7 +1703,7 @@ export const services: ServiceEntry[] = [
       },
       {
         question: "Who addresses what a spouse could earn in other work?",
-        answer: "The economist measures the income the records show: pay, business cash flow, and perquisites paid through a business. What a spouse who is not working, or is working below prior earnings, could reasonably earn is a question of employability and attainable occupations, a vocational discipline. The affiliated vocational practice prepares that opinion under its own engagement, and the economist applies it to the support calculation together with published wage data, so the two reports reconcile.",
+        answer: "The economist measures the income the records show: pay, business cash flow, and perquisites paid through a business. What a spouse who is not working, or is working below prior earnings, could reasonably earn is a question of employability and attainable occupations, a vocational discipline. A vocational specialist, who may be from the affiliated vocational practice, prepares that opinion, and the economist applies it to the support calculation with published wage data.",
       },
     ],
     related: [
@@ -1716,7 +1716,7 @@ export const services: ServiceEntry[] = [
     // divorce-and-marital-dissolution economicImpact), stated at the point of
     // referral (audit F08).
     handoff: {
-      text: "Where the question is what a spouse who is not working, or is working below prior earnings, could reasonably earn, employability and attainable occupations are a vocational discipline: the affiliated vocational practice prepares that opinion, and the economist applies it to the support calculation together with published wage data.",
+      text: "Where the question is what a spouse who is not working, or is working below prior earnings, could reasonably earn, employability and attainable occupations are a vocational discipline: a vocational specialist, who may be from the affiliated vocational practice, prepares that opinion, and the economist applies it to the support calculation with published wage data.",
       linkLabel: "Vocational assessment at the affiliated practice",
       href: VOC_SERVICE_URL,
     },
@@ -1741,7 +1741,7 @@ export const services: ServiceEntry[] = [
     name: "Expert Rebuttal and Report Review",
     shortName: "Rebuttal",
     pillar: true,
-    description: "Critique of an opposing economic damages, valuation, or forensic accounting report for plaintiff or defense counsel. The review tests the assumptions, data sources, discount rates, worklife and life expectancy inputs, growth rates, mitigation treatment, and arithmetic behind the opposing number, identifies the errors that matter, and quantifies how the conclusion changes when they are corrected. The result supports cross-examination, a rebuttal report, or a motion directed at the reliability of the opinion.",
+    description: "Critique of an opposing economic damages, valuation, or forensic accounting report for plaintiff or defense counsel. The review tests the assumptions, data sources, discount rates, worklife and life expectancy inputs, growth rates, mitigation treatment, and arithmetic behind the opposing number, identifies any input the record or published data do not support, and quantifies how the conclusion changes under supported inputs. The result can be issued as a disclosed rebuttal report or kept as consulting analysis, as counsel decides.",
     icon: "FileSearch",
     keywords: ["economic damages rebuttal", "rebuttal expert economist", "expert report review", "opposing expert critique", "damages report errors", "cross-examination support"],
     caseTypes: ["personal-injury", "wrongful-death", "medical-malpractice", "motor-vehicle-accident", "traumatic-brain-injury", "spinal-cord-injury", "workers-compensation", "employment-discrimination", "wrongful-termination", "commercial-contract-dispute", "partnership-and-shareholder-dispute", "divorce-and-marital-dissolution", "fraud-and-embezzlement", "product-liability", "tax-and-transfer-pricing-dispute", "intellectual-property-infringement"],
@@ -1761,9 +1761,9 @@ export const services: ServiceEntry[] = [
     process: [
       { step: "Retention and conflict check", description: "We confirm conflicts, identify the reports and experts under review and the form of work product counsel needs, establish the retainer, and set the deadline." },
       { step: "Records and data request", description: "We obtain the opposing report with its schedules, workpapers, and data, the expert's deposition if taken, and the underlying case records the report relies on." },
-      { step: "Analysis and review", description: "We test each assumption and source, check the arithmetic and internal consistency, compare the method to accepted practice, and recalculate the model under corrected inputs to show the effect of each error." },
-      { step: "Draft findings and counsel review", description: "We deliver findings ranked by their effect on the conclusion, with proposed cross-examination areas, and review them with counsel to decide what is disclosed and what remains consulting work." },
-      { step: "Rebuttal report and testimony support", description: "We issue a rebuttal report where one is disclosed and provide deposition and trial testimony, cross-examination outlines, and support for motions directed at the opinion." },
+      { step: "Analysis and review", description: "We test each assumption and source, check the arithmetic and internal consistency, compare the method to accepted practice, and recalculate the model under supported inputs to show the effect of each change." },
+      { step: "Draft findings and counsel review", description: "We deliver findings ranked by their effect on the conclusion and review them with counsel for factual accuracy; counsel decides whether the work is disclosed." },
+      { step: "Rebuttal report and testimony support", description: "We issue a rebuttal report where one is disclosed and provide deposition and trial testimony on it." },
     ],
     timeline: [
       { phase: "Retention and report intake", duration: "About 1 week" },
@@ -1776,11 +1776,11 @@ export const services: ServiceEntry[] = [
     faqs: [
       {
         question: "What does a rebuttal review test in an opposing report?",
-        answer: "The inputs and the arithmetic: the earnings base, worklife and life expectancy, wage and medical cost growth, the discount rate, mitigation and offsets, the treatment of benefits and household services, and whether the data sources say what the report claims. Each finding is ranked by its effect on the conclusion so counsel can see which errors matter.",
+        answer: "The inputs and the arithmetic: the earnings base, worklife and life expectancy, wage and medical cost growth, the discount rate, mitigation and offsets, the treatment of benefits and household services, and whether the data sources say what the report claims. Each finding is ranked by its effect on the conclusion so counsel can see which inputs carry the conclusion.",
       },
       {
         question: "Does the review produce a new damages number?",
-        answer: "It can. Where counsel wants more than a critique, the opposing model is recalculated under corrected inputs to show what the conclusion becomes when each error is fixed, one at a time and together. The result supports cross-examination, a disclosed rebuttal report, or a motion directed at the reliability of the opinion.",
+        answer: "It can. Where counsel wants more than a critique, the opposing model is recalculated under supported inputs to show what the conclusion becomes with each change, one at a time and together. The result can be issued as a disclosed rebuttal report or kept as consulting analysis, as counsel decides.",
       },
       {
         question: "What is needed to review an opposing report?",
@@ -1805,8 +1805,8 @@ export const services: ServiceEntry[] = [
         summary: "In a personal injury matter the opposing economic report is tested on the inputs that move a lost earnings and damages figure: the earnings base and whether it matches the tax and wage records, the worklife expectancy and its source, the wage growth and discount rates and whether they were drawn on a consistent basis, the treatment of fringe benefits and household services, and whether the post-injury path reflects the work-capacity opinions in the record or an assumption. The economist ranks each finding by its effect on the total and, where counsel asks, recalculates the opposing model under corrected inputs to show what the number becomes.",
         faqs: [
           {
-            question: "What are the most common errors in a personal injury damages report?",
-            answer: "An earnings base that does not match the records, a worklife or retirement assumption without record support, growth and discount rates drawn on inconsistent bases, fringe benefits valued at a rate the plan documents do not support, and a post-injury path that ignores or overstates the work-capacity opinions. The review checks each and states its effect.",
+            question: "What does the review check in a personal injury damages report?",
+            answer: "Whether the earnings base matches the records, whether the worklife or retirement assumption has record support, whether the growth and discount rates are drawn on consistent bases, whether fringe benefits are valued at a rate the plan documents support, and whether the post-injury path reflects the work-capacity opinions. Each finding is stated with its effect.",
           },
           {
             question: "Can the review produce an alternative damages figure for the defense or the plaintiff?",
@@ -1815,7 +1815,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "wrongful-death": {
-        summary: "A wrongful death report is tested on the assumptions that scale the whole figure: the personal consumption deduction and its source, the earnings base and worklife applied to the decedent, the household services hours and rates, the periods of dependency assigned to each survivor, and whether the components presented match the framework that governs the claim. The economist checks each input against the records and published data, identifies double counting between household services and support, and quantifies how the conclusion changes when the errors that matter are corrected.",
+        summary: "A wrongful death report is tested on the assumptions that scale the whole figure: the personal consumption deduction and its source, the earnings base and worklife applied to the decedent, the household services hours and rates, the periods of dependency assigned to each survivor, and whether the components presented match the framework that governs the claim. The economist checks each input against the records and published data, identifies any double counting between household services and support, and quantifies how the conclusion changes under supported inputs.",
         faqs: [
           {
             question: "Why is the personal consumption deduction the first thing to check?",
@@ -1828,11 +1828,11 @@ export const services: ServiceEntry[] = [
         ],
       },
       "medical-malpractice": {
-        summary: "In a medical malpractice matter the opposing report is tested first on how it defined the but-for path: whether the earnings, care, and life expectancy assumptions reflect the outcome proper care would have produced or assume perfect health, and whether the apportionment between the injury and the underlying condition follows the medical opinions in the record. The economist then checks the earnings base, the life care plan pricing and growth rates, and the discounting, and quantifies the effect of each correction so counsel can see which assumptions carry the number.",
+        summary: "In a medical malpractice matter the opposing report is tested first on how it defined the but-for path: whether the earnings, care, and life expectancy assumptions reflect the outcome the patient would have had absent the alleged negligence or assume perfect health, and whether the apportionment between the injury and the underlying condition follows the medical opinions in the record. The economist then checks the earnings base, the life care plan pricing and growth rates, and the discounting, and quantifies the effect of each change so counsel can see which assumptions carry the number.",
         faqs: [
           {
-            question: "What is the most common flaw in a malpractice damages report?",
-            answer: "Measuring the loss against perfect health rather than against the outcome the patient would have had with proper care, so that care and earnings losses the underlying condition would have caused anyway are attributed to the injury. The review identifies the items affected and states the incremental figure the medical opinions support.",
+            question: "What does the review check in a malpractice damages report?",
+            answer: "Whether the loss is measured against the outcome the patient would have had absent the alleged negligence rather than against perfect health, since the second attributes to the injury care and earnings losses the underlying condition would have caused anyway. The review identifies any items affected and states the incremental figure the medical opinions support.",
           },
           {
             question: "Does the review evaluate the medical opinions?",
@@ -1841,7 +1841,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "motor-vehicle-accident": {
-        summary: "Motor vehicle accident reports range from a short past-loss calculation to a lifetime projection, and the review scales with them. The economist checks the period out of work against the employer's records, the return-to-work date and post-injury earnings against the pay records and the work-capacity opinions, the fringe benefit rate against the plan documents, the household services hours against time-use data, and, where a life care plan is priced, the growth rates and life expectancy applied. Each finding is ranked by its effect so counsel can concentrate cross-examination where the number actually moves.",
+        summary: "Motor vehicle accident reports range from a short past-loss calculation to a lifetime projection, and the review scales with them. The economist checks the period out of work against the employer's records, the return-to-work date and post-injury earnings against the pay records and the work-capacity opinions, the fringe benefit rate against the plan documents, the household services hours against time-use data, and, where a life care plan is priced, the growth rates and life expectancy applied. Each finding is ranked by its effect so the inputs that carry the number are identified.",
         faqs: [
           {
             question: "What does the review look for in a return-to-work case?",
@@ -1870,8 +1870,8 @@ export const services: ServiceEntry[] = [
         summary: "For a spinal cord injury the opposing report's total is usually driven by the present value of attendant care and equipment, so the review concentrates on the plan pricing: whether replacement cycles were scheduled as the plan specifies, whether each category carries an appropriate growth rate or a single blended rate, whether the life expectancy matches the medical opinions, and whether home-based and facility-based scenarios were valued consistently. The earnings component is checked for the post-injury path the work-capacity opinions support, and household services for overlap with attendant care hours already in the plan.",
         faqs: [
           {
-            question: "What plan pricing errors does the review find most often?",
-            answer: "Replacement cycles compressed or extended beyond the plan's intervals, a single growth rate applied to categories with different price histories, life expectancy taken from population tables when the medical opinions differ, and attendant care hours counted again as lost household services. Each is quantified.",
+            question: "What does the review check in the plan pricing?",
+            answer: "Whether replacement cycles follow the plan's intervals, whether the growth rates reflect the price history of each category, whether life expectancy follows the medical opinions where they differ from population tables, and whether attendant care hours are counted again as lost household services. The effect of any departure is quantified.",
           },
           {
             question: "Does the review address the plan's clinical content?",
@@ -1896,8 +1896,8 @@ export const services: ServiceEntry[] = [
         summary: "An employment discrimination damages report is tested on the but-for compensation path and on mitigation: whether raises, bonuses, and benefit accruals were projected from the employer's actual practices or assumed, whether interim earnings were netted from the records, whether the front pay period is supported by the employee's occupation and local market, and whether comparators in a pay-disparity claim were applied as counsel identified them. The economist quantifies the effect of each correction and shows the loss under alternative front pay durations and mitigation assumptions.",
         faqs: [
           {
-            question: "What is the most common flaw in a front pay calculation?",
-            answer: "A duration asserted without support from the employee's occupation, age, and local market, or a replacement wage that ignores the actual job search record. The review states the range the record supports and shows the loss at each duration.",
+            question: "What does the review check in a front pay calculation?",
+            answer: "Whether the duration is supported by the employee's occupation, age, and local market, and whether the replacement wage reflects the actual job search record. The review states the range the record supports and shows the loss at each duration.",
           },
           {
             question: "Can the review test a class-wide or comparator analysis?",
@@ -1914,7 +1914,7 @@ export const services: ServiceEntry[] = [
           },
           {
             question: "What if the employee found comparable work quickly?",
-            answer: "The review shows the loss with the replacement earnings credited from the date they began, which often reduces the claim to a documented back pay figure with small benefit differences, and states whether any ongoing gap the opposing report claims is supported.",
+            answer: "The review shows the loss with the replacement earnings credited from the date they began and states whether any ongoing gap the opposing report claims is supported.",
           },
         ],
       },
@@ -1923,7 +1923,7 @@ export const services: ServiceEntry[] = [
         faqs: [
           {
             question: "What does the review look for in the cost treatment?",
-            answer: "Whether each cost was classified from the general ledger and the company's actual cost behavior or assumed, and whether fixed costs were deducted or left out to inflate the margin. The review reclassifies contested costs and shows the effect on the lost margin.",
+            answer: "Whether each cost was classified from the general ledger and the company's actual cost behavior or assumed, and whether fixed costs were deducted or left out, which raises the margin. The review reclassifies contested costs and shows the effect on the lost margin.",
           },
           {
             question: "How is an unsupported loss period identified?",
@@ -1992,7 +1992,7 @@ export const services: ServiceEntry[] = [
           },
           {
             question: "How is the review used when the opposing report is the expert's direct testimony?",
-            answer: "In the Tax Court the opposing report is received as that expert's direct testimony, so the review shapes the cross-examination and any rebuttal testimony the court permits, choice by choice and with the effect of each correction stated. The same review can be used earlier, at the examination or appeals stage, to show where an opposing economic position does not hold.",
+            answer: "In the Tax Court the opposing report is received as that expert's direct testimony, so the review shapes the cross-examination and any rebuttal testimony the court permits, choice by choice and with the effect of each correction stated. The same review can be used earlier, at the examination or appeals stage, to test an opposing economic position.",
           },
         ],
       },
@@ -2066,13 +2066,13 @@ export const services: ServiceEntry[] = [
         "Whether a clinical interview or home assessment is part of the plan",
         "Whether the finished plan will also be reduced to present value by our economists",
       ],
-      billingStructure: "Plan authorship is billed hourly under the sister practice's engagement agreement, separately from the economic analysis retainer; the present value work that follows is billed under our own agreement, with the two practices coordinating so the plan and the valuation reconcile.",
+      billingStructure: "Plan authorship is billed hourly under the sister practice's engagement agreement, separately from the economic analysis retainer; the present value work that follows is billed under our own agreement, and each practice is responsible for its own opinions.",
     },
     process: [
       { step: "Referral", description: "Counsel identifies the need for an authored plan and we refer the engagement to the sister practice." },
       { step: "Records transfer", description: "Medical records and provider information are transmitted so the plan is built from the complete file." },
       { step: "Plan authorship", description: "The sister practice prepares the life care plan with item-level frequencies, durations, and unit costs." },
-      { step: "Present value", description: "Our economist reduces the finished plan to present value and coordinates testimony so the plan and the valuation reconcile." },
+      { step: "Present value", description: "Our economist reduces the finished plan to present value and provides testimony on the valuation." },
     ],
     timeline: [
       { phase: "Referral and records transfer", duration: "About 1 week" },

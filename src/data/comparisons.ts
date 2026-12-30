@@ -1217,7 +1217,7 @@ export const comparisons: Comparison[] = [
       { dimension: "Where the data come from", a: "The company's statements, budgets, and records; capital market rates of return", b: "Public company filings and prices; private transaction databases; the company's own prior sales of stock" },
       { dimension: "The judgment that moves the value most", a: "The projection and the discount rate, each a forecast about risk and growth", b: "The selection of comparables and the adjustment of their multiples to the subject" },
       { dimension: "Control and marketability", a: "Depends on whether the cash flows are a controlling or a minority stream; marketability adjusted separately", b: "Public multiples carry a marketable minority basis; private sale prices usually carry control; each is adjusted toward the interest valued" },
-      { dimension: "Where it is strongest", a: "A company with a stable record or a defensible forecast and few true comparables", b: "An industry with many observable transactions and a subject that resembles them" },
+      { dimension: "Where it is strongest", a: "A company with a stable record or a documented forecast and few true comparables", b: "An industry with many observable transactions and a subject that resembles them" },
       { dimension: "Where it is weakest", a: "A start-up, or a company whose future turns on events the forecast cannot support", b: "A unique business, a thin market, or comparables that differ from the subject in size and risk" },
       { dimension: "How it is tested on cross", a: "Each projection input and each component of the discount rate against the record and the published rates", b: "Each comparable's fit to the subject and each adjustment to its multiple" },
     ],

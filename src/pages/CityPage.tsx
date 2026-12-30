@@ -14,7 +14,7 @@ import Loading from "@/components/Loading";
 import { truncateAtWord } from "@/lib/text";
 import { nearestCities } from "@/lib/geo-links";
 import { getMetroLabor } from "@/data/labor/metro-labor";
-import { majorEmployers, cityAttr, placeName } from "@/data/geo-prose.mjs";
+import { majorEmployers, cityAttr, placeName, placePossessive } from "@/data/geo-prose.mjs";
 import { caseTypes } from "@/data/caseTypes";
 import { ORG_NAME } from "@/lib/brand";
 import { cityHubTitle } from "@/lib/page-titles.mjs";
@@ -63,7 +63,7 @@ function buildCityIntro(city: City, state: State): string {
   } else {
     role = `Counsel across ${city.county} retain ${ORG_NAME} for objective lost earnings, wrongful death, household services, and business damages analyses.`;
   }
-  const close = `${ORG_NAME} prepares independent economic damages reports for ${city.name} attorneys and insurers, grounded in ${place}'s expert evidence standards and damages rules and measured against wage data for the ${cityAttr(city.name)} area.`;
+  const close = `${ORG_NAME} prepares independent economic damages reports for ${city.name} attorneys and insurers, grounded in ${placePossessive(state.name)} expert evidence standards and damages rules and measured against wage data for the ${cityAttr(city.name)} area.`;
   return `${lead} ${role} ${close}`;
 }
 
@@ -207,7 +207,7 @@ export default function CityPage() {
                   Where {state.name} Damages Claims Are Litigated
                 </h2>
                 <p className="text-neutral-600 mb-5 text-sm">
-                  Economic damages reports for {city.name} cases are prepared for {placeName(state.name)}'s civil and compensation forums, its expert evidence standards, and the damages rules that decide which loss components are recoverable.
+                  Economic damages reports for {city.name} cases are prepared for {placePossessive(state.name)} civil and compensation forums, its expert evidence standards, and the damages rules that decide which loss components are recoverable.
                 </p>
                 <div className="space-y-4 text-sm">
                   <div>

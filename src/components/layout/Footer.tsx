@@ -86,7 +86,7 @@ export default function Footer() {
               <img src="/images/logo-white-gold.svg" alt={ORG_NAME} width={600} height={272} className="h-8 w-auto" />
             </Link>
             <p className="mt-3 text-sm text-neutral-400 leading-relaxed">
-              {ORG_NAME} - forensic economists preparing court-ready lost earnings, wrongful
+              {ORG_NAME} - a forensic economics practice preparing lost earnings, wrongful
               death, household services, business valuation, and forensic accounting analyses
               for plaintiff and defense counsel.
             </p>

@@ -107,12 +107,13 @@ export function serviceCaseStateDescription(service, caseType, place, geo = {}) 
   const sides = caseType.framing ? " Either side." : " Plaintiff and defense.";
   const { type = "state", federalDistrictCount = 1 } = geo;
   const courts = federalDistrictCount === 0 ? "courts" : type === "state" ? "federal and state courts" : "federal and local courts";
+  const local = type === "state" ? "state" : "local";
   const tails = caseType.framing
     ? [
-        "the financial questions, the records that answer them, and the state framework.",
-        "the financial questions, the records behind them, and the state framework.",
-        "the financial questions, their records, and the state framework.",
-        "financial questions, records, and state framework.",
+        `the financial questions, the records that answer them, and the ${local} framework.`,
+        `the financial questions, the records behind them, and the ${local} framework.`,
+        `the financial questions, their records, and the ${local} framework.`,
+        `financial questions, records, and ${local} framework.`,
       ]
     : caseType.venueFraming
       ? [
@@ -123,10 +124,10 @@ export function serviceCaseStateDescription(service, caseType, place, geo = {}) 
           "damages claim, records, and courts.",
         ]
       : [
-          "the loss claim, the records that drive it, and the state damages framework.",
-          "the loss claim, the records behind it, and the state framework.",
-          "the loss claim, its records, and the state framework.",
-          "loss claim, records, and state framework.",
+          `the loss claim, the records that drive it, and the ${local} damages framework.`,
+          `the loss claim, the records behind it, and the ${local} framework.`,
+          `the loss claim, its records, and the ${local} framework.`,
+          `loss claim, records, and ${local} framework.`,
         ];
   const candidates = tails.flatMap((tail) => [`${stem}: ${tail}${sides}`, `${stem}: ${tail}`]);
   return (

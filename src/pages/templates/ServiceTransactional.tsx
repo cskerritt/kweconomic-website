@@ -77,8 +77,7 @@ function variantDescription(s: PillarService, variant: Variant): string {
       const report = span(t[2]?.duration ?? "", "1 to 2 weeks");
       return fit(
         `How long ${work} takes: ${intake} for intake, ${analysis} of analysis, ${report} to the report, then testimony.`,
-        " Plaintiff and defense.",
-        " Either side.",
+        ...(s.slug === "divorce-and-marital-financial-analysis" ? [" Either spouse."] : [" Plaintiff and defense.", " Either side."]),
       );
     }
   }

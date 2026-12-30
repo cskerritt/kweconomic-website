@@ -41,22 +41,22 @@ export interface WhitePaper {
 // are visible to src/citations.routes.test.mjs. Prose is citation-free.
 export const whitePapers: WhitePaper[] = [
   {
-    slug: "daubert-ready-economic-damages-report",
-    title: "Building a Daubert-Ready Economic Damages Report",
-    metaTitle: "Daubert-Ready Damages Report",
+    slug: "documenting-an-economic-damages-report",
+    title: "Documenting an Economic Damages Report",
+    metaTitle: "Documenting a Damages Report",
     metaDescription: "How a damages report is built so every input is stated, sourced, and testable: foundation, earnings base, horizons, offsets, discounting, and sensitivity.",
     subtitle:
-      "Foundation, inputs, discounting, and documentation for a damages opinion that withstands admissibility review on the merits.",
+      "Foundation, inputs, discounting, and documentation for a damages opinion whose inputs a court can examine.",
     discipline: "Economic",
     icon: "Scale",
     serviceSlug: "lost-earnings-and-earning-capacity",
     summary:
-      "Admissibility frameworks ask whether an expert opinion rests on sufficient facts or data, applies reliable methods, and applies them reliably to the case. For economic damages testimony the discipline's methods are well established, so challenges target the inputs: an earnings base that departs from the records, a growth rate inconsistent with the discount rate, a horizon no table supports, offsets ignored, or a projection with no foundation. This paper sets out how a damages report is built so that each input is visible, sourced, and testable, and how the report, the work file, and the sensitivity analysis together answer the questions a gatekeeping court asks.",
+      "Admissibility frameworks ask whether an expert opinion rests on sufficient facts or data, applies reliable methods, and applies them reliably to the case. For economic damages testimony the discipline's methods are well established, so challenges target the inputs: an earnings base that departs from the records, a growth rate inconsistent with the discount rate, a horizon no table supports, offsets ignored, or a projection with no foundation. This paper sets out how a damages report is built so that each input is visible, sourced, and testable, and how the report, the work file, and the sensitivity analysis together address the questions a gatekeeping court asks.",
     keyTakeaways: [
       "The frameworks rarely exclude the discipline; they exclude inputs the record does not support.",
-      "Every input in a defensible report is stated, sourced to the records or a published series, and reproducible.",
+      "Every input in a well-documented report is stated, sourced to the records or a published series, and reproducible.",
       "Growth and discount assumptions must be drawn on a consistent basis and from comparable periods.",
-      "A sensitivity analysis and an organized work file convert an admissibility fight into a dispute over weight.",
+      "A sensitivity analysis and an organized work file show how much each contested input moves the result.",
     ],
     readingTime: "12 min read",
     datePublished: "2026-08-27",
@@ -66,7 +66,7 @@ export const whitePapers: WhitePaper[] = [
       {
         heading: "What the frameworks ask of an economic opinion",
         bodyHtml:
-          "<p>Federal courts and most state courts apply a reliability-based gatekeeping framework under which the trial judge decides whether an expert's method is reliable and reliably applied to the facts, considering factors such as testing, peer review and publication, error rate, controlling standards, and general acceptance. A minority of states apply a general-acceptance framework that asks only whether the method is accepted in the relevant community. The <a href=\"/guides/federal-vs-state-court-daubert\">federal versus state court</a> guide compares them.</p><p>For economic damages testimony the distinction matters less than it might seem. Projection from documented earnings with published wage growth, worklife expectancy from published tables, replacement cost valuation of household services, personal consumption deductions from expenditure data, and discounting at low-risk yields are established methods taught in the field's literature and applied by economists on both sides of the bar. Courts excluding economic opinions almost always cite the application: a conclusion connected to the data only by the expert's assertion, an input with no source, or an assumption the record contradicts. A Daubert-ready report is therefore a report in which every input can be traced.</p>",
+          "<p>Federal courts and most state courts apply a reliability-based gatekeeping framework under which the trial judge decides whether an expert's method is reliable and reliably applied to the facts, considering factors such as testing, peer review and publication, error rate, controlling standards, and general acceptance. A minority of states apply a general-acceptance framework that asks only whether the method is accepted in the relevant community. The <a href=\"/guides/federal-vs-state-court-daubert\">federal versus state court</a> guide compares them.</p><p>For economic damages testimony the distinction matters less than it might seem. Projection from documented earnings with published wage growth, worklife expectancy from published tables, replacement cost valuation of household services, personal consumption deductions from expenditure data, and discounting at low-risk yields are established methods taught in the field's literature and applied by economists on both sides of the bar. Courts excluding economic opinions often cite the application: a conclusion connected to the data only by the expert's assertion, an input with no source, or an assumption the record contradicts. The report is therefore built so every input can be traced.</p>",
       },
       {
         heading: "Foundation: the records and the assumptions adopted",
@@ -96,7 +96,7 @@ export const whitePapers: WhitePaper[] = [
       {
         heading: "Sensitivity, reproducibility, and the work file",
         bodyHtml:
-          "<p>A defensible report shows how the result changes under the alternatives most likely to be contested: the growth rate, the discount rate, the horizon, the post-event earnings, and the consumption percentage. Presenting the sensitivity does not weaken the opinion; it demonstrates that the conclusion was tested and shows where it is stable and where it is not, which moves the dispute from admissibility to weight. Given the same records and the same published data, another economist should be able to reproduce every schedule, and the work file is organized so that the records considered, the series and tables used, and the calculations can be produced under the <a href=\"/guides/expert-witness-disclosure-rules\">disclosure rules</a>. Reproducibility, not the size of the number, is the measure of a sound calculation, and it is what allows the opinion to be examined on the merits. The <a href=\"/knowledge/expert-witness-testimony-guide\">expert witness testimony guide</a> describes how the report then carries through deposition and trial.</p>",
+          "<p>A well-documented report shows how the result changes under the alternatives most likely to be contested: the growth rate, the discount rate, the horizon, the post-event earnings, and the consumption percentage. Presenting the sensitivity does not weaken the opinion; it demonstrates that the conclusion was tested and shows where it is stable and where it is not. Given the same records and the same published data, another economist should be able to reproduce every schedule, and the work file is organized so that the records considered, the series and tables used, and the calculations can be produced under the <a href=\"/guides/expert-witness-disclosure-rules\">disclosure rules</a>. Reproducibility, not the size of the number, is the measure of a sound calculation, and it is what allows the opinion to be examined on the merits. The <a href=\"/knowledge/expert-witness-testimony-guide\">expert witness testimony guide</a> describes how the report then carries through deposition and trial.</p>",
       },
     ],
     sources: refsToSources(["DAUBERT", "KUMHO_TIRE", "GE_JOINER", "FRE_702", "FRCP_26", "SKOOG_CIECKA_KRUEGER_2011", "TREASURY_YIELD", "NAFE_ETHICS"]),
@@ -114,7 +114,7 @@ export const whitePapers: WhitePaper[] = [
     summary:
       "A business valuation prepared for litigation is tested against two things: the governing legal framework, which sets the standard of value, the valuation date, and the treatment of discounts, and the professional valuation standards, which prescribe how the engagement is defined, how the approaches are applied, and what the report must contain. This paper describes how those standards structure a contested valuation of a closely held interest, where opposing valuators most often diverge, and how a report built to the standards answers the questions asked on cross-examination.",
     keyTakeaways: [
-      "The standard of value is a legal decision and the first decision of the engagement; applying the wrong one is the most common reason a valuation is rejected.",
+      "The standard of value is a legal decision and the first decision of the engagement; applying the wrong one is a frequent ground for challenging a valuation.",
       "Normalization adjustments and the discount rate are where opposing valuators diverge, and each must be documented to its source.",
       "The income, market, and asset approaches are applied as the company warrants, and the report explains why any was not used.",
       "Discounts for lack of control and marketability must be tied to the interest actually valued and the standard that governs it.",

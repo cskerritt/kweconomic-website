@@ -88,13 +88,13 @@ export const faqs: Faq[] = [
     question: "Can a forensic economist rebut an opposing economist's report?",
     sources: refsToSources(["FRE_702", "FRCP_26"]),
     answer:
-      "Yes. An [[/services/expert-rebuttal-and-report-review|expert rebuttal and report review]] tests the opposing report input by input against the record: the earnings base, the growth rate, the worklife and life expectancy horizons, the fringe benefits and offsets, the consumption deduction in a death claim, the discount rate and its consistency with growth, and in a commercial report the but-for revenue, avoided costs, and causation. Where the record supports it, the review includes an alternative calculation, and the findings organize the deposition of the opposing economist. The [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] sets out the review in order.",
+      "Yes. An [[/services/expert-rebuttal-and-report-review|expert rebuttal and report review]] tests the opposing report input by input against the record: the earnings base, the growth rate, the worklife and life expectancy horizons, the fringe benefits and offsets, the consumption deduction in a death claim, the discount rate and its consistency with growth, and in a commercial report the but-for revenue, avoided costs, and causation. Where the record supports it, the review includes an alternative calculation, and the findings identify the inputs that carry the result. The [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] sets out the review in order.",
   },
   {
     question: "Is economic damages testimony admissible in state and federal court?",
     sources: refsToSources(["DAUBERT", "FRE_702", "FRYE"]),
     answer:
-      "Yes, when the opinion rests on the records and published data, applies the established methods of the field, and states its assumptions so they can be tested. Reliability-based and general-acceptance frameworks alike rarely exclude the discipline; they exclude inputs the record does not support. Reports are prepared to meet the most demanding framework that could apply, and the [[/guides/federal-vs-state-court-daubert|admissibility guide]] describes the frameworks. Attorneys confirm the governing framework for the specific case.",
+      "Admissibility is decided by the court in each case. The frameworks ask whether the opinion rests on sufficient facts or data and applies reliable methods reliably; reports state their records, methods, and assumptions so that question can be examined. The [[/guides/federal-vs-state-court-daubert|admissibility guide]] describes the frameworks. Attorneys confirm the governing framework for the specific case.",
   },
   {
     question: "Do forensic economists work for both plaintiff and defense?",
@@ -105,7 +105,7 @@ export const faqs: Faq[] = [
   {
     question: "Can a forensic economist testify in any state?",
     answer:
-      "Yes. Engagements are accepted for matters in [[/locations|all 50 states, the District of Columbia, and U.S. territories]], with wage, cost of living, and labor market data specific to each state and metropolitan area. The economists are familiar with the [[/guides/expert-witness-disclosure-rules|expert disclosure rules]] and admissibility frameworks applied in each jurisdiction, and the [[/jurisdictions|jurisdictions]] hub collects the state pages.",
+      "Engagements are accepted for matters in [[/locations|all 50 states, the District of Columbia, and U.S. territories]], with wage, cost of living, and labor market data specific to each state and metropolitan area. Each court decides whether an expert is qualified, and counsel confirms the [[/guides/expert-witness-disclosure-rules|disclosure rules]] and admissibility framework for the case; the [[/jurisdictions|jurisdictions]] hub collects the state pages.",
   },
   {
     question: "How long does an economic damages report take?",

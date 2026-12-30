@@ -12,7 +12,7 @@ import { ORG_NAME, ORG_PHONE, ORG_PHONE_DISPLAY, SITE_URL, telHref } from "@/lib
 // Lead definition: the extractable answer to "what is in the Knowledge Center".
 // Rendered in the hero and reused as the CollectionPage description.
 const LEAD =
-  "The Knowledge Center holds the long-form guides behind an economic damages report: what a loss claim consists of, which records drive it, and how a defensible figure is built and tested. Each guide is written for attorneys who retain or cross-examine economists and covers the methodology, the governing standards, and the practical considerations for litigation.";
+  "The Knowledge Center holds the long-form guides behind an economic damages report: what a loss claim consists of, which records drive it, and how a documented figure is built and tested. Each guide is written for attorneys who retain or cross-examine economists and covers the methodology, the governing standards, and the practical considerations for litigation.";
 
 // Sibling editorial hubs, minus this page.
 const LIBRARY_LINKS = [
@@ -29,7 +29,7 @@ export default function KnowledgeHub() {
   usePageMeta({
     title: `Knowledge Center: Economic Damages Guides | ${ORG_NAME}`,
     description:
-      "In-depth guides on economic damages, expert witness testimony, and the methods behind a defensible damages figure, written for attorneys who retain economists.",
+      "In-depth guides on economic damages, expert witness testimony, and the methods behind a documented damages figure, written for attorneys who retain economists.",
     canonical: url,
   });
 

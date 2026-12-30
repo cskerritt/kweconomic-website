@@ -7,8 +7,14 @@ export const LOCAL_TRADE_SECRET_LAW_UNSTATED: Set<string>;
 export function placeName(stateName: string): string;
 /** Bare name for attributive slots ("District of Columbia wage levels"); accepts a raw state name or a placeName() result. */
 export function placeAttr(name: string): string;
-/** Running-prose place name: placeName() plus the article the plural island names take ("the U.S. Virgin Islands"); accepts a raw state name or a placeName() result. */
+/** The same form as placeName() ("the U.S. Virgin Islands"); accepts a raw state name or a placeName() result. */
 export function prosePlace(name: string): string;
+/** The places with no federal district court of their own (American Samoa). */
+export const NO_FEDERAL_DISTRICT_COURT: ReadonlySet<string>;
+/** "the federal district courts serving Texas", or for a place with none, "a federal district court elsewhere (...)". */
+export function federalDistrictCourts(name: string): string;
+/** Alabama's wrongful death sentence, in place of the pecuniary-loss copy. */
+export const ALABAMA_WRONGFUL_DEATH: string;
 /** Possessive of the running-prose name ("Texas's", "the District of Columbia's", "the U.S. Virgin Islands'"); accepts a raw state name or a placeName() result. */
 export function placePossessive(name: string): string;
 /** "The Bronx" -> "Bronx" for attributive slots ("the Bronx area"). */

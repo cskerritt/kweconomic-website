@@ -201,7 +201,7 @@ describe("economics editorial data", () => {
     expect(slugs(insights)).toContain("what-bank-statements-add-to-a-damages-claim");
     expect(slugs(insights)).toContain("what-quickbooks-exports-add-to-a-lost-profits-claim");
     expect(slugs(insights)).toContain("what-personnel-files-add-to-an-employment-damages-claim");
-    expect(slugs(whitePapers)).toEqual(["business-valuation-standards-in-litigation", "daubert-ready-economic-damages-report"]);
+    expect(slugs(whitePapers)).toEqual(["business-valuation-standards-in-litigation", "documenting-an-economic-damages-report"]);
     expect(whitePapers.every((w) => w.discipline === "Economic")).toBe(true);
   });
   it("faqs are economics-framed", () => {

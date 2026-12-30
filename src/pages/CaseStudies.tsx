@@ -31,7 +31,7 @@ const caseStudies = [
       "Future net losses discounted to present value under the discount rate convention that applies in the venue, with a sensitivity table showing the effect of alternative worklife and growth assumptions",
     ],
     result:
-      "The report gave counsel a schedule in which every year's loss traced to a stated earnings base, growth rate, and post-injury wage, so a mediator could see exactly what moved the number. Because the sensitivity table had already bracketed the worklife and growth assumptions, a critique of the report has to engage a specific input rather than the method.",
+      "The report is a schedule in which every year's loss traces to a stated earnings base, growth rate, and post-injury wage. The sensitivity table shows the effect of alternative worklife and growth assumptions.",
   },
   {
     title: "Lost Profits in a Commercial Contract Dispute",
@@ -45,7 +45,7 @@ const caseStudies = [
       "Losses over the remaining term discounted to the date of breach and reconciled to the financial statements the parties had exchanged in discovery",
     ],
     result:
-      "The analysis tied every figure to the distributor's own records and the contract, addressed causation and mitigation directly, and separated lost profit from lost revenue. Counsel could present a number whose foundation was visible on the face of the report, and any challenge had to be directed at a stated assumption, such as the growth rate, rather than at an undisclosed method.",
+      "The analysis ties every figure to the distributor's own records and the contract, addresses causation and mitigation directly, and separates lost profit from lost revenue. The foundation of each figure is visible on the face of the report, including the growth rate and the other stated assumptions.",
   },
   {
     title: "Business Valuation in a Shareholder Dispute",
@@ -59,7 +59,7 @@ const caseStudies = [
       "Value reported as of the date the parties agreed on, with a reconciliation of the approaches and a sensitivity analysis on the capitalization rate and the owner compensation adjustment",
     ],
     result:
-      "The report gave the parties a documented value with each normalization adjustment explained and the discount question framed under the governing standard of value rather than left to argument. Both sides had a common basis from which to negotiate, and the reconciliation showed how much of the range came from each approach.",
+      "The report sets out a documented value with each normalization adjustment explained and the discount question framed under the governing standard of value. The reconciliation shows how much of the range comes from each approach.",
   },
 ];
 
@@ -71,7 +71,7 @@ export default function CaseStudies() {
   usePageMeta({
     title: `Illustrative Economic Damages Engagements | ${ORG_NAME}`,
     description:
-      `Three anonymized engagements show how ${ORG_NAME} builds a lost earnings, lost profits, or business valuation figure for plaintiff and defense counsel.`,
+      `Three illustrative composites show how ${ORG_NAME} builds a lost earnings, lost profits, or business valuation figure for plaintiff and defense counsel.`,
     canonical: `${SITE_URL}/case-studies`,
   });
 
@@ -141,16 +141,16 @@ export default function CaseStudies() {
         </div>
       </section>
 
-      {/* Objectivity & defensibility - methodology substance */}
+      {/* Objectivity & documentation - methodology substance */}
       <section className="py-14 md:py-20 border-b border-neutral-200">
         <div className="max-w-7xl mx-auto px-4 sm:px-6 lg:px-8">
           <Reveal className="mb-10 max-w-2xl">
             <h2 className="font-serif text-2xl md:text-3xl font-bold text-navy mb-3">
-              Built to be defensible
+              Built to be examined
             </h2>
             <p className="text-neutral-700">
-              Whatever the loss, the analysis is held to the same standard -
-              so each figure holds up under examination, not just on paper.
+              Whatever the loss, the analysis is held to the same standard, and each
+              figure can be traced and tested.
             </p>
           </Reveal>
           <div className="grid grid-cols-1 md:grid-cols-3 gap-6">
@@ -160,8 +160,7 @@ export default function CaseStudies() {
                 <h3 className="font-serif text-lg font-bold text-navy mb-2">Same method, either side</h3>
                 <p className="text-sm text-neutral-600">
                   The methodology is identical whether plaintiff or defense commissions
-                  the work. An analysis that only holds up for the retaining party does
-                  not survive cross-examination.
+                  the work.
                 </p>
               </div>
             </Reveal>
@@ -172,7 +171,7 @@ export default function CaseStudies() {
                 <p className="text-sm text-neutral-600">
                   Every figure traces to a record in the case or a published data source,
                   states the assumption behind it, and can be recomputed by the other side
-                  from the report alone.
+                  from the report and its cited sources.
                 </p>
               </div>
             </Reveal>
@@ -221,7 +220,7 @@ export default function CaseStudies() {
                   ))}
                 </ul>
                 <h3 className="kw-label text-neutral-500 mb-1">
-                  What the analysis delivered
+                  What the analysis shows
                 </h3>
                 <p className="text-sm text-neutral-700 leading-relaxed mb-5">{cs.result}</p>
                 <Link

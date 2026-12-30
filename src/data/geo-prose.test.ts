@@ -1,7 +1,11 @@
 import { describe, expect, it } from "vitest";
 import {
+  ALABAMA_WRONGFUL_DEATH,
+  NO_FEDERAL_DISTRICT_COURT,
   buildCityNarrative,
   economicContextCaption,
+  federalDistrictCourts,
+  placeName,
   serviceCityDirectAnswer,
   serviceCityGeographicFaqs,
   serviceCityPlaceParagraph,
@@ -11,7 +15,10 @@ import {
   serviceStateLegalContext,
   SERVICE_GEO,
 } from "./geo-prose.mjs";
-import { getCityNarrative, getStateNarrative } from "./narratives";
+import { caseTypePairStateLead, caseTypeStateDescription, getCaseType } from "./caseTypes";
+import { getCourtsByState } from "./courts/state-courts";
+import { getCityNarrative, getStateNarrative, serviceStateVenueParagraph } from "./narratives";
+import { getRegulationsByState } from "./regulations/state-regs";
 import { getServiceBySlug, pillarServices } from "./services";
 import { getStateBySlug, states } from "./states";
 import { alabamaCities } from "./cities/alabama";
@@ -26,6 +33,7 @@ import { delawareCities } from "./cities/delaware";
 import { northCarolinaCities } from "./cities/north-carolina";
 import { usVirginIslandsCities } from "./cities/us-virgin-islands";
 import { northernMarianaIslandsCities } from "./cities/northern-mariana-islands";
+import { serviceCaseStateDescription } from "@/lib/service-prose.mjs";
 import { truncateAtWord } from "@/lib/text";
 import { LEGACY_BRAND_PATTERN, ORG_NAME } from "@/lib/brand";
 import type { City } from "../types";
@@ -201,7 +209,7 @@ describe("business valuation pages", () => {
   it("name the counsel-defined valuation inputs, the local market's limited role, the venue, and the methods that apply everywhere (Dothan, the audit's example)", () => {
     const { stateHero, stateLegal, cityHero, cityPlace, cityNarrative, cityFaqs, stateFaqs } = renderedProse("business-valuation", "alabama", alabamaCities, "dothan");
     expect(cityHero).toBe(
-      "KW Economics provides business valuation for cases venued in Dothan, Alabama. For a business based in Dothan, the valuation date and the standard of value are inputs that counsel defines for the matter, the company's own financial statements, tax returns, and governing agreements drive the income, market, and asset approaches, and Dothan-area market conditions inform the normalization of its results and the market-approach comparables where local data exists. The same valuation methods apply in every venue, and every input is documented so the value can be tested at deposition. Civil claims arising in Dothan are typically heard in the Circuit Court sitting in Houston County. Deposition and trial testimony are available for Dothan matters, in person or by remote appearance where the forum allows.",
+      "KW Economics provides business valuation for cases venued in Dothan, Alabama. For a business based in Dothan, the valuation date and the standard of value are inputs that counsel defines for the matter, the company's own financial statements, tax returns, and governing agreements drive the income, market, and asset approaches, and Dothan-area market conditions inform the normalization of its results and the market-approach comparables where local data exists. The same valuation methods apply for either side, and every input is documented so the value can be tested at deposition. Civil claims arising in Dothan are typically heard in the Circuit Court sitting in Houston County. Deposition and trial testimony are available for Dothan matters, in person or by remote appearance where the forum allows.",
     );
     // The place paragraph under the hero (the audit's Dothan FACT quoted the
     // old one: "KW Economics prepares economic damages analyses for cases
@@ -653,7 +661,7 @@ describe("personal-loss pillars keep their wage-data framing", () => {
         "KW Economics provides full economic damages reports, preliminary damages estimates for settlement evaluation, reviews and rebuttals of opposing economic reports, and deposition and trial testimony, sized to both trial-track and settlement matters. The appropriate deliverable depends on case posture.",
       );
       const stateFaqs = serviceStateGeographicFaqs(ORG_NAME, s, tx.name);
-      expect(stateFaqs[0].answer, slug).toContain("built from the records that drive the claim and from data for the Texas market rather than from national averages.");
+      expect(stateFaqs[0].answer, slug).toContain("built from the records that drive the claim, with state and local data where published and national series where they are not, each identified in the report.");
       expect(stateFaqs[1].answer, slug).toContain("a report that presents each loss component and its present value");
     }
   });
@@ -694,5 +702,52 @@ describe("economic-context panel captions", () => {
       expect(text).not.toMatch(DOUBLED_WORD);
     }
     expect(fraud).not.toMatch(/wage/i);
+  });
+});
+
+// Neutral-wording review: the federal forum clause, the island names, the
+// Alabama wrongful death measure, and the admissibility sentences.
+describe("neutral wording across places", () => {
+  it("claims no federal district court for exactly the places the court data lists none for", () => {
+    const none = states.filter((s) => (getCourtsByState(s.slug)?.federalDistricts?.length ?? 0) === 0).map((s) => s.name);
+    expect([...NO_FEDERAL_DISTRICT_COURT].sort()).toEqual(none.sort());
+    const samoa = getStateBySlug("american-samoa")!;
+    const texts = pillarServices().flatMap((s) => [
+      serviceStateVenueParagraph(s, samoa) ?? "",
+      JSON.stringify(serviceStateGeographicFaqs(ORG_NAME, s, samoa.name)),
+    ]);
+    for (const t of texts) expect(t).not.toContain("federal district courts serving American Samoa");
+    expect(texts.join(" ")).toContain("a federal district court elsewhere (American Samoa has no federal district court of its own)");
+    expect(federalDistrictCourts("U.S. Virgin Islands")).toBe("the federal district courts serving the U.S. Virgin Islands");
+  });
+
+  it("states Alabama's punitive measure on its wrongful death hero in place of the pecuniary-loss copy", () => {
+    const hero = (slug: string) => {
+      const st = getStateBySlug(slug)!;
+      return serviceStateDirectAnswer(ORG_NAME, "Wrongful Death", st.name, getStateNarrative(st));
+    };
+    expect(hero("alabama")).toContain(ALABAMA_WRONGFUL_DEATH);
+    expect(hero("alabama")).not.toContain("personal consumption");
+    expect(hero("texas")).toContain("personal consumption where the Texas measure of damages calls for it");
+  });
+
+  it("calls the damages framework state only in a state's meta descriptions", () => {
+    const wd = getCaseType("wrongful-death")!;
+    const service = getServiceBySlug("lost-earnings-and-earning-capacity")!;
+    for (const s of states) {
+      const word = s.type === "state" ? "state" : "local";
+      expect(caseTypeStateDescription(wd, placeName(s.name)), s.slug).toMatch(s.slug === "northern-mariana-islands" ? /loss components/ : new RegExp(`, ${word} damages rules`));
+      expect(serviceCaseStateDescription(service, wd, placeName(s.name), { type: s.type }), s.slug).toMatch(new RegExp(`the ${word} (damages )?framework`));
+    }
+    const lead = caseTypePairStateLead(wd, ORG_NAME, "lost earnings analysis", "Alabama", "Alabama");
+    expect(lead).toContain(ALABAMA_WRONGFUL_DEATH);
+  });
+
+  it("never says a report satisfies a state's expert evidence test", () => {
+    for (const s of states) {
+      const text = getRegulationsByState(s.slug)?.expertStandard ?? "";
+      expect(text, s.slug).not.toMatch(/(meets|satisf(y|ies)) that|answers (that|those)|meet the first question|is not there/);
+      if (/addresses that inquiry/.test(text)) expect(text, s.slug).toMatch(/; the court decides admissibility\.$/);
+    }
   });
 });

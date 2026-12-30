@@ -97,9 +97,12 @@ export const ISLAND_SLUGS = new Set([
  * set). */
 export const LOCAL_TRADE_SECRET_LAW_UNSTATED = new Set(["guam", "northern-mariana-islands", "american-samoa"]);
 
-/** "the District of Columbia" reads as a place name; every state name does as-is. */
-export const placeName = (stateName) =>
-  stateName === "District of Columbia" ? "the District of Columbia" : stateName;
+/** The places whose names take the article in running prose. */
+const ARTICLE_PLACES = new Set(["District of Columbia", "U.S. Virgin Islands", "Northern Mariana Islands"]);
+
+/** "the District of Columbia", "the U.S. Virgin Islands", and "the Northern
+ * Mariana Islands" read as place names; every other name does as-is. */
+export const placeName = (stateName) => (ARTICLE_PLACES.has(stateName) ? `the ${stateName}` : stateName);
 
 /** Attributive form for slots where the name modifies a noun ("District of
  * Columbia wage levels", "the District of Columbia market", "a question of
@@ -108,15 +111,21 @@ export const placeName = (stateName) =>
  * placeName() result. */
 export const placeAttr = (name) => name.replace(/^the /, "");
 
-/** The two places whose plural names take the article in running prose. */
-const ARTICLE_PLACES = new Set(["U.S. Virgin Islands", "Northern Mariana Islands"]);
+/** The running-prose name, for callers that hold either a raw state name or a
+ * placeName() result; the same form as placeName(). */
+export const prosePlace = (name) => placeName(name);
 
-/** Running-prose form of a place: placeName() plus the article the two
- * plural island names take ("the U.S. Virgin Islands", "the Northern Mariana
- * Islands"). Accepts a raw state name or a placeName() result. The titles,
- * the meta descriptions, and the prose that predates it keep placeName();
- * the intellectual property and transfer pricing prose reads this form. */
-export const prosePlace = (name) => (ARTICLE_PLACES.has(name) ? `the ${name}` : placeName(name));
+/** The places with no federal district court of their own (src/data/courts/
+ * state-courts.ts lists no federalDistricts for them; geo-prose.test.ts keeps
+ * the two in step). */
+export const NO_FEDERAL_DISTRICT_COURT = new Set(["American Samoa"]);
+
+/** The federal district courts a claim arising in the place can reach, as a
+ * noun phrase. Accepts a raw state name or a placeName() result. */
+export const federalDistrictCourts = (name) =>
+  NO_FEDERAL_DISTRICT_COURT.has(name)
+    ? `a federal district court elsewhere (${name} has no federal district court of its own)`
+    : `the federal district courts serving ${placeName(name)}`;
 
 /** Possessive of the running-prose form: "Texas's", "the District of
  * Columbia's", "the U.S. Virgin Islands'" (a plural name takes the apostrophe
@@ -137,7 +146,7 @@ export const cityAttr = (cityName) => cityName.replace(/^The /, "");
  * proper name ("a Alabama case" is never rendered). */
 const indefiniteArticle = (phrase) => (/^[aeiou]/i.test(phrase) ? "an" : "a");
 
-/** Regional wage and cost-of-living framing. General, defensible, no figures:
+/** Regional wage and cost-of-living framing. General, supportable, no figures:
  * each sentence says how the local market enters the analysis, not what the
  * market pays. */
 const REGION_WAGES = {
@@ -521,6 +530,17 @@ export function serviceCityPlaceParagraph(serviceShortName, cityNarrative) {
 //   the Tax Court) or mostly in the federal courts (intellectual property).
 // ---------------------------------------------------------------------------
 
+/** Alabama's wrongful death recovery is punitive (state-regs.ts
+ * damagesContext), so its wrongful death pages carry this in place of the
+ * pecuniary-loss sentence. */
+export const ALABAMA_WRONGFUL_DEATH =
+  "Alabama's wrongful death recovery is punitive in character rather than a computation of pecuniary loss, so counsel confirms whether and for what purpose an economic projection is used. Where one is requested, the decedent's earnings, benefits, and household services are projected and discounted with each component kept separate.";
+
+/** Whose counsel the pillar serves: a matrimonial matter has spouses, not a
+ * plaintiff and a defense. */
+const counselSides = (serviceShortName) =>
+  serviceGeoCategory(serviceShortName) === "family-financial" ? "either spouse's counsel" : "plaintiff and defense counsel";
+
 export const SERVICE_GEO = {
   "Lost Earnings": {
     category: "personal-loss",
@@ -534,7 +554,9 @@ export const SERVICE_GEO = {
   "Wrongful Death": {
     category: "personal-loss",
     state: (place, attr) =>
-      `The decedent's earnings and fringe benefits are projected over a documented worklife expectancy, reduced by the decedent's own personal consumption where the ${attr} measure of damages calls for it, and combined with the replacement cost of the household services the decedent would have provided. Each stream is discounted to present value, and the report keeps the components separate so counsel can include or remove any of them as ${attr} law requires.`,
+      place === "Alabama"
+        ? ALABAMA_WRONGFUL_DEATH
+        : `The decedent's earnings and fringe benefits are projected over a documented worklife expectancy, reduced by the decedent's own personal consumption where the ${attr} measure of damages calls for it, and combined with the replacement cost of the household services the decedent would have provided. Each stream is discounted to present value, and the report keeps the components separate so counsel can include or remove any of them as ${attr} law requires.`,
     city: (cityName, cityA) =>
       `For a death case arising in ${cityName}, the decedent's earnings are measured against ${cityA}-area wage data and the decedent's own records, household services are priced at ${cityA}-area replacement rates, and each component is presented on its own so it can be included or removed under the governing measure of damages.`,
     records: "the decedent's tax returns, pay and benefit records, and the household's composition and routine",
@@ -576,7 +598,7 @@ export const SERVICE_GEO = {
     state: (place, attr) =>
       `The business is valued from its own financial statements, tax returns, and governing agreements under the income, market, and asset approaches, with the standard of value, the valuation date, and any discounts for lack of control or marketability set by the matter and by ${attr} law as counsel confirms it. Regional market data enters only where the normalization of the company's results or the market-approach comparables call for it, the same valuation methods apply in every ${attr} venue, and every input is documented so the conclusion can be tested at deposition.`,
     city: (cityName, cityA) =>
-      `For a business based in ${cityName}, the valuation date and the standard of value are inputs that counsel defines for the matter, the company's own financial statements, tax returns, and governing agreements drive the income, market, and asset approaches, and ${cityA}-area market conditions inform the normalization of its results and the market-approach comparables where local data exists. The same valuation methods apply in every venue, and every input is documented so the value can be tested at deposition.`,
+      `For a business based in ${cityName}, the valuation date and the standard of value are inputs that counsel defines for the matter, the company's own financial statements, tax returns, and governing agreements drive the income, market, and asset approaches, and ${cityA}-area market conditions inform the normalization of its results and the market-approach comparables where local data exists. The same valuation methods apply for either side, and every input is documented so the value can be tested at deposition.`,
     records: "financial statements, tax returns, the general ledger, and the governing agreements",
     engagement: (records) =>
       `A complete engagement typically includes a records request tailored to the interest being valued (${records}), confirmation with counsel of the valuation date, the standard of value, and the purpose of the valuation, normalization of the financial statements, application of the income, market, and asset approaches as the facts support, a report that documents each input and reconciles the indications of value, review and rebuttal of any opposing valuation report, and deposition and trial testimony when required. Scope and turnaround are calibrated to the case posture and the governing disclosure framework.`,
@@ -610,7 +632,7 @@ export const SERVICE_GEO = {
   "Fraud & Tracing": {
     category: "commercial",
     state: (place, attr) =>
-      `The work reconstructs the flow of funds through bank, ledger, and payment records, traces diverted assets to where they came to rest, and quantifies the loss for each scheme identified, with the evidence trail documented so it can support a civil claim in ${place}, an insurance recovery, or a referral to authorities. The reconciliation and tracing are built the same way in every venue from the entity's own records; the ${attr} forum shapes discovery and the presentation of the schedules, and the report establishes what happened to the money without opining on intent.`,
+      `The work reconstructs the flow of funds through bank, ledger, and payment records, traces the funds at issue to where they came to rest, and quantifies the amount for each pattern identified, with the evidence trail documented so either side of a claim in ${place}, an insurer, or an investigating authority can examine it. The reconciliation and tracing are built the same way in every venue from the entity's own records; the ${attr} forum shapes discovery and the presentation of the schedules, and the report establishes what happened to the money without opining on intent.`,
     city: (cityName) =>
       `For an entity based in ${cityName}, the records reconciliation and the funds-flow tracing are venue-independent: they run through the entity's own bank, ledger, and payment records and the accounts the funds moved into, and each transfer is documented to its source so the loss for each scheme can be tested at deposition. The local forum governs discovery and how the schedules are presented, and the report establishes what happened to the money without opining on intent.`,
     records: "bank statements, the general ledger, payment records, and the account records the funds moved into",
@@ -619,10 +641,10 @@ export const SERVICE_GEO = {
     coverage: () =>
       "with the analysis sized to the engagement scope and built from the entity's own bank, ledger, and payment records and the accounts the funds moved into.",
     deliverables: (orgName) =>
-      `${orgName} provides tracing schedules with the supporting documents indexed to each transaction, loss quantifications by scheme and period, reports written to support a civil claim, an insurance recovery, or a referral, reviews and rebuttals of opposing accounting analyses, and deposition and trial testimony. The appropriate deliverable depends on case posture.`,
+      `${orgName} provides tracing schedules with the supporting documents indexed to each transaction, quantifications by pattern and period, reports that document the tracing for either side of a civil claim, an insurance claim, or a referral, reviews and rebuttals of opposing accounting analyses, and deposition and trial testimony. The appropriate deliverable depends on case posture.`,
     cityFaq: (cityName) => ({
       question: `What records drive a fraud and tracing engagement for an entity based in ${cityName}?`,
-      answer: `Bank statements, the general ledger, payment records, and the account records the diverted funds moved into. The tracing follows each transfer from its source to where the funds came to rest, quantifies the loss for each scheme identified, and documents the evidence trail so it can support a civil claim, an insurance recovery, or a referral. Whether the conduct was fraudulent is a question for the fact finder, and the report does not reach it.`,
+      answer: `Bank statements, the general ledger, payment records, and the account records the funds at issue moved into. The tracing follows each transfer from its source to where the funds came to rest, quantifies the amount for each pattern identified, and documents the evidence trail so either side, an insurer, or an investigating authority can examine it. Whether the conduct was fraudulent is a question for the fact finder, and the report does not reach it.`,
     }),
     context: (place) =>
       `The tracing figure rests entirely on the entity's own bank, ledger, and payment records and is built the same way in every venue; ${place} enters as the forum for discovery and presentation, not as a data source.`,
@@ -710,15 +732,15 @@ export const SERVICE_GEO = {
   Rebuttal: {
     category: "rebuttal",
     state: (place, attr) =>
-      `The review tests the opposing report's assumptions, data sources, discount rate, worklife and life expectancy inputs, growth rates, mitigation treatment, and arithmetic against the record and the published data, identifies the errors that matter, and quantifies how the conclusion changes when they are corrected. The critique is written to the reliability standard the ${attr} forum applies to expert opinion and to its disclosure practice.`,
+      `The review tests the opposing report's assumptions, data sources, discount rate, worklife and life expectancy inputs, growth rates, mitigation treatment, and arithmetic against the record and the published data, identifies any input the record or published data do not support, and quantifies how the conclusion changes under supported inputs. The critique is written to the reliability standard the ${attr} forum applies to expert opinion and to its disclosure practice.`,
     city: (cityName, cityA) =>
       `For a report offered in a case venued in ${cityName}, each input is checked against the records that drive the claim and against the published data for the ${cityA} area, and the review states where the two analyses part ways and by how much.`,
     records: "the opposing report, its workpapers and data sources, and the underlying records it relied on",
     engagement: () =>
-      `A rebuttal engagement typically includes a records request for the opposing report, its workpapers, and the data it relied on, a line-by-line review of the assumptions, inputs, and arithmetic, a written critique that quantifies how the conclusion changes when each error is corrected, an affirmative alternative calculation where counsel wants one, and deposition and trial testimony when required. Scope and turnaround are calibrated to the case posture and the governing disclosure framework.`,
+      `A rebuttal engagement typically includes a records request for the opposing report, its workpapers, and the data it relied on, a line-by-line review of the assumptions, inputs, and arithmetic, a written critique that quantifies how the conclusion changes under supported inputs, an affirmative alternative calculation where counsel wants one, and deposition and trial testimony when required. Scope and turnaround are calibrated to the case posture and the governing disclosure framework.`,
     cityFaq: (cityName) => ({
       question: `What does a rebuttal of an opposing economic report cover for a case venued in ${cityName}?`,
-      answer: `The assumptions, data sources, discount rate, worklife and life expectancy inputs, growth rates, mitigation treatment, and arithmetic behind the opposing number, each checked against the record and the published data. The critique identifies the errors that matter and quantifies how the conclusion changes when they are corrected.`,
+      answer: `The assumptions, data sources, discount rate, worklife and life expectancy inputs, growth rates, mitigation treatment, and arithmetic behind the opposing number, each checked against the record and the published data. The critique identifies any input the record or published data do not support and quantifies how the conclusion changes under supported inputs.`,
     }),
     context: (place) =>
       `The review checks the opposing report's inputs, whatever the loss stream, against the record and against the published data for ${place}, and states where the two analyses part ways and by how much.`,
@@ -772,7 +794,7 @@ export function serviceStateDirectAnswer(orgName, serviceShortName, stateName, s
   const place = placeName(stateName);
   const angle = SERVICE_GEO[serviceShortName];
   const body = angle ? angle.state(place, placeAttr(stateName)) : stateNarrative.economicContext;
-  return `${orgName} provides ${workPhrase(serviceShortName)} for matters venued in ${place}. ${body} Plaintiff and defense.`;
+  return `${orgName} provides ${workPhrase(serviceShortName)} for matters venued in ${place}. ${body} ${angle?.category === "family-financial" ? "Either spouse." : "Plaintiff and defense."}`;
 }
 
 /** Service x City hero sentence (ServiceStateCity.tsx + prerender). Same
@@ -822,7 +844,7 @@ export function stateGeographicFaqs(orgName, stateName) {
     },
     {
       question: `Which courts in ${place} hear the damages claims your reports support?`,
-      answer: `Personal injury, wrongful death, employment, and commercial damages claims are heard in ${place}'s general-jurisdiction trial courts and, where jurisdiction allows, in the federal district courts serving ${place}. Patent and copyright damages claims are heard only in the federal courts. Wage-loss disputes in workers' compensation matters proceed before the compensation forum rather than the civil courts. Attorneys are responsible for confirming the venue and the governing damages rules for their specific case.`,
+      answer: `Personal injury, wrongful death, employment, and commercial damages claims are heard in ${placePossessive(stateName)} general-jurisdiction trial courts and, where jurisdiction allows, in ${federalDistrictCourts(place)}. Patent and copyright damages claims are heard only in the federal courts. Wage-loss disputes in workers' compensation matters proceed before the compensation forum rather than the civil courts. Attorneys are responsible for confirming the venue and the governing damages rules for their specific case.`,
     },
     {
       question: `How is present value calculated for a wrongful death claim in ${place}?`,
@@ -872,11 +894,11 @@ export function serviceStateGeographicFaqs(orgName, service, stateName) {
     : `A complete engagement typically includes a records request tailored to the claim (${records}), a review of the record and the pleadings, a written statement of assumptions, a report that presents each loss component and its present value, review and rebuttal of any opposing report, and deposition and trial testimony when required. Scope and turnaround are calibrated to the case posture and the governing disclosure framework.`;
   const coverage = angle?.coverage
     ? angle.coverage(attr)
-    : `with the analysis sized to the engagement scope and built from the records that drive the claim and from data for the ${attr} market rather than from national averages.`;
+    : `with the analysis sized to the engagement scope and built from the records that drive the claim, with state and local data where published and national series where they are not, each identified in the report.`;
   return [
     {
       question: `Does ${orgName} provide ${work} in ${place}?`,
-      answer: `Yes. ${orgName} provides ${work} for attorneys handling matters venued in ${place}, for plaintiff and defense counsel, ${coverage}`,
+      answer: `Yes. ${orgName} provides ${work} for attorneys handling matters venued in ${place}, for ${counselSides(service.shortName)}, ${coverage}`,
     },
     {
       question: `What does ${indefiniteArticle(svc)} ${svc} engagement look like for a case venued in ${place}?`,
@@ -892,7 +914,7 @@ export function serviceStateGeographicFaqs(orgName, service, stateName) {
       question: `When is expert disclosure due for a case venued in ${place}?`,
       answer: angle?.disclosure
         ? angle.disclosure(orgName, place, attr)
-        : `Expert disclosure in ${place} is scheduled case by case: in the ${attr} trial courts by the case management or scheduling order, and in the federal district courts serving ${place} by the federal expert-disclosure framework, under which the written report, the materials considered, and the testimony history are served together. ${orgName} confirms the disclosure date at retention and sizes the records request and turnaround to it; counsel confirms the governing deadline for the case.`,
+        : `Expert disclosure in ${place} is scheduled case by case: in the ${attr} trial courts by the case management or scheduling order, and in ${federalDistrictCourts(place)} by the federal expert-disclosure framework, under which the written report, the materials considered, and the testimony history are served together. ${orgName} confirms the disclosure date at retention and sizes the records request and turnaround to it; counsel confirms the governing deadline for the case.`,
     },
   ];
 }
@@ -916,12 +938,12 @@ export function serviceCityGeographicFaqs(orgName, service, stateName, cityName)
     ? angle.cityFaq(cityName, cityA, place)
     : {
         question: `How are ${cityA} wage levels and cost of living handled in the analysis?`,
-        answer: `Earnings and household services are measured against the plaintiff's own records and against wage data for the ${cityA} area, with data for ${place} as a whole used only where a local figure is unavailable and only with the substitution stated. The source behind every figure is documented so the loss can be traced and defended.`,
+        answer: `Earnings and household services are measured against the plaintiff's own records and against wage data for the ${cityA} area, with data for ${place} as a whole used only where a local figure is unavailable and only with the substitution stated. The source behind every figure is documented so the loss can be traced and tested.`,
       };
   return [
     {
       question: `Does ${orgName} provide ${work} in ${cityName}, ${place}?`,
-      answer: `Yes. ${orgName} provides ${work} for attorneys handling matters venued in ${cityName}, ${place}, for plaintiff and defense counsel across the case mix common to ${cityA} matters.`,
+      answer: `Yes. ${orgName} provides ${work} for attorneys handling matters venued in ${cityName}, ${place}, for ${counselSides(service.shortName)}.`,
     },
     second,
     {

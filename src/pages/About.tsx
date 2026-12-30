@@ -114,10 +114,10 @@ export default function About() {
                   forensic economics literature on the other. The report states each assumption
                   in plain language and presents the loss under alternative scenarios where the
                   record supports more than one reading of the facts, so the other side can
-                  recompute the figure from the report alone.
+                  recompute the figure from the report and its cited sources.
                 </p>
                 <p>
-                  {ORG_SHORT} accepts plaintiff and defense engagements equally. Opinions follow the
+                  {ORG_SHORT} accepts engagements from plaintiff and defense counsel. Opinions follow the
                   evidence.
                 </p>
                 <p>

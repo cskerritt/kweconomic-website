@@ -198,7 +198,7 @@ export default function StateHub() {
                     Where {state.name} Damages Claims Are Litigated
                   </h2>
                   <p className="text-neutral-600">
-                    An economic damages report is written for the forum that will examine it and around the damages rules that forum applies. Our economists are familiar with {place}'s civil and compensation forums, its expert evidence standards, and the disclosure practice that governs how reports are exchanged.
+                    An economic damages report is written for the forum that will examine it and around the damages rules that forum applies; counsel confirms the disclosure requirements of the forum.
                   </p>
                 </div>
 
