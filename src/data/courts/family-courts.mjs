@@ -40,7 +40,7 @@ export const DIVORCE_COURTS = {
   louisiana: {
     courts: [
       { name: "District Court", description: GENERAL },
-      { name: "Family Court of East Baton Rouge Parish", description: "Hears divorce in East Baton Rouge Parish only", where: "in East Baton Rouge Parish", phrase: "parish Family Court" },
+      { name: "Family Court of East Baton Rouge Parish", description: "Hears divorce in East Baton Rouge Parish only", where: "in East Baton Rouge Parish", phrase: "parish Family Court", county: "East Baton Rouge Parish" },
     ],
   },
   maine: one("District Court", "Hears divorce and other family matters, with civil and criminal cases"),
@@ -101,10 +101,18 @@ export function divorceCourts(stateSlug) {
   return DIVORCE_COURTS[stateSlug]?.courts ?? [];
 }
 
+/** The courts that hear a divorce arising in one county: a court of a single
+ * named parish is the only one listed there and is left out everywhere else. */
+export function divorceCourtsIn(stateSlug, county) {
+  const all = divorceCourts(stateSlug);
+  const local = all.filter((c) => c.county === county);
+  return local.length ? local : all.filter((c) => !c.county);
+}
+
 /** "the Circuit Court"; "the District Court or, in some counties, the County
  * Court at Law"; "" for an unknown slug. */
-export function divorceCourtsPhrase(stateSlug) {
-  return divorceCourts(stateSlug)
+export function divorceCourtsPhrase(stateSlug, courts = divorceCourts(stateSlug)) {
+  return courts
     .map((c, i) => `${i === 0 ? "" : c.where ? ` or, ${c.where}, ` : " or "}the ${c.phrase ?? c.name}`)
     .join("");
 }

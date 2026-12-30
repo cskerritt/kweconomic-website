@@ -70,7 +70,7 @@ function variantDescription(s: PillarService, variant: Variant): string {
         return fit(
           `How long ${work} takes: the schedule is set at the start of the engagement, once the scope and the records are known.`,
           " Phases from intake to report.",
-          " Plaintiff and defense.",
+          " Either side.",
         );
       }
       return fit(

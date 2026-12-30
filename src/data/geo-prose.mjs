@@ -27,7 +27,7 @@
 // render after the hero's first sentence and in their FAQ blocks.
 
 import { capFirst, workPhrase } from "../lib/service-prose.mjs";
-import { divorceCourts, divorceCourtsPhrase } from "./courts/family-courts.mjs";
+import { divorceCourtsIn, divorceCourtsPhrase } from "./courts/family-courts.mjs";
 
 /** The first five employer names for a metro, in data order. Context for the
  * local earnings picture on a metro page; never a statement about a party. */
@@ -444,9 +444,10 @@ export function buildCityNarrative(input) {
     }
     // The verified divorce court by name; the county follows only where one
     // court hears divorce statewide and its name does not already carry the place.
-    const divorce = divorceCourtsPhrase(stateSlug);
+    const here = divorceCourtsIn(stateSlug, county);
+    const divorce = here.length === 1 && here[0].county ? `the ${here[0].name}` : divorceCourtsPhrase(stateSlug, here);
     if (divorce && !oneCourt) {
-      const sits = divorceCourts(stateSlug).length === 1 && !divorce.includes(county) && !courtNamesPlace(stateName, divorce);
+      const sits = here.length === 1 && !divorce.includes(county) && !courtNamesPlace(stateName, divorce);
       familyCourt = sits ? `${divorce} sitting in ${county}` : divorce;
     }
     venue = `Civil claims arising in ${cityName} are typically heard in ${court}.`;
@@ -901,7 +902,7 @@ export function cityGeographicFaqs(orgName, stateName, cityName) {
     },
     {
       question: `Do you testify in ${cityName}, ${place}?`,
-      answer: `Yes. ${orgName} economists testify at deposition, trial, and arbitration for ${cityA} matters, in person or by remote appearance where the forum allows, and the report states its records, methods, and sources; counsel confirms the disclosure requirements of the forum. Consulting engagements without testimony are also available when counsel needs an early damages estimate or a review of an opposing report.`,
+      answer: `Yes. ${orgName} economists testify at deposition, trial, and arbitration for ${cityA} matters, in person or by remote appearance where the forum allows. Counsel confirms the disclosure requirements of the forum. Consulting engagements without testimony are also available when counsel needs an early damages estimate or a review of an opposing report.`,
     },
   ];
 }

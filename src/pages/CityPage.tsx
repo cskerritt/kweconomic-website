@@ -207,7 +207,7 @@ export default function CityPage() {
                   Where {state.name} Damages Claims Are Litigated
                 </h2>
                 <p className="text-neutral-600 mb-5 text-sm">
-                  Economic damages reports for {city.name} cases state the records, methods, and sources behind each figure. Counsel confirms {placePossessive(state.name)} expert evidence standards and the damages rules that decide which loss components are recoverable.
+                  Counsel confirms {placePossessive(state.name)} expert evidence standards and the damages rules that decide which loss components are recoverable.
                 </p>
                 <div className="space-y-4 text-sm">
                   <div>

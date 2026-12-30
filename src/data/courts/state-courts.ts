@@ -85,7 +85,7 @@ export const stateCourts: StateCourtSystemEntry[] = [
       { name: "Eastern District of Arkansas", abbreviation: "E.D. Ark." },
       { name: "Western District of Arkansas", abbreviation: "W.D. Ark." },
     ],
-    filingPortalUrl: "https://courts.arkansas.gov",
+    filingPortalUrl: "https://arcourts.gov",
   },
   // California
   {
@@ -568,7 +568,6 @@ export const stateCourts: StateCourtSystemEntry[] = [
     trialCourts: [
       { name: "Superior Court, Law Division", description: "General civil and criminal matters; jury trials" },
       { name: "Superior Court, Chancery Division", description: "Equity and probate matters; its Family Part hears family matters" },
-      { name: "Superior Court, Family Division", description: "Domestic relations, juvenile, and family matters" },
       { name: "Tax Court", description: "Reviews local property tax assessments and state tax determinations" },
       { name: "Municipal Court", description: "Disorderly persons offenses, municipal ordinances, traffic violations" },
     ],

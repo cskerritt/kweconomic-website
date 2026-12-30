@@ -31,7 +31,7 @@ export default function NextSteps({ context }: NextStepsProps) {
         </h2>
         <p className="text-neutral-300 mb-6 max-w-2xl">
           {ORG_NAME} provides independent, objective economic damages analysis for
-          plaintiff and defense counsel nationwide. Tell us about the matter and we will scope the
+          counsel on either side, nationwide. Tell us about the matter and we will scope the
           appropriate deliverable, or explore the relevant service line below.
         </p>
 

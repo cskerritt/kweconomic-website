@@ -43,6 +43,7 @@ import {
   type CityNarrativeOutput,
   type StateNarrativeOutput,
 } from "./geo-prose.mjs";
+import { COMPENSATION_IS_TRIAL_COURT } from "../lib/compensation-forum";
 import type { Source } from "./types";
 import type { City, Service, State, StateCourtSystem } from "../types";
 
@@ -245,11 +246,11 @@ const SERVICE_PAGE_PROSE: Record<string, ServicePageProse> = {
       `test the prices charged between related companies against the arm's length standard, from the group's own intercompany agreements and financial records and from comparables selected for the transactions at issue, with ${cityA}-area market conditions entering only where a comparability adjustment calls for them`,
     sources: ["IRC_482", "TREAS_REG_1_482_1", "OECD_TP_GUIDELINES"],
     venue: ({ place, attr, forum }) =>
-      `Transfer pricing disputes that involve ${place} reach several forums: ${
+      `${
         hasTerritorialIncomeTax(place)
-          ? `for an income tax dispute, federal or territorial, the forum counsel confirms`
-          : `the United States Tax Court and, on a refund claim, ${federalDistrictCourts(place)} or the Court of Federal Claims for federal income tax; the ${attr} tax authority and its appeal process for a dispute over ${attr} tax`
-      }; and ${forum} for the commercial and shareholder claims that turn on an intercompany price. The arm's length analysis is built the same way for each forum; the forum sets the rule of decision, which counsel confirms, and the report presents the result so it can be applied under it.`,
+          ? `For a transfer pricing dispute that involves ${place}, counsel confirms the forum for an income tax dispute, federal or territorial; the commercial and shareholder claims that turn on an intercompany price are heard in ${forum}.`
+          : `Transfer pricing disputes that involve ${place} reach several forums: the United States Tax Court and, on a refund claim, ${federalDistrictCourts(place)} or the Court of Federal Claims for federal income tax; the ${attr} tax authority and its appeal process for a dispute over ${attr} tax; and ${forum} for the commercial and shareholder claims that turn on an intercompany price.`
+      } The arm's length analysis is built the same way for each forum; the forum sets the rule of decision, which counsel confirms, and the report presents the result so it can be applied under it.`,
   },
   // Intellectual property damages (2026-10-06): the federal district courts
   // first, the Federal Circuit and the place's regional circuit for the
@@ -290,7 +291,7 @@ const SERVICE_PAGE_PROSE: Record<string, ServicePageProse> = {
     sources: ["FRE_702", "DAUBERT", "BLS_OES", "SKOOG_CIECKA_KRUEGER_2011", "TREASURY_YIELD"],
     venue: ({ place, forum, compensationForum }) =>
       `A rebuttal engagement in ${place} reaches the same forum as the report it reviews: ${forum} for personal injury, wrongful death, employment, and commercial claims, ${federalDistrictCourts(place)} where jurisdiction allows${
-        compensationForum ? `, and the ${compensationForum} where the dispute is over wage-loss benefits` : ""
+        compensationForum && !COMPENSATION_IS_TRIAL_COURT.has(compensationForum) ? `, and the ${compensationForum} where the dispute is over wage-loss benefits` : ""
       }. The critique states its records, methods, and sources, and counsel confirms the forum's reliability standard and disclosure practice, so it can be served as a rebuttal report or kept as consulting analysis, as counsel decides.`,
   },
 };

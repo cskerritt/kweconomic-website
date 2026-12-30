@@ -63,7 +63,7 @@ describe("ServiceTransactional meta descriptions", () => {
       "How a fraud and tracing engagement runs: conflict check and retention, records request, analysis, draft review with counsel, then the final report.",
     );
     expect(renderVariant("fraud-and-asset-tracing", "timeline").description).toBe(
-      "How long fraud and tracing analysis takes: the schedule is set at the start of the engagement, once the scope and the records are known. Plaintiff and defense.",
+      "How long fraud and tracing analysis takes: the schedule is set at the start of the engagement, once the scope and the records are known. Either side.",
     );
   });
 

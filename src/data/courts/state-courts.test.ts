@@ -37,7 +37,7 @@ const DIVORCE: Record<string, string> = {
 
 // The body that hears a disputed workers' compensation claim (October 2026).
 const COMPENSATION: Record<string, RegExp> = {
-  alabama: /^Alabama Circuit Court$/, colorado: /Office of Administrative Courts/, "district-of-columbia": /Office of Hearings and Adjudication/,
+  alabama: /^Alabama Circuit Court$/, colorado: /Office of Administrative Courts/, michigan: /Board of Magistrates/, wisconsin: /Department of Workforce Development/, "district-of-columbia": /Office of Hearings and Adjudication/,
   florida: /Judges of Compensation Claims/, minnesota: /Court of Administrative Hearings/, montana: /Workers' Compensation Court/,
   nebraska: /Workers' Compensation Court/, nevada: /Hearings Division/, "north-dakota": /Office of Administrative Hearings/,
   ohio: /Industrial Commission/, oregon: /Workers' Compensation Board/, pennsylvania: /Office of Adjudication/,

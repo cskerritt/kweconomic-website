@@ -305,7 +305,7 @@ export default function Contact() {
                 <ol className="space-y-2 text-sm text-neutral-700">
                   <li className="flex gap-3">
                     <span className="flex-shrink-0 w-5 h-5 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center">1</span>
-                    <span><strong className="text-navy">Conflict check</strong> within 1 business day.</span>
+                    <span><strong className="text-navy">Conflict check</strong>, usually within one business day.</span>
                   </li>
                   <li className="flex gap-3">
                     <span className="flex-shrink-0 w-5 h-5 rounded-full bg-navy text-white text-xs font-bold flex items-center justify-center">2</span>

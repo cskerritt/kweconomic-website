@@ -198,7 +198,7 @@ export default function StateHub() {
                     Where {state.name} Damages Claims Are Litigated
                   </h2>
                   <p className="text-neutral-600">
-                    An economic damages report states its records, methods, and sources; counsel confirms the disclosure and damages rules of the forum that will examine it.
+                    Counsel confirms the disclosure and damages rules of the forum that will examine the report.
                   </p>
                 </div>
 
