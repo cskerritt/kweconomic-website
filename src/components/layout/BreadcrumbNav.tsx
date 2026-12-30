@@ -13,7 +13,7 @@ interface BreadcrumbNavProps {
 export default function BreadcrumbNav({ items }: BreadcrumbNavProps) {
   return (
     <nav aria-label="Breadcrumb" className="py-3">
-      <ol className="flex items-center gap-1 text-sm text-neutral-600">
+      <ol className="flex flex-wrap items-center gap-1 text-sm text-neutral-600">
         <li><Link to="/" className="hover:text-amber-dark">Home</Link></li>
         {items.map((item, i) => (
           <li key={i} className="flex items-center gap-1">

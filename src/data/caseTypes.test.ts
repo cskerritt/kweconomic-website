@@ -606,7 +606,7 @@ describe("tax and transfer pricing dispute case type: arm's length framing", () 
       "Wrongful Death cases venued in New Jersey are heard in the Superior Court, with final appeals to the Supreme Court of New Jersey.",
     );
     expect(caseTypePairStateLead(wd, ORG_NAME, "lost earnings analysis", "New Jersey", "New Jersey")).toBe(
-      "KW Economics prepares lost earnings analysis for wrongful death cases venued in New Jersey: what the claim consists of, the records that drive it, and how the analysis is presented for the New Jersey rules counsel confirms. Plaintiff and defense.",
+      "KW Economics prepares lost earnings analysis for wrongful death cases venued in New Jersey: what the claim consists of, the records that drive it, and how the analysis is presented under the New Jersey rules that counsel confirms. Plaintiff and defense.",
     );
     const divorce = getCaseType("divorce-and-marital-dissolution")!;
     expect(divorce.framing!.courtsSentence).toBeUndefined();

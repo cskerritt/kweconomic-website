@@ -191,7 +191,7 @@ describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
 
   it("opens with the direct answer, then the definition, then the state modules, with no hub Overview", () => {
     expect(text).toContain(
-      "KW Economics prepares economic damages analyses for wrongful death cases venued in New Jersey: the components the claim consists of, the records that drive them, and how the analysis is presented for the New Jersey rules counsel confirms. Plaintiff and defense.",
+      "KW Economics prepares economic damages analyses for wrongful death cases venued in New Jersey: the components the claim consists of, the records that drive them, and how the analysis is presented under the New Jersey rules that counsel confirms. Plaintiff and defense.",
     );
     expect(html).not.toContain(">Overview<");
     expect(section(html, "definition")).toContain("A wrongful death economic claim measures what the decedent would have contributed");
@@ -370,7 +370,7 @@ describe("CaseTypeState category gates", () => {
     expect(title).toBe(`Wrongful Death Economist in DC | ${ORG_NAME}`);
     expect(title.length).toBeLessThanOrEqual(60);
     expect(h1Of(html)).toBe("Wrongful Death Economic Damages Expert in the District of Columbia");
-    expect(text).toContain("presented for the District of Columbia rules counsel confirms");
+    expect(text).toContain("presented under the District of Columbia rules that counsel confirms");
     expect(text).toContain("District of Columbia courts and expert standards");
     expect(text).toContain("Which District of Columbia courts hear wrongful death cases?");
     expect(text).toContain("How does the District of Columbia's damages framework shape the economic analysis?");

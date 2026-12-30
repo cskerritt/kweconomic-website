@@ -69,7 +69,7 @@ export const journeys: JourneyStage[] = [
       "How do you handle a case where the post-injury work capacity opinion has not been written yet?",
       "Can you provide a preliminary range before the full engagement so we can evaluate the claim?",
     ],
-    timeline: "A preliminary view may be offered when the records allow, once the earnings records are in hand. Reports are typically completed within 60 days of receiving the records.",
+    timeline: "A preliminary view may be offered once the earnings records are in hand. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns for the years before and after the injury",
       "W-2s, 1099s, or pay stubs showing earnings history and any post-injury earnings",
@@ -121,7 +121,7 @@ export const journeys: JourneyStage[] = [
       "What do you need to project earnings for a decedent who was early in a career or between jobs at death?",
       "Do you separate the loss by survivor when the framework requires it?",
     ],
-    timeline: "A preliminary view may be offered when the records allow, once the earnings records and household information are in hand. Reports are typically completed within 60 days of receiving the records.",
+    timeline: "A preliminary view may be offered once the earnings records and household information are in hand. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and W-2s or 1099s for several years before death",
       "Employer benefit statements, pension or retirement plan documents",
@@ -329,7 +329,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat home and vehicle modifications that recur on replacement cycles?",
       "How do you keep the household services claim from overlapping the attendant care hours in the plan?",
     ],
-    timeline: "A preliminary view may be offered when the records allow for the earnings component; the care component waits for the life care plan. Reports are typically completed within 60 days of receiving the records.",
+    timeline: "A preliminary view of the earnings component may be offered when the records allow; the care component waits for the life care plan. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, and pay stubs for the years before the injury",
       "Employer benefit summaries or plan documents",
@@ -431,7 +431,7 @@ export const journeys: JourneyStage[] = [
       "How do you bound the front pay period, and what evidence do you rely on for it?",
       "How do you treat replacement earnings that are lower, higher, or from a different kind of work?",
       "How do you value lost equity awards, bonuses, and retirement contributions?",
-      "Can you provide a preliminary back pay figure for mediation when the records allow?",
+      "Can you provide a preliminary back pay figure for mediation?",
     ],
     timeline: "A preliminary view may be offered when the records allow, such as a back pay figure from the pay records. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
@@ -745,7 +745,7 @@ export const journeys: JourneyStage[] = [
       "How do you apply life expectancy when the medical opinions address the injury's effect on it?",
       "Can you provide a preliminary range before the full engagement?",
     ],
-    timeline: "A preliminary view may be offered when the records allow and an earnings history exists. Reports are typically completed within 60 days of receiving the records.",
+    timeline: "A preliminary view may be offered when the records allow; what it covers depends on whether an earnings history exists. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and wage records, or school records and any training history",
       "Household composition and the claimant's role in the home before the injury",
@@ -797,7 +797,7 @@ export const journeys: JourneyStage[] = [
       "Which records do you need first to give a preliminary view of the arm's length range?",
       "How would the analysis differ if the case goes to the Tax Court rather than a refund suit or a commercial court?",
     ],
-    timeline: "A preliminary view may be offered when the records allow, once the agreements, the documentation, and the opposing position are in hand. The schedule for the full analysis is set at the start of the engagement.",
+    timeline: "A preliminary view may be offered once the agreements, the documentation, and the opposing position are in hand. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "Intercompany agreements, amendments, and side letters for the years at issue",
       "Transfer pricing documentation and the transfer pricing policy for each year",
@@ -849,7 +849,7 @@ export const journeys: JourneyStage[] = [
       "What sales and cost data do you need first to give a preliminary view of the damages?",
       "How will the court's construction of the claims affect the accused products and the schedule?",
     ],
-    timeline: "A preliminary view may be offered when the records allow, once the pleadings, the licenses, and the first sales data are in hand. The schedule for the full analysis is set at the start of the engagement.",
+    timeline: "A preliminary view may be offered once the pleadings, the licenses, and the first sales data are in hand. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "The complaint, the asserted claims or the identified trade secrets, and any infringement contentions",
       "Licenses to the rights in suit and to comparable technology, with the negotiation files",
@@ -1042,7 +1042,7 @@ export const journeys: JourneyStage[] = [
       "Would the misstatement have changed the earnings the buyer was valuing, or only the closing balance sheet?",
       "What could we learn from the documents we already have, before discovery?",
     ],
-    timeline: "A preliminary view may be offered when the records allow, once the agreement, the closing statement, and the earn-out statement are in hand. Contractual objection periods can be short, so send the deadlines first. Reports are typically completed within 60 days of receiving the records.",
+    timeline: "A preliminary view may be offered once the agreement, the closing statement, and the earn-out statement are in hand. Contractual objection periods can be short, so send the deadlines first. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The purchase agreement, disclosure schedules, and sample calculation",
       "The estimated closing statement, the final statement, and any objection letter",
@@ -1348,7 +1348,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Retaining the economist on a deadline that falls before the causation opinions are final",
       "Asking the economist to value total care rather than the incremental care attributable to the injury",
-      "Ignoring the earnings effect of the underlying condition, which is part of the but-for path and is quantified in the report",
+      "Ignoring the earnings effect of the underlying condition, which is part of the but-for path",
     ],
     faqs: [
       {
@@ -2994,7 +2994,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How are disputed personal expense add-backs examined?",
         answer:
-          "By pointing to the ledger entry, the supporting document, and the basis for treating each item as personal. The report lists each add-back with its source, and an add-back without ledger support is removed.",
+          "By pointing to the ledger entry, the supporting document, and the basis for treating each item as personal. The report lists each add-back with its source, and an add-back the records do not support is removed.",
       },
       {
         question: "How is a tracing presented when statements are missing for some months?",
@@ -3202,7 +3202,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the deposition bear on a later challenge to the testimony?",
         answer:
-          "Courts decide many damages disputes in these cases as questions of whether the opinion rests on sufficient facts or data and on reliable methods reliably applied. Answers that tie each input to the record bear on that showing, which the court decides, while an answer that the expert assumed a rate or did not read a license can become the basis of a motion to exclude, so preparation goes through each input with the documents behind it.",
+          "Courts decide many damages disputes in these cases as questions of whether the opinion rests on sufficient facts or data and on reliable methods reliably applied. Answers that tie each input to the record bear on that showing, which the court decides, while an answer that the expert assumed a rate or did not read a license can become the basis of a motion to exclude, so the economist reviews each input with the documents behind it before the deposition.",
       },
       {
         question: "Should the expert be ready to address the technical and survey experts' opinions?",
@@ -4173,7 +4173,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-12-30",
     intro:
-      "Trial testimony in a fraud or embezzlement matter presents the reconstruction as a chain from mechanism to record to amount. The economist explains the alleged mechanism, shows representative transactions with their bank and third-party records, presents the loss schedule with proven and estimated portions labeled, and follows the traced funds forward. Demonstratives should let the fact finder see one transaction end to end before seeing the totals, and the consequential losses should be presented separately with the causal link explained. The rebuttal of the opposing expert should address inclusion criteria and the estimated portion, where the disagreement usually lies.",
+      "Trial testimony in a fraud or embezzlement matter presents the reconstruction as a chain from mechanism to record to amount. The economist explains the alleged mechanism, shows representative transactions with their bank and third-party records, presents the loss schedule with documented and estimated portions labeled, and follows the traced funds forward. Demonstratives should let the fact finder see one transaction end to end before seeing the totals, and the consequential losses should be presented separately with the causal link explained. The rebuttal of the opposing expert should address inclusion criteria and the estimated portion, where the disagreement usually lies.",
     checklist: [
       "Prepare a demonstrative that walks one representative transaction from the mechanism to the bank record",
       "Prepare the loss schedule with proven and estimated amounts labeled by period",
@@ -4203,7 +4203,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist handle the portion of the loss that rests on estimate?",
         answer:
-          "By labeling it, explaining the basis for the estimate, and showing the proven amount separately so the fact finder can consider the proven portion and the estimated portion separately. Blending the two invites the argument that none of the total is proven.",
+          "By labeling it, explaining the basis for the estimate, and showing the documented amount separately so the fact finder can consider the documented portion and the estimated portion separately. Blending the two invites the argument that none of the total is documented.",
       },
       {
         question: "How does the expert explain tracing to a jury?",
@@ -4395,7 +4395,7 @@ export const journeys: JourneyStage[] = [
       "If the jury rejects the covenant claim, which figure should it look at?",
       "What do you and the opposing economist agree on?",
     ],
-    timeline: "Demonstratives and cross-examination are prepared after rulings on which claims and which secrets will reach the fact finder.",
+    timeline: "Demonstratives are prepared and the file is reviewed after rulings on which claims and which secrets will reach the fact finder.",
     requiredDocuments: [
       "The final schedules by claim, customer, and period",
       "The exhibits that document the representative accounts",

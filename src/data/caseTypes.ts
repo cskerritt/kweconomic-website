@@ -494,7 +494,7 @@ export const caseTypes: CaseType[] = [
           "The structure is the same as any wrongful death analysis, with earnings, consumption, household services, and support to dependents. The difference is that the decedent's life and worklife expectancy may already have been shortened by the condition being treated, and the analysis must use the expectancy the medical evidence supports rather than population averages alone.",
       },
       {
-        question: "Are the costs of the treatment at issue itself part of the economic claim?",
+        question: "Are the costs of the treatment at issue part of the economic claim?",
         answer:
           "Past medical expenses are usually documented from billing records and presented by counsel. The economist's work concerns the future: the incremental care the injury requires, priced from the life care plan or treating recommendations, and grown and discounted over the horizon the medical evidence supports.",
       },
@@ -1446,7 +1446,7 @@ export const caseTypes: CaseType[] = [
     lossComponents:
       "Depending on the right, the claim consists of a reasonable royalty for the use made of a patent, at the least, and the patentee's lost profits on sales it would have made, including price erosion, and for a design patent the infringer's total profit on the article of manufacture; the defendant's profits, the owner's actual damages, and the cost of corrective advertising for an infringed trademark; the copyright owner's actual damages and the infringer's profits not already counted in them, or, where the work was registered in time (before the infringement began, or within three months after first publication), statutory damages within the range the statute fixes, which the owner can elect instead; and the trade secret owner's actual loss and the misappropriator's unjust enrichment, or a reasonable royalty in their place. A license dispute adds the royalties owed under the contract's own terms. The drivers are the accused products' unit sales, revenue, prices, and costs, the owner's sales, margins, and capacity, the licenses to the rights in suit and to comparable technology, the marking, notice, and public disclosure records that set the damages period, the parties' forecasts and business plans from the date the infringement began, and the technical and survey experts' opinions on what the right covers and what it adds to the product.",
     damagesExposure:
-      "Which measure dominates depends on the right and on how the parties compete. Where the owner and the infringer sell competing products and few substitutes exist, lost profits on the diverted sales and price erosion can exceed any royalty; where the owner licenses rather than sells, or many substitutes share the market, the reasonable royalty usually carries the claim, and the royalty base, the comparability of the licenses, and the cost of the infringer's alternatives move it most. In a trademark or copyright claim for the infringer's profits, the costs the infringer can deduct and the share of profit it can attribute to factors other than the protected right are the usual points of dispute, and in a trade secret case the length of the protection period and the head start, and whether the owner's loss and the misappropriator's gain overlap, often decide the size of the award. Across every right, apportionment to the protected feature is the most contested input. Enhanced patent damages are for the court, and exemplary trade secret damages are for the court under the federal statute and the uniform act, though some state enactments, such as Texas's, give them to the fact finder; either way they turn on the defendant's conduct, not on the economic measure.",
+      "Which measure dominates depends on the right and on how the parties compete. Where the owner and the infringer sell competing products and few substitutes exist, lost profits on the diverted sales and price erosion can exceed any royalty; where the owner licenses rather than sells, or many substitutes share the market, the reasonable royalty usually carries the claim, and the royalty base, the comparability of the licenses, and the cost of the infringer's alternatives move it most. In a trademark or copyright claim for the infringer's profits, the costs the infringer can deduct and the share of profit it can attribute to factors other than the protected right are the usual points of dispute, and in a trade secret case the length of the protection period and the head start, and whether the owner's loss and the misappropriator's gain overlap, often drive the size of the figure. Across every right, apportionment to the protected feature is the most contested input. Enhanced patent damages are for the court, and exemplary trade secret damages are for the court under the federal statute and the uniform act, though some state enactments, such as Texas's, give them to the fact finder; either way they turn on the defendant's conduct, not on the economic measure.",
     economicImpact:
       "The economist starts with the rights, the accused products, and the timeline: when the infringement or misappropriation began, when the owner gave notice or marked its products, when the information became public, and which part of the period is recoverable under the limitation rules each claim carries. The accused products' sales, prices, and costs are rebuilt from the accused party's records by product, period, and customer, and the owner's sales, margins, and capacity from its own. For a reasonable royalty, the economist reconstructs the hypothetical negotiation at the start of the infringement from the comparable licenses, read in full and adjusted for scope, form, and circumstances, from the profit the protected feature made possible, and from the cost of the user's next-best alternative, and settles the rate and the base within the bargaining range; for lost profits, the but-for market is rebuilt from demand, substitutes, and capacity, and the incremental profit is computed on the sales the owner would have made; for the infringer's profits, its claimed costs and the share owed to other factors are tested against its ledger. Each measure is apportioned to the protected right with the technical and survey experts' inputs stated, overlaps are removed, prejudgment interest is computed on the basis the court adopts, and the report shows the result under the opposing base, licenses, and alternatives.",
     workedExample: {
@@ -1903,7 +1903,7 @@ export const caseTypes: CaseType[] = [
       {
         question: "What does a defense economist test before certification?",
         answer:
-          "It tests the claimed figure against the records. A defense economist can show how many weeks in the class period had any overtime, how the claimed minutes compare with login and access data, whether the pattern is limited to certain sites, and what part of the claim falls outside the limitation period. The same work helps counsel on either side judge a settlement range and identify the records the analysis depends on.",
+          "The economist tests the claimed figure against the records. A defense economist can show how many weeks in the class period had any overtime, how the claimed minutes compare with login and access data, whether the pattern is limited to certain sites, and what part of the claim falls outside the limitation period. The same work helps counsel on either side judge a settlement range and identify the records the analysis depends on.",
       },
     ],
     relatedReading: [
@@ -2621,7 +2621,7 @@ export function caseTypeStateLead(c: CaseType, orgName: string, place: string): 
     : `${orgName} prepares economic damages analyses for ${c.name.toLowerCase()} cases venued in ${place}${
         c.slug === "wrongful-death" && place === "Alabama"
           ? `. ${ALABAMA_WRONGFUL_DEATH}`
-          : `: the components the claim consists of, the records that drive them, and how the analysis is presented for the ${placeAttr(place)} rules counsel confirms.`
+          : `: the components the claim consists of, the records that drive them, and how the analysis is presented under the ${placeAttr(place)} rules that counsel confirms.`
       } Plaintiff and defense.`;
 }
 
@@ -2719,7 +2719,7 @@ export function caseTypePairStateLead(c: CaseType, orgName: string, work: string
     : `${orgName} prepares ${work} for ${matter} cases venued in ${place}${
         place === "Alabama" && (c.slug === "wrongful-death" || /wrongful death/.test(work))
           ? `. ${ALABAMA_WRONGFUL_DEATH}`
-          : `: what the claim consists of, the records that drive it, and how the analysis is presented for the ${attr} rules counsel confirms.`
+          : `: what the claim consists of, the records that drive it, and how the analysis is presented under the ${attr} rules that counsel confirms.`
       } Plaintiff and defense.`;
 }
 

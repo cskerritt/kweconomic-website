@@ -672,7 +672,7 @@ export const services: ServiceEntry[] = [
         ],
       },
       "spinal-cord-injury": {
-        summary: "Where the medical record shows a spinal cord injury has permanently ended some or all of a person's household work, the loss runs across the person's expected life, and the report values only the categories the record shows are lost or reduced. The economist draws the pre-injury hours from the household's account and time-use data, identifies any categories the person can still perform, prices each category at the local replacement wage, and projects the loss over the life expectancy the medical evidence supports with wage growth before discounting. Because the life care plan for spinal cord injury carries attendant care hours, the valuation reconciles the two so household tasks covered by attendant care are not counted twice.",
+        summary: "Where the medical record shows a spinal cord injury has permanently ended some or all of a person's household work, the loss runs over the horizon the governing law allows, and the report values only the categories the record shows are lost or reduced. The economist draws the pre-injury hours from the household's account and time-use data, identifies any categories the person can still perform, prices each category at the local replacement wage, and projects the loss over the life expectancy the medical evidence supports with wage growth before discounting. Because the life care plan for spinal cord injury carries attendant care hours, the valuation reconciles the two so household tasks covered by attendant care are not counted twice.",
         faqs: [
           {
             question: "Which household categories are typically lost after a spinal cord injury?",
@@ -803,7 +803,7 @@ export const services: ServiceEntry[] = [
     ],
     sources: refsToSources(["BLS_CPI_MEDICAL", "CDC_LIFE_TABLES", "TREASURY_YIELD", "NAFE_JFE", "JONES_LAUGHLIN_PFEIFER"]),
     handoff: {
-      text: "The life care plan is authored by a life care planner, who may be from the affiliated life care planning practice or another professional. The planner sets each item's frequency, duration, and unit cost from the medical record; the economist prices the finished plan to present value and does not alter its contents.",
+      text: "The life care plan is authored by a life care planner, who may be from the affiliated life care planning practice or from another firm. The planner sets each item's frequency, duration, and unit cost from the medical record; the economist prices the finished plan to present value and does not alter its contents.",
       linkLabel: "Life care plan authorship at the affiliated practice",
       href: LCP_SERVICE_URL,
     },
@@ -1768,7 +1768,7 @@ export const services: ServiceEntry[] = [
     timeline: [
       { phase: "Retention and report intake", detail: "Conflict check, engagement letter, disclosure dates, and receipt of the report and its workpapers" },
       { phase: "Review and recalculation", detail: "Begins when the report and workpapers arrive: the arithmetic, the inputs, and the sources are tested" },
-      { phase: "Findings memo or rebuttal report", detail: "The findings are stated in the form counsel requests" },
+      { phase: "Findings memo or rebuttal report", detail: "The findings are delivered as a memo or a rebuttal report, as counsel decides" },
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Expert rebuttal and report review for plaintiff and defense counsel nationwide: the opposing economic report tested input by input and recalculated.",
