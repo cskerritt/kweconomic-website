@@ -146,6 +146,19 @@ const lowerName = (name: string): string =>
 /** The audience tag every journey description closes on (see CaseTypeName.framing). */
 const journeySides = (caseType: CaseTypeName): string => (caseType.framing ? " Either side." : " Plaintiff and defense.");
 
+/**
+ * Sentence printed after the intro of every deposition and trial page: the
+ * pages describe a report under examination, and the economist may be retained
+ * to review one instead. "" for the other stages. A divorce or a tax matter
+ * (framing) has no plaintiff and defense, so its form names neither.
+ */
+export function journeyOtherSideNote(stage: string, caseType: CaseTypeName): string {
+  if (stage !== "preparing-deposition" && stage !== "trial") return "";
+  return caseType.framing
+    ? "The same preparation applies whichever side retains the economist; when the work is to test the other side's analysis, the checklist starts from that report."
+    : "The same preparation applies when the economist is retained by the defense to test a claimed loss; the checklist then starts from the opposing report.";
+}
+
 /** H1 of /attorneys/<stage>/<case-type>; "" for an unknown stage. */
 export function journeyHeading(stage: string, caseType: CaseTypeName): string {
   const build = JOURNEY_HEADINGS[stage];

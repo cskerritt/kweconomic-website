@@ -3,6 +3,7 @@ import {
   ALABAMA_WRONGFUL_DEATH,
   NO_FEDERAL_DISTRICT_COURT,
   buildCityNarrative,
+  cityGeographicFaqs,
   economicContextCaption,
   federalDistrictCourts,
   placeName,
@@ -22,6 +23,7 @@ import { getCityNarrative, getStateNarrative, serviceStateVenueParagraph } from 
 import { getRegulationsByState } from "./regulations/state-regs";
 import { getServiceBySlug, pillarServices } from "./services";
 import { getStateBySlug, states } from "./states";
+import { localContentEntries } from "./local-content";
 import { alabamaCities } from "./cities/alabama";
 import { alaskaCities } from "./cities/alaska";
 import { districtOfColumbiaCities } from "./cities/district-of-columbia";
@@ -760,5 +762,39 @@ describe("the workers' compensation forum in the Alabama legal FAQ", () => {
     expect(answer("Alabama")).not.toContain("rather than the civil courts");
     expect(answer("Texas")).toContain("proceed before the compensation forum rather than the civil courts.");
     expect(getRegulationsByState("alabama")!.compensationForum).toBe("Alabama Circuit Court");
+  });
+});
+
+describe("wording of the place prose (review reports 5 and 6)", () => {
+  const LOCAL = "local wage and household data where published, with each mainland benchmark named";
+  const text = (slug: string) => {
+    const s = getStateBySlug(slug)!;
+    return [
+      JSON.stringify(getStateNarrative(s)),
+      JSON.stringify(stateGeographicFaqs(ORG_NAME, s.name)),
+      JSON.stringify(cityGeographicFaqs(ORG_NAME, s.name, "Sample City")),
+      serviceStateDirectAnswer(ORG_NAME, "Lost Earnings", s.name, getStateNarrative(s)),
+    ].join(" ");
+  };
+  it("credits the national surveys only where they cover the place, and never with a cost-of-living index", () => {
+    for (const slug of ["us-virgin-islands", "guam", "american-samoa", "northern-mariana-islands"]) {
+      expect(text(slug), slug).not.toMatch(/American Community Survey|Bureau of Labor Statistics/);
+      expect(text(slug).split(LOCAL).length - 1, slug).toBe(3);
+    }
+    for (const s of states) expect(text(s.slug), s.slug).not.toMatch(/cost-of-living data/);
+    for (const slug of ["puerto-rico", "texas"]) expect(text(slug), slug).toContain("housing cost data come from the American Community Survey");
+  });
+  it("carries none of the replaced phrases", () => {
+    for (const s of states) {
+      expect(text(s.slug), s.slug).not.toMatch(/is written to the|rather than to statewide or national averages|rural counties/);
+    }
+    expect(text("district-of-columbia")).toContain("do not stop at the District line");
+    expect(text("district-of-columbia")).not.toContain("state line");
+    expect(JSON.stringify(localContentEntries)).not.toMatch(
+      /familiarity with|familiar with|airtight|judicial temperaments|juries are experienced|full depth of our resources|hold up under|withstands/,
+    );
+    for (const p of pillarServices()) {
+      expect(serviceStateVenueParagraph(p, getStateBySlug("texas")!) ?? "", p.slug).not.toContain("is written to the");
+    }
   });
 });

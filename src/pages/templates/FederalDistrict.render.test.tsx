@@ -110,6 +110,14 @@ describe("FederalDistrict template", () => {
     expect(visibleText(html)).not.toContain("covering District of Columbia");
   });
 
+  it("a district that covers part of a state is not said to cover the state, and no page promises compliance", () => {
+    const { html } = render("central-district-of-california");
+    expect(html).toContain("one of the federal districts in California");
+    expect(html).not.toContain("covering California");
+    expect(html).toContain("counsel confirms the disclosure rule of the court where the report is served");
+    expect(html).not.toMatch(/whatever the venue|built to meet it|does not change with the venue/);
+  });
+
   it("unknown slug renders NotFound and publishes no meta", () => {
     const { html } = render("nope");
     // The template's own call is null; the NotFound page then publishes its noindex meta.

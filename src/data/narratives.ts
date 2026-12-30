@@ -284,7 +284,7 @@ const SERVICE_PAGE_PROSE: Record<string, ServicePageProse> = {
     venue: ({ place, forum, compensationForum }) =>
       `A rebuttal engagement in ${place} reaches the same forum as the report it reviews: ${forum} for personal injury, wrongful death, employment, and commercial claims, ${federalDistrictCourts(place)} where jurisdiction allows${
         compensationForum ? `, and the ${compensationForum} where the dispute is over wage-loss benefits` : ""
-      }. The critique is written to the reliability standard that forum applies to expert opinion and to its disclosure practice, so it can be served as a rebuttal report or kept as consulting analysis, as counsel decides.`,
+      }. The critique states its records, methods, and sources, and counsel confirms the forum's reliability standard and disclosure practice, so it can be served as a rebuttal report or kept as consulting analysis, as counsel decides.`,
   },
 };
 

@@ -146,18 +146,25 @@ export const cityAttr = (cityName) => cityName.replace(/^The /, "");
  * proper name ("a Alabama case" is never rendered). */
 const indefiniteArticle = (phrase) => (/^[aeiou]/i.test(phrase) ? "an" : "a");
 
+/** The territories outside the American Community Survey and without the full
+ * set of Bureau of Labor Statistics wage series. Puerto Rico is in both. */
+const LOCAL_DATA_PLACES = new Set(["U.S. Virgin Islands", "Guam", "American Samoa", "Northern Mariana Islands"]);
+/** Accepts a raw state name or a placeName() result. */
+const hasMainlandSeries = (name) => !LOCAL_DATA_PLACES.has(name.replace(/^the /, ""));
+const LOCAL_DATA = "local wage and household data where published, with each mainland benchmark named";
+
 /** Regional wage and cost-of-living framing. General, supportable, no figures:
  * each sentence says how the local market enters the analysis, not what the
  * market pays. */
 const REGION_WAGES = {
   northeast: (s) =>
-    `Earnings in ${s} are shaped by regional wage markets that do not stop at the state line, so an earnings projection is anchored to the plaintiff's own work history and to wage data for the area where the plaintiff actually worked, whichever side of the line that is, rather than to a statewide or national average.`,
+    `Earnings in ${s} are shaped by regional wage markets that do not stop at ${s === "the District of Columbia" ? "the District line" : "the state line"}, so an earnings projection is anchored to the plaintiff's own work history and to wage data for the area where the plaintiff actually worked, whichever side of the line that is, rather than to a ${s === "the District of Columbia" ? "" : "statewide or "}national average.`,
   southeast: (s) =>
     `Wage levels and the cost of living in ${s} differ between its metropolitan counties and its rural ones, so an earnings projection is anchored to the plaintiff's own work history and to wage data for the area where the plaintiff actually worked rather than to a statewide average.`,
   midwest: (s) =>
     `Earnings histories in ${s} often reflect manufacturing, agriculture, health care, and logistics employment with distinct wage paths and benefit packages, so the projection is built from the plaintiff's own records and from wage data for the plaintiff's own occupation and area rather than from a statewide average.`,
   west: (s) =>
-    `Wage levels and the cost of living in ${s} vary between its metropolitan areas and its rural counties, so an earnings projection is anchored to the plaintiff's own work history and to wage data for the area where the plaintiff actually worked rather than to a statewide average.`,
+    `Wage levels and the cost of living in ${s} vary between its metropolitan areas and its rural areas, so an earnings projection is anchored to the plaintiff's own work history and to wage data for the area where the plaintiff actually worked rather than to a statewide average.`,
   territory: (s) =>
     `Wage levels and the cost of living in ${s} differ from the mainland, and earnings histories often include mainland employment or federal pay scales, so the projection is built from the plaintiff's own records and from local wage data rather than from mainland averages.`,
 };
@@ -207,12 +214,12 @@ export function buildStateNarrative(input) {
       : `${capFirst(place)} is a compact wage market, and the analysis uses local wage and household data where it exists and names every mainland benchmark it borrows.`;
   } else if (isDistrict) {
     scope = pop
-      ? `With about ${pop} residents inside a much larger metropolitan wage market, ${place} is analyzed with occupational wage data from the Bureau of Labor Statistics for the Washington metropolitan area and with household and cost-of-living data from the American Community Survey.`
-      : `${capFirst(place)} sits inside a much larger metropolitan wage market and is analyzed with occupational wage data from the Bureau of Labor Statistics for the Washington metropolitan area and with household and cost-of-living data from the American Community Survey.`;
+      ? `With about ${pop} residents inside a much larger metropolitan wage market, ${place} is analyzed with occupational wage data from the Bureau of Labor Statistics for the Washington metropolitan area and with household and housing cost data from the American Community Survey.`
+      : `${capFirst(place)} sits inside a much larger metropolitan wage market and is analyzed with occupational wage data from the Bureau of Labor Statistics for the Washington metropolitan area and with household and housing cost data from the American Community Survey.`;
   } else {
     scope = pop
-      ? `With about ${pop} residents, ${place} contains more than one distinct wage market, and the analysis uses the one the plaintiff actually worked in: occupational wage data from the Bureau of Labor Statistics for that metropolitan or nonmetropolitan area, and household and cost-of-living data from the American Community Survey.`
-      : `${capFirst(place)} contains more than one distinct wage market, and the analysis uses the one the plaintiff actually worked in: occupational wage data from the Bureau of Labor Statistics for that metropolitan or nonmetropolitan area, and household and cost-of-living data from the American Community Survey.`;
+      ? `With about ${pop} residents, ${place} contains more than one distinct wage market, and the analysis uses the one the plaintiff actually worked in: occupational wage data from the Bureau of Labor Statistics for that metropolitan or nonmetropolitan area, and household and housing cost data from the American Community Survey.`
+      : `${capFirst(place)} contains more than one distinct wage market, and the analysis uses the one the plaintiff actually worked in: occupational wage data from the Bureau of Labor Statistics for that metropolitan or nonmetropolitan area, and household and housing cost data from the American Community Survey.`;
   }
   const economicContext = [
     scope,
@@ -545,7 +552,7 @@ export const SERVICE_GEO = {
   "Lost Earnings": {
     category: "personal-loss",
     state: (place) =>
-      `The projection starts from the plaintiff's own earnings history, tests it against occupational wage data from the Bureau of Labor Statistics for the metropolitan or nonmetropolitan area of ${place} where the plaintiff worked, carries it over a documented worklife expectancy with wage growth, and discounts it to present value. Fringe benefits are valued from the employer's plan documents or from published employer-cost data, and any post-injury earning capacity is offset against the but-for path rather than assumed away.`,
+      `The projection starts from the plaintiff's own earnings history, tests it against ${hasMainlandSeries(place) ? `occupational wage data from the Bureau of Labor Statistics for the metropolitan or nonmetropolitan area of ${place} where the plaintiff worked` : LOCAL_DATA}, carries it over a documented worklife expectancy with wage growth, and discounts it to present value. Fringe benefits are valued from the employer's plan documents or from published employer-cost data, and any post-injury earning capacity is offset against the but-for path rather than assumed away.`,
     city: (cityName, cityA) =>
       `In ${cityName} the earnings base is tested against occupational wage data for the ${cityA} area, and the fringe benefits, worklife expectancy, wage growth, and discount rate behind the projection are each documented with their source so the loss can be traced and tested at deposition.`,
     records:
@@ -732,7 +739,7 @@ export const SERVICE_GEO = {
   Rebuttal: {
     category: "rebuttal",
     state: (place, attr) =>
-      `The review tests the opposing report's assumptions, data sources, discount rate, worklife and life expectancy inputs, growth rates, mitigation treatment, and arithmetic against the record and the published data, identifies any input the record or published data do not support, and quantifies how the conclusion changes under supported inputs. The critique is written to the reliability standard the ${attr} forum applies to expert opinion and to its disclosure practice.`,
+      `The review tests the opposing report's assumptions, data sources, discount rate, worklife and life expectancy inputs, growth rates, mitigation treatment, and arithmetic against the record and the published data, identifies any input the record or published data do not support, and quantifies how the conclusion changes under supported inputs. The critique states its records, methods, and sources; counsel confirms the reliability standard and the disclosure practice of the ${attr} forum.`,
     city: (cityName, cityA) =>
       `For a report offered in a case venued in ${cityName}, each input is checked against the records that drive the claim and against the published data for the ${cityA} area, and the review states where the two analyses part ways and by how much.`,
     records: "the opposing report, its workpapers and data sources, and the underlying records it relied on",
@@ -840,7 +847,7 @@ export function stateGeographicFaqs(orgName, stateName) {
     },
     {
       question: `How does a forensic economist account for ${attr} wage levels in a lost earnings claim?`,
-      answer: `The starting point is the plaintiff's own earnings history - tax returns, W-2s, pay records, and benefit statements - rather than an average. Occupational wage data from the Bureau of Labor Statistics for the plaintiff's metropolitan or nonmetropolitan area in ${place} is used to test that history, to project a career that was still developing, and to value residual earnings after the injury, and household composition and cost-of-living data come from the American Community Survey. The source behind each figure is documented in the report.`,
+      answer: `The starting point is the plaintiff's own earnings history - tax returns, W-2s, pay records, and benefit statements - rather than an average. ${hasMainlandSeries(place) ? `Occupational wage data from the Bureau of Labor Statistics for the plaintiff's metropolitan or nonmetropolitan area in ${place} is used to test that history, to project a career that was still developing, and to value residual earnings after the injury, and household composition and housing cost data come from the American Community Survey.` : `The analysis uses ${LOCAL_DATA}, to test that history, to project a career that was still developing, and to value residual earnings after the injury.`} The source behind each figure is documented in the report.`,
     },
     {
       question: `Which courts in ${place} hear the damages claims your reports support?`,
@@ -859,15 +866,15 @@ export function cityGeographicFaqs(orgName, stateName, cityName) {
   return [
     {
       question: `Does ${orgName} provide forensic economics services for cases venued in ${cityName}, ${place}?`,
-      answer: `Yes. ${orgName} prepares economic damages analyses - lost earnings, wrongful death economic loss, household services, employment damages, and business damages - for attorneys handling matters venued in ${cityName}, ${place}, for plaintiff and defense counsel alike. Each projection is anchored to wage data for the ${cityA} area rather than to statewide or national averages.`,
+      answer: `Yes. ${orgName} prepares economic damages analyses - lost earnings, wrongful death economic loss, household services, employment damages, and business damages - for attorneys handling matters venued in ${cityName}, ${place}, for plaintiff and defense counsel alike. Each projection uses the person's own records and wage data for the ${cityA} area where published, with any broader benchmark identified.`,
     },
     {
       question: `How does a forensic economist account for ${cityA} wage levels in a lost earnings claim?`,
-      answer: `The plaintiff's own earnings history is the base of the projection. Occupational wage data for the ${cityA} area from the Bureau of Labor Statistics is used to test that history, to project a career that was still developing, and to value residual earnings after the injury, and the ${cityA}-area cost of living enters the replacement cost of household services. Every figure carries its source so it can be traced and tested at deposition.`,
+      answer: `The plaintiff's own earnings history is the base of the projection. ${hasMainlandSeries(place) ? `Occupational wage data for the ${cityA} area from the Bureau of Labor Statistics is used` : `The analysis uses ${LOCAL_DATA},`} to test that history, to project a career that was still developing, and to value residual earnings after the injury, and the ${cityA}-area cost of living enters the replacement cost of household services. Every figure carries its source so it can be traced and tested at deposition.`,
     },
     {
       question: `Do you testify in ${cityName}, ${place}?`,
-      answer: `Yes. ${orgName} economists testify at deposition, trial, and arbitration for ${cityA} matters, in person or by remote appearance where the forum allows, and the report is written to the disclosure requirements of the forum that will examine it. Consulting engagements without testimony are also available when counsel needs an early damages estimate or a review of an opposing report.`,
+      answer: `Yes. ${orgName} economists testify at deposition, trial, and arbitration for ${cityA} matters, in person or by remote appearance where the forum allows, and the report states its records, methods, and sources; counsel confirms the disclosure requirements of the forum. Consulting engagements without testimony are also available when counsel needs an early damages estimate or a review of an opposing report.`,
     },
   ];
 }

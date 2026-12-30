@@ -1223,7 +1223,7 @@ export const journeys: JourneyStage[] = [
       "Agree on the loss components in scope and whether household services and future care are included",
       "Identify which experts will supply the work-capacity and care inputs and when their opinions are expected",
       "Send the economist's records list to the client, the employer, and the benefit plan administrators at the same time",
-      "Confirm the disclosure deadline and whether a draft review with counsel is planned",
+      "Confirm the disclosure deadline and whether a draft review with counsel for completeness and factual accuracy is planned",
     ],
     questionsToAsk: [
       "What is your records list for this kind of claim, and which items are essential rather than helpful?",
@@ -1248,17 +1248,17 @@ export const journeys: JourneyStage[] = [
       {
         question: "What should the engagement letter cover?",
         answer:
-          "The parties and the conflict check, the components to be valued, the deadline and disclosure format, the fee schedule and retainer, who supplies the work-capacity and care inputs, and whether counsel will review a draft. A clear scope keeps the report aligned with the claim as pleaded.",
+          "The parties and the conflict check, the components to be valued, the deadline and disclosure format, the fee schedule and retainer, who supplies the work-capacity and care inputs, and whether counsel will review a draft for completeness and factual accuracy. A clear scope keeps the report aligned with the claim as pleaded.",
       },
       {
         question: "How is the economist's fee structured?",
         answer:
-          "Most engagements bill hourly against a retainer, with the fee basis, the retainer, and the rates for analysis, deposition, and trial time stated in the engagement letter. The fee should not be tied to the outcome, and the letter should say so, because a contingent fee would be raised on cross-examination. Counsel can scope phases so the cost of the preliminary work is known before the full report is authorized.",
+          "Most engagements bill hourly against a retainer, with the fee basis, the retainer, and the rates for analysis, deposition, and trial time stated in the engagement letter. The fee is not tied to the outcome, and the letter says so; a fee contingent on the result is inconsistent with independent testimony. Counsel can scope phases so the cost of the preliminary work is known before the full report is authorized.",
       },
       {
         question: "When should the economist be retained relative to the disclosure deadline?",
         answer:
-          "Early enough for the records request, the analysis, and the draft review to fit before the deadline, and after the other experts' schedules are known so their work-capacity and care opinions arrive first. The timeline on this page assumes the records come in promptly; employer and benefit plan records often take longer than the client's own documents. A late retention compresses every phase and shows in the report.",
+          "Early enough for the records request, the analysis, and a draft review for completeness and factual accuracy to fit before the deadline, and after the other experts' schedules are known so their work-capacity and care opinions arrive first. The timeline on this page assumes the records come in promptly; employer and benefit plan records often take longer than the client's own documents. A late retention compresses every phase and shows in the report.",
       },
     ],
     sources: refsToSources(["BLS_CPS", "BLS_ECEC", "FRCP_26"]),
@@ -1399,7 +1399,7 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Scoping a full damages report for a claim whose loss is short and documented, which wastes fees and invites criticism",
-      "Scoping a narrow report for a claim whose loss will continue, which leaves front-end components unclaimed",
+      "Scoping a narrow report for a claim whose loss will continue, which leaves continuing components out of the analysis",
       "Failing to obtain the employer's attendance and return-to-work records, which anchor the past loss",
     ],
     faqs: [
@@ -1610,14 +1610,14 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Retaining the economist before the employer's compensation records are produced, so the but-for path rests on the employee's recollection",
-      "Leaving mitigation undocumented, which lets the opposing economist assume replacement earnings the employee never had",
+      "Leaving mitigation undocumented, so replacement earnings must be assumed",
       "Omitting equity and bonus components that the employee would have received on the but-for path",
     ],
     faqs: [
       {
         question: "What employer records matter most to the economist?",
         answer:
-          "The compensation policies and the pay histories of similarly situated employees, because they show the raises, promotions, bonuses, and benefit accruals the employee would have received. Without them the but-for path defaults to the last pay rate, which understates the loss for an employee whose compensation was rising.",
+          "The compensation policies and the pay histories of similarly situated employees, because they show the raises, promotions, bonuses, and benefit accruals the employee would have received. Without them the but-for path defaults to the last pay rate, which may not reflect the pay path the records would show.",
       },
       {
         question: "How long does a back pay and front pay report take?",
@@ -1627,7 +1627,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What should the engagement letter say about mitigation?",
         answer:
-          "That the employee will keep a contemporaneous job search log and provide replacement pay records as they arise, and that the economist will credit replacement earnings actually received and show alternatives for any period the opposing side may contest. A documented search lets the report present mitigation from the record rather than from assumptions.",
+          "That counsel will provide the job search records and replacement pay records as they arise, and that the economist will credit replacement earnings actually received and show alternatives for any period the opposing side may contest. A documented search lets the report present mitigation from the record rather than from assumptions.",
       },
     ],
     sources: refsToSources(["BLS_CPS", "BLS_ECI", "FRCP_26"]),
@@ -1663,7 +1663,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Overlooking the plan documents, so pension and retiree health losses cannot be valued",
       "Setting the damages period without a stated basis, which is often contested",
-      "Letting the job search go undocumented, which weakens the mitigation position at deposition",
+      "Leaving the job search undocumented, so replacement earnings must be assumed",
     ],
     faqs: [
       {
@@ -1831,7 +1831,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What changes when the economist is retained as a joint neutral?",
         answer:
-          "The engagement letter names both parties, the records request goes to both, and the report is delivered to both at once. The method is the same as in a one-sided engagement, but the economist communicates through both counsel and does not consult privately with either side about strategy. Courts often give a joint report more weight, and it can narrow the dispute to a few adjustments.",
+          "The engagement letter names both parties, the records request goes to both, and the report is delivered to both at once. The method is the same as in a one-sided engagement, but the economist communicates through both counsel and does not consult privately with either side about strategy. A joint report can narrow the dispute to a few adjustments.",
       },
       {
         question: "How is the cost of a divorce engagement controlled?",
@@ -1883,7 +1883,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the engagement handle privilege and a possible criminal referral?",
         answer:
-          "The expert is retained through counsel so the work product is prepared at counsel's direction, and the engagement letter addresses how records are received, logged, and stored. If a referral to law enforcement or an insurance claim is expected, counsel decides what is shared and when. The reconstruction is built so it can serve either proceeding without being redone.",
+          "The expert is retained through counsel, who advises on privilege, and the engagement letter addresses how records are received, logged, and stored. If a referral to law enforcement or an insurance claim is expected, counsel decides what is shared and when. The reconstruction is built so it can serve either proceeding without being redone.",
       },
       {
         question: "How long does a reconstruction take?",
@@ -2029,7 +2029,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Leaving the remedies and the accused products undefined, so the records request and the cost estimate drift",
       "Producing sales data without the cost detail needed to compute incremental profit or the infringer's deductible expenses",
-      "Retaining the damages expert after the technical experts have formed their views on design-arounds and apportionment, so the inputs cannot be coordinated",
+      "Retaining the damages expert after the technical experts have formed their views on design-arounds and apportionment, so the damages expert learns late which inputs the technical opinions supply",
     ],
     faqs: [
       {
@@ -2292,7 +2292,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-12-24",
     dateModified: "2026-12-24",
     intro:
-      "In a termination case much of the best evidence sits with the other side. The franchisor or manufacturer holds system averages, results for nearby units, closure rates, and its own forecast for the territory, and the operator holds the unit's true costs. An economist retained early can write requests that name the reports each system produces. The engagement letter should record the end dates to model, whether renewal is to be assumed or shown as an alternative, and whether the assignment covers one unit or a development agreement for several. Settle too whether an industry witness will speak to what a replacement brand would have accepted.",
+      "In a termination case each side holds records the other needs. The franchisor or manufacturer holds system averages, results for nearby units, closure rates, and its own forecast for the territory, and the operator holds the unit's cost records. An economist retained early can write requests that name the reports each system produces. The engagement letter should record the end dates to model, whether renewal is to be assumed or shown as an alternative, and whether the assignment covers one unit or a development agreement for several. Settle too whether an industry witness will speak to what a replacement brand would have accepted.",
     checklist: [
       "Set the base end date and each alternative in writing, with counsel's reason for each",
       "Clear conflicts across the brand, its parent, neighboring operators, lenders, and landlords",
@@ -2339,7 +2339,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-12-24",
     dateModified: "2026-12-24",
     intro:
-      "Retain the scheduling expert and the economist as a pair. If they work apart, the days in one report will not match the costs in the other, and the opposing side will exhibit the difference. Their instructions should name the same delay events, use the same data date for the schedule, and settle how concurrent periods will be labeled. The economist's own scope should say which cost categories are included and which forum's rule governs home office overhead. For a contractor, someone from the job must be available to explain cost codes, since the same code may hold work from several areas. For an owner or a surety, expect to work from an audit of the contractor's records and plan the access request early.",
+      "Give the scheduling expert and the economist the same list of delay events and dates. If their instructions differ, the days in one report will not match the costs in the other. Their instructions should name the same delay events, use the same data date for the schedule, and settle how concurrent periods will be labeled. The economist's own scope should say which cost categories are included and which forum's rule governs home office overhead. For a contractor, someone from the job must be available to explain cost codes, since the same code may hold work from several areas. For an owner or a surety, expect to work from an audit of the contractor's records and plan the access request early.",
     checklist: [
       "Give both experts one agreed list of events, dates, and affected activities",
       "State the governing law on home office overhead and any contractual daily rate",
@@ -2410,7 +2410,7 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Serving a report whose inputs predate a changed work-capacity opinion, which the deposition exposes",
-      "Presenting a single figure with no sensitivity analysis, so every assumption looks like advocacy",
+      "Presenting a single figure with no sensitivity analysis, so the effect of each assumption cannot be seen",
       "Leaving the fringe benefit and household services components unsupported while the earnings component is fully sourced",
     ],
     faqs: [
@@ -2513,7 +2513,7 @@ export const journeys: JourneyStage[] = [
       "The opposing economist's report",
     ],
     pitfalls: [
-      "Comparing the injured path to full health, which overstates the loss and is the first point opposing counsel makes",
+      "Comparing the injured path to full health, which overstates the loss",
       "Valuing the full life care plan when only part of it is incremental to the injury",
       "Leaving life expectancy to the general tables when the medical opinions address the underlying condition",
     ],
@@ -2617,7 +2617,7 @@ export const journeys: JourneyStage[] = [
       "The opposing economist's report",
     ],
     pitfalls: [
-      "Letting the economist appear to have formed a work-capacity opinion, which invites a motion to limit the testimony",
+      "Having the economist offer a work-capacity opinion, which is outside the economist's field",
       "Valuing supervision in the plan and household services for overlapping hours",
       "Applying one growth rate to every care category without explaining why",
     ],
@@ -2677,7 +2677,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist explain the net discount rate?",
         answer:
-          "As the difference between how fast the cost of an item is expected to rise and how much a dollar invested today would earn over the same period. When the two are stated by category and their sources are given, the fact finder can see that the present value is a calculation, not a judgment call.",
+          "As the difference between how fast the cost of an item is expected to rise and how much a dollar invested today would earn over the same period. When the two are stated by category and their sources are given, the fact finder can see how the present value was computed and which rate choices it rests on.",
       },
       {
         question: "How should the economist answer a question about whether a plan item is medically necessary?",
@@ -3039,9 +3039,9 @@ export const journeys: JourneyStage[] = [
     ],
     faqs: [
       {
-        question: "What is the most effective way to present a loss reconstruction at deposition?",
+        question: "How is a loss reconstruction organized for deposition?",
         answer:
-          "As a schedule where every line carries its source document and its transaction type, with proven and estimated amounts labeled separately. When opposing counsel can trace any line to a bank record, the argument shifts from whether the loss occurred to how much of the estimated portion should count.",
+          "As a schedule where every line carries its source document and its transaction type, with proven and estimated amounts labeled separately. Opposing counsel can then trace any line to a bank record and test the estimated portion separately.",
       },
       {
         question: "How does the expert prepare for questions about the inclusion criteria?",
@@ -3202,7 +3202,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the deposition bear on a later challenge to the testimony?",
         answer:
-          "Courts decide many damages disputes in these cases as questions of whether the opinion rests on sufficient facts or data and on reliable methods reliably applied. Answers that tie each input to the record make that showing, while an answer that the expert assumed a rate or did not read a license can become the basis of a motion to exclude, so preparation goes through each input with the documents behind it.",
+          "Courts decide many damages disputes in these cases as questions of whether the opinion rests on sufficient facts or data and on reliable methods reliably applied. Answers that tie each input to the record bear on that showing, which the court decides, while an answer that the expert assumed a rate or did not read a license can become the basis of a motion to exclude, so preparation goes through each input with the documents behind it.",
       },
       {
         question: "Should the expert be ready to address the technical and survey experts' opinions?",
@@ -3222,7 +3222,7 @@ export const journeys: JourneyStage[] = [
       "Expect the deposition to go account by account. Opposing counsel will choose the customers with the weakest link to the alleged conduct and ask the economist to explain why each one is in the claim. The next line of questions is usually the head start, where the economist must be clear about which part of the opinion comes from a technical witness and which from market evidence, and after that the overlap between lost profits, the defendant's gain, and any contract claim. Preparation should therefore center on the disputed-customer list, the retention rate, the avoided costs, and the schedule that shows each dollar counted once.",
     checklist: [
       "Review the file for each large or doubtful account, including evidence that points the other way",
-      "Rehearse the source of the head start: technical evidence, comparable development, or market timing",
+      "Confirm the source of the head start: technical evidence, comparable development, or market timing",
       "Confirm that the reconciliation between loss, gain, and contract damages balances",
       "Know the result with the ten most contested accounts removed",
       "Check that the retention rate uses the period before the events and excludes the disputed customers",
@@ -3249,7 +3249,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How should the economist answer questions about customers with no direct evidence of diversion?",
         answer:
-          "By saying plainly what the record shows and how the account was treated. Some accounts may be included because their timing and pattern match others that are documented, and that inference should be stated as one. The economist should also give the result without them. A witness who separates documented, inferred, and doubtful accounts is more credible than one who defends the whole list as a block.",
+          "By saying plainly what the record shows and how the account was treated. Some accounts may be included because their timing and pattern match others that are documented, and that inference should be stated as one. The economist should also give the result without them. The report separates documented, inferred, and doubtful accounts.",
       },
       {
         question: "What will opposing counsel ask about the head-start period?",
@@ -3313,7 +3313,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-12-23",
     dateModified: "2026-12-23",
     intro:
-      "In a wage and hour deposition the questions tend to follow the data trail. How many records were excluded, who decided, what the edited punches show, how the sample was drawn, how many people did not respond, and what the margin of error means for the class total are all fair subjects. The economist should be able to explain the join between payroll and time records in plain words, defend each filter, and say what the model assumes about liability and what it measures. Opposing counsel will also pick a real employee and ask for that person's result, so several individual records should be worked through by hand beforehand.",
+      "In a wage and hour deposition the questions tend to follow the data trail. How many records were excluded, who decided, what the edited punches show, how the sample was drawn, how many people did not respond, and what the margin of error means for the class total are all fair subjects. The economist should be able to explain the join between payroll and time records in plain words, explain each filter, and say what the model assumes about liability and what it measures. Opposing counsel will also pick a real employee and ask for that person's result, so several individual records should be worked through by hand beforehand.",
     checklist: [
       "Work through ten employees by hand, including some with no apparent loss",
       "Prepare a log of every record excluded, with the reason and the effect on the total",
@@ -3343,7 +3343,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How is a sample examined in a wage and hour deposition?",
         answer:
-          "By starting with the design. The witness explains who was in the population, how names were drawn, why the size was chosen, how many took part, and what was done about those who did not. The margin of error follows, together with what it does not cover, such as faulty memory or a poorly worded question. Admitting those limits, and showing how they were checked, is stronger than claiming precision.",
+          "By starting with the design. The witness explains who was in the population, how names were drawn, why the size was chosen, how many took part, and what was done about those who did not. The margin of error follows, together with what it does not cover, such as faulty memory or a poorly worded question. The witness states those limits and how they were checked.",
       },
       {
         question: "What if some class members have no damages under the model?",
@@ -3395,7 +3395,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the deal model and the economist's valuation disagree?",
         answer:
-          "The difference should be explained before anyone asks. A buyer's model may contain planned savings, financing assumptions, or a strategic premium that does not belong in the value of the business as warranted. The economist lists each departure, its effect, and the reason for it, and shows the damages with the deal model's own inputs so the questioner cannot present that result as something hidden.",
+          "The difference should be explained before anyone asks. A buyer's model may contain planned savings, financing assumptions, or a strategic premium that does not belong in the value of the business as warranted. The economist lists each departure, its effect, and the reason for it, and shows the damages with the deal model's own inputs so that result is already in the report.",
       },
     ],
     sources: refsToSources(["MERRILL_ALLEGHENY", "INTERIM_SPHERION", "WINSHALL_VIACOM"]),
@@ -3554,7 +3554,7 @@ export const journeys: JourneyStage[] = [
       "Prepare demonstratives showing the but-for path, the post-injury path, and the gap between them by year",
       "Prepare a plain-language present value explanation with a simple example the jury can follow",
       "Prepare a side-by-side of the two economists' assumptions and the effect of each difference",
-      "Rehearse direct examination on the assumptions most likely to be attacked on cross",
+      "Review the sources for the assumptions most likely to be questioned on cross",
       "Confirm every number on a demonstrative ties to a table in the report",
     ],
     questionsToAsk: [
@@ -3573,7 +3573,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Presenting a single total with no visible components, which leaves the jury nothing to reason with",
       "Explaining present value with jargon rather than a concrete example",
-      "Ignoring the opposing report until cross, so the differences are framed by the other side",
+      "Leaving the differences from the opposing report unexplained on direct",
     ],
     faqs: [
       {
@@ -3589,7 +3589,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist handle a cross-examination question about being paid by one side?",
         answer:
-          "By stating the fee arrangement plainly: hourly, not contingent on the outcome, and the same method regardless of who retained the economist. The report's stated sources and sensitivity tables are the evidence of that, because they let the opposing side check every number. The question loses force when the economist has already shown the result under the other side's assumptions.",
+          "By stating the fee arrangement plainly: hourly, not contingent on the outcome, and the same method regardless of who retained the economist. The report's stated sources and sensitivity tables are the evidence of that, because they let the opposing side check every number.",
       },
     ],
     sources: refsToSources(["JONES_LAUGHLIN_PFEIFER", "TREASURY_YIELD", "FRE_702"]),
@@ -3601,12 +3601,12 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     intro:
-      "Trial testimony in a wrongful death matter asks the economist to translate a household's loss into a number the jury can follow: what the decedent earned and would have earned, what the decedent would have spent personally, what the decedent did in the home, and what each of those streams is worth today. Demonstratives should show the components separately and, where the framework requires it, by survivor. The opposing economist will usually differ on consumption, worklife, and household services, and the direct examination should explain those choices before cross so the jury hears the reasoning first.",
+      "Trial testimony in a wrongful death matter asks the economist to translate a household's loss into a number the jury can follow: what the decedent earned and would have earned, what the decedent would have spent personally, what the decedent did in the home, and what each of those streams is worth today. Demonstratives should show the components separately and, where the framework requires it, by survivor. The opposing economist will usually differ on consumption, worklife, and household services, and the direct examination should explain those choices and their sources.",
     checklist: [
       "Prepare demonstratives for the earnings stream, the consumption deduction, household services, and support by survivor",
       "Prepare a plain-language explanation of consumption and why it is deducted",
       "Prepare a comparison of the two economists' consumption, worklife, and household services assumptions",
-      "Rehearse direct examination on how the survivors' account of household services was documented",
+      "Review how the survivors' account of household services was documented",
       "Confirm the present value explanation and the discount rate source",
     ],
     questionsToAsk: [
@@ -3641,7 +3641,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What should the economist avoid saying about the decedent?",
         answer:
-          "Anything that reads as a judgment about the decedent's worth as a person. The testimony is about earnings, consumption, household work, and support, each measured from records and data, and the consumption deduction should be explained as what the decedent would have spent on personal needs rather than as a reduction of the decedent's value. A measured tone serves the number better than advocacy.",
+          "Anything that reads as a judgment about the decedent's worth as a person. The testimony is about earnings, consumption, household work, and support, each measured from records and data, and the consumption deduction should be explained as what the decedent would have spent on personal needs rather than as a reduction of the decedent's value. The economist does not advocate.",
       },
     ],
     sources: refsToSources(["BLS_CEX", "BLS_ATUS", "JONES_LAUGHLIN_PFEIFER"]),
@@ -3659,7 +3659,7 @@ export const journeys: JourneyStage[] = [
       "Prepare demonstratives for the incremental care and its present value by category",
       "Identify on the record which medical opinion supports each input",
       "Prepare a comparison of the two economists' apportionment and life expectancy assumptions",
-      "Rehearse the present value explanation",
+      "Prepare a plain-language present value explanation",
     ],
     questionsToAsk: [
       "How will you show the jury that the loss is the difference between two paths rather than the whole injured path?",
@@ -3693,7 +3693,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the medical witnesses have not testified before the economist is called?",
         answer:
-          "The economist's inputs would then lack a foundation in the trial record, and the testimony would rest on reports rather than evidence. Counsel should sequence the medical witnesses first, or, if the schedule cannot be changed, have the economist state the assumptions taken from each report so the jury can connect them to the later testimony. The preparation session should cover both possibilities.",
+          "The economist's inputs would then lack a foundation in the trial record, and the testimony would rest on reports rather than evidence. Counsel should sequence the medical witnesses first, or, if the schedule cannot be changed, have the economist state the assumptions taken from each report so the jury can connect them to the later testimony. Counsel tells the economist which of those opinions are in evidence.",
       },
     ],
     sources: refsToSources(["CDC_LIFE_TABLES", "FRE_702", "KUMHO_TIRE"]),
@@ -3705,7 +3705,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     intro:
-      "Trial testimony in a motor vehicle accident matter scales with the claim. For a bounded loss the economist may need only a short direct examination on the past wages and a modest future period. For a catastrophic crash the testimony covers every component and the present value of each, with demonstratives showing the earnings gap by year, the household services replacement cost, and the life care plan's present value by category. In either case the jury needs to see where the numbers came from, and the opposing economist's differences should be explained on direct rather than discovered on cross.",
+      "Trial testimony in a motor vehicle accident matter scales with the claim. For a bounded loss the economist may need only a short direct examination on the past wages and a modest future period. For a catastrophic crash the testimony covers every component and the present value of each, with demonstratives showing the earnings gap by year, the household services replacement cost, and the life care plan's present value by category. In either case the jury needs to see where the numbers came from, and the opposing economist's differences should be explained on direct.",
     checklist: [
       "Scale the demonstratives to the claim: a single timeline for a bounded loss, component boards for a catastrophic one",
       "Prepare the earnings gap by year and the present value explanation",
@@ -3727,15 +3727,15 @@ export const journeys: JourneyStage[] = [
       "The opposing economist's report and deposition transcript",
     ],
     pitfalls: [
-      "Overbuilding demonstratives for a modest claim, which suggests the loss is being inflated",
-      "Presenting the return to work as irrelevant rather than explaining why the reduced earnings continue the loss",
+      "Overbuilding demonstratives for a modest claim",
+      "Leaving the return to work out of the presentation instead of showing the actual earnings and any remaining difference",
       "Leaving the growth and discount rates unpaired, so the jury hears only one and doubts the other",
     ],
     faqs: [
       {
         question: "How should the economist address a return to work on direct examination?",
         answer:
-          "Directly: the person is working, the work pays less or offers less than the prior path, and the loss is the difference over the remaining worklife. Showing the two paths on one chart makes the point without overstatement and takes the issue away from cross.",
+          "Directly: the economist states what the person now earns, compares it with the but-for path, and shows any difference over the period the record supports. Showing the two paths on one chart lets the jury see the actual post-injury earnings beside the but-for path.",
       },
       {
         question: "How much of the testimony should be spent on present value in a moderate injury case?",
@@ -3745,7 +3745,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist handle cross on an unusual earnings year?",
         answer:
-          "By explaining why the base was set as it was, whether the unusual year was included, averaged, or excluded, and what the result looks like under the alternative. If the report already shows the base under more than one treatment, the question confirms the economist considered it rather than exposing an oversight. The preparation session should identify every year opposing counsel could call unusual.",
+          "By explaining why the base was set as it was, whether the unusual year was included, averaged, or excluded, and what the result looks like under the alternative. If the report already shows the base under more than one treatment, the reader can see what the choice of years does to the total. The report identifies any year that departs from the pattern and states how it was treated.",
       },
     ],
     sources: refsToSources(["BLS_CPS", "TREASURY_YIELD", "JONES_LAUGHLIN_PFEIFER"]),
@@ -3763,7 +3763,7 @@ export const journeys: JourneyStage[] = [
       "State on direct which expert supplied each input and what the economist did with it",
       "Prepare a sensitivity board showing the total under the largest alternative assumptions",
       "Prepare a comparison of the two economists' growth, discount, and worklife assumptions",
-      "Rehearse the present value explanation using a care item the jury can picture",
+      "Prepare the present value explanation using a care item the jury can picture",
     ],
     questionsToAsk: [
       "How will you make clear that you priced the work capacity finding rather than formed it?",
@@ -3790,14 +3790,14 @@ export const journeys: JourneyStage[] = [
           "By explaining the worklife tables relied on, the age and education inputs, and what the shorter figure assumes about the person's but-for path. The side-by-side board shows the effect of the difference so the jury can weigh which assumption fits the evidence.",
       },
       {
-        question: "How does the economist present a sensitivity board without weakening the report?",
+        question: "What is a sensitivity board for?",
         answer:
-          "By framing it as the jury's tool: the report's figure rests on the plan and the work-capacity opinion as given, and the board shows how the total changes if the jury accepts only part of them. Presented that way the board shows that the economist did the arithmetic for every reasonable outcome, which supports the method rather than undercutting the number. The economist's own conclusion stays the report's figure.",
+          "It shows how the total changes if the jury accepts only part of the plan or the work-capacity opinion. The report's figure rests on those inputs as given, and the board states the result under the alternatives.",
       },
       {
         question: "How should the economist handle questions about the plan's medical content on cross?",
         answer:
-          "By returning each such question to the plan's author and the treating witnesses, and answering only the valuation part: frequency, cost, growth rate, and present value. An economist who starts defending the medical content of the plan invites a motion to strike and loses credibility on the valuation. The preparation session should rehearse that boundary.",
+          "By returning each such question to the plan's author and the treating witnesses, and answering only the valuation part: frequency, cost, growth rate, and present value. The medical content of the plan is outside the economist's testimony. The preparation session should confirm which questions belong to which witness.",
       },
     ],
     sources: refsToSources(["SKOOG_CIECKA_KRUEGER_2011", "BLS_CPI_MEDICAL", "FRE_702"]),
@@ -3809,7 +3809,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     intro:
-      "Trial testimony in a spinal cord injury matter centers on the present value of lifetime care and the earnings loss, both of which the jury needs to see built up from parts. Demonstratives should show attendant care hours and rates by year, equipment replacement cycles, and the growth and discount pair applied to each category, so that the total is the visible result of arithmetic the jury has watched. The opposing economist typically differs on life expectancy, growth rates, and the discount rate; the direct examination should present those choices and their sources before cross, and the sensitivity board should show the total under the alternatives.",
+      "Trial testimony in a spinal cord injury matter centers on the present value of lifetime care and the earnings loss, both of which the jury needs to see built up from parts. Demonstratives should show attendant care hours and rates by year, equipment replacement cycles, and the growth and discount pair applied to each category, so that the total is the visible result of arithmetic the jury has watched. The opposing economist typically differs on life expectancy, growth rates, and the discount rate; the direct examination should present those choices and their sources, and the sensitivity board should show the total under the alternatives.",
     checklist: [
       "Prepare demonstratives showing attendant care, equipment, supplies, and modifications by category and year",
       "Prepare a board pairing the growth rate and discount rate for each category with its source",
@@ -3839,7 +3839,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist handle a cross-examination about the discount rate?",
         answer:
-          "By stating its source, explaining that it is paired with a growth rate for each category, and showing the total under the opposing rate. When the jury sees that the economist has already computed the alternative, the question loses its force.",
+          "By stating its source, explaining that it is paired with a growth rate for each category, and showing the total under the opposing rate.",
       },
       {
         question: "How does the economist present attendant care so the jury can follow it?",
@@ -3913,17 +3913,17 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     intro:
-      "Trial testimony in an employment discrimination matter asks the economist to show the jury two compensation paths year by year: what the employee would have earned and accrued, and what the employee actually earned and can reasonably expect to earn. Demonstratives should separate back pay, front pay, and benefits, show the mitigation earnings credited, and make the front pay period visible as a choice with a stated basis. The opposing economist typically differs on the but-for raises, the front pay period, and mitigation, and the direct examination should present those choices and the evidence behind them before cross.",
+      "Trial testimony in an employment discrimination matter asks the economist to show the jury two compensation paths year by year: what the employee would have earned and accrued, and what the employee actually earned and can reasonably expect to earn. Demonstratives should separate back pay, front pay, and benefits, show the mitigation earnings credited, and make the front pay period visible as a choice with a stated basis. The opposing economist typically differs on the but-for raises, the front pay period, and mitigation, and the direct examination should present those choices and the evidence behind them.",
     checklist: [
       "Prepare a year-by-year board of the but-for path and the actual path with the gap",
       "Prepare separate boards for back pay, front pay, and benefits",
       "Prepare the mitigation board showing replacement earnings credited and the job search record",
       "Prepare a comparison of the two economists' front pay periods and but-for assumptions",
-      "Rehearse the present value explanation for the front pay component",
+      "Prepare the present value explanation for the front pay component",
     ],
     questionsToAsk: [
       "How will you explain the front pay period as a reasoned choice rather than a guess?",
-      "How will you show mitigation in a way that does not concede the opposing side's position?",
+      "How will you show the replacement earnings received and the loss under the opposing side's mitigation assumption?",
       "What does the total look like under the opposing economist's front pay period?",
       "How will you explain the value of lost equity or bonus components?",
     ],
@@ -3965,13 +3965,13 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     intro:
-      "Trial testimony in a wrongful termination matter presents the compensation the employee lost, the benefit accruals that ended, the front pay period, and the replacement earnings, with each component on its own board. For a long-tenured employee the pension and retiree health losses need a plain-language explanation of what the employee was accruing and how the termination cut it off. The opposing economist typically argues for a shorter front pay period and higher replacement earnings; the direct examination should present the tenure and job market evidence behind the economist's period and show the total under the alternative.",
+      "Trial testimony in a wrongful termination matter presents the compensation the employee lost, the benefit accruals that ended, the front pay period, and the replacement earnings, with each component on its own board. For a long-tenured employee the pension and retiree health losses need a plain-language explanation of what the employee was accruing and how the termination cut it off. The two economists typically differ on the front pay period and replacement earnings; the direct examination should present the tenure and job market evidence behind the economist's period and show the total under the alternative.",
     checklist: [
       "Prepare boards for back pay, front pay, benefits, and pension losses",
       "Prepare a plain-language explanation of the pension and retiree health losses",
       "Prepare the mitigation board with the job search record and replacement earnings",
       "Prepare a comparison of the two economists' front pay periods and replacement earnings assumptions",
-      "Rehearse the present value explanation",
+      "Prepare a plain-language present value explanation",
     ],
     questionsToAsk: [
       "How will you explain a pension loss to a jury that has never seen a plan formula?",
@@ -4017,7 +4017,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     intro:
-      "Trial testimony in a commercial contract dispute asks the economist to show the fact finder the but-for revenue, the incremental costs, the resulting lost margin, and the present value of the future portion, each traceable to the contract, the ledger, or the pre-dispute projections. Demonstratives should show revenue and margin by period, with replaced revenue credited, and a board should pair the discount rate with the risk it reflects. The opposing expert typically differs on but-for revenue, cost treatment, and the discount rate; the direct examination should explain each of those choices from the business's own records before cross.",
+      "Trial testimony in a commercial contract dispute asks the economist to show the fact finder the but-for revenue, the incremental costs, the resulting lost margin, and the present value of the future portion, each traceable to the contract, the ledger, or the pre-dispute projections. Demonstratives should show revenue and margin by period, with replaced revenue credited, and a board should pair the discount rate with the risk it reflects. The opposing expert typically differs on but-for revenue, cost treatment, and the discount rate; the direct examination should explain each of those choices from the business's own records.",
     checklist: [
       "Prepare boards for but-for revenue, incremental costs, and lost margin by period",
       "Prepare a board showing replaced revenue and its credit against the loss",
@@ -4057,7 +4057,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the fact finder accepts liability but not the damages period claimed?",
         answer:
-          "The schedules show the loss by period, so a shorter period can be read directly from them without a new calculation. The economist should say so on direct, because it tells the fact finder that the figure is not all or nothing. The preparation session should confirm the by-period totals are on the boards.",
+          "The schedules show the loss by period, so a shorter period can be read directly from them without a new calculation. The schedules are organized so the fact finder can apply its own findings to each part.",
       },
     ],
     sources: refsToSources(["AICPA_SSVS1", "TREASURY_YIELD", "AAEFE_JLE"]),
@@ -4074,12 +4074,12 @@ export const journeys: JourneyStage[] = [
       "Prepare a plain-language explanation of the standard of value and why it applies",
       "Prepare boards for the normalization adjustments, the rate applied, and the value under each approach",
       "Prepare a reconciliation board showing the gap between the two valuations by input",
-      "Rehearse the explanation of discounts applied or excluded under the standard",
+      "Review the basis for each discount applied or excluded under the standard",
       "Confirm every board figure ties to a report schedule",
     ],
     questionsToAsk: [
       "How will you explain fair value versus fair market value to a fact finder?",
-      "How will you present the normalization adjustments so each looks like a correction rather than an opinion?",
+      "How will you show the record and the market data behind each normalization adjustment?",
       "How much of the gap between the two valuations does the rate explain, and how will you show it?",
       "How will you address a discount the opposing valuation applied and yours excluded?",
     ],
@@ -4104,7 +4104,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist explain normalization adjustments to a fact finder?",
         answer:
-          "As corrections that show what the business earns for an owner, with each one tied to a record: the owner's compensation restated to what an outside manager would be paid, personal expenses removed, related-party rents put at market, and one-time items taken out. Each adjustment appears on the board with its source and its effect on earnings. Presented that way the adjustments read as method rather than opinion.",
+          "As adjustments that show what the business earns for an owner, with each one tied to a record: the owner's compensation restated to what an outside manager would be paid, personal expenses removed, related-party rents put at market, and one-time items taken out. Each adjustment appears on the board with its source and its effect on earnings. Each adjustment is a judgment, and the board shows the record it rests on.",
       },
       {
         question: "How does the economist handle a cross question about the size of the discount for lack of marketability?",
@@ -4121,13 +4121,13 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     intro:
-      "Trial testimony in a divorce or marital dissolution matter is usually before a judge, and the economist's presentation should be organized so the court can adopt findings directly from it: the business value under the framework's date and goodwill treatment, the income available for support with each adjustment shown, the tracing of separate property step by step, and any lifestyle analysis by category. Demonstratives should let the court see each adjustment and its source, and the rebuttal of the opposing expert should be organized by input so the court can rule on each disagreement.",
+      "Trial testimony in a divorce or marital dissolution matter is usually before a judge, and the economist's presentation should be organized line by line so the court can rule on each item: the business value under the framework's date and goodwill treatment, the income available for support with each adjustment shown, the tracing of separate property step by step, and any lifestyle analysis by category. Demonstratives should let the court see each adjustment and its source, and the rebuttal of the opposing expert should be organized by input so the court can rule on each disagreement.",
     checklist: [
       "Prepare a board for the valuation with the date, standard, goodwill treatment, and approaches applied",
       "Prepare the income for support schedule with each adjustment and its ledger source",
       "Prepare the tracing schedule with each step tied to an account statement",
       "Prepare a reconciliation of the two experts' valuations and income figures by input",
-      "Rehearse the explanation of personal versus enterprise goodwill",
+      "Prepare a plain-language explanation of personal versus enterprise goodwill",
     ],
     questionsToAsk: [
       "How will you present the income for support so the court can adopt it with findings?",
@@ -4203,17 +4203,17 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist handle the portion of the loss that rests on estimate?",
         answer:
-          "By labeling it, explaining the basis for the estimate, and showing the proven amount separately so the fact finder can award the proven portion with confidence and decide the estimated portion on its stated basis. Blending the two invites the argument that none of the total is proven.",
+          "By labeling it, explaining the basis for the estimate, and showing the proven amount separately so the fact finder can consider the proven portion and the estimated portion separately. Blending the two invites the argument that none of the total is proven.",
       },
       {
         question: "How does the expert explain tracing to a jury?",
         answer:
-          "By following one diverted payment from the entity's account through each account it passed through to the asset it bought, on a single board with the bank records beside it. Once the jury has seen one path end to end, the summary of all traced funds is credible. The expert states which traced amounts are documented at every step and which rest on an assumption where records were unavailable.",
+          "By following one diverted payment from the entity's account through each account it passed through to the asset it bought, on a single board with the bank records beside it. The summary of all traced funds then follows the same steps. The expert states which traced amounts are documented at every step and which rest on an assumption where records were unavailable.",
       },
       {
         question: "How does the expert address consequential losses on cross?",
         answer:
-          "By separating them from the direct loss and stating the causal basis for each: a penalty incurred because a payment was missed, a loan taken to cover a shortfall, a contract lost because funds were unavailable. Losses the entity would have incurred regardless are excluded and the report says why. The direct loss stands on the bank records whatever the fact finder decides about the consequential items.",
+          "By separating them from the direct loss and stating the causal basis for each: a penalty incurred because a payment was missed, a loan taken to cover a shortfall, a contract lost because funds were unavailable. Losses the entity would have incurred regardless are excluded and the report says why. The direct loss is computed from the bank records and is shown apart from the consequential items.",
       },
     ],
     sources: refsToSources(["ACFE", "FRE_702", "DAUBERT"]),
@@ -4225,7 +4225,7 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-08-27",
     dateModified: "2026-09-02",
     intro:
-      "Trial testimony in a product liability matter presents the loss for a claimant whose circumstances the jury must understand before the numbers make sense: a child whose earning capacity rests on an educational path, a homemaker whose loss is the work in the home, a retiree whose loss is support and services, or a worker with the full set of components. Demonstratives should begin with the claimant's but-for path and then show each component's build-up and present value. The opposing economist typically differs on the attainment assumption, the household services hours, or life expectancy, and the direct examination should present those choices with their evidence before cross.",
+      "Trial testimony in a product liability matter presents the loss for a claimant whose circumstances the jury must understand before the numbers make sense: a child whose earning capacity rests on an educational path, a homemaker whose loss is the work in the home, a retiree whose loss is support and services, or a worker with the full set of components. Demonstratives should begin with the claimant's but-for path and then show each component's build-up and present value. The opposing economist typically differs on the attainment assumption, the household services hours, or life expectancy, and the direct examination should present those choices with their evidence.",
     checklist: [
       "Prepare a board showing the claimant's but-for path and the evidence supporting it",
       "Prepare component boards for earning capacity, household services, benefits, and future care as claimed",
@@ -4234,7 +4234,7 @@ export const journeys: JourneyStage[] = [
       "Prepare a comparison of the two economists' assumptions",
     ],
     questionsToAsk: [
-      "How will you present a child's earning capacity without appearing to speculate?",
+      "How will you show the basis for a child's earning capacity?",
       "How will you make a homemaker's household services concrete for the jury?",
       "What does the total look like under the opposing economist's life expectancy?",
       "Which inputs came from other experts, and how will you say so?",
@@ -4312,7 +4312,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the court accepts neither expert's analysis in full?",
         answer:
-          "The report's sensitivity tables let the court adopt one expert's method with the other's comparables, or exclude a disputed company, and read the result directly. The economist should say on direct that the analysis is built in steps that can be accepted or rejected one at a time, because it tells the court the result is not all or nothing.",
+          "The report's sensitivity tables let the court adopt one expert's method with the other's comparables, or exclude a disputed company, and read the result directly. The schedules are organized so the court can apply its own findings to each part.",
       },
       {
         question: "How is a transfer pricing analysis presented to a jury in a commercial case?",
@@ -4364,7 +4364,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the fact finder accepts only some of the claims or products?",
         answer:
-          "The report's schedules let the fact finder apply the measure to the claims, products, and periods it accepts and read the result directly. The economist should say on direct that the analysis is built claim by claim and product by product, because it tells the fact finder the damages are not all or nothing.",
+          "The report's schedules let the fact finder apply the measure to the claims, products, and periods it accepts and read the result directly. The schedules are organized claim by claim and product by product so the fact finder can apply its own findings to each part.",
       },
       {
         question: "Does the economist testify about enhanced or exemplary damages?",
@@ -4381,12 +4381,12 @@ export const journeys: JourneyStage[] = [
     datePublished: "2026-12-23",
     dateModified: "2026-12-23",
     intro:
-      "At trial the economist has to turn a tangle of claims into one story about customers and time. A chart that follows a few representative accounts from the owner to the defendant explains the case better than a table of totals, provided the accounts chosen are fair examples. The head start can be shown as a line on the same timeline, marking the date by which a competitor working without the information would have caught up. The final step is a short reconciliation that lets the jury or judge see what each claim contributes and that nothing is counted twice. The economist speaks to the amount and assumes liability without arguing for it.",
+      "At trial the economist has to organize the claims by customer and by time. A chart that follows a few representative accounts from the owner to the defendant explains the case better than a table of totals, provided the accounts chosen are fair examples. The head start can be shown as a line on the same timeline, marking the date by which a competitor working without the information would have caught up. The final step is a short reconciliation that lets the jury or judge see what each claim contributes and that nothing is counted twice. The economist speaks to the amount and assumes liability without arguing for it.",
     checklist: [
       "Choose representative accounts with counsel and be ready to say how they were chosen",
       "Show the departure, the launch, the covenant term, and the end of the head start on one timeline",
       "Prepare a verdict-form version of the schedule, claim by claim, with overlaps already removed",
-      "Rehearse the explanation of incremental profit without accounting terms",
+      "Prepare an explanation of incremental profit without accounting terms",
       "Prepare a side-by-side of the two experts' treatment of the disputed accounts",
     ],
     questionsToAsk: [
@@ -4685,7 +4685,7 @@ export const journeys: JourneyStage[] = [
       "Stipulations on daily rates or overhead, if any were reached",
     ],
     pitfalls: [
-      "Opening with the overall overrun, which invites the question of how much was the contractor's fault",
+      "Opening with the overall overrun before separating the contractor's own delays and inefficiencies",
       "Teaching critical path theory through the cost witness",
       "Leaving the tribunal without a figure for the hours if it rejects the claimed baseline",
     ],

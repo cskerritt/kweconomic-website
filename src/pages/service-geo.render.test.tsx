@@ -708,7 +708,7 @@ describe("District of Columbia place name on the geo templates", () => {
       "Expert Services in the District of Columbia",
       "Cities We Serve in the District of Columbia",
       "accepts cases from attorneys across the District of Columbia.",
-      "counsel confirms the disclosure requirements of the forum.",
+      "counsel confirms the disclosure and damages rules of the forum that will examine it.",
       "Case Types We Support in the District of Columbia",
       "Expert Credentials in the District of Columbia",
       // Attributive slots keep the bare name.

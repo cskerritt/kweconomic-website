@@ -11,7 +11,7 @@ import { ORG_NAME } from "@/lib/brand";
 // economist use". Rendered in the hero and reused as the CollectionPage
 // description so the visible and structured-data summaries agree.
 const LEAD =
-  "A forensic economics method is the documented procedure that turns a person's or a business's records into a damages figure: the base earnings or cash flow, the projection period, the growth and discount rates, and the offsets that reduce the loss. Each method page below states what the method answers, the published data it draws on, its limits, and how it has fared when challenged, so counsel on either side can test the figure line by line.";
+  "A forensic economics method is the documented procedure that turns a person's or a business's records into a damages figure: the base earnings or cash flow, the projection period, the growth and discount rates, and the offsets that reduce the loss. Each method page below states what the method answers, the published data it draws on, its limits, and the challenges usually raised, so counsel on either side can test the figure line by line.";
 
 // Sibling editorial hubs, minus this page. The same list sits in each
 // editorial hub so a reader on any index can reach the other five.

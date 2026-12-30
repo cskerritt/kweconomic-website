@@ -153,7 +153,7 @@ async function main() {
     { insightPosts },
     { whitePapers },
     { journeys },
-    { ATTORNEY_STAGES, stageIndexIntro },
+    { ATTORNEY_STAGES, stageIndexIntro, journeyOtherSideNote },
     prose,
     sharedServiceFaqs,
     { federalDistricts },
@@ -632,6 +632,9 @@ async function main() {
       full.push(`#### ${stage.label} for ${name} Cases`);
       p(`URL: ${SITE}/attorneys/${j.stage}/${j.caseTypeSlug}`);
       p(stripLinkMarkers(j.intro));
+      const journeyCase = caseTypes.find((c) => c.slug === j.caseTypeSlug);
+      const otherSide = journeyCase ? journeyOtherSideNote(j.stage, journeyCase) : "";
+      if (otherSide) p(otherSide);
       faqBlock(j.faqs);
     }
   }

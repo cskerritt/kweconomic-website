@@ -10,6 +10,7 @@ import {
   journeyHeading,
   journeyTitle,
   journeyDescription,
+  journeyOtherSideNote,
 } from "@/lib/attorney-stages";
 import PaginateNav from "@/components/PaginateNav";
 import Breadcrumbs from "@/components/Breadcrumbs";
@@ -78,6 +79,7 @@ export default function JourneyStage() {
       return s ? [s] : [];
     })
     .slice(0, 4);
+  const otherSide = journeyOtherSideNote(stage, caseType);
   const stageGuide = guides.find((g) => g.slug === STAGE_GUIDES[stage]);
 
   return (
@@ -90,7 +92,8 @@ export default function JourneyStage() {
       ]} />
       <h1 className="font-serif text-4xl text-navy mb-4">{heading}</h1>
       <AuthorByline slug={j.authorSlug} datePublished={j.datePublished} dateModified={j.dateModified} />
-      <p className="text-lg text-neutral-700 mb-8">{j.intro}</p>
+      <p className={`text-lg text-neutral-700 ${otherSide ? "mb-3" : "mb-8"}`}>{j.intro}</p>
+      {otherSide && <p className="text-neutral-700 mb-8">{otherSide}</p>}
 
       <section id="checklist" className="mb-6">
         <h2 className="font-serif text-2xl text-navy mb-2">Checklist</h2>
