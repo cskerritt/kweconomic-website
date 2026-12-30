@@ -11,7 +11,8 @@ const pages = new Map([
   ["lost-profits-and-commercial-damages", "lost-profits"],
 ]);
 const exportText = readFileSync("public/llms-full.txt", "utf8");
-const revised = "2026-12-25";
+// The shared service material changed on 2026-12-30, after the examples (2026-12-25), so the national page carries the later date.
+const revised = "2026-12-30";
 
 describe("worked examples for counsel", () => {
   for (const service of pillarServices()) {
@@ -74,6 +75,7 @@ describe("worked examples for counsel", () => {
         expect(variantHtml).not.toContain("https://www.nationalacademies.org/read/26919/chapter/10");
       }
       expect(nationalServiceDate({ ...service, dateModified: "2026-12-26" })).toBe("2026-12-26");
+      expect(nationalServiceDate({ ...service, dateModified: "2026-12-24" })).toBe("2026-12-25");
     });
   }
 });

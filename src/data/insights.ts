@@ -44,21 +44,21 @@ export const insightPosts: InsightPost[] = [
     slug: "daubert-vs-frye-expert-testimony-standards",
     sources: refsToSources(["DAUBERT", "FRYE", "FRE_702", "KUMHO_TIRE", "GE_JOINER"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     title: "Daubert vs. Frye: Admissibility Frameworks for Economic Damages Testimony",
     metaTitle: "Daubert vs. Frye: Economic Damages Testimony",
     metaDescription:
-      "Daubert asks if an expert's method is reliable and reliably applied; Frye asks if it is generally accepted. Neither routinely excludes economic testimony.",
+      "Daubert asks if an expert's method is reliable and reliably applied; Frye asks if it is generally accepted. Challenges to economists usually target inputs.",
     excerpt:
-      "Daubert and Frye are the two framework families that govern expert testimony in U.S. courts: Daubert asks whether a method is reliable and reliably applied, and Frye asks whether it is generally accepted in the field. Neither framework routinely excludes forensic economic testimony; challenges target inputs the record does not support.",
+      "Daubert and Frye are the two framework families that govern expert testimony in U.S. courts: Daubert asks whether a method is reliable and reliably applied, and Frye asks whether it is generally accepted in the field. Under either framework, challenges to economic testimony usually target inputs and their support in the record; admissibility is decided case by case.",
     category: "Legal",
     publishedDate: "2025-02-18",
     related: [
       link("Daubert vs. Frye in Federal and State Court", "/guides/federal-vs-state-court-daubert", "Which framework a venue applies and what to ask before the report is final."),
       link("Expert Witness Testimony Guide", "/knowledge/expert-witness-testimony-guide", "The report, the deposition, and the trial presentation for economic testimony."),
-      link("Building a Daubert-Ready Economic Damages Report", "/white-papers/daubert-ready-economic-damages-report", "How each input is stated, sourced, and made testable."),
+      link("Documenting an Economic Damages Report", "/white-papers/documenting-an-economic-damages-report", "How each input is stated, sourced, and made testable."),
     ],
-    content: `Daubert and Frye are the names attorneys use for the two families of expert admissibility framework in U.S. courts. Under Daubert, which federal courts and most state courts follow, the trial judge decides whether an expert's method is reliable and reliably applied to the facts of the case. Under Frye, which a smaller number of states retain, the question is whether the method is generally accepted in the relevant professional community. Which framework applies shapes how an economic damages report is written, how the economist is prepared for deposition, and how an opposing report is challenged. Attorneys are responsible for confirming the governing framework against primary sources.
+    content: `Daubert and Frye are the names attorneys use for the two families of expert admissibility framework in U.S. courts. Under Daubert, which federal courts and most state courts follow, the trial judge decides whether an expert's method is reliable and reliably applied to the facts of the case. Under Frye, which a smaller number of states retain, the question is whether the method is generally accepted in the relevant professional community. Which framework applies determines the questions a court asks about an economic damages report. Attorneys are responsible for confirming the governing framework against primary sources.
 
 ## Two framework families
 
@@ -70,19 +70,19 @@ Under the Daubert framework, the trial judge acts as a gatekeeper with an affirm
 
 ## The general-acceptance framework
 
-The Frye framework asks a narrower question: whether the expert's method is generally accepted in the relevant community. Courts applying it do not separately evaluate testability, peer review, or error rates. The framework is sometimes described as more conservative toward novel methods and more permissive toward established ones, and for forensic economics the practical difference is small, because the discipline's core methods are established under either test.
+The Frye framework asks a narrower question: whether the expert's method is generally accepted in the relevant community. Courts applying it do not separately evaluate testability, peer review, or error rates. The framework is sometimes described as more conservative toward novel methods and more permissive toward established ones, and for forensic economics the question under either test usually turns on the inputs.
 
-## Why the discipline itself is rarely excluded
+## Where challenges are usually directed
 
 What those methods are matters for the analysis. Projection of earnings from documented history with published wage growth, [[/methods/worklife-expectancy|worklife expectancy]] from published tables, replacement cost valuation of household services from time-use and occupational wage data, personal consumption deductions from household expenditure data, and [[/methods/present-value-and-discounting|discounting at low-risk yields]] are taught in the field's literature, published in its journals, and applied by economists on both sides of the bar. Challenges to economic testimony therefore seldom argue that the discipline is unreliable. They argue that the economist's inputs are unsupported by the record or that the method was not reliably applied to the facts.
 
 ## The recurring grounds for challenge
 
-The recurring grounds are familiar. An earnings base that departs from the tax returns without explanation. A growth rate drawn from one period and a discount rate from another. A worklife horizon that assumes work to an age no table supports, or a retirement age with no basis in the record. Post-event earnings that ignore a documented return to work, or that adopt a capacity opinion no vocational or medical evidence supports. A death claim without a personal consumption deduction. A lost profits projection for a business with no operating history and no comparable. Courts have held that an opinion connected to the data only by the expert's assertion may be excluded, and each of these gaps is an example.
+The recurring grounds are familiar. An earnings base that departs from the tax returns without explanation. A growth rate drawn from one period and a discount rate from another. A worklife horizon that assumes work to an age no table supports, or a retirement age with no basis in the record. Post-event earnings that ignore a documented return to work, or that adopt a capacity opinion no vocational or medical evidence supports. A mitigation wage no vocational evidence supports. A discount rate above the yields the report cites. A worklife shortened without a basis in the record. A death claim that omits a personal consumption deduction where the governing measure calls for one. A lost profits projection for a business with no operating history and no comparable. Courts have held that an opinion connected to the data only by the expert's assertion may be excluded, and each of these gaps is an example.
 
-## The report is the defense
+## What the report shows
 
-The defense to those challenges is the report itself. A report that states every input, identifies its source, uses published series and tables the other side can check, shows the sensitivity of the result to the contested assumptions, and stays within the economist's field is positioned to be examined on the merits rather than excluded at the threshold. The [[/knowledge/expert-witness-testimony-guide|expert witness testimony guide]] describes how the report, the deposition, and the trial presentation fit together, and the [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] describes how the same gaps are found in an opposing report.
+A report that states every input, identifies its source, uses published series and tables the other side can check, shows the sensitivity of the result to the contested assumptions, and stays within the economist's field lets the court examine those questions on the record; the court decides admissibility. The [[/knowledge/expert-witness-testimony-guide|expert witness testimony guide]] describes how the report, the deposition, and the trial presentation fit together, and the [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] describes how the same gaps are found in an opposing report.
 
 ## Hybrid and codified state rules
 
@@ -92,7 +92,7 @@ Practitioners should be aware that several states apply modified or hybrid versi
     slug: "components-of-an-economic-damages-report",
     sources: refsToSources(["BLS_CPS", "BLS_ECEC", "BLS_ATUS", "BLS_CEX", "SKOOG_CIECKA_KRUEGER_2011", "TREASURY_YIELD", "NAFE_ETHICS"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     title: "Components of an Economic Damages Report",
     metaDescription:
       "A damages report's components in order: records and assumptions, earnings base, horizon, benefits, offsets, household services, present value, and sensitivity.",
@@ -125,7 +125,7 @@ The fourth component is [[/methods/fringe-benefits-valuation|fringe benefits]]. 
 
 ## Post-event earnings and offsets
 
-The fifth component is the post-event stream and the offsets. The report projects post-event earnings and benefits on the same basis as the but-for stream, using pay records where the person has returned to work and the vocational and medical evidence where the person has not, and nets the two streams year by year. In a death claim the report applies a personal consumption deduction from household expenditure data for a household of the same size and income and states the percentage. Collateral payments are shown separately so counsel can apply the venue's rule. The [[/methods/mitigation-and-offsets|mitigation and offsets]] page describes each deduction.
+The fifth component is the post-event stream and the offsets. The report projects post-event earnings and benefits on the same basis as the but-for stream, using pay records where the person has returned to work and the vocational and medical evidence where the person has not, and nets the two streams year by year. In a death claim the report applies a personal consumption deduction where the governing measure calls for one, from household expenditure data for a household of the same size and income, and states the percentage. Collateral payments are shown separately so counsel can apply the venue's rule. The [[/methods/mitigation-and-offsets|mitigation and offsets]] page describes each deduction.
 
 ## Household services
 
@@ -137,7 +137,7 @@ The seventh component is present value. The report states the discount rate, the
 
 ## Summary and sensitivity analysis
 
-The last component is the summary and the sensitivity analysis. The summary shows past loss, future loss, and the total by category. The sensitivity analysis shows how the total changes under the alternatives most likely to be contested, usually the growth rate, the discount rate, the worklife horizon, the post-event earnings, and the consumption percentage. A report that presents its sensitivity is harder to attack, because the economist has already shown what a different input does to the number.
+The last component is the summary and the sensitivity analysis. The summary shows past loss, future loss, and the total by category. The sensitivity analysis shows how the total changes under the alternatives most likely to be contested, usually the growth rate, the discount rate, the worklife horizon, the post-event earnings, and the consumption percentage. A report that presents its sensitivity lets the reader see what a different input does to the number.
 
 ## Where the disputes actually are
 
@@ -147,7 +147,7 @@ Most disputes between opposing economists come down to a few of these inputs, no
     slug: "what-a-w-2-adds-to-a-lost-earnings-claim",
     sources: refsToSources(["BLS_CPS", "BLS_ECEC"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-07",
+    dateModified: "2026-12-30",
     title: "What a W-2 Adds to a Lost Earnings Claim",
     metaDescription:
       "A W-2 fixes an employee's gross wages, retirement deferrals, and health coverage cost for one year; the economist uses it to set and check the earnings base.",
@@ -160,7 +160,7 @@ Most disputes between opposing economists come down to a few of these inputs, no
       link("Fringe Benefits Valuation", "/methods/fringe-benefits-valuation", "Valuing the employer contributions a W-2 only hints at."),
       link("Lost Earnings and Earning Capacity Analysis", "/services/lost-earnings-and-earning-capacity", "The analysis the W-2 feeds."),
     ],
-    content: `A W-2 is the annual wage and tax statement an employer issues to each employee and files with the government, and in a [[/services/lost-earnings-and-earning-capacity|lost earnings claim]] it is the first record the economist reads. It fixes, for one calendar year, what the employer paid the person in wages, what was withheld, what the person deferred into a retirement plan, and, in several of its boxes, what the employer contributed toward benefits. A run of W-2s across the years before an injury or a termination is the backbone of the earnings base, and the boxes beyond the wage figure are where the form earns its place.
+    content: `A W-2 is the annual wage and tax statement an employer issues to each employee and files with the government, and in a [[/services/lost-earnings-and-earning-capacity|lost earnings claim]] it is the first record the economist reads. It fixes, for one calendar year, what the employer paid the person in wages, what was withheld, what the person deferred into a retirement plan, and, in several of its boxes, what the employer contributed toward benefits. A run of W-2s across the years before an injury or a termination is the backbone of the earnings base, and the boxes beyond the wage figure carry information the wage alone does not.
 
 ## The wage figure is three figures
 
@@ -172,7 +172,7 @@ The coded entries at the foot of the form report elective deferrals into a retir
 
 ## The health coverage box hints at a benefit the form does not value
 
-Many employers report the total cost of employer-sponsored health coverage on the form, and the figure combines the employer's share and the employee's share. It confirms that the person had coverage and roughly what the plan cost, which is enough to know that a benefit loss exists, but not enough to value it, because the loss is the employer's share alone. The pay stubs or the benefits statement separate the two, and the economist uses the form's figure to check that the separated figures add up rather than as the value itself.
+Many employers report the total cost of employer-sponsored health coverage on the form, and the figure combines the employer's share and the employee's share. It confirms that the person had coverage and roughly what the plan cost, which is enough to know that a benefit loss exists, but not enough to value it, because the usual measure is the employer's share. The pay stubs or the benefits statement separate the two, and the economist uses the form's figure to check that the separated figures add up rather than as the value itself.
 
 ## Several years of forms make a history
 
@@ -188,13 +188,13 @@ Opposing economists rarely disagree about what a W-2 says; they disagree about w
 
 ## What to produce with it
 
-The forms are most useful with their companions: the year-end pay stub for each year, which shows the hours, the rate, the employer's premium share, and the retirement match; the retirement plan statement; the benefits statement or summary plan description; and the tax returns, which carry the self-employment and investment income the form omits. Producing the set together lets the economist build the earnings base in one pass and reconcile every figure, and it removes the most common reason a damages report is revised after deposition, which is a record that arrived late. The [[/guides/how-lost-earnings-are-calculated|lost earnings guide]] shows where each record enters the schedules.`,
+The forms are most useful with their companions: the year-end pay stub for each year, which shows the hours, the rate, the employer's premium share, and the retirement match; the retirement plan statement; the benefits statement or summary plan description; and the tax returns, which carry the self-employment and investment income the form omits. Producing the set together lets the economist build the earnings base in one pass and reconcile every figure, and it removes a frequent reason a damages report is revised after deposition, which is a record that arrived late. The [[/guides/how-lost-earnings-are-calculated|lost earnings guide]] shows where each record enters the schedules.`,
   },
   {
     slug: "what-tax-returns-add-to-a-lost-earnings-claim",
     sources: refsToSources(["BLS_CPS", "BLS_ECI"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-14",
+    dateModified: "2026-12-30",
     title: "What Tax Returns Add to a Lost Earnings Claim",
     metaDescription:
       "A tax return shows every income source in a year, the self-employment income no wage form reports, and the other earners; here is how the economist reads it.",
@@ -219,7 +219,7 @@ For a person who owned a business, the return is not one record among several bu
 
 ## Several years of returns make a history
 
-One return is a snapshot and a run of them is a history. Read together, the labor income lines show the growth of the person's own earnings, which the economist compares with the published growth of wages for the occupation to see whether the person tracked the market, outpaced it, or fell behind. They show whether a business was growing, stable, or declining before the event, which is the single most contested question in a self-employed claim, because the projection carries the trend forward and a defense report will argue the trend was already turning. They show the years a business had losses and the years it had none, and they show a change in filing status, a move, or a new dependent, each of which dates a change in the household the projection has to reflect. The [[/methods/wage-growth-and-earnings-projection|earnings projection]] rests on this history.
+One return is a snapshot and a run of them is a history. Read together, the labor income lines show the growth of the person's own earnings, which the economist compares with the published growth of wages for the occupation to see whether the person tracked the market, outpaced it, or fell behind. They show whether a business was growing, stable, or declining before the event, which is often contested, because the projection carries the trend forward. They show the years a business had losses and the years it had none, and they show a change in filing status, a move, or a new dependent, each of which dates a change in the household the projection has to reflect. The [[/methods/wage-growth-and-earnings-projection|earnings projection]] rests on this history.
 
 ## Income of the spouse and the household
 
@@ -231,7 +231,7 @@ The return reports what was taxable, not what was earned. Retirement deferrals, 
 
 ## Where the disputes start
 
-Opposing economists rarely disagree about what the returns say; they disagree about which years to use and what to do with a trend. A report built on the best year of a run overstates the base, and one built on the worst year understates it, so a representative run of years is the usual answer and the choice of years is the usual argument. A self-employed claim divides on whether the business trend was rising or falling on the date of the event and on how much of the net profit was the owner's labor. A report that reads the returns selectively, ignores a loss year, or treats the whole net profit as lost earnings is exposed on each point, and the [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] describes how the choice is tested.
+Opposing economists rarely disagree about what the returns say; they disagree about which years to use and what to do with a trend. A report built on the best year of a run overstates the base, and one built on the worst year understates it, so a representative run of years is the usual answer and the choice of years is the usual argument. A self-employed claim divides on whether the business trend was rising or falling on the date of the event and on how much of the net profit was the owner's labor. A report that reads the returns selectively, ignores a loss year, or treats the whole net profit as lost earnings can be tested on each of those points, and the [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] describes how the choice is tested.
 
 ## What to produce with it
 
@@ -241,7 +241,7 @@ Complete returns with every schedule, for several years before the event and for
     slug: "what-pay-stubs-add-to-a-lost-earnings-claim",
     sources: refsToSources(["BLS_CPS", "BLS_ECEC", "BLS_ECI"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-21",
+    dateModified: "2026-12-30",
     title: "What Pay Stubs Add to a Lost Earnings Claim",
     metaDescription:
       "A pay stub shows the hourly rate, the hours, the overtime, and the deductions that a year-end wage form averages away; here is how the economist reads one.",
@@ -274,7 +274,7 @@ Every stub carries year-to-date totals beside the current-period figures, and th
 
 ## Several stubs make a pattern
 
-One stub is a snapshot and a run of them is a pattern. Read across a year or more, the stubs show whether the hours were stable or volatile, whether overtime clustered in a season, whether a bonus recurred, and whether the rate stepped up on a schedule the employer's pay scale would predict. The pattern is what lets the economist choose a representative base rather than the best or the worst period, and it is what a defense economist will examine when arguing the base was built on an unusual stretch. A run that reconciles to the year-end wage form, period by period, is the strongest foundation an earnings base can have.
+One stub is a snapshot and a run of them is a pattern. Read across a year or more, the stubs show whether the hours were stable or volatile, whether overtime clustered in a season, whether a bonus recurred, and whether the rate stepped up on a schedule the employer's pay scale would predict. The pattern is what lets the economist choose a representative base rather than the best or the worst period, and it is what either side's economist examines when the base period is disputed. A run that reconciles to the year-end wage form, period by period, is the strongest foundation an earnings base can have.
 
 ## What the stub cannot tell you
 
@@ -282,17 +282,17 @@ The stub reports what the employee was paid and what was deducted from it, not w
 
 ## Where the disputes start
 
-The disputes concern which periods to average, how much overtime to carry forward, and whether a raise shown on the stubs would have continued. A base built from the highest-overtime quarter overstates, and one built from a period of reduced hours understates, so the choice of periods is the argument, and the stubs are the evidence both sides read. Overtime that the employer has since eliminated, or that depended on a project that ended, is the defense's usual target, and a report that carries it forward without addressing the employer's own records is exposed. The [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] describes how the choice of periods is tested.
+The disputes concern which periods to average, how much overtime to carry forward, and whether a raise shown on the stubs would have continued. A base built from the highest-overtime quarter overstates, and one built from a period of reduced hours understates, so the choice of periods is the argument, and the stubs are the evidence both sides read. Overtime that the employer has since eliminated, or that depended on a project that ended, is a frequent point of dispute, and a report that carries it forward should address the employer's own records. The [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] describes how the choice of periods is tested.
 
 ## What to produce with it
 
-Every stub for at least a year before the event, and every stub since, is the request, together with the wage forms they reconcile to, the employer's pay scale or the collective bargaining agreement that sets the rates, and the plan documents behind the deductions. Producing the run complete, rather than a sample, lets the economist build the rate and the sustainable hours from the whole pattern, date the raises, value the benefits from the elections the deductions show, and reconcile the base to the year-end form, which is what keeps the number from moving when the missing periods surface at deposition.`,
+Every stub for at least a year before the event, and every stub since, is the request, together with the wage forms they reconcile to, the employer's pay scale or the collective bargaining agreement that sets the rates, and the plan documents behind the deductions. Producing the run complete, rather than a sample, lets the economist build the rate and the sustainable hours from the whole pattern, date the raises, value the benefits from the elections the deductions show, and reconcile the base to the year-end form, so the base does not rest on a sample.`,
   },
   {
     slug: "what-union-contracts-add-to-a-lost-earnings-claim",
     sources: refsToSources(["BLS_CPS", "BLS_ECEC", "BLS_ECI"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-28",
+    dateModified: "2026-12-30",
     title: "What Union Contracts Add to a Lost Earnings Claim",
     metaTitle: "What a Union Contract Adds to a Wage Claim",
     metaDescription:
@@ -305,6 +305,7 @@ Every stub for at least a year before the event, and every stub since, is the re
       link("Fringe Benefits in a Lost Earnings Claim", "/guides/fringe-benefits-in-a-lost-earnings-claim", "Pricing the fund contributions the contract sets."),
       link("Wage Growth and Earnings Projection", "/methods/wage-growth-and-earnings-projection", "Projecting from a scale instead of a guess."),
       link("Lost Earnings and Earning Capacity Analysis", "/services/lost-earnings-and-earning-capacity", "The analysis the contract feeds."),
+      { title: "Workers' Compensation in Illinois", href: "/case-types/workers-compensation/illinois" },
     ],
     content: `A collective bargaining agreement is the contract between an employer and the union that represents its workers, and for a member of that unit it is the record that states in advance most of what a [[/services/lost-earnings-and-earning-capacity|lost earnings claim]] would otherwise have to estimate. The wage forms and the pay stubs show what the person was paid; the agreement shows what the person was entitled to be paid, this year and in each year of its term, at each step of the classification, for each hour of overtime and each shift outside the day, and it shows what the employer was obliged to contribute on the person's behalf to the health, pension, and annuity funds. Read with the person's classification, seniority date, and hours, it turns the projection from an inference about raises into a reading of a schedule.
 
@@ -330,7 +331,7 @@ Many union pension plans are multi-employer defined benefit plans in which the b
 
 ## The term and the successor agreement
 
-An agreement runs for a stated term, and the scale it fixes ends with it. The projection therefore has two regions: the contract years, where the raises are read, and the years beyond, where they are projected. Where a successor agreement has been signed by the time of the report, its scale extends the first region and the economist uses it; where negotiations are open, the report says so and projects from the negotiated history. An expired agreement whose terms continue in force by practice or by law is treated as the last known scale, and the report explains the assumption. In a [[/case-types/workers-compensation/illinois|Illinois workers' compensation matter]], as in any venue, the years the contract actually governs are the ones least open to dispute.
+An agreement runs for a stated term, and the scale it fixes ends with it. The projection therefore has two regions: the contract years, where the raises are read, and the years beyond, where they are projected. Where a successor agreement has been signed by the time of the report, its scale extends the first region and the economist uses it; where negotiations are open, the report says so and projects from the negotiated history. An expired agreement whose terms continue in force by practice or by law is treated as the last known scale, and the report explains the assumption. The years the contract actually governs are the ones least open to dispute.
 
 ## What the contract cannot tell you
 
@@ -348,7 +349,7 @@ The current agreement and every prior agreement covering the person's years in t
     slug: "what-benefit-summaries-add-to-a-lost-earnings-claim",
     sources: refsToSources(["BLS_ECEC","BLS_ECI","BLS_CPS"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     title: "What Benefit Summaries Add to a Lost Earnings Claim",
     metaTitle: "What Benefit Summaries Add to a Wage Claim",
     metaDescription:
@@ -361,12 +362,13 @@ The current agreement and every prior agreement covering the person's years in t
       link("Fringe Benefits in a Lost Earnings Claim", "/guides/fringe-benefits-in-a-lost-earnings-claim", "Why the employer's cost is the usual measure and how each benefit is priced."),
       link("Fringe Benefits Valuation", "/methods/fringe-benefits-valuation", "The method the summaries feed."),
       link("Lost Earnings and Earning Capacity Analysis", "/services/lost-earnings-and-earning-capacity", "The analysis the benefit component belongs to."),
+      { title: "Wrongful Termination in Pennsylvania", href: "/case-types/wrongful-termination/pennsylvania" },
     ],
     content: `A benefits summary is the document an employer gives its employees to describe the package that comes with the job: the health, dental, and vision plans and what the employee pays toward each, the retirement plan and how the employer contributes to it, the life and disability insurance, and the paid time off. Behind it sit the summary plan descriptions the law requires for each plan and the annual statements each plan sends its participants. Together they are the records that turn the fringe benefit component of a [[/services/lost-earnings-and-earning-capacity|lost earnings claim]] from an estimate drawn from national averages into a figure built from what this person actually had and what this employer actually paid for it.
 
 ## The health plan and the premium the employer paid
 
-The largest single benefit in most packages is health coverage, and its value to the claim is the employer's cost of providing it, not the coverage's worth to the person or the premium the person would pay to replace it. The benefits summary states the plan tiers offered and the employee contribution for each; the open enrollment materials or the payroll deduction history show which tier the person elected; and the employer's premium rate sheet or the plan's annual statement shows the total premium for that tier. The employer's share is the difference, and it is the number the [[/methods/fringe-benefits-valuation|fringe benefits valuation]] carries forward. A person who elected family coverage and a person who waived coverage because a spouse's plan covered them have very different benefit losses on the same job, and only the elections show which one applies.
+The largest single benefit in most packages is health coverage, and its value to the claim is usually measured by the employer's cost of providing it; whether replacement cost applies instead is a question of the venue's law. The benefits summary states the plan tiers offered and the employee contribution for each; the open enrollment materials or the payroll deduction history show which tier the person elected; and the employer's premium rate sheet or the plan's annual statement shows the total premium for that tier. The employer's share is the difference, and it is the number the [[/methods/fringe-benefits-valuation|fringe benefits valuation]] carries forward. A person who elected family coverage and a person who waived coverage because a spouse's plan covered them have very different benefit losses on the same job, and only the elections show which one applies.
 
 ## The retirement plan formula and the vesting schedule
 
@@ -394,7 +396,7 @@ The benefits summary is a description written for employees, not a plan document
 
 ## Where the disputes start
 
-The disputes are about the measure and the take-up. Whether the employer's cost or the person's replacement cost is the right measure is a question the venue's law and the [[/guides/fringe-benefits-in-a-lost-earnings-claim|fringe benefits guide]] address; whether the person had the coverage the report values is a question the elections and statements answer. A report that applies the national average benefit share to a person whose own documents show a richer or leaner package has substituted an estimate for evidence, and a report that values a benefit the person waived has valued something that was never lost. In a [[/case-types/wrongful-termination/pennsylvania|Pennsylvania wrongful termination matter]], as anywhere, both errors are visible once the plan documents are produced.
+The disputes are about the measure and the take-up. Whether the employer's cost or the person's replacement cost is the right measure is a question the venue's law and the [[/guides/fringe-benefits-in-a-lost-earnings-claim|fringe benefits guide]] address; whether the person had the coverage the report values is a question the elections and statements answer. A report that applies the national average benefit share to a person whose own documents show a richer or leaner package has substituted an estimate for evidence, and a report that values a benefit the person waived has valued something that was never lost. Both errors are visible once the plan documents are produced.
 
 ## What to produce with it
 
@@ -536,7 +538,7 @@ Every license and covenant not to sue for the patents, secrets, marks, or works 
     slug: "what-business-tax-returns-add-to-a-lost-profits-claim",
     sources: refsToSources(["AICPA_SSVS1","NACVA_STANDARDS","ACFE"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-10-12",
+    dateModified: "2026-12-30",
     title: "What Business Tax Returns Add to a Lost Profits Claim",
     metaTitle: "Business Tax Returns in a Lost Profits Claim",
     metaDescription:
@@ -549,8 +551,9 @@ Every license and covenant not to sue for the patents, secrets, marks, or works 
       link("Lost Profits for a New Business", "/guides/lost-profits-for-a-new-business", "What the projection rests on when the returns are few."),
       link("Lost Profits But-For Analysis", "/methods/lost-profits-but-for-analysis", "The projection the returns anchor and test."),
       link("Lost Profits and Commercial Damages", "/services/lost-profits-and-commercial-damages", "The analysis the returns feed."),
+      { title: "Commercial Contract Dispute in Texas", href: "/case-types/commercial-contract-dispute/texas" },
     ],
-    content: `A business tax return is the annual statement of a company's revenue, costs, and income as the company reported them to the taxing authority, signed under penalty by an officer or the owner and prepared, in most cases, by an outside accountant. In a [[/services/lost-profits-and-commercial-damages|lost profits claim]] it is the record the economist reads first, before the internal financial statements and long before any projection, because it is the one account of the business that was not prepared for the litigation and that the business had every reason to keep conservative. What the return shows, what it hides by design, and how it reconciles to the books are the questions this post takes in order.
+    content: `A business tax return is the annual statement of a company's revenue, costs, and income as the company reported them to the taxing authority, signed under penalty by an officer or the owner and prepared, in most cases, by an outside accountant. In a [[/services/lost-profits-and-commercial-damages|lost profits claim]] it is the record the economist reads first, before the internal financial statements and long before any projection, because it is an account of the business that was not prepared for the litigation. What the return shows, what it hides by design, and how it reconciles to the books are the questions this post takes in order.
 
 ## The return the entity files and the one the owner files
 
@@ -574,15 +577,15 @@ A corporate or partnership return carries a balance sheet at the beginning and e
 
 ## Several years of returns make the trend
 
-One return is a snapshot; a run of returns is the history the projection is built on. Read together, the revenue lines show whether the business was growing, flat, or declining before the event, and at what rate; the expense lines show whether margins were stable; and the balance sheets show whether the business was investing in growth or drawing itself down. The trend is the single most contested fact in a lost profits claim, because the plaintiff's projection carries it forward and the defendant's economist will argue it had already turned, and the returns are the record both sides reach for first. For a business with only a year or two of returns, the history is too short to carry a projection on its own, and the [[/guides/lost-profits-for-a-new-business|new business guide]] describes what has to replace it.
+One return is a snapshot; a run of returns is the history the projection is built on. Read together, the revenue lines show whether the business was growing, flat, or declining before the event, and at what rate; the expense lines show whether margins were stable; and the balance sheets show whether the business was investing in growth or drawing itself down. The trend is often contested, because the projection carries it forward, and the returns are the record both sides reach for first. For a business with only a year or two of returns, the history is too short to carry a projection on its own, and the [[/guides/lost-profits-for-a-new-business|new business guide]] describes what has to replace it.
 
 ## What the returns cannot tell you
 
-A return is annual, so it cannot show the month the loss began or the seasonal pattern the loss interrupted; the monthly financial statements and the sales ledger show those. It reports the business as a whole, so it cannot isolate the product line, the location, or the customer the dispute concerns, and a claim about one part of a business needs the internal records that break the whole into parts. It reports what was taxable, not what was earned, so revenue that was not reported is not on it and a claim that argues the business earned more than it reported has a problem no projection can solve. It says nothing about the market, the competitors, or the capacity constraints that bound the but-for projection, and nothing about causation. And it was prepared to minimize tax within the law, so every judgment in it leans toward lower income, which is why the economist normalizes rather than adopts it.
+A return is annual, so it cannot show the month the loss began or the seasonal pattern the loss interrupted; the monthly financial statements and the sales ledger show those. It reports the business as a whole, so it cannot isolate the product line, the location, or the customer the dispute concerns, and a claim about one part of a business needs the internal records that break the whole into parts. It reports what was taxable, not what was earned, so revenue that was not reported is not on it and a claim that argues the business earned more than it reported has a problem no projection can solve. It says nothing about the market, the competitors, or the capacity constraints that bound the but-for projection, and nothing about causation. And it was prepared to minimize tax within the law, so its judgments may lean toward lower income, which is why the economist normalizes rather than adopts it.
 
 ## Where the disputes start
 
-The disputes begin with the base year and the trend, as they do with every historical record, and continue with the normalization adjustments: whether the owner's salary should be restated, whether the related-party rent was at market, and whether the personal expenses were really personal. They continue with the accounting method at the edges of the loss period and with the treatment of depreciation. A report that extends the tax income without normalizing it, or that normalizes in one direction only, is exposed on each point, and the [[/compare/economist-vs-forensic-accountant-on-lost-profits|economist versus forensic accountant on lost profits]] comparison explains why the reconstruction of the returns and the projection built on them are often divided between two experts. In a [[/case-types/commercial-contract-dispute/texas|commercial contract dispute venued in Texas]], as anywhere, the returns are also the record the [[/services/business-valuation|valuation]] of the business rests on where the claim is for its lost value rather than its lost profits, and the same normalization serves both.
+The disputes begin with the base year and the trend, as they do with every historical record, and continue with the normalization adjustments: whether the owner's salary should be restated, whether the related-party rent was at market, and whether the personal expenses were really personal. They continue with the accounting method at the edges of the loss period and with the treatment of depreciation. A report that extends the tax income without normalizing it, or that normalizes in one direction only, can be tested on that point, and the [[/compare/economist-vs-forensic-accountant-on-lost-profits|economist versus forensic accountant on lost profits]] comparison explains why the reconstruction of the returns and the projection built on them are often divided between two experts. The returns are also the record the [[/services/business-valuation|valuation]] of the business rests on where the claim is for its lost value rather than its lost profits, and the same normalization serves both.
 
 ## What to produce with it
 
@@ -595,7 +598,7 @@ The entity's complete returns with every schedule, statement, and attachment for
     slug: "what-general-ledgers-add-to-a-lost-profits-claim",
     sources: refsToSources(["AICPA_SSVS1","NACVA_STANDARDS","ACFE"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-30",
     title: "What the General Ledger Adds to a Lost Profits Claim",
     metaTitle: "General Ledgers in a Lost Profits Claim",
     metaDescription:
@@ -608,6 +611,7 @@ The entity's complete returns with every schedule, statement, and attachment for
       link("Lost Profits for a New Business", "/guides/lost-profits-for-a-new-business", "What replaces the history when the ledger is short."),
       link("Lost Profits But-For Analysis", "/methods/lost-profits-but-for-analysis", "The projection the ledger's detail anchors."),
       link("Lost Profits and Commercial Damages", "/services/lost-profits-and-commercial-damages", "The analysis the ledger feeds."),
+      { title: "Commercial Contract Dispute in Florida", href: "/case-types/commercial-contract-dispute/florida" },
     ],
     content: `A general ledger is the complete record of a company's transactions, each one posted to an account on a date in an amount, with the balance of every account carried forward through the period. The financial statements summarize it, the tax returns restate it for the taxing authority, and the [[/insights/what-business-tax-returns-add-to-a-lost-profits-claim|business tax returns post]] explains what the return adds; the ledger is what both were built from. In a [[/services/lost-profits-and-commercial-damages|lost profits claim]] it is the record the economist uses to test the annual figures, to date the loss, to isolate the product, location, or customer the dispute concerns, and to see which entries were made in the ordinary course and which were made afterward. It is the most detailed financial record a business keeps and the one most often produced last.
 
@@ -641,7 +645,7 @@ The ledger records what was posted, not what happened. Revenue that was never in
 
 ## Where the disputes start
 
-The disputes begin with the date the loss began and the trend before it, which the monthly series from the ledger fixes more precisely than the annual records and which each side's economist will read differently. They continue with the variable cost share, with the normalization of the owner's transactions, and with the journal entries made after the event, where the question is whether a change was a correction or a revision. In a [[/case-types/commercial-contract-dispute/florida|commercial contract dispute venued in Florida]], or anywhere, a report that adopts the ledger's figures without reading the journal entries, or that builds a monthly series without reconciling it to the annual returns, is exposed on the first schedule, and the [[/compare/economist-vs-forensic-accountant-on-lost-profits|economist versus forensic accountant on lost profits]] comparison explains why the reconstruction of the ledger and the projection built on it are often divided between two experts.
+The disputes begin with the date the loss began and the trend before it, which the monthly series from the ledger fixes more precisely than the annual records and which each side's economist will read differently. They continue with the variable cost share, with the normalization of the owner's transactions, and with the journal entries made after the event, where the question is whether a change was a correction or a revision. A report that adopts the ledger's figures without reading the journal entries, or that builds a monthly series without reconciling it to the annual returns, can be tested on that point, and the [[/compare/economist-vs-forensic-accountant-on-lost-profits|economist versus forensic accountant on lost profits]] comparison explains why the reconstruction of the ledger and the projection built on it are often divided between two experts.
 
 ## What to produce with it
 
@@ -655,7 +659,7 @@ The complete general ledger for several years before the event and every period 
     slug: "what-bank-statements-add-to-a-damages-claim",
     sources: refsToSources(["ACFE","AICPA_SSVS1","BLS_CPS"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-10-26",
+    dateModified: "2026-12-30",
     title: "What Bank Statements Add to an Economic Damages Claim",
     metaTitle: "Bank Statements in a Damages Claim",
     metaDescription:
@@ -668,6 +672,7 @@ The complete general ledger for several years before the event and every period 
       link("Tracing Commingled Funds", "/guides/tracing-commingled-funds", "The engagement in which the statements are the whole record."),
       link("Economic Damages for a Self-Employed Plaintiff", "/guides/economic-damages-for-a-self-employed-plaintiff", "The earnings claim the statements most often have to carry."),
       link("Fraud and Asset Tracing", "/services/fraud-and-asset-tracing", "The analysis built on the statements."),
+      { title: "Fraud and Embezzlement in New York", href: "/case-types/fraud-and-embezzlement/new-york" },
     ],
     content: `A bank statement records every transaction that touched an account in a period: deposits, with their source where the bank captures it; withdrawals and payments, with the payee; transfers between accounts; and the balance after each. It is prepared by the bank, not by the account holder, and it cannot be revised after the fact by the person whose conduct is in question. That is what makes it the record an economist reaches for when the other records disagree or are missing. The wage forms report what an employer chose to report, the returns what a preparer chose to file, and the [[/insights/what-general-ledgers-add-to-a-lost-profits-claim|general ledger]] what the bookkeeper chose to post; the statement shows what arrived and what left. In a [[/services/lost-earnings-and-earning-capacity|lost earnings]] claim, a [[/services/lost-profits-and-commercial-damages|lost profits]] claim, a tracing engagement, or a divorce, the statements are where every other figure is tested.
 
@@ -689,7 +694,7 @@ In a [[/services/fraud-and-asset-tracing|fraud or asset tracing]] engagement the
 
 ## Spending, lifestyle, and income determination in a divorce
 
-In a divorce, the payment side of the statements answers a question the income side cannot. A spouse whose stated income does not cover the household's documented spending has income the statements show was spent, whether or not the return reports it, and the economist builds the spending series from the payments to measure the income the lifestyle implies. The [[/guides/income-determination-in-divorce|income determination guide]] explains the analysis and its limits; the statements are its principal record, together with the credit card statements that carry the spending the bank account paid in one line. The same payment series separates the household's ordinary spending from the business expenses the owner paid personally, from the transfers to accounts the other spouse did not know about, and from the payments made to third parties in the period before the filing, which are the beginning of a dissipation claim.
+In a divorce, the payment side of the statements answers a question the income side cannot. Where a spouse's stated income does not cover the household's documented spending, the difference was funded from somewhere, whether other income, savings, borrowing, or gifts, and the economist builds the spending series to measure it and identify the source. The [[/guides/income-determination-in-divorce|income determination guide]] explains the analysis and its limits; the statements are its principal record, together with the credit card statements that carry the spending the bank account paid in one line. The same payment series separates the household's ordinary spending from the business expenses the owner paid personally, and from transfers to other accounts and payments to third parties before the filing, which counsel may examine for a dissipation claim.
 
 ## What the statements cannot tell you
 
@@ -697,7 +702,7 @@ The statements record money that passed through the account and nothing else. Ca
 
 ## Where the disputes start
 
-The disputes begin with the classification of the deposits, since the side that wants a larger earnings base will read ambiguous deposits as income and the side that wants a smaller one will read them as transfers, and the report that states its rule for each type and applies it consistently is the one that holds. They continue with the accounts not produced, with the cash that left the chain, and with the period covered, because a series that begins after the event cannot show the trend before it. In a [[/case-types/fraud-and-embezzlement/new-york|fraud and embezzlement matter venued in New York]], or anywhere, a tracing that bridges a missing statement with an assumption, or an earnings base that counts every deposit without excluding the transfers, is exposed on the first schedule, and the [[/compare/forensic-economist-vs-forensic-accountant|economist versus forensic accountant]] comparison explains why the reconstruction of the accounts and the damages built on them are often divided between two experts.
+The disputes begin with the classification of the deposits, since the side that wants a larger earnings base will read ambiguous deposits as income and the side that wants a smaller one will read them as transfers, and the report that states its rule for each type and applies it consistently can be tested by either side. They continue with the accounts not produced, with the cash that left the chain, and with the period covered, because a series that begins after the event cannot show the trend before it. A tracing that bridges a missing statement with an assumption, or an earnings base that counts every deposit without excluding the transfers, can be tested on that point, and the [[/compare/forensic-economist-vs-forensic-accountant|economist versus forensic accountant]] comparison explains why the reconstruction of the accounts and the damages built on them are often divided between two experts.
 
 ## What to produce with it
 
@@ -711,7 +716,7 @@ Every statement for every account the person or the business held, personal and 
     slug: "what-quickbooks-exports-add-to-a-lost-profits-claim",
     sources: refsToSources(["AICPA_SSVS1","ACFE","NAFE_JFE"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-30",
     title: "What QuickBooks Exports Add to a Lost Profits Claim",
     metaTitle: "QuickBooks Exports in a Lost Profits Claim",
     metaDescription:
@@ -724,16 +729,17 @@ Every statement for every account the person or the business held, personal and 
       link("Lost Profits and But-For Analysis", "/methods/lost-profits-but-for-analysis", "The projection the export's series feed."),
       link("Yardstick and Before-and-After", "/methods/yardstick-and-before-and-after-methods", "The trend the monthly detail establishes."),
       link("Lost Profits and Commercial Damages", "/services/lost-profits-and-commercial-damages", "The analysis built on the books."),
+      { title: "Commercial Contract Dispute in Texas", href: "/case-types/commercial-contract-dispute/texas" },
     ],
     content: `A business that keeps its books in QuickBooks, or in one of the comparable small-business accounting programs, produces its general ledger, its profit and loss statement, and its balance sheet as reports from a single company file, and the reports are only as complete as the settings used to print them. The company file itself, exported in full or as the detailed transaction reports the program can generate, is a different record. It carries every transaction with the user who entered it and the dates it was created and last modified; an audit trail of the entries that were changed, voided, or deleted after they were posted; the customer, vendor, item, and class detail that the summary reports roll up; the history of bank reconciliations; and the same entries on both the accrual and the cash basis. The [[/insights/what-general-ledgers-add-to-a-lost-profits-claim|general ledger post]] explains what the ledger adds to a [[/services/lost-profits-and-commercial-damages|lost profits]] claim; this post is about what the file behind the ledger adds beyond it.
 
 ## The export is the ledger with its history attached
 
-A printed general ledger shows the entries as they stand on the day it was printed. The export shows how they got there. Each transaction carries a created date and a last-modified date, and the two are rarely the same for an entry that was adjusted later, which is how the economist separates the books as they were kept in the ordinary course from the books as they were tidied for the dispute. A revenue entry dated in the month before the event but created a year after it, a cost reclassified from one account to another after the complaint was filed, a batch of entries posted on one day with dates spread across a prior year: each is visible in the export and invisible in the report. The [[/methods/yardstick-and-before-and-after-methods|before-and-after method]] rests on the revenue series before the event, and the series is only evidence of what happened if the entries that make it up were posted when they happened.
+A printed general ledger shows the entries as they stand on the day it was printed. The export shows how they got there. Each transaction carries a created date and a last-modified date, and the two are rarely the same for an entry that was adjusted later, which is how the economist separates the books as they were kept in the ordinary course from entries made or changed afterward. A revenue entry dated in the month before the event but created a year after it, a cost reclassified from one account to another after the complaint was filed, a batch of entries posted on one day with dates spread across a prior year: each is visible in the export and invisible in the report. The [[/methods/yardstick-and-before-and-after-methods|before-and-after method]] rests on the revenue series before the event, and the series is only evidence of what happened if the entries that make it up were posted when they happened.
 
 ## The audit trail: who changed what, and when
 
-The program keeps a log of edits, voids, and deletions, with the user, the date, and the before and after values of each change, and the log is the first thing a forensic accountant reads and the first thing a business that has cleaned up its books hopes was not produced. For the economist the audit trail answers a narrower question: whether the figures the projection rests on are the figures the business recorded at the time. A loss period in which the ordinary monthly bookkeeping stopped and was reconstructed later, a customer balance written off and reinstated, or a series of journal entries that moved revenue between periods are each a reason to build the series from the bank records instead, as the [[/insights/what-bank-statements-add-to-a-damages-claim|bank statements post]] explains, and the audit trail is what shows the economist which periods need that treatment. Where the trail is clean, it is equally useful, because it establishes that the books were kept in the ordinary course and lets the projection rest on them without the reconstruction.
+The program keeps a log of edits, voids, and deletions, with the user, the date, and the before and after values of each change, and the log is the first thing a forensic accountant reads. For the economist the audit trail answers a narrower question: whether the figures the projection rests on are the figures the business recorded at the time. A loss period in which the ordinary monthly bookkeeping stopped and was reconstructed later, a customer balance written off and reinstated, or a series of journal entries that moved revenue between periods are each a reason to build the series from the bank records instead, as the [[/insights/what-bank-statements-add-to-a-damages-claim|bank statements post]] explains, and the audit trail is what shows the economist which periods need that treatment. Where the trail is clean, it is equally useful, because it establishes that the books were kept in the ordinary course and lets the projection rest on them without the reconstruction.
 
 ## Customers, items, and classes: the detail the ledger summarizes
 
@@ -753,7 +759,7 @@ The export records what was entered into the program and nothing else. Sales tha
 
 ## Where the disputes start
 
-The disputes begin with the production itself, because a business that produces printed reports and not the file has produced the summary and withheld the history, and the request for the file, in the program's own backup format or as the detailed transaction and audit trail reports, is the first thing the economist asks counsel to make. They continue with the modified dates, with the entries posted after the dispute began, and with the periods in which the bookkeeping was reconstructed, since each side will read those as either ordinary catch-up or as preparation for litigation. In a [[/case-types/commercial-contract-dispute/texas|commercial contract dispute venued in Texas]], or anywhere, a projection built on a revenue series whose entries were created after the event, without the bank series beside it, is exposed on the first schedule, and the [[/compare/economist-vs-forensic-accountant-on-lost-profits|economist versus forensic accountant on lost profits]] comparison explains why the reading of the file and the projection built on it are often divided between two experts. A file that shows the pattern of a [[/services/fraud-and-asset-tracing|fraud or asset tracing]] matter, entries deleted in bulk or an audit trail that was turned off, is a different engagement, and the economist says so.
+The disputes begin with the production itself, because a business that produces printed reports and not the file has produced the summary without the history, and the request for the file, in the program's own backup format or as the detailed transaction and audit trail reports, is the first thing the economist asks counsel to make. They continue with the modified dates, with the entries posted after the dispute began, and with the periods in which the bookkeeping was reconstructed, since each side will read those as either ordinary catch-up or as preparation for litigation. A projection built on a revenue series whose entries were created after the event, without the bank series beside it, can be tested on that point, and the [[/compare/economist-vs-forensic-accountant-on-lost-profits|economist versus forensic accountant on lost profits]] comparison explains why the reading of the file and the projection built on it are often divided between two experts. A file that shows the pattern of a [[/services/fraud-and-asset-tracing|fraud or asset tracing]] matter, entries deleted in bulk or an audit trail that was turned off, is a different engagement, and the economist says so.
 
 ## What to produce with it
 
@@ -767,7 +773,7 @@ The company file itself, as a full backup or a portable copy in the program's ow
     slug: "what-personnel-files-add-to-an-employment-damages-claim",
     sources: refsToSources(["BLS_ECI","BLS_ECEC","BLS_CPS","NAFE_JFE"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-30",
     title: "What Personnel Files Add to an Employment Damages Claim",
     metaTitle: "Personnel Files in an Employment Claim",
     metaDescription:
@@ -780,6 +786,7 @@ The company file itself, as a full backup or a portable copy in the program's ow
       link("Back Pay vs. Front Pay", "/compare/back-pay-vs-front-pay", "The two periods the file's dates bound."),
       link("Mitigation in Employment Cases", "/guides/mitigation-in-employment-cases", "The earnings deducted from the back pay the file measures."),
       link("Employment and Wage-Loss Damages", "/services/employment-and-wage-loss-damages", "The analysis built on the file."),
+      { title: "Wrongful Termination in California", href: "/case-types/wrongful-termination/california" },
     ],
     content: `An employer keeps a file on each employee, and when the employment ends in a dispute that file becomes the central record of the [[/services/employment-and-wage-loss-damages|employment damages]] claim. It holds the offer letter and the compensation it set, the pay change notices for every raise, the performance reviews, the promotion and transfer records, the written warnings and the discipline, the benefit enrollment forms, the attendance and leave records, and the separation paperwork with the reason the employer recorded. The [[/insights/what-pay-stubs-add-to-a-lost-earnings-claim|pay stubs post]] and the [[/insights/what-a-w-2-adds-to-a-lost-earnings-claim|W-2 post]] describe the records that show what the person was paid; the personnel file is the record that shows why, and where the pay was headed. This post explains what each part of it adds to the economist's work, what the file cannot show, and which records to produce with it.
 
@@ -809,7 +816,7 @@ The file is the employer's record, kept by the party whose decision is in disput
 
 ## Where the disputes start
 
-The disputes begin with the path, since the side that wants a larger loss reads the reviews and the raises as a trajectory toward promotion and the side that wants a smaller one reads the warnings as a trajectory toward dismissal, and the report that presents the loss under each path counsel identifies, with the file pages each rests on, is the one that holds. They continue with the period, with the termination date the defense argues would have come anyway, and with the offsets, where severance and unemployment benefits are deducted or not by venue. In a [[/case-types/wrongful-termination/california|wrongful termination matter venued in California]], or anywhere, a back pay figure that carries the person to a promotion the file never mentions, or a defense figure that ends the period at a warning that led to nothing, is exposed against the file itself, and the [[/compare/plaintiff-economist-vs-defense-economist|plaintiff economist versus defense economist]] comparison explains why the two experts read the same pages toward different dates. In a [[/services/lost-earnings-and-earning-capacity|lost earnings]] claim after an injury, the same file serves a different purpose, the career history that supports the but-for projection, and the disputes there are about the path alone.
+The disputes begin with the path, since the side that wants a larger loss reads the reviews and the raises as a trajectory toward promotion and the side that wants a smaller one reads the warnings as a trajectory toward dismissal, and the report that presents the loss under each path counsel identifies, with the file pages each rests on, can be tested by either side. They continue with the period, with the termination date the defense argues would have come anyway, and with the offsets, where severance and unemployment benefits are deducted or not by venue. A back pay figure that carries the person to a promotion the file never mentions, or a defense figure that ends the period at a warning that led to nothing, can be tested against the file itself, and the [[/compare/plaintiff-economist-vs-defense-economist|plaintiff economist versus defense economist]] comparison explains why the two experts read the same pages toward different dates. In a [[/services/lost-earnings-and-earning-capacity|lost earnings]] claim after an injury, the same file serves a different purpose, the career history that supports the but-for projection, and the disputes there are about the path alone.
 
 ## What to produce with it
 

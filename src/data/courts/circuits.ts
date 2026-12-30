@@ -38,11 +38,13 @@ const NEW_BUSINESS = { title: "New Business Rule by State", href: "/jurisdiction
 
 interface Draft extends Pick<CircuitCourt, "slug" | "circuit" | "metaDescription" | "tldr" | "coverage" | "opinions" | "sections" | "faqs"> {
   service: CourtPage["related"][number];
+  /** Set when the page's own copy changes after the sources were read; `readOn` stays the day they were read. */
+  dateModified?: string;
   /** Opinions discussed in the text and not in the table. */
   alsoRead?: CourtPage["sources"];
 }
 
-function page({ service, alsoRead = [], ...d }: Draft): CircuitCourt {
+function page({ service, alsoRead = [], dateModified = READ, ...d }: Draft): CircuitCourt {
   const name = `${d.circuit ?? "Federal"} Circuit`;
   return {
     ...d,
@@ -51,7 +53,7 @@ function page({ service, alsoRead = [], ...d }: Draft): CircuitCourt {
     metaTitle: `${name}: Economic Expert Testimony`,
     authorSlug: "christopher-skerritt",
     datePublished: READ,
-    dateModified: READ,
+    dateModified,
     readOn: READ,
     sources: [
       ...d.opinions.map((o) => ({ label: `${o.name}, ${o.cite}`, url: o.url })),
@@ -112,6 +114,7 @@ export const circuitCourts: CircuitCourt[] = [
   }),
   page({
     slug: "third-circuit",
+    dateModified: "2026-12-30",
     circuit: "Third",
     service: LOST_PROFITS,
     metaDescription: "Third Circuit decisions on economic experts: Elcock on lost earnings assumptions and ZF Meritor on business plan projections, with the districts it covers.",
@@ -123,7 +126,7 @@ export const circuitCourts: CircuitCourt[] = [
     ],
     sections: [
       { id: "handoff", heading: "What went wrong between the vocational and economic opinions in Elcock?", bodyHtml: "<p>The vocational witness testified to a disability of 50 to 60 percent, and the court understood his report to say either 50 to 60 or 50 to 75. The economic model used 100 percent. It also set pre-injury earnings at $12,480 when the actual figure was $5,774, left out earnings after the injury, and ignored evidence of a shortened life expectancy. The court also required a closer look at the vocational method itself.</p><p>The lesson is one of handoff. The percentage in the economic table should be the percentage in the vocational report, or the report should say why it differs.</p>" },
-      { id: "plan", heading: "When can a damages expert use a company's business plan?", bodyHtml: "<p>ZF Meritor does not bar internal projections. The court contrasted an earlier case in which the expert had also closely examined market conditions and competitors' past performance. What failed was reliance on figures whose origin the expert did not know. Before using a plan, the expert should learn who prepared it, for what purpose, from what data, and how earlier plans compared with results.</p><p>The second half of the ruling is practical. A report that already contains the data for an alternate calculation leaves the court something to work with if the main one is excluded.</p>" },
+      { id: "plan", heading: "When can a damages expert use a company's business plan?", bodyHtml: "<p>ZF Meritor does not bar internal projections. The court contrasted an earlier case in which the expert had also closely examined market conditions and competitors' past performance. What failed was reliance on figures whose origin the expert did not know. Before using a plan, the expert should learn who prepared it, for what purpose, from what data, and how earlier plans compared with results.</p><p>The second half of the ruling is practical. A report that already contains the data for an alternate calculation lets the court see the result under the alternative.</p>" },
       { id: "later", heading: "What later authority was checked?", bodyHtml: "<p>The December 24, 2026 search of govinfo.gov returned Home Depot USA, Inc. v. Lafarge North America Inc., decided February 2, 2023. There the court vacated the exclusion of an economist because the district court had leaned on rulings from related litigation, and sent the case back for a decision on qualifications, reliability, and fit. Counsel should confirm anything decided since.</p>" },
     ],
     alsoRead: [{ label: "Home Depot USA, Inc. v. Lafarge North America Inc., No. 22-1122 (3d Cir. 2023)", url: govinfo("USCOURTS-ca3-22-01122-0") }],
@@ -254,6 +257,7 @@ export const circuitCourts: CircuitCourt[] = [
   }),
   page({
     slug: "ninth-circuit",
+    dateModified: "2026-12-30",
     circuit: "Ninth",
     service: LOST_PROFITS,
     metaDescription: "Ninth Circuit decisions on damages experts: Alaska Rent-A-Car and the October 2026 Sunday Ticket opinion on yardstick models, with the districts it covers.",
@@ -264,7 +268,7 @@ export const circuitCourts: CircuitCourt[] = [
       { name: "In re National Football League's Sunday Ticket Antitrust Litigation", cite: "No. 24-5493 (9th Cir. 2026)", date: "October 30, 2026", url: govinfo("USCOURTS-ca9-24-5493-0"), testimony: "Two economists' models of prices without the challenged agreements, one using college football as a yardstick", ruling: "Exclusion reversed, liability verdict reinstated, and the order for a new trial on damages affirmed" },
     ],
     sections: [
-      { id: "yardstick", heading: "How alike must a yardstick be?", bodyHtml: "<p>Alike enough to give the jury a factual basis for comparison. The Sunday Ticket opinion says a yardstick with no reasonable similarity may be too speculative, but that with a sufficient foundation the jury decides how good the match is. It cites Alaska Rent-A-Car for the point that a comparison may be admissible even when the two markets differ significantly.</p><p>The report should list the differences itself. A table of features that match, features that do not, and the adjustment for each is harder to attack than a silent choice.</p>" },
+      { id: "yardstick", heading: "How alike must a yardstick be?", bodyHtml: "<p>Alike enough to give the jury a factual basis for comparison. The Sunday Ticket opinion says a yardstick with no reasonable similarity may be too speculative, but that with a sufficient foundation the jury decides how good the match is. It cites Alaska Rent-A-Car for the point that a comparison may be admissible even when the two markets differ significantly.</p><p>The report should list the differences itself. A table of features that match, features that do not, and the adjustment for each lets the reader test the choice.</p>" },
       { id: "verdict", heading: "Why was there still a new damages trial in the Sunday Ticket case?", bodyHtml: "<p>The trial court inferred that the jury had reached its award in a way that did not follow the expert evidence, and the court of appeals held that it was within its discretion to order a new trial on damages. Admissible models did not save a number the models did not support.</p><p>For the expert, this is a reason to give jurors a figure they can trace. If two models are offered, the testimony should say plainly that they are alternatives, what inputs the jury may change, and what each change does to the total.</p>" },
       { id: "later", heading: "What later authority was checked?", bodyHtml: "<p>The Sunday Ticket opinion was less than two months old when this page was written. A petition for rehearing and rehearing en banc was pending in December 2026, so the decision is not final, and counsel should check its status. It relies on Engilis v. Monsanto Co., 151 F.4th 1040, a 2025 Ninth Circuit decision holding that Rule 702 carries no presumption in favor of admission.</p>" },
     ],
@@ -277,6 +281,7 @@ export const circuitCourts: CircuitCourt[] = [
   }),
   page({
     slug: "tenth-circuit",
+    dateModified: "2026-12-30",
     circuit: "Tenth",
     service: LOST_PROFITS,
     metaDescription: "Tenth Circuit decisions on damages proof: TK-7 on adopted market projections and the 2025 Snyder opinion on wage evidence, with the districts it covers.",
@@ -288,7 +293,7 @@ export const circuitCourts: CircuitCourt[] = [
     ],
     sections: [
       { id: "adopted", heading: "What must an economist do with another person's projections?", bodyHtml: "<p>Test them or have the person who made them testify to their basis. In TK-7 the arithmetic was not the problem. The market share and sales figures came from someone else, and the economist had not checked them, so the calculation proved only that the multiplication was right. An expert given a marketing study should read its underlying data, compare it with an outside source, and say in the report which figures were verified and which were assumed at counsel's direction.</p>" },
-      { id: "without", heading: "Can wage loss be proved after the expert is excluded?", bodyHtml: "<p>Snyder leaves room for it. The exclusion itself was not challenged on appeal. The error was treating that order as if it also disposed of pay records and fact witnesses, without warning the party. For the expert, the point is to keep the factual schedule, meaning dates, pay, and benefits from documents, separate from the opinion built on it, so that counsel can use the first through another witness if need be.</p>" },
+      { id: "without", heading: "Can wage loss be proved after the expert is excluded?", bodyHtml: "<p>Snyder leaves room for it. The exclusion itself was not challenged on appeal. The error was treating that order as if it also disposed of pay records and fact witnesses, without warning the party. For the expert, the point is to keep the factual schedule, meaning dates, pay, and benefits from documents, separate from the opinion built on it, so that the documented facts stand apart from the opinion.</p>" },
       { id: "later", heading: "What later authority was checked?", bodyHtml: "<p>Snyder is itself a 2025 decision, found through a search of recent appellate opinions on govinfo.gov on December 24, 2026. No reporter citation for it was confirmed, so it is cited by docket number. TK-7 predates Daubert, and counsel should trace how later Tenth Circuit opinions have used it.</p>" },
     ],
     faqs: [

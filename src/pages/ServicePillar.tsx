@@ -171,7 +171,7 @@ export default function ServicePillar() {
             {service.description}
           </p>
           <p className="text-neutral-600 max-w-3xl mb-4">
-            {ORG_NAME} prepares {work} for plaintiff and defense counsel nationwide; the method is the same whichever side retains the economist.
+            {ORG_NAME} prepares {work} for {service.slug === "divorce-and-marital-financial-analysis" ? "either spouse's counsel" : "plaintiff and defense counsel"} nationwide; the method is the same whichever side retains the economist.
           </p>
           {/* The professional responsible for the work, linked to the profile
               that carries the CV (C02), and, where the work depends on or
@@ -361,7 +361,7 @@ export default function ServicePillar() {
                   How an expert on this work is qualified
                 </h3>
                 <p className="text-sm text-neutral-600 mb-4">
-                  No state licenses forensic economists. Qualification to testify on {work} is decided case by case on education, method, and testimony history; these pages explain what each credential establishes and what it does not.
+                  Forensic economics has no license of its own that we are aware of; counsel confirms any licensing rule that applies to the work in the forum. Qualification to testify on {work} is decided case by case on education, method, and testimony history; these pages explain what each credential establishes and what it does not.
                 </p>
                 <ul className="space-y-2">
                   {linkedCredentials.map((c) => (

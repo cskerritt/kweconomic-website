@@ -967,6 +967,42 @@ export const REFERENCES: Record<string, Reference> = {
     "Frye v. United States, 293 F. 1013 (D.C. Cir. 1923).",
     "https://law.justia.com/cases/federal/appellate-courts/F/293/1013/",
   ),
+  // Public credential authorities. Static links from the reviewed source list.
+  FJC_DAMAGE_GUIDE_3E: R(
+    "FJC_DAMAGE_GUIDE_3E",
+    "anchor",
+    "gov",
+    "Federal Judicial Center. (2011). Reference guide on estimation of economic damages. In Reference manual on scientific evidence (3rd ed.).",
+    "https://www.fjc.gov/sites/default/files/2012/SciMan3D10.pdf",
+  ),
+  AAEFE_BYLAWS_2021: R(
+    "AAEFE_BYLAWS_2021",
+    "anchor",
+    "org",
+    "American Academy of Economic and Financial Experts. (2021). Bylaws.",
+    "https://aaefe.org/wp-content/uploads/2023/06/AAEFE_Bylaws_2021.pdf",
+  ),
+  AAEFE_ABOUT: R(
+    "AAEFE_ABOUT",
+    "anchor",
+    "org",
+    "American Academy of Economic and Financial Experts. (n.d.). About AAEFE.",
+    "https://aaefe.org/about-aaefe/",
+  ),
+  WHARTON_PROGRAMS: R(
+    "WHARTON_PROGRAMS",
+    "anchor",
+    "org",
+    "University of Pennsylvania, The Wharton School. (n.d.). Doctoral programs. Facts and dates.",
+    "https://doctoral-inside.wharton.upenn.edu/facts-dates/",
+  ),
+  PENN_ECON_PHD: R(
+    "PENN_ECON_PHD",
+    "anchor",
+    "org",
+    "University of Pennsylvania. (n.d.). Economics, PhD. Graduate catalog.",
+    "https://catalog.upenn.edu/graduate/programs/economics-phd/",
+  ),
   FRE_702: R(
     "FRE_702",
     "anchor",

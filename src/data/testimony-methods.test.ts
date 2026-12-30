@@ -6,9 +6,20 @@ import { getComparison } from "./comparisons";
 import { getMethod } from "./methods";
 import { REFERENCES } from "./references";
 
+// Each record keeps its own date; the ones whose copy changed on 2026-12-30 carry it.
+const REVISED: Record<string, string> = {
+  "net-discount-rate-sensitivity": "2026-12-24",
+  "personal-consumption-tables": "2026-12-30",
+  "mitigation-and-offsets": "2026-12-30",
+  "period-of-restoration-analysis": "2026-12-24",
+  "reasonable-royalty-analysis": "2026-12-30",
+  "net-vs-gross-discount-rate": "2026-12-24",
+  "nominal-vs-real-discount-rates": "2026-12-30",
+};
+
 function scenario(slug: string, sources: string[]) {
   const method = getMethod(slug)!;
-  expect(method.dateModified).toBe("2026-12-24");
+  expect(method.dateModified).toBe(REVISED[slug]);
   const urls = method.sources.map((s) => s.url);
   for (const id of sources) expect(urls).toContain(REFERENCES[id].url);
   const html = renderRoute(`/methods/${slug}`, "/methods/:slug", MethodologyExplainer);
@@ -79,7 +90,7 @@ describe("compound rates in the two discount comparisons", () => {
   const netFactor = gross / growth;
 
   function page(slug: string) {
-    expect(getComparison(slug)!.dateModified).toBe("2026-12-24");
+    expect(getComparison(slug)!.dateModified).toBe(REVISED[slug]);
     return visibleText(renderRoute(`/compare/${slug}`, "/compare/:slug", Comparison));
   }
 

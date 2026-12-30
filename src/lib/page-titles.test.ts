@@ -209,12 +209,12 @@ describe("the fallbacks shorten only what cannot fit", () => {
     }
   });
 
-  it("every full state name fits the state hub, service x state, and credential x state titles except the two 24-character places", () => {
+  it("every full state name fits the state hub, service x state, and credential x state titles except the three longest places", () => {
     const abbreviated = new Set<string>();
     for (const st of states) {
       if (stateHubTitle(st, ORG_NAME).includes(` in ${st.abbreviation} |`)) abbreviated.add(st.slug);
     }
-    expect([...abbreviated].sort()).toEqual(["district-of-columbia", "northern-mariana-islands"]);
+    expect([...abbreviated].sort()).toEqual(["district-of-columbia", "northern-mariana-islands", "us-virgin-islands"]);
   });
 
   it("placeTitle with several label forms never abbreviates the state while any label fits beside the full place name, and keeps the fuller label at each place form", () => {
@@ -262,7 +262,9 @@ describe("the fallbacks shorten only what cannot fit", () => {
     expect(serviceStateTitle(divorce, by("north-carolina"), ORG_NAME)).toBe(`Divorce Financial Analysis in North Carolina | ${ORG_NAME}`);
     expect(serviceStateTitle(divorce, by("district-of-columbia"), ORG_NAME)).toBe(`Divorce Analysis in the District of Columbia | ${ORG_NAME}`);
     const shortened = states.filter((st) => !serviceStateTitle(divorce, st, ORG_NAME).startsWith("Divorce Financial Analysis in ")).map((st) => st.slug);
-    expect(shortened.sort()).toEqual(["district-of-columbia", "northern-mariana-islands", "us-virgin-islands"]);
+    // "the Northern Mariana Islands" leaves room for no label, so it takes the abbreviation.
+    expect(shortened.sort()).toEqual(["district-of-columbia", "us-virgin-islands"]);
+    expect(serviceStateTitle(divorce, by("northern-mariana-islands"), ORG_NAME)).toBe(`Divorce Financial Analysis in MP | ${ORG_NAME}`);
     // Where no label fits beside the full place, the heading label takes the abbreviation.
     expect(serviceStateTitle(lcp, by("district-of-columbia"), ORG_NAME)).toBe(`Life Care Plan Costing in DC | ${ORG_NAME}`);
     expect(serviceStateTitle(lcp, by("texas"), ORG_NAME)).toBe(`Life Care Plan Costing in Texas | ${ORG_NAME}`);

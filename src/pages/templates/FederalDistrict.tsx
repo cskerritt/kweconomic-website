@@ -53,12 +53,12 @@ export default function FederalDistrict() {
   const author = retainableExperts()[0];
   const h1 = `Economic Damages Expert for the ${district.name}`;
   const circuitPage = circuitPageFor(district.circuit);
-  const lead = `${ORG_NAME} prepares economic damages reports and testimony for civil matters in ${federalCourtName(district.name)} (${district.abbreviation}), a federal trial court in the ${district.circuit} Circuit covering ${place}. The economist's method does not change with the venue; what changes is the form and timing of the written disclosure, and the report is built to meet it.`;
+  const lead = `${ORG_NAME} prepares economic damages reports and testimony for civil matters in ${federalCourtName(district.name)} (${district.abbreviation}), a federal trial court in the ${district.circuit} Circuit${siblings.length > 0 ? `, one of the federal districts in ${place}` : ` covering ${place}`}. The economist's method is the same for either side. The venue sets any required convention and the form and timing of the written disclosure, which counsel confirms.`;
 
   const faqs = [
     {
       question: `What does an economic damages report for the ${district.name} contain?`,
-      answer: `A complete statement of every opinion and the basis for it, the facts and data considered, the exhibits that support the figures, the economist's qualifications and publications, a list of prior testimony, and the compensation arrangement, in the form federal practice requires of a retained expert. ${ORG_NAME} writes every report to that standard whatever the venue, so the same document serves in the ${district.abbreviation} and in the ${attr} courts.`,
+      answer: `A complete statement of every opinion and the basis for it, the facts and data considered, the exhibits that support the figures, the economist's qualifications and publications, a list of prior testimony, and the compensation arrangement, in the form federal practice requires of a retained expert. ${ORG_NAME} reports state those items; counsel confirms the disclosure rule of the court where the report is served.`,
     },
     {
       question: `Does ${ORG_NAME} accept engagements in the ${district.name}?`,
@@ -142,7 +142,7 @@ export default function FederalDistrict() {
         serviceSchema({
           url,
           name: h1,
-          description: `${ORG_NAME} prepares economic damages reports and testimony for civil matters in the ${district.name}, covering ${place}.`,
+          description: `${ORG_NAME} prepares economic damages reports and testimony for civil matters in the ${district.name}${siblings.length > 0 ? "" : `, covering ${place}`}.`,
           areaServed: { "@type": state.type === "state" ? "State" : "AdministrativeArea", name: state.name },
         }),
         faqPageSchema(faqs, url),

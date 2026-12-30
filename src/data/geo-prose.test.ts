@@ -1,7 +1,12 @@
 import { describe, expect, it } from "vitest";
 import {
+  ALABAMA_WRONGFUL_DEATH,
+  NO_FEDERAL_DISTRICT_COURT,
   buildCityNarrative,
+  cityGeographicFaqs,
   economicContextCaption,
+  federalDistrictCourts,
+  placeName,
   serviceCityDirectAnswer,
   serviceCityGeographicFaqs,
   serviceCityPlaceParagraph,
@@ -9,11 +14,16 @@ import {
   serviceStateDirectAnswer,
   serviceStateGeographicFaqs,
   serviceStateLegalContext,
+  stateGeographicFaqs,
   SERVICE_GEO,
 } from "./geo-prose.mjs";
-import { getCityNarrative, getStateNarrative } from "./narratives";
+import { caseTypePairStateLead, caseTypeStateDescription, getCaseType } from "./caseTypes";
+import { getCourtsByState } from "./courts/state-courts";
+import { getCityNarrative, getStateNarrative, serviceStateVenueParagraph } from "./narratives";
+import { getRegulationsByState } from "./regulations/state-regs";
 import { getServiceBySlug, pillarServices } from "./services";
 import { getStateBySlug, states } from "./states";
+import { localContentEntries } from "./local-content";
 import { alabamaCities } from "./cities/alabama";
 import { alaskaCities } from "./cities/alaska";
 import { districtOfColumbiaCities } from "./cities/district-of-columbia";
@@ -26,6 +36,7 @@ import { delawareCities } from "./cities/delaware";
 import { northCarolinaCities } from "./cities/north-carolina";
 import { usVirginIslandsCities } from "./cities/us-virgin-islands";
 import { northernMarianaIslandsCities } from "./cities/northern-mariana-islands";
+import { serviceCaseStateDescription } from "@/lib/service-prose.mjs";
 import { truncateAtWord } from "@/lib/text";
 import { LEGACY_BRAND_PATTERN, ORG_NAME } from "@/lib/brand";
 import type { City } from "../types";
@@ -201,7 +212,7 @@ describe("business valuation pages", () => {
   it("name the counsel-defined valuation inputs, the local market's limited role, the venue, and the methods that apply everywhere (Dothan, the audit's example)", () => {
     const { stateHero, stateLegal, cityHero, cityPlace, cityNarrative, cityFaqs, stateFaqs } = renderedProse("business-valuation", "alabama", alabamaCities, "dothan");
     expect(cityHero).toBe(
-      "KW Economics provides business valuation for cases venued in Dothan, Alabama. For a business based in Dothan, the valuation date and the standard of value are inputs that counsel defines for the matter, the company's own financial statements, tax returns, and governing agreements drive the income, market, and asset approaches, and Dothan-area market conditions inform the normalization of its results and the market-approach comparables where local data exists. The same valuation methods apply in every venue, and every input is documented so the value can be tested at deposition. Civil claims arising in Dothan are typically heard in the Circuit Court sitting in Houston County. Deposition and trial testimony are available for Dothan matters, in person or by remote appearance where the forum allows.",
+      "KW Economics provides business valuation for cases venued in Dothan, Alabama. For a business based in Dothan, the valuation date and the standard of value are inputs that counsel defines for the matter, the company's own financial statements, tax returns, and governing agreements drive the income, market, and asset approaches, and Dothan-area market conditions inform the normalization of its results and the market-approach comparables where local data exists. The same valuation methods apply for either side, and every input is documented so the value can be tested at deposition. Civil claims arising in Dothan are typically heard in the Circuit Court sitting in Houston County. Deposition and trial testimony are available for Dothan matters, in person or by remote appearance where the forum allows.",
     );
     // The place paragraph under the hero (the audit's Dothan FACT quoted the
     // old one: "KW Economics prepares economic damages analyses for cases
@@ -277,14 +288,14 @@ describe("divorce financial analysis pages", () => {
     // forum, no federal forum) and the "one spouse, both, or the court" sides
     // sentence in place of "Plaintiff and defense."
     expect(stateLegal).toBe(
-      "Matrimonial matters in New Jersey are heard in the family or domestic relations part of the trial courts, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Final appeals in the New Jersey court system run to the Supreme Court of New Jersey.",
+      "Matrimonial matters in New Jersey are heard in the Superior Court, Chancery Division, Family Part, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Final appeals in the New Jersey court system run to the Supreme Court of New Jersey.",
     );
     // Hackensack carries employer data, so its anchor takes the employers form.
     expect(cityPlace).toMatch(/^Employers such as .* shape the Hackensack labor market, /);
     expect(cityPlace).toMatch(/ The report can be prepared for one spouse, for both, or for the court\.$/);
     expect(cityPlace).not.toContain("Plaintiff and defense");
     expect(cityHero).toBe(
-      "KW Economics provides divorce financial analysis for cases venued in Hackensack, New Jersey. For a matrimonial matter in Hackensack, the income analysis measures what a spouse actually receives in pay, business cash flow, and perquisites paid through a business, a marital business is valued from its own records and the Hackensack-area market it serves, and separate and marital funds are traced through accounts and assets to their source. What a spouse could earn in other work is a question for a vocational specialist rather than for the income analysis. Matrimonial matters in Hackensack are typically heard in the family or domestic relations part of the trial courts sitting in Bergen County. Deposition and trial testimony are available for Hackensack matters, in person or by remote appearance where the forum allows.",
+      "KW Economics provides divorce financial analysis for cases venued in Hackensack, New Jersey. For a matrimonial matter in Hackensack, the income analysis measures what a spouse actually receives in pay, business cash flow, and perquisites paid through a business, a marital business is valued from its own records and the Hackensack-area market it serves, and separate and marital funds are traced through accounts and assets to their source. What a spouse could earn in other work is a question for a vocational specialist rather than for the income analysis. Matrimonial matters in Hackensack are typically heard in the Superior Court, Chancery Division, Family Part sitting in Bergen County. Deposition and trial testimony are available for Hackensack matters, in person or by remote appearance where the forum allows.",
     );
     // The matrimonial venue replaces the civil one on this pillar only; the
     // civil sentence stays on the city narrative for the other pillars.
@@ -313,7 +324,7 @@ describe("divorce financial analysis pages", () => {
   it("names the matrimonial forum through the court's own name where that name carries the county (Washington)", () => {
     const { cityHero } = renderedProse("divorce-and-marital-financial-analysis", "district-of-columbia", districtOfColumbiaCities, "washington");
     expect(cityHero).toContain(
-      "Matrimonial matters in Washington are typically heard in the family or domestic relations part of the Superior Court of the District of Columbia.",
+      "Matrimonial matters in Washington are typically heard in the Family Court of the Superior Court of the District of Columbia.",
     );
     expect(cityHero).not.toMatch(/sitting in District of Columbia/);
   });
@@ -335,7 +346,7 @@ describe("transfer pricing pages", () => {
     // The federal tax forums lead the legal context; the state's trial court
     // hears the civil claims, and the compensation forum never appears.
     expect(stateLegal).toBe(
-      "Federal transfer pricing disputes are heard in the United States Tax Court or, on a refund claim, in a federal district court or the Court of Federal Claims; the same statute and regulations apply wherever the business is based, but where it is based decides which federal court of appeals' decisions govern. Texas's District Court is the primary trial-level forum for the commercial, shareholder, and matrimonial claims that turn on an intercompany price, and a dispute over Texas's own tax follows its administrative and appeal process. Final appeals in the Texas court system run to the Supreme Court of Texas. Texas is served by 4 federal district courts, where the same analyses are offered under the federal expert-disclosure framework.",
+      "Federal transfer pricing disputes are heard in the United States Tax Court or, on a refund claim, in a federal district court or the Court of Federal Claims; the same statute and regulations apply wherever the business is based, but where it is based decides which federal court of appeals' decisions govern. Texas's District Court is the primary trial-level forum for the commercial and shareholder claims that turn on an intercompany price, and a dispute over Texas's own tax follows its administrative and appeal process. Final appeals in the Texas court system run to the Supreme Court of Texas. Texas is served by 4 federal district courts, where the same analyses are offered under the federal expert-disclosure framework.",
     );
     for (const text of [stateHero, stateLegal]) expect(text).not.toMatch(/same federal rules|same federal arm's length rules/);
     // The city place paragraph says where a tax dispute for a business based
@@ -369,7 +380,7 @@ describe("transfer pricing pages", () => {
 
   it("read the District with its article in the legal context and the hero (Washington)", () => {
     const { stateHero, stateLegal } = renderedProse("transfer-pricing-expert-witness", "district-of-columbia", districtOfColumbiaCities, "washington");
-    expect(stateLegal).toContain("The Superior Court of the District of Columbia is the primary trial-level forum for the commercial, shareholder, and matrimonial claims");
+    expect(stateLegal).toContain("The Superior Court of the District of Columbia is the primary trial-level forum for the commercial and shareholder claims");
     expect(stateLegal).toContain("a dispute over the District of Columbia's own tax follows its administrative and appeal process");
     expect(stateHero).toContain("in the District of Columbia, the analysis also meets the jurisdiction's own tax on related-party income");
     for (const text of [stateHero, stateLegal]) expect(text).not.toMatch(/\b(a|an|the) (a|an|the)\b|in District of Columbia/i);
@@ -574,7 +585,7 @@ describe("the state legal context by pillar category", () => {
       expect(serviceStateLegalContext(shortName, al), shortName).toBe(al.legalContext);
     }
     expect(al.legalContext).toContain("primary trial-level forum for the personal injury, wrongful death, employment, and commercial damages claims");
-    expect(al.legalContext).toContain("Workers' compensation claims, where the dispute is over wage-loss benefits rather than tort damages, are administered by the Alabama Department of Labor, Workers' Compensation Division.");
+    expect(al.legalContext).toContain("Workers' compensation claims, where the dispute is over wage-loss benefits rather than tort damages, are heard by the Alabama Circuit Court.");
   });
 
   it("gives the commercial pillars the claims they support and no compensation forum", () => {
@@ -595,7 +606,7 @@ describe("the state legal context by pillar category", () => {
     const text = serviceStateLegalContext("Divorce Financial Analysis", al);
     expect(text).toBe(al.legalContextFamily);
     expect(text).toBe(
-      "Matrimonial matters in Alabama are heard in the family or domestic relations part of the trial courts, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Final appeals in the Alabama court system run to the Supreme Court of Alabama.",
+      "Matrimonial matters in Alabama are heard in the Circuit Court, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Final appeals in the Alabama court system run to the Supreme Court of Alabama.",
     );
     expect(text).not.toMatch(SHARED_DAMAGES_LEAK);
     expect(text).not.toMatch(/federal/);
@@ -653,7 +664,7 @@ describe("personal-loss pillars keep their wage-data framing", () => {
         "KW Economics provides full economic damages reports, preliminary damages estimates for settlement evaluation, reviews and rebuttals of opposing economic reports, and deposition and trial testimony, sized to both trial-track and settlement matters. The appropriate deliverable depends on case posture.",
       );
       const stateFaqs = serviceStateGeographicFaqs(ORG_NAME, s, tx.name);
-      expect(stateFaqs[0].answer, slug).toContain("built from the records that drive the claim and from data for the Texas market rather than from national averages.");
+      expect(stateFaqs[0].answer, slug).toContain("built from the records that drive the claim, with state and local data where published and national series where they are not, each identified in the report.");
       expect(stateFaqs[1].answer, slug).toContain("a report that presents each loss component and its present value");
     }
   });
@@ -694,5 +705,96 @@ describe("economic-context panel captions", () => {
       expect(text).not.toMatch(DOUBLED_WORD);
     }
     expect(fraud).not.toMatch(/wage/i);
+  });
+});
+
+// Neutral-wording review: the federal forum clause, the island names, the
+// Alabama wrongful death measure, and the admissibility sentences.
+describe("neutral wording across places", () => {
+  it("claims no federal district court for exactly the places the court data lists none for", () => {
+    const none = states.filter((s) => (getCourtsByState(s.slug)?.federalDistricts?.length ?? 0) === 0).map((s) => s.name);
+    expect([...NO_FEDERAL_DISTRICT_COURT].sort()).toEqual(none.sort());
+    const samoa = getStateBySlug("american-samoa")!;
+    const texts = pillarServices().flatMap((s) => [
+      serviceStateVenueParagraph(s, samoa) ?? "",
+      JSON.stringify(serviceStateGeographicFaqs(ORG_NAME, s, samoa.name)),
+    ]);
+    for (const t of texts) expect(t).not.toContain("federal district courts serving American Samoa");
+    expect(texts.join(" ")).toContain("a federal district court elsewhere (American Samoa has no federal district court of its own)");
+    expect(federalDistrictCourts("U.S. Virgin Islands")).toBe("the federal district courts serving the U.S. Virgin Islands");
+  });
+
+  it("states Alabama's punitive measure on its wrongful death hero in place of the pecuniary-loss copy", () => {
+    const hero = (slug: string) => {
+      const st = getStateBySlug(slug)!;
+      return serviceStateDirectAnswer(ORG_NAME, "Wrongful Death", st.name, getStateNarrative(st));
+    };
+    expect(hero("alabama")).toContain(ALABAMA_WRONGFUL_DEATH);
+    expect(hero("alabama")).not.toContain("personal consumption");
+    expect(hero("texas")).toContain("personal consumption where the Texas measure of damages calls for it");
+  });
+
+  it("calls the damages framework state only in a state's meta descriptions", () => {
+    const wd = getCaseType("wrongful-death")!;
+    const service = getServiceBySlug("lost-earnings-and-earning-capacity")!;
+    for (const s of states) {
+      const word = s.type === "state" ? "state" : "local";
+      expect(caseTypeStateDescription(wd, placeName(s.name)), s.slug).toMatch(s.slug === "northern-mariana-islands" ? /loss components/ : new RegExp(`, ${word} damages rules`));
+      expect(serviceCaseStateDescription(service, wd, placeName(s.name), { type: s.type }), s.slug).toMatch(new RegExp(`the ${word} (damages )?framework`));
+    }
+    const lead = caseTypePairStateLead(wd, ORG_NAME, "lost earnings analysis", "Alabama", "Alabama");
+    expect(lead).toContain(ALABAMA_WRONGFUL_DEATH);
+  });
+
+  it("never says a report satisfies a state's expert evidence test", () => {
+    for (const s of states) {
+      const text = getRegulationsByState(s.slug)?.expertStandard ?? "";
+      expect(text, s.slug).not.toMatch(/(meets|satisf(y|ies)) that|answers (that|those)|meet the first question|is not there/);
+      if (/addresses that inquiry/.test(text)) expect(text, s.slug).toMatch(/; the court decides admissibility\.$/);
+    }
+  });
+});
+
+describe("the workers' compensation forum in the Alabama legal FAQ", () => {
+  it("names the circuit court in Alabama and the compensation forum elsewhere", () => {
+    const answer = (state: string) => stateGeographicFaqs(ORG_NAME, state).map((f) => f.answer).join(" ");
+    expect(answer("Alabama")).toContain("Contested workers' compensation claims are tried in the circuit court.");
+    expect(answer("Alabama")).not.toContain("rather than the civil courts");
+    expect(answer("Texas")).toContain("proceed before the compensation forum rather than the civil courts.");
+    expect(getRegulationsByState("alabama")!.compensationForum).toBe("Alabama Circuit Court");
+  });
+});
+
+describe("wording of the place prose (review reports 5 and 6)", () => {
+  const LOCAL = "local wage and household data where published, with each mainland benchmark named";
+  const text = (slug: string) => {
+    const s = getStateBySlug(slug)!;
+    return [
+      JSON.stringify(getStateNarrative(s)),
+      JSON.stringify(stateGeographicFaqs(ORG_NAME, s.name)),
+      JSON.stringify(cityGeographicFaqs(ORG_NAME, s.name, "Sample City")),
+      serviceStateDirectAnswer(ORG_NAME, "Lost Earnings", s.name, getStateNarrative(s)),
+    ].join(" ");
+  };
+  it("credits the national surveys only where they cover the place, and never with a cost-of-living index", () => {
+    for (const slug of ["us-virgin-islands", "guam", "american-samoa", "northern-mariana-islands"]) {
+      expect(text(slug), slug).not.toMatch(/American Community Survey|Bureau of Labor Statistics/);
+      expect(text(slug).split(LOCAL).length - 1, slug).toBe(3);
+    }
+    for (const s of states) expect(text(s.slug), s.slug).not.toMatch(/cost-of-living data/);
+    for (const slug of ["puerto-rico", "texas"]) expect(text(slug), slug).toContain("housing cost data come from the American Community Survey");
+  });
+  it("carries none of the replaced phrases", () => {
+    for (const s of states) {
+      expect(text(s.slug), s.slug).not.toMatch(/is written to the|rather than to statewide or national averages|rural counties/);
+    }
+    expect(text("district-of-columbia")).toContain("do not stop at the District line");
+    expect(text("district-of-columbia")).not.toContain("state line");
+    expect(JSON.stringify(localContentEntries)).not.toMatch(
+      /familiarity with|familiar with|airtight|judicial temperaments|juries are experienced|full depth of our resources|hold up under|withstands/,
+    );
+    for (const p of pillarServices()) {
+      expect(serviceStateVenueParagraph(p, getStateBySlug("texas")!) ?? "", p.slug).not.toContain("is written to the");
+    }
   });
 });

@@ -13,7 +13,7 @@ import { caseTypeStateTitle } from "@/lib/page-titles.mjs";
 import { stateRegulations, getRegulationsByState } from "@/data/regulations/state-regs";
 import { stateCourts, getCourtsByState, selectTrialCourts, courtSystemLabel } from "@/data/courts/state-courts";
 import { LEGACY_BRAND_PATTERN, ORG_NAME } from "@/lib/brand";
-import { ORG_URL } from "@/lib/schema";
+import { ORG_ID, ORG_URL } from "@/lib/schema";
 import { renderRoute, visibleText, jsonLdBlocks, DOUBLED_WORD, MIS_ARTICLE, excerpt } from "@/test-utils/markup";
 
 // Server renders of the case-type and credential family (hub + state tiers)
@@ -82,10 +82,10 @@ describe("CaseTypeHub /case-types/wrongful-death", () => {
   it("carries the named, dated byline and resolves the Article author to a compact Person node", () => {
     expect(html).toMatch(/<span>By <\/span><a [^>]*href="\/team\/christopher-skerritt"/);
     expect(html).toContain('<time dateTime="2026-08-27">2026-08-27</time>');
-    expect(html).toContain('<time dateTime="2026-09-02">2026-09-02</time>');
+    expect(html).toContain('<time dateTime="2026-12-30">2026-12-30</time>');
     const article = node(html, "Article")!;
     expect(article.datePublished).toBe("2026-08-27");
-    expect(article.dateModified).toBe("2026-09-02");
+    expect(article.dateModified).toBe("2026-12-30");
     // The author is a compact Person embedded by articleSchema (name, job
     // title, profile URL); the biography stays on the profile page and no
     // second Person node repeats it.
@@ -162,10 +162,18 @@ describe("CaseTypeHub across all 23 case types", () => {
 
 it("does not copy the national IP illustration or its update date to a state page", () => {
   const ct = getCaseType("intellectual-property-infringement")!;
-  const { html } = render(`/case-types/${ct.slug}/new-jersey`, STATE_ROUTE, CaseTypeState);
-  expect(html).not.toContain('id="worked-example"');
-  expect(html).toContain(`<time dateTime="${ct.dateModified}">`);
-  expect(html).not.toContain(`<time dateTime="${ct.hubDateModified}">`);
+  // The hub and the state pages were both revised on 2026-12-30, so give the
+  // hub its own later date here to see that it never reaches a state page.
+  const recorded = ct.hubDateModified;
+  ct.hubDateModified = "2027-01-15";
+  try {
+    const { html } = render(`/case-types/${ct.slug}/new-jersey`, STATE_ROUTE, CaseTypeState);
+    expect(html).not.toContain('id="worked-example"');
+    expect(html).toContain(`<time dateTime="${ct.dateModified}">`);
+    expect(html).not.toContain("2027-01-15");
+  } finally {
+    ct.hubDateModified = recorded;
+  }
 });
 
 describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
@@ -183,7 +191,7 @@ describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
 
   it("opens with the direct answer, then the definition, then the state modules, with no hub Overview", () => {
     expect(text).toContain(
-      "KW Economics prepares economic damages analyses for wrongful death cases venued in New Jersey: the components the loss claim consists of, the records that drive them, and a present value built to New Jersey's damages rules and venues. Plaintiff and defense.",
+      "KW Economics prepares economic damages analyses for wrongful death cases venued in New Jersey: the components the claim consists of, the records that drive them, and how the analysis is presented under the New Jersey rules that counsel confirms. Plaintiff and defense.",
     );
     expect(html).not.toContain(">Overview<");
     expect(section(html, "definition")).toContain("A wrongful death economic claim measures what the decedent would have contributed");
@@ -208,7 +216,7 @@ describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
     expect(juris).toContain("Highest court: Supreme Court of New Jersey.");
     expect(juris).toContain("Federal venues: D.N.J.");
     expect(juris).toMatch(/Court system: <a href="https:\/\/www\.njcourts\.gov" rel="noopener" target="_blank"[^>]*>njcourts\.gov<\/a>\./);
-    expect(juris).toContain("Outside the civil courts, wage-loss disputes in workers&#x27; compensation matters proceed before the <strong>New Jersey Division of Workers&#x27; Compensation</strong>.");
+    expect(juris).toContain("Wage-loss disputes in workers&#x27; compensation matters proceed before the <strong>New Jersey Division of Workers&#x27; Compensation</strong>.");
     expect(juris).not.toContain("Compensation forum:");
     // A death case gets the wrongful death / survival framework.
     expect(juris).toContain("Damages framework");
@@ -253,7 +261,7 @@ describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
         "@type": "WebPage",
         "@id": `${url}#webpage`,
         url,
-        dateModified: "2026-09-02",
+        dateModified: "2026-12-30",
       },
     });
     expect(service.areaServed).toEqual({ "@type": "State", name: "New Jersey" });
@@ -270,7 +278,7 @@ describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
     expect(html).toContain("(wrongful death cases in New Jersey)");
     expect(html).toContain('href="/contact"');
     expect(html).toMatch(/<span>By <\/span><a [^>]*href="\/team\/christopher-skerritt"/);
-    expect(html).toContain('<time dateTime="2026-09-02">');
+    expect(html).toContain('<time dateTime="2026-12-30">');
     expect(text).not.toMatch(/[–—]/);
     expect(excerpt(text, DOUBLED_WORD)).toBeUndefined();
   });
@@ -305,7 +313,7 @@ describe("CaseTypeState category gates", () => {
     const juris = section(html, "jurisdictional-notes");
     expect(juris).toContain("<strong class=\"text-navy\">Compensation forum:</strong> New Jersey Division of Workers&#x27; Compensation.");
     expect(juris).toContain("Third-party actions arising from the same injury proceed in the civil courts listed above");
-    expect(juris).not.toContain("Outside the civil courts, wage-loss disputes");
+    expect(juris).not.toContain("Wage-loss disputes");
     expect(juris).toContain("Damages framework");
     // The courts FAQ names the forum first; the civil courts only for the third-party action.
     const answers = node(html, "FAQPage")!.mainEntity!.map((q) => q.acceptedAnswer.text);
@@ -337,16 +345,20 @@ describe("CaseTypeState category gates", () => {
     expect(texas).toContain("proceed in the United States District Courts for the Northern District of Texas, Southern District of Texas, Eastern District of Texas, and Western District of Texas.");
   });
 
-  it("a divorce page lists the family court and a wrongful death page does not", () => {
+  it("a divorce page lists only the courts that hear divorce and a wrongful death page lists the civil courts", () => {
     const divorce = section(render("/case-types/divorce-and-marital-dissolution/new-york", STATE_ROUTE, CaseTypeState).html, "jurisdictional-notes");
-    expect(divorce).toContain("<strong>Family Court</strong>");
+    // New York's Family Court cannot grant a divorce; its Supreme Court alone does.
+    expect(divorce).toContain("<strong>Supreme Court</strong> - General jurisdiction trial court; the only court in New York that hears divorce cases");
+    expect(divorce).not.toContain("<strong>Family Court</strong>");
+    expect(divorce).not.toContain("<strong>County Court</strong>");
     const death = section(render("/case-types/wrongful-death/new-york", STATE_ROUTE, CaseTypeState).html, "jurisdictional-notes");
-    expect(death).toContain("<strong>Supreme Court</strong> - General jurisdiction trial court for major civil cases and felonies");
+    expect(death).toContain("<strong>Supreme Court</strong> - General jurisdiction trial court; major civil cases, including divorce, separation and annulment");
     expect(death).not.toContain("<strong>Family Court</strong>");
     expect(death).not.toContain("Surrogate");
     expect(death).not.toContain("confusingly");
     const njDivorce = section(render("/case-types/divorce-and-marital-dissolution/new-jersey", STATE_ROUTE, CaseTypeState).html, "jurisdictional-notes");
-    expect(njDivorce).toContain("Superior Court, Family Division");
+    expect(njDivorce).toContain("<strong>Superior Court, Chancery Division, Family Part</strong>");
+    expect(njDivorce).not.toContain("Law Division");
   });
 
   it("the District keeps its article in place slots and drops it in attributive slots", () => {
@@ -358,7 +370,7 @@ describe("CaseTypeState category gates", () => {
     expect(title).toBe(`Wrongful Death Economist in DC | ${ORG_NAME}`);
     expect(title.length).toBeLessThanOrEqual(60);
     expect(h1Of(html)).toBe("Wrongful Death Economic Damages Expert in the District of Columbia");
-    expect(text).toContain("built to the District of Columbia's damages rules and venues");
+    expect(text).toContain("presented under the District of Columbia rules that counsel confirms");
     expect(text).toContain("District of Columbia courts and expert standards");
     expect(text).toContain("Which District of Columbia courts hear wrongful death cases?");
     expect(text).toContain("How does the District of Columbia's damages framework shape the economic analysis?");
@@ -456,10 +468,49 @@ describe("CredentialHub", () => {
       expect(description).not.toContain("…");
       expect(html).toContain("Recommended next step");
       expect(html).toContain('href="/contact"');
-      expect(html).toContain('<time dateTime="2026-09-02">');
+      expect(html).toContain(`<time dateTime="${cred.datePublished}">`);
+      expect(html).not.toContain(`<time dateTime="${cred.dateModified}">`);
+      const subjectType = cred.category === "Professional Membership" ? "DefinedTerm"
+        : cred.category === "Academic Degree" ? "EducationalOccupationalCredential" : "Occupation";
+      const subject = node(html, subjectType);
+      expect(subject).toMatchObject({ description: cred.scope });
+      expect(node(html, "WebPage")).toMatchObject({
+        name: cred.guideTitle, url: ORG_URL + "/credentials/" + cred.slug,
+        about: { "@id": subject!["@id"] }, publisher: { "@id": ORG_ID },
+      });
+      expect(node(html, "ProfessionalService")).toMatchObject({ "@id": ORG_ID });
+      expect(h1Of(html)).toBe(cred.guideTitle);
+      expect(html).not.toMatch(/recognizedBy|Accredited Colleges and Universities|Our economists with this credential|No state licenses|No license applies|routinely qualified/i);
+      expect(faqQuestions(html)).toEqual(cred.faqs.map((f) => f.question));
+      expect(visibleText(html)).toContain("whether the forum permits an in-person or remote appearance");
+      if (cred.degreeVerification) {
+        expect(visibleText(html)).toContain(cred.degreeVerification);
+        const references = html.split('aria-labelledby="sources-heading"')[1].split("</section>")[0];
+        expect(references).toContain("doctoral-inside.wharton.upenn.edu");
+        expect(references).not.toContain("whitespace-nowrap");
+        expect(references.match(/white-space:normal;overflow-wrap:anywhere/g)).toHaveLength(cred.sources.length);
+        expect(references.match(/<wbr\b/g)).toHaveLength(cred.sources.length);
+      } else {
+        expect(html).not.toContain("white-space:normal;overflow-wrap:anywhere");
+      }
+      for (const source of cred.sources) expect(html).toContain(source.url);
       expect(visibleText(html)).not.toMatch(/[–—]/);
     });
   }
+
+  it("labels Federal Rule of Evidence 702 as a rule on the two national guides that cite it", () => {
+    for (const cred of credentials) {
+      const { html } = render(`/credentials/${cred.slug}`, CRED_HUB_ROUTE, CredentialHub);
+      const references = html.split('aria-labelledby="sources-heading"')[1].split("</section>")[0];
+      const rule = references.split("</li>").find((item) => item.includes("Fed. R. Evid. 702."));
+      if (cred.slug === "forensic-economist" || cred.slug === "graduate-economics-degree") {
+        expect(rule, cred.slug).toContain(">Rule</span>");
+        expect(rule, cred.slug).not.toContain(">Case Law</span>");
+      } else {
+        expect(references, cred.slug).not.toContain(">Rule</span>");
+      }
+    }
+  });
 
   it("names the reviewer only where the credential names him", () => {
     for (const slug of ["forensic-economist", "graduate-economics-degree"]) {
@@ -488,47 +539,45 @@ describe("CredentialState /credentials/forensic-economist/new-york", () => {
   it("publishes a category-keyed title, H1, and description", () => {
     expect(title).toBe(`Vetting a Forensic Economist in New York | ${ORG_NAME}`);
     expect(h1Of(html)).toBe("Forensic Economist Qualifications for New York Damages Cases");
-    expect(description).toBe("What the forensic economist qualification establishes, how New York courts weigh it, and how to retain a forensic economist there.");
+    expect(description).toBe("What the forensic economist role involves, which records to check and how to evaluate a damages opinion in New York.");
     expect(description.length).toBeLessThanOrEqual(160);
   });
 
-  it("leads with the state's expert standard and follows with what the credential adds", () => {
+  it("leads with role-specific guidance without assuming court recognition", () => {
     const lead = html.match(/<p class="text-lg text-neutral-700 mb-8">([\s\S]*?)<\/p>/)![1];
-    expect(visibleText(lead).trim().startsWith("New York courts ask whether the methodology behind an expert opinion is generally accepted")).toBe(true);
-    expect(visibleText(lead)).toContain("The forensic economist qualification is what that inquiry examines");
+    expect(visibleText(lead).trim().startsWith("A forensic economist can explain how income")).toBe(true);
+    expect(visibleText(lead)).toContain("Ask which training and experience support the particular analysis.");
     expect(text).not.toContain("what the credential establishes about a damages expert, how New York courts treat it");
   });
 
-  it("carries a credential x state paragraph instead of the hub scope, with the pinned recognition strings", () => {
+  it("carries a credential x state paragraph instead of the hub scope, with verification steps", () => {
     const recognition = section(html, "recognition");
-    expect(recognition).toContain("Recognized nationally; no state licensure applies");
-    expect(recognition).toContain("economists apply nationally recognized methods");
-    expect(recognition).toContain("there is no New York register to check");
+    expect(recognition).toContain("considers assignments nationwide");
+    expect(recognition).toContain("Confirm the proposed scope, timing and attendance arrangements");
+    expect(recognition).toContain("For an earnings review in New York");
     expect(recognition).not.toContain(getCredential("forensic-economist")!.scope.slice(0, 80));
     expect(recognition).not.toContain("pairs a wrongful death action");
     expect(recognition).not.toContain(ny.damagesContext.slice(0, 60));
   });
 
-  it("lists the civil courts, links the state court system, and emits one local FAQ", () => {
+  it("keeps federal guidance and excludes the New York filing application", () => {
     const courts = section(html, "courts");
-    expect(courts).toContain("<strong>Supreme Court</strong> - General jurisdiction trial court for major civil cases and felonies");
-    expect(courts).not.toContain("confusingly");
-    expect(courts).not.toContain("<strong>Family Court</strong>");
-    expect(courts).toMatch(/Court system: <a href="https:\/\/iapps\.courts\.state\.ny\.us\/nyscef" rel="noopener" target="_blank"[^>]*>iapps\.courts\.state\.ny\.us<\/a>\./);
-    expect(faqQuestions(html)).toEqual(["How do New York courts qualify a forensic economist?"]);
+    expect(courts).toContain("Federal Rule of Evidence 702");
+    expect(courts).not.toContain("Highest court");
+    expect(courts.match(/<a\b/g)).toHaveLength(1);
+    expect(faqQuestions(html)).toEqual(["What should counsel verify before requesting an economist for New York testimony?"]);
     const answer = node(html, "FAQPage")!.mainEntity![0].acceptedAnswer.text;
-    expect(answer).toContain(ny.expertStandard);
-    expect(answer).toContain("Recognized nationally; no state licensure applies.");
+    expect(answer).toContain("availability for the proposed assignment.");
+    expect(answer).toContain("any applicable licensing rules");
     const more = section(html, "more-questions");
     expect(more).toContain("Is forensic economist a licensed title?");
     expect(more).toContain('href="/credentials/forensic-economist#faq-heading"');
     expect(faqQuestions(html)).not.toContain("Is forensic economist a licensed title?");
   });
 
-  it("points the Service entity at the page itself, names the reviewer, and ends with a next step", () => {
-    const service = node(html, "Service")!;
-    expect(service["@id"]).toBe(`${url}#service`);
-    expect(service.url).toBe(url);
+  it("links the FAQ to the page and retains the profile and next step", () => {
+    expect(node(html, "Service")).toBeUndefined();
+    expect(node(html, "FAQPage")!["@id"]).toBe(url + "#faq");
     expect(html).not.toContain("cred-forensic-economist-new-york");
     expect(html).toMatch(/<span>By <\/span><a [^>]*href="\/team\/christopher-skerritt"/);
     expect(section(html, "experts")).toContain('href="/team/christopher-skerritt"');
@@ -543,19 +592,19 @@ describe("CredentialState membership and degree pages", () => {
     const { html, title, description } = render("/credentials/nafe-member/texas", CRED_STATE_ROUTE, CredentialState);
     expect(title).toBe(`What NAFE Membership Means in Texas | ${ORG_NAME}`);
     expect(h1Of(html)).toBe("NAFE Membership and Texas Damages Testimony");
-    expect(description).toBe("What NAFE membership establishes, how Texas courts weigh it, and how to retain a forensic economist there.");
+    expect(description).toBe("What NAFE membership establishes, which records to check and how to evaluate a damages opinion in Texas.");
     expect(html).toContain('<section id="recognition"');
-    expect(html).toContain("Recognized nationally; no state licensure applies");
-    expect(html).toContain("economists apply nationally recognized methods");
-    expect(html).toContain("Forensic economists for Texas matters");
-    expect(html).toContain("Membership is verified with the association for the year in question");
+    expect(html).toContain("considers assignments nationwide");
+    expect(html).toContain("Confirm the proposed scope, timing and attendance arrangements");
+    expect(html).toContain("Checking availability for a matter in Texas");
+    expect(html).toContain("verified with the association for the relevant year");
     expect(html).not.toMatch(FIRM_LEVEL_CLAIM);
     expect(html).not.toMatch(/Skerritt|Sperling/);
     expect(html).not.toMatch(NAMED_PERSON_LINK);
     expect(html).toContain(`${ORG_NAME} Editorial Team`);
-    expect(html).toMatch(/"name":"Forensic Economists for Texas Damages Matters \(NAFE\)"/);
-    expect(faqQuestions(html)).toEqual(["How do Texas courts qualify a forensic economist?"]);
-    expect(node(html, "Service")!.url).toBe(`${ORG_URL}/credentials/nafe-member/texas`);
+    expect(html).not.toContain('"@type":"Service"');
+    expect(faqQuestions(html)).toEqual(["What should counsel verify before requesting an economist for Texas testimony?"]);
+    expect(node(html, "Service")).toBeUndefined();
   });
 
   it("/credentials/graduate-economics-degree/district-of-columbia keeps the District's article out of attributive slots", () => {
@@ -564,9 +613,9 @@ describe("CredentialState membership and degree pages", () => {
     // The full place name would overrun the tag, so the <title> alone takes
     // the abbreviation; the H1 and every sentence slot keep the article.
     expect(title).toBe(`Forensic Economist Degrees in DC | ${ORG_NAME}`);
-    expect(h1Of(html)).toBe("Graduate Economics Credentials for District of Columbia Damages Cases");
-    expect(text).toContain("Recognition and qualification in the District of Columbia");
-    expect(text).toContain("How do District of Columbia courts qualify a forensic economist?");
+    expect(h1Of(html)).toBe("Graduate Degree Review for District of Columbia Damages Cases");
+    expect(text).toContain("Evaluating qualifications in the District of Columbia");
+    expect(text).toContain("What should counsel verify before requesting an economist for District of Columbia testimony?");
     expect(text).not.toMatch(DOUBLED_ARTICLE);
     expect(text).not.toMatch(/for the District of Columbia Damages/);
   });
@@ -581,7 +630,7 @@ describe("CredentialState membership and degree pages", () => {
 
 describe("CredentialState sweep of every credential x jurisdiction", () => {
   for (const cred of credentials) {
-    it(`/credentials/${cred.slug}/* publishes fitted meta, a page-canonical Service, one local FAQ, and clean prose`, () => {
+    it(`/credentials/${cred.slug}/* publishes fitted meta, educational markup without service claims, one local FAQ, and clean prose`, () => {
       for (const st of states) {
         const url = `${ORG_URL}/credentials/${cred.slug}/${st.slug}`;
         const { html, title, description } = render(`/credentials/${cred.slug}/${st.slug}`, CRED_STATE_ROUTE, CredentialState);
@@ -589,11 +638,52 @@ describe("CredentialState sweep of every credential x jurisdiction", () => {
         expect(title.length, label).toBeLessThanOrEqual(60);
         expect(title, label).not.toContain("Credential in");
         expect(description.length, label).toBeLessThanOrEqual(160);
-        const service = node(html, "Service")!;
-        expect(service["@id"], label).toBe(`${url}#service`);
-        expect(service.url, label).toBe(url);
+        expect(node(html, "Service"), label).toBeUndefined();
+        const degree = cred.category === "Academic Degree";
+        const subject = node(html, degree ? "EducationalOccupationalCredential" : cred.category === "Professional Membership" ? "DefinedTerm" : "Occupation");
+        expect(subject, label).toMatchObject({ description: cred.stateLead });
+        expect(subject, label).not.toHaveProperty("recognizedBy");
+        expect(node(html, "WebPage"), label).toMatchObject({
+          "@id": url + "#webpage", url, name: h1Of(html),
+          about: { "@id": subject!["@id"] }, publisher: { "@id": ORG_ID },
+        });
+        expect(node(html, "ProfessionalService"), label).toMatchObject({
+          "@id": ORG_ID, areaServed: { "@type": "Country", name: "United States" },
+        });
+        expect(node(html, "FAQPage")!["@id"], label).toBe(url + "#faq");
+        expect(section(html, "experts"), label).toContain('href="/contact"');
+        expect(visibleText(html), label).toContain(cred.stateLead);
+        const invitation = visibleText(section(html, "experts"));
+        expect(invitation, label).toMatch(/availability/i);
+        expect(invitation, label).toContain("whether the forum permits an in-person or remote appearance");
+        if (degree && !NAMED_PERSON_LINK.test(section(html, "experts"))) {
+          expect(invitation, label).toContain("confirm the proposed date with the economist");
+        }
         expect(faqQuestions(html), label).toHaveLength(1);
-        expect(html, label).toContain("Recognized nationally; no state licensure applies");
+        expect(html, label).toContain("considers assignments nationwide");
+        const jurisdiction = getCourtsByState(st.slug);
+        if (jurisdiction) {
+          const courtSection = section(html, "courts");
+          expect(courtSection, label).toContain("Federal Rule of Evidence 702");
+          if (st.slug === "new-york") {
+            expect(courtSection.match(/<a\b/g), label).toHaveLength(1);
+            expect(html, label).not.toMatch(/nyscef|iapps\.courts\.|to locate court information/i);
+          } else if (jurisdiction.filingPortalUrl) {
+            expect(courtSection, label).toContain(jurisdiction.filingPortalUrl);
+          }
+        }
+        expect(html, label).toContain("any applicable licensing rules");
+        expect(html, label).not.toMatch(/routinely (accepted|qualified)|ordinarily settles|Accredited Colleges and Universities|Recognized nationally|no state licen|Our economists with this credential|reciprocity|testimony where the case is venued/i);
+        if (degree) {
+          expect(cred.degreeVerification).toBeDefined();
+          expect(visibleText(section(html, "recognition")), label).toContain(cred.degreeVerification!);
+          expect(subject, label).toMatchObject({ credentialCategory: "Academic Degree" });
+          expect(jsonLdBlocks(html), label).toContain(cred.degreeVerification!);
+        } else {
+          expect(node(html, "EducationalOccupationalCredential"), label).toBeUndefined();
+          expect(section(html, "experts"), label).toMatch(/ask about availability/i);
+          expect(description, label).toContain("which records to check");
+        }
         const text = visibleText(html);
         expect(text, label).not.toMatch(DOUBLED_ARTICLE);
         // The templated slots only: court data legitimately reads "Class A and B".
@@ -687,16 +777,12 @@ describe("state-courts.ts rendered court data", () => {
   it("selectTrialCourts is case-type-aware and never returns an empty list", () => {
     const ny = getCourtsByState("new-york")!;
     expect(selectTrialCourts(njCourts, "general").map((c) => c.name)).toEqual(["Superior Court, Law Division"]);
-    expect(selectTrialCourts(njCourts, "family").map((c) => c.name)).toEqual([
-      "Superior Court, Chancery Division",
-      "Superior Court, Family Division",
-      "Superior Court, Law Division",
-    ]);
+    expect(selectTrialCourts(njCourts, "family").map((c) => c.name)).toEqual(["Superior Court, Chancery Division, Family Part"]);
     expect(selectTrialCourts(njCourts, "commercial").map((c) => c.name)[0]).toBe("Superior Court, Chancery Division");
-    expect(selectTrialCourts(ny, "general").map((c) => c.name)).toEqual(["Supreme Court", "County Court", "Court of Claims"]);
+    expect(selectTrialCourts(ny, "general").map((c) => c.name)).toEqual(["Supreme Court", "Court of Claims"]);
     expect(selectTrialCourts(getCourtsByState("texas")!, "general").map((c) => c.name)).toEqual(["District Court", "County Court at Law"]);
     expect(selectTrialCourts(getCourtsByState("georgia")!, "general").map((c) => c.name)).toEqual(["Superior Court", "State Court"]);
-    expect(selectTrialCourts(ny, "family").map((c) => c.name)[0]).toBe("Family Court");
+    expect(selectTrialCourts(ny, "family").map((c) => c.name)).toEqual(["Supreme Court"]);
     expect(selectTrialCourts(getCourtsByState("delaware")!, "commercial").map((c) => c.name)[0]).toBe("Court of Chancery");
     // Every general-jurisdiction court survives the general selection, and no
     // small-claims-tier court back-fills behind it.

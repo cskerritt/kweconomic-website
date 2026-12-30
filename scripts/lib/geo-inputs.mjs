@@ -37,8 +37,9 @@ export function extractStateFacts(srcData) {
 // selection through the narratives that name the courts.
 const GENERAL_JURISDICTION = /general jurisdiction|general civil/i;
 const COMMERCIAL = /chancery|business|commercial/i;
+const AMOUNT_LIMITED_BUSINESS_COURT = /above a statutory amount/i;
 function businessCourtNames(trialCourts, limit = 2) {
-  const preferred = trialCourts.filter((c) => COMMERCIAL.test(`${c.name} ${c.description}`));
+  const preferred = trialCourts.filter((c) => COMMERCIAL.test(`${c.name} ${c.description}`) && !AMOUNT_LIMITED_BUSINESS_COURT.test(c.description));
   const general = trialCourts.filter((c) => GENERAL_JURISDICTION.test(c.description) && !preferred.includes(c));
   const picked = [...preferred, ...general].slice(0, limit);
   return (picked.length ? picked : trialCourts.slice(0, limit)).map((c) => c.name);
@@ -162,6 +163,7 @@ export function createGeoNarrators(srcData, orgName) {
     return geoProse.buildCityNarrative({
       orgName,
       stateName: state.name,
+      stateSlug: state.slug,
       cityName: city.name,
       county: city.county,
       msaName: city.msaName,

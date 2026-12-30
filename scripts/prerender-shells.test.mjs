@@ -880,7 +880,7 @@ describe.skipIf(!hasDist)("the audit repairs reach the static shells (requires d
     }
     // The divorce shells close the state's inquiry on the family-law work.
     const divorce = textOf(readShell("/case-types/divorce-and-marital-dissolution/new-york"));
-    expect(divorce).toContain("A financial analysis for a divorce meets that inquiry");
+    expect(divorce).toContain("A financial analysis for a divorce addresses that inquiry");
     expect(divorce).not.toMatch(DAMAGES_REPORT);
   });
 
@@ -909,7 +909,7 @@ describe.skipIf(!hasDist)("the audit repairs reach the static shells (requires d
     expect(h1Of(houston)).toBe("Transfer Pricing Expert Witness in Houston, TX");
     expect(textOf(houston)).toContain("A federal tax dispute for a business based in Houston is heard in the United States Tax Court");
     expect(textOf(houston)).not.toMatch(/Employers such as [^.]* shape the Houston labor market/);
-    expect(textOf(houston)).toContain("the forums and disclosure rules that apply to transfer pricing disputes involving Texas businesses");
+    expect(textOf(houston)).toContain("counsel confirms the court and disclosure requirements that apply");
     expect(textOf(tx)).toContain("no later than thirty days before the call of the trial calendar");
   });
 

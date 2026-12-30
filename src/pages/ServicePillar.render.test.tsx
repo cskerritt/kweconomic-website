@@ -97,8 +97,12 @@ describe("ServicePillar", () => {
         for (const s of service.sources) expect(html).toContain(`href="${s.url.replace(/&/g, "&amp;")}"`);
       });
 
-      it("carries 'nationwide' and 'plaintiff and defense' in the hero lead, not the title", () => {
-        expect(text).toContain("for plaintiff and defense counsel nationwide");
+      it("carries 'nationwide' and the sides served in the hero lead, not the title", () => {
+        expect(text).toContain(
+          service.slug === "divorce-and-marital-financial-analysis"
+            ? "for either spouse's counsel nationwide"
+            : "for plaintiff and defense counsel nationwide",
+        );
         expect(title).not.toContain("Nationwide");
       });
 

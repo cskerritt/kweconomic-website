@@ -11,6 +11,7 @@ import { graphSchema, organizationSchema, serviceSchema, breadcrumbSchema, ORG_U
 import { usePageMeta } from "@/hooks/use-page-meta";
 import { ORG_NAME } from "@/lib/brand";
 import { variantTitle } from "@/lib/page-titles.mjs";
+import { COMPLEX_PILLARS, serviceTurnaround } from "@/lib/turnaround";
 // Service.shortName is a heading label ("Fraud & Tracing"); every sentence
 // that names the work goes through the shared prose helpers.
 import { capFirst, proseName, withArticle, workPhrase } from "@/lib/service-prose.mjs";
@@ -35,12 +36,6 @@ const LINK_LABEL: Record<Variant, string> = {
 };
 
 const LINK_CLASS = "kw-link";
-
-/** "2 to 4 weeks after records are received" -> "2 to 4 weeks"; "About 1 week" -> "about 1 week". */
-function span(duration: string, fallback: string): string {
-  const m = duration.match(/^(About \d+ weeks?|\d+ to \d+ weeks)/i);
-  return m ? m[1].toLowerCase() : fallback;
-}
 
 /** Append the first closing sentence that keeps the description within 160 characters. */
 function fit(base: string, ...tails: string[]): string {
@@ -71,14 +66,19 @@ function variantDescription(s: PillarService, variant: Variant): string {
         " Testimony follows.",
       );
     case "timeline": {
-      const t = s.timeline ?? [];
-      const intake = span(t[0]?.duration ?? "", "about a week");
-      const analysis = span(t[1]?.duration ?? "", "several weeks");
-      const report = span(t[2]?.duration ?? "", "1 to 2 weeks");
+      if (COMPLEX_PILLARS.has(s.slug)) {
+        return fit(
+          `How long ${work} takes: the schedule is set at the start of the engagement, once the scope and the records are known.`,
+          " Phases from intake to report.",
+          " Either side.",
+        );
+      }
       return fit(
-        `How long ${work} takes: ${intake} for intake, ${analysis} of analysis, ${report} to the report, then testimony.`,
-        " Plaintiff and defense.",
-        " Either side.",
+        `How long ${work} takes: reports are typically completed within 60 days of receiving the records.`,
+        " Intake, analysis, draft, and final report.",
+        " The phases, from intake to report.",
+        " Intake through final report.",
+        " Each phase explained.",
       );
     }
   }
@@ -151,7 +151,7 @@ export default function ServiceTransactional({ variant }: { variant: Variant }) 
           <p className="text-lg text-neutral-700 mb-8">
             {capFirst(withArticle(name))} engagement moves through {s.process.length} steps, from the conflict check to testimony. Each step ends in something counsel can review, and the{" "}
             <Link to={`/services/${s.slug}/timeline`} className={LINK_CLASS}>typical timeline</Link>{" "}
-            shows how long each phase runs.
+            describes each phase and the schedule.
           </p>
           <section id="process" className="mb-6">
             <h2 className="font-serif text-2xl text-navy mb-2">Engagement process</h2>
@@ -172,7 +172,7 @@ export default function ServiceTransactional({ variant }: { variant: Variant }) 
           <p className="text-lg text-neutral-700 mb-8">
             The phases below run in sequence. The analysis starts when the records arrive, so the records request in the{" "}
             <Link to={`/services/${s.slug}/process`} className={LINK_CLASS}>engagement process</Link>{" "}
-            sets the pace, and disclosure deadlines are agreed at retention.
+            sets the pace, and disclosure deadlines are agreed at retention. {serviceTurnaround(s.slug)}
           </p>
           <section id="timeline" className="mb-6">
             <h2 className="font-serif text-2xl text-navy mb-2">Typical timeline</h2>
@@ -180,7 +180,7 @@ export default function ServiceTransactional({ variant }: { variant: Variant }) 
               {s.timeline.map((p) => (
                 <li key={p.phase} className="py-3">
                   <strong>{p.phase}</strong>
-                  <span className="text-neutral-600 ml-2">{p.duration}</span>
+                  <span className="text-neutral-600 ml-2">{p.detail}</span>
                 </li>
               ))}
             </ul>

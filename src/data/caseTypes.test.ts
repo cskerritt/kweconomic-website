@@ -186,7 +186,7 @@ describe("case-type SERP fields", () => {
     // Virgin Islands, and the Northern Mariana Islands take the abbreviation
     // (53 short stems and 3 abbreviations over the 15-type counts of 205 and
     // 66).
-    expect(rungs).toEqual({ fullStem: 569, shortStem: 258, abbreviated: 69 });
+    expect(rungs).toEqual({ fullStem: 569, shortStem: 256, abbreviated: 71 });
     const ed = getCaseType("employment-discrimination")!;
     expect(caseTypeStateTitle(ed, stateBySlug("texas"), ORG_NAME)).toBe(`Employment Discrimination Economist in Texas | ${ORG_NAME}`);
     expect(caseTypeStateTitle(ed, stateBySlug("north-carolina"), ORG_NAME)).toBe(`Discrimination Economist in North Carolina | ${ORG_NAME}`);
@@ -333,15 +333,16 @@ describe("divorce case type: family-law framing", () => {
     expect(framing.hubDescription).toMatch(/^Income analysis, business valuation, and funds tracing/);
     expect(framing.stateDescription.match(/\{place\}/g)).toHaveLength(1);
     expect(framing.stateDescription).not.toMatch(/\{org\}/);
-    const longestStateDescription = framing.stateDescription.replace("{place}", longestPlace);
+    const longestStateDescription = caseTypeStateDescription(divorce, longestPlace);
     expect(longestStateDescription.length, longestStateDescription).toBeLessThanOrEqual(160);
     expect(longestStateDescription.length).toBeGreaterThanOrEqual(110);
     expect(framing.stateLead).toMatch(/\{org\}/);
     expect(framing.stateLead).toMatch(/\{place\}/);
     expect(framing.stateLead).not.toMatch(/\{(?!org\}|place\})/);
     for (const slotted of [framing.stateStepsIntro, framing.stateFramework, framing.stateFrameworkQuestion]) {
-      expect(slotted).toMatch(/\{place\}/);
-      expect(slotted).not.toMatch(/\{(?!place\})/);
+      const slot = slotted === framing.stateFrameworkQuestion ? "{placePoss}" : "{place}";
+      expect(slotted).toContain(slot);
+      expect(slotted.replaceAll(slot, "")).not.toMatch(/\{/);
     }
     expect(framing.stateFrameworkQuestion).toMatch(/\?$/);
     expect(`${framing.stateHeadingStem} in ${longestPlace}`.length).toBeLessThanOrEqual(90);
@@ -379,7 +380,7 @@ describe("divorce case type: family-law framing", () => {
     expect(caseTypeStateLead(divorce, ORG_NAME, place)).toBe(framing.stateLead.replace("{org}", ORG_NAME).replace("{place}", place));
     expect(caseTypeStateStepsIntro(divorce, place)).toBe(framing.stateStepsIntro.replace(/\{place\}/g, place));
     expect(caseTypeStateFramework(divorce, place, "fault text")).toBe(framing.stateFramework.replace("{place}", place));
-    expect(caseTypeStateFrameworkQuestion(divorce, place)).toBe(framing.stateFrameworkQuestion.replace("{place}", place));
+    expect(caseTypeStateFrameworkQuestion(divorce, place)).toBe(framing.stateFrameworkQuestion.replace("{placePoss}", placePossessive(place)));
     expect(caseTypeSectionHeadings(divorce)).toEqual(framing.sections);
     for (const fn of [caseTypeStateLead(divorce, ORG_NAME, place), caseTypeStateStepsIntro(divorce, place), caseTypeStateFramework(divorce, place, "")]) {
       expect(fn).not.toMatch(/\{(org|place)\}/);
@@ -488,7 +489,7 @@ describe("tax and transfer pricing dispute case type: arm's length framing", () 
     expect(framing.hubDescription).toMatch(/\.$/);
     expect(framing.stateDescription.match(/\{place\}/g)).toHaveLength(1);
     expect(framing.stateDescription).not.toMatch(/\{org\}/);
-    const longestStateDescription = framing.stateDescription.replace("{place}", longestPlace);
+    const longestStateDescription = caseTypeStateDescription(tax, longestPlace);
     expect(longestStateDescription.length, longestStateDescription).toBeLessThanOrEqual(160);
     expect(longestStateDescription.length).toBeGreaterThanOrEqual(110);
     expect(framing.stateLead).toMatch(/\{org\}/);
@@ -547,6 +548,10 @@ describe("tax and transfer pricing dispute case type: arm's length framing", () 
     expect(caseTypeSectionHeadings(tax)).toEqual(framing.sections);
     // The framework paragraph names the circuit whose appellate decisions
     // govern a business based in the place, and none where there is none.
+    const asFramework = caseTypeStateFramework(tax, "American Samoa", "fault text", circuitOfState("american-samoa"));
+    expect(asFramework).toContain("American Samoa has no federal district court of its own and lies in no federal judicial circuit, so counsel confirms the forum");
+    expect(asFramework).not.toContain("filed in the federal district where the business is based");
+    expect(asFramework).toContain("Whether American Samoa reallocates income between related companies");
     const txFramework = caseTypeStateFramework(tax, "Texas", "fault text", circuitOfState("texas"));
     expect(txFramework).toContain("for the circuit where a corporation has its principal place of business (for a business based in Texas, the Fifth Circuit), whose precedent the Tax Court follows");
     expect(txFramework).not.toMatch(/same federal arm's length rules|\{[a-zA-Z]+\}/);
@@ -570,7 +575,7 @@ describe("tax and transfer pricing dispute case type: arm's length framing", () 
     expect(courts).toContain(
       "Commercial and shareholder claims in Texas that turn on an intercompany price are heard in the District Court (General jurisdiction), with final appeals to the Supreme Court of Texas,",
     );
-    expect(courts).toContain("[[/case-types/divorce-and-marital-dissolution/texas|the court that hears divorce in Texas]].");
+    expect(courts).toContain("[[/case-types/divorce-and-marital-dissolution/texas|the court that hears divorce in Texas]], which counsel confirms.");
     // The entry carries its own appeals, so both appeal forms read the same,
     // and no sentence sends a federal tax appeal to the state's high court.
     expect(caseTypeStateCourts(tax, tx, "clause")).toBe(courts);
@@ -601,7 +606,7 @@ describe("tax and transfer pricing dispute case type: arm's length framing", () 
       "Wrongful Death cases venued in New Jersey are heard in the Superior Court, with final appeals to the Supreme Court of New Jersey.",
     );
     expect(caseTypePairStateLead(wd, ORG_NAME, "lost earnings analysis", "New Jersey", "New Jersey")).toBe(
-      "KW Economics prepares lost earnings analysis for wrongful death cases venued in New Jersey: what the loss claim consists of, the records that drive it, and a present value built to New Jersey damages rules and venues. Plaintiff and defense.",
+      "KW Economics prepares lost earnings analysis for wrongful death cases venued in New Jersey: what the claim consists of, the records that drive it, and how the analysis is presented under the New Jersey rules that counsel confirms. Plaintiff and defense.",
     );
     const divorce = getCaseType("divorce-and-marital-dissolution")!;
     expect(divorce.framing!.courtsSentence).toBeUndefined();
@@ -653,10 +658,10 @@ describe("framing entries: expert standard, forums, and court selection", () => 
       const taxStandard = caseTypeExpertStandard(tax, place, r);
       expect(taxStandard, r.stateSlug).toMatch(/^Federal tax forums test expert testimony under the federal rules of evidence, which the Tax Court applies by statute/);
       // "the U.S. Virgin Islands' courts", never "U.S. Virgin Islands's courts".
-      expect(taxStandard, r.stateSlug).toContain(`heard in ${placePossessive(st.name)} courts are tested under its own standard`);
+      expect(taxStandard, r.stateSlug).toContain(`heard in ${placePossessive(st.name)} courts are tested under the standard those courts apply`);
       expect(taxStandard, r.stateSlug).not.toContain("Islands's");
       expect(taxStandard, r.stateSlug).toContain(expertInquiryOf(r));
-      expect(taxStandard.endsWith("A transfer pricing report meets each of these inquiries by stating every method choice and naming the data behind every comparable."), r.stateSlug).toBe(true);
+      expect(taxStandard.endsWith("A transfer pricing report addresses each of these inquiries by stating every method choice and naming the data behind every comparable; the forum decides admissibility."), r.stateSlug).toBe(true);
       const divorceStandard = caseTypeExpertStandard(divorce, place, r);
       expect(divorceStandard.startsWith(expertInquiryOf(r)), r.stateSlug).toBe(true);
       for (const text of [taxStandard, divorceStandard]) {
@@ -673,7 +678,7 @@ describe("framing entries: expert standard, forums, and court selection", () => 
     expect(caseTypePairStateFrameworkTail(divorce, "Florida")).toContain("so counsel can apply the Florida rules to a documented figure");
     for (const c of [tax, divorce]) expect(caseTypePairStateFrameworkTail(c, "Texas")).not.toMatch(/past and future amounts|every rate and table/);
     expect(caseTypePairStateFrameworkTail(wd, "New Jersey")).toBe(
-      "The report presents past and future amounts separately, states every rate and table with its source, and shows the result under the alternatives the other side is likely to argue, so counsel can apply the New Jersey rules to a documented figure.",
+      "The report presents past and future amounts separately, states every rate and table with its source, and shows the result under the alternative assumptions the record supports, so counsel can apply the New Jersey rules to a documented figure.",
     );
   });
 
@@ -991,7 +996,7 @@ describe("intellectual property infringement case type: federal courts first", (
     );
     expect(caseTypePairStateFrameworkTail(ip, "Texas")).toContain("so counsel can apply the federal statute or the Texas law that governs each claim to a documented figure");
     expect(caseTypePairStateLead(ip, ORG_NAME, "lost profits analysis", "Texas", "Texas")).toBe(
-      "KW Economics prepares lost profits analysis for intellectual property infringement cases involving Texas: the measure each patent, trademark, copyright, or trade secret claim carries, the sales, cost, and license records that drive it, and a report built for the federal and Texas courts that hear the claims. Plaintiff and defense.",
+      "KW Economics prepares lost profits analysis for intellectual property infringement cases involving Texas: the measure each patent, trademark, copyright, or trade secret claim carries, the sales, cost, and license records that drive it, and a report that states which court's rules counsel has identified as governing. Plaintiff and defense.",
     );
     expect(caseTypeStateServiceDescription(ip, "Texas")).toBe("Economic damages analysis for intellectual property infringement matters in Texas.");
   });

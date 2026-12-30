@@ -152,6 +152,20 @@ describe("every journey page", () => {
   });
 });
 
+describe("the other-side note", () => {
+  const page = (stage: string, slug: string) => render(`/attorneys/${stage}/${slug}`, JOURNEY_ROUTE, JourneyStage);
+  it("prints on every deposition and trial page, without plaintiff or defense on the framed matters", () => {
+    for (const j of journeys) {
+      const html = page(j.stage, j.caseTypeSlug);
+      const examined = j.stage === "preparing-deposition" || j.stage === "trial";
+      expect(html.includes("The same preparation applies"), `${j.stage}/${j.caseTypeSlug}`).toBe(examined);
+    }
+    expect(page("trial", "personal-injury")).toContain("retained by the defense to test a claimed loss");
+    expect(page("trial", "divorce-and-marital-dissolution")).toContain("whichever side retains the economist");
+    expect(page("trial", "divorce-and-marital-dissolution")).not.toContain("retained by the defense");
+  });
+});
+
 describe("JourneyStageIndex /attorneys/<stage>", () => {
   const html = render("/attorneys/considering", INDEX_ROUTE, JourneyStageIndex);
 

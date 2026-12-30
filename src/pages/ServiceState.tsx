@@ -212,7 +212,7 @@ export default function ServiceState() {
               ) : (
                 regulations && (
                   <p className="text-neutral-700 leading-relaxed mb-4">
-                    {regulations.damagesContext} Outside the civil courts, wage-loss disputes in workers'
+                    {regulations.damagesContext} Wage-loss disputes in workers'
                     compensation matters proceed before the <strong>{regulations.compensationForum}</strong>.
                   </p>
                 )

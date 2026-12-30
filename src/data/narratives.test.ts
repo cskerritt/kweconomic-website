@@ -107,12 +107,12 @@ describe("economics geo narratives", () => {
     expect(serviceStateGeographicFaqs(wd, tx.name)[0]).toEqual({
       question: "Does KW Economics provide wrongful death analysis in Texas?",
       answer:
-        "Yes. KW Economics provides wrongful death analysis for attorneys handling matters venued in Texas, for plaintiff and defense counsel, with the analysis sized to the engagement scope and built from the records that drive the claim and from data for the Texas market rather than from national averages.",
+        "Yes. KW Economics provides wrongful death analysis for attorneys handling matters venued in Texas, for plaintiff and defense counsel, with the analysis sized to the engagement scope and built from the records that drive the claim, with state and local data where published and national series where they are not, each identified in the report.",
     });
     expect(serviceCityGeographicFaqs(wd, tx.name, "Houston")[0]).toEqual({
       question: "Does KW Economics provide wrongful death analysis in Houston, Texas?",
       answer:
-        "Yes. KW Economics provides wrongful death analysis for attorneys handling matters venued in Houston, Texas, for plaintiff and defense counsel across the case mix common to Houston matters.",
+        "Yes. KW Economics provides wrongful death analysis for attorneys handling matters venued in Houston, Texas, for plaintiff and defense counsel.",
     });
   });
 
@@ -159,7 +159,7 @@ describe("economics geo narratives", () => {
     expect(state).toContain("a question of District of Columbia law");
     expect(state).toContain("Which courts in the District of Columbia hear");
     const serviceState = JSON.stringify(sets.serviceState);
-    expect(serviceState).toContain("data for the District of Columbia market");
+    expect(serviceState).toContain("in the District of Columbia trial courts");
     expect(serviceState).toContain("engagement look like for a case venued in the District of Columbia?");
     expect(JSON.stringify(sets.city)).toContain("Do you testify in Washington, the District of Columbia?");
     expect(JSON.stringify(sets.serviceCity)).toContain("data for the District of Columbia as a whole");
@@ -356,9 +356,10 @@ describe("pillar angles on the service x geo templates", () => {
     const cityHeroes = pillars.map((s) => serviceCityDirectAnswer(ORG_NAME, s.shortName, tx.name, "Houston", c));
     expect(new Set(stateHeroes).size).toBe(pillars.length);
     expect(new Set(cityHeroes).size).toBe(pillars.length);
-    for (const hero of stateHeroes) {
+    for (const [i, hero] of stateHeroes.entries()) {
       expect(hero).not.toContain(n.economicContext);
-      expect(hero.endsWith(" Plaintiff and defense.")).toBe(true);
+      const sides = pillars[i].slug === "divorce-and-marital-financial-analysis" ? " Either spouse." : " Plaintiff and defense.";
+      expect(hero.endsWith(sides), pillars[i].slug).toBe(true);
     }
     for (const hero of cityHeroes) {
       expect(hero).not.toContain("The report documents the source behind every wage, benefit, and growth figure");
@@ -561,7 +562,7 @@ describe("page-only pillar prose, geo sources, and credential links", () => {
     // The transfer pricing pillar names the federal tax forums, the state's
     // own tax process, and the civil court, in that order.
     expect(serviceStateVenueParagraph(getServiceBySlug("transfer-pricing-expert-witness")!, nj)).toBe(
-      "Transfer pricing disputes that involve New Jersey reach several forums: the United States Tax Court and, on a refund claim, the federal district courts serving New Jersey or the Court of Federal Claims for federal income tax; the New Jersey tax authority and its appeal process for a dispute over New Jersey tax; and the Superior Court, Law Division for the commercial, shareholder, and matrimonial claims that turn on an intercompany price. The arm's length analysis is built the same way for each forum; the forum sets the rule of decision, which counsel confirms, and the report presents the result so it can be applied under it.",
+      "Transfer pricing disputes that involve New Jersey reach several forums: the United States Tax Court and, on a refund claim, the federal district courts serving New Jersey or the Court of Federal Claims for federal income tax; the New Jersey tax authority and its appeal process for a dispute over New Jersey tax; and the Superior Court, Law Division for the commercial and shareholder claims that turn on an intercompany price. The arm's length analysis is built the same way for each forum; the forum sets the rule of decision, which counsel confirms, and the report presents the result so it can be applied under it.",
     );
     // The intellectual property pillar names the federal district court
     // first, then the Federal Circuit and the state's own circuit, then the
@@ -594,35 +595,33 @@ describe("page-only pillar prose, geo sources, and credential links", () => {
     for (const [i, p] of paragraphs.entries()) {
       // The intellectual property pillar, whose specialty only part of the
       // roster lists, describes the analysis and the report rather than "our
-      // economists" and what they are familiar with.
+      // economists".
       expect(p.startsWith(
         `KW Economics serves counsel throughout Hackensack and the surrounding Bergen County area. ${pillars[i].slug === "intellectual-property-damages" ? "The analysis measures " : "Our economists "}`,
       ), pillars[i].slug).toBe(true);
-      // The transfer pricing pillar's forums are mostly federal, and so are
-      // the intellectual property pillar's, so their paragraphs name those
-      // forums rather than the state's court system.
+      // No paragraph claims familiarity with a place's courts: counsel
+      // confirms the forum's requirements, or identifies the governing rules.
       expect(p).toMatch(
-        pillars[i].slug === "transfer-pricing-expert-witness"
-          ? /are familiar with the forums and disclosure rules that apply to transfer pricing disputes involving New Jersey businesses\.$/
-          : pillars[i].slug === "intellectual-property-damages"
-            ? /and the report is built for the federal and New Jersey courts that hear intellectual property claims and for their disclosure rules\.$/
-            : /engagements in New Jersey\.$/,
+        pillars[i].slug === "intellectual-property-damages"
+          ? /and the report states which court's rules counsel has identified as governing\.$/
+          : /; counsel confirms the court and disclosure requirements that apply\.$/,
       );
-      if (pillars[i].slug === "intellectual-property-damages") expect(p).not.toMatch(/Our economists|familiar with/);
+      expect(p).not.toMatch(/familiar with/);
+      if (pillars[i].slug === "intellectual-property-damages") expect(p).not.toMatch(/Our economists/);
       expect(p).not.toMatch(TYPOGRAPHY);
       expect(p).not.toMatch(CARE_COST);
       expect(p).not.toContain("&");
     }
     expect(serviceCityContextParagraph(getServiceBySlug("business-valuation")!, nj, hackensack)).toBe(
-      "KW Economics serves counsel throughout Hackensack and the surrounding Bergen County area. Our economists value the business from its own financial statements, tax returns, and governing agreements and from the Hackensack-area market it serves, and are familiar with the court system and disclosure requirements that affect business valuation engagements in New Jersey.",
+      "KW Economics serves counsel throughout Hackensack and the surrounding Bergen County area. Our economists value the business from its own financial statements, tax returns, and governing agreements and from the Hackensack-area market it serves; counsel confirms the court and disclosure requirements that apply.",
     );
     expect(serviceCityContextParagraph(getServiceBySlug("fraud-and-asset-tracing")!, nj, hackensack)).toContain(
-      "affect fraud and tracing engagements in New Jersey.",
+      "quantify the amount for each pattern identified; counsel confirms",
     );
     // The Bronx keeps its article after "throughout" and drops it attributively.
     const wd = serviceCityContextParagraph(getServiceBySlug("wrongful-death-economic-loss")!, ny, bronx);
     expect(wd).toContain(
-      "throughout The Bronx and the surrounding Bronx County area. Our economists measure the decedent's earnings, fringe benefits, and household services against wage data for the Bronx area and the decedent's own records,",
+      "throughout The Bronx and the surrounding Bronx County area. Our economists measure the decedent's earnings, fringe benefits, and household services against wage data for the Bronx area and the decedent's own records; counsel confirms",
     );
     expect(wd).not.toMatch(DOUBLED_ARTICLE);
     // A city with no county falls back to the state name.

@@ -14,7 +14,7 @@ import Loading from "@/components/Loading";
 import { truncateAtWord } from "@/lib/text";
 import { nearestCities } from "@/lib/geo-links";
 import { getMetroLabor } from "@/data/labor/metro-labor";
-import { majorEmployers, cityAttr, placeName } from "@/data/geo-prose.mjs";
+import { majorEmployers, cityAttr, placeName, placePossessive } from "@/data/geo-prose.mjs";
 import { caseTypes } from "@/data/caseTypes";
 import { ORG_NAME } from "@/lib/brand";
 import { cityHubTitle } from "@/lib/page-titles.mjs";
@@ -55,15 +55,15 @@ function buildCityIntro(city: City, state: State): string {
   if (state.type === "district") {
     role = `As the seat of the federal government, ${city.name} is home to the District's courts and to federal agencies whose pay scales and benefit plans shape many of the earnings histories the economist is asked to project.`;
   } else if (city.isStateCapital) {
-    role = `As the capital of ${state.name}, ${city.name} is home to the state's principal courts and administrative agencies, and public-sector pay scales and benefit plans shape many of the earnings histories the economist is asked to project.`;
+    role = `As the capital of ${state.name}, ${city.name} is home to the ${state.type === "territory" ? "territory" : "state"}'s principal courts and administrative agencies, and public-sector pay scales and benefit plans shape many of the earnings histories the economist is asked to project.`;
   } else if (city.name === state.largestCity) {
-    role = `As the largest city in ${state.name}, ${city.name} anchors one of the state's most active litigation markets and its most diverse wage market, so an earnings projection has to be built for the plaintiff's own occupation and employer rather than for the city as a whole.`;
+    role = `As the largest city in ${state.name}, ${city.name} anchors one of the ${state.type === "territory" ? "territory" : "state"}'s most active litigation markets, and an earnings projection has to be built for the plaintiff's own occupation and employer rather than for the city as a whole.`;
   } else if (city.msaName) {
     role = `It falls within the ${city.msaName} metropolitan area, whose occupational wage data and cost of living anchor the earnings and household-services components of a local analysis.`;
   } else {
-    role = `Counsel across ${city.county} retain ${ORG_NAME} for objective lost earnings, wrongful death, household services, and business damages analyses.`;
+    role = `${ORG_NAME} accepts engagements from counsel in ${city.county} for lost earnings, wrongful death, household services, and business damages analyses.`;
   }
-  const close = `${ORG_NAME} prepares independent economic damages reports for ${city.name} attorneys and insurers, grounded in ${place}'s expert evidence standards and damages rules and measured against wage data for the ${cityAttr(city.name)} area.`;
+  const close = `${ORG_NAME} prepares independent economic damages reports for ${city.name} attorneys and insurers, measured against wage data for the ${cityAttr(city.name)} area where published. The report states its records, methods, and sources; counsel confirms the disclosure and damages rules of the forum.`;
   return `${lead} ${role} ${close}`;
 }
 
@@ -207,7 +207,7 @@ export default function CityPage() {
                   Where {state.name} Damages Claims Are Litigated
                 </h2>
                 <p className="text-neutral-600 mb-5 text-sm">
-                  Economic damages reports for {city.name} cases are prepared for {placeName(state.name)}'s civil and compensation forums, its expert evidence standards, and the damages rules that decide which loss components are recoverable.
+                  Counsel confirms {placePossessive(state.name)} expert evidence standards and the damages rules that decide which loss components are recoverable.
                 </p>
                 <div className="space-y-4 text-sm">
                   <div>

@@ -20,9 +20,9 @@
  */
 
 import { ORG_NAME } from "@/lib/brand";
-import { proseName } from "@/lib/service-prose.mjs";
 import { getMetroLabor } from "./labor/metro-labor";
 import { getCourtsByState, selectTrialCourts } from "./courts/state-courts";
+import { divorceCourtsPhrase } from "./courts/family-courts.mjs";
 import { circuitOfState } from "./courts/federal-districts";
 import { getRegulationsByState } from "./regulations/state-regs";
 import { credentials } from "./credentials";
@@ -38,9 +38,12 @@ import {
   placeName,
   placePossessive,
   prosePlace,
+  federalDistrictCourts,
+  hasTerritorialIncomeTax,
   type CityNarrativeOutput,
   type StateNarrativeOutput,
 } from "./geo-prose.mjs";
+import { COMPENSATION_IS_TRIAL_COURT } from "../lib/compensation-forum";
 import type { Source } from "./types";
 import type { City, Service, State, StateCourtSystem } from "../types";
 
@@ -100,6 +103,7 @@ export function getCityNarrative(
   return buildCityNarrative({
     orgName: ORG_NAME,
     stateName: state.name,
+    stateSlug: state.slug,
     cityName,
     county,
     msaName: extras.msaName,
@@ -158,18 +162,13 @@ interface ServicePageProse {
    * care costing): those print the state's damagesContext and its workers'
    * compensation forum instead. */
   venue?: (ctx: VenueContext) => string;
-  /** The object of "are familiar with ..." in the city context paragraph,
-   * where "the court system and disclosure requirements that affect <work>
-   * engagements in <state>" misplaces the pillar's forums (transfer pricing:
-   * mostly federal). Takes the attributive state name. */
-  familiar?: (attr: string) => string;
   /** The whole second sentence of the city context paragraph, in place of
-   * "Our economists <measures>, and are familiar with <familiar>.", for a
+   * "Our economists <measures>; counsel confirms ...", for a
    * pillar whose work only part of the roster lists as a specialty
    * (intellectual property: Christopher Skerritt's profile alone), so the
    * sentence describes the analysis and the report rather than the
-   * economists. Takes the attributive city and state names. */
-  context?: (cityA: string, attr: string) => string;
+   * economists. Takes the attributive city name. */
+  context?: (cityA: string) => string;
 }
 
 const SERVICE_PAGE_PROSE: Record<string, ServicePageProse> = {
@@ -219,36 +218,39 @@ const SERVICE_PAGE_PROSE: Record<string, ServicePageProse> = {
       `reconstruct back pay and front pay from the employee's own pay and benefit records and measure mitigation against wage data for the employee's occupation in the ${cityA} area`,
     sources: ["BLS_OES", "BLS_ECEC", "BLS_ECI", "SKOOG_CIECKA_KRUEGER_2011", "TREASURY_YIELD"],
     venue: ({ place, forum }) =>
-      `Employment damages claims arising in ${place} are heard in ${forum} and, where jurisdiction allows, in the federal district courts serving ${place}, often after an administrative charge has run its course. Back pay, front pay, and lost benefits are measured from the employee's own records and offset by interim earnings; whether prejudgment interest runs and how collateral payments are treated are questions of the governing law that counsel confirms, and the report presents each element so it can be adjusted to the remedy that applies.`,
+      `Employment damages claims arising in ${place} are heard in ${forum} and, where jurisdiction allows, in ${federalDistrictCourts(place)}, often after an administrative charge has run its course. Back pay, front pay, and lost benefits are measured from the employee's own records and offset by interim earnings; whether prejudgment interest runs and how collateral payments are treated are questions of the governing law that counsel confirms, and the report presents each element so it can be adjusted to the remedy that applies.`,
   },
   "business-valuation": {
     measures: (cityA) =>
       `value the business from its own financial statements, tax returns, and governing agreements and from the ${cityA}-area market it serves`,
     sources: ["AICPA_SSVS1", "NACVA_STANDARDS"],
     venue: ({ place, attr }) =>
-      `Valuation disputes arising in ${place} reach the civil courts through shareholder, partnership, and buy-sell litigation, the matrimonial courts through the division of marital property, and the federal district courts serving ${place} where jurisdiction allows. The standard of value, the valuation date, and the treatment of discounts for lack of control and marketability are set by the governing agreement and by ${attr} law as counsel confirms it; the report states each choice and presents the value so it can be recomputed under an alternative.`,
+      `Valuation disputes arising in ${place} reach the civil courts through shareholder, partnership, and buy-sell litigation, the matrimonial courts through the division of marital property, and ${federalDistrictCourts(place)} where jurisdiction allows. The standard of value, the valuation date, and the treatment of discounts for lack of control and marketability are set by the governing agreement and by ${attr} law as counsel confirms it; the report states each choice and presents the value so it can be recomputed under an alternative.`,
   },
   "lost-profits-and-commercial-damages": {
     measures: (cityA) =>
       `build the but-for revenue and cost path from the company's own financial history and the ${cityA}-area market it sells into, and tie each claimed loss to the conduct at issue`,
     sources: ["BLS_CPI", "TREASURY_YIELD"],
     venue: ({ place, attr, forum }) =>
-      `Lost profits claims arising in ${place} are heard in ${forum} and, where jurisdiction allows, in the federal district courts serving ${place}. How firmly the lost profits must be proven, how the period of loss is bounded, and whether prejudgment interest runs on a commercial award are questions of the governing contract and of ${attr} law as counsel confirms it; the report separates the but-for revenue path, the avoided costs, and the mitigation offset so each can be tested on its own.`,
+      `Lost profits claims arising in ${place} are heard in ${forum} and, where jurisdiction allows, in ${federalDistrictCourts(place)}. How firmly the lost profits must be proven, how the period of loss is bounded, and whether prejudgment interest runs on a commercial award are questions of the governing contract and of ${attr} law as counsel confirms it; the report separates the but-for revenue path, the avoided costs, and the mitigation offset so each can be tested on its own.`,
   },
   "fraud-and-asset-tracing": {
     measures: () =>
-      `trace the flow of funds through the entity's own bank, ledger, and payment records and the accounts the funds moved into, and quantify the loss for each scheme identified`,
+      `trace the flow of funds through the entity's own bank, ledger, and payment records and the accounts the funds moved into, and quantify the amount for each pattern identified`,
     sources: ["ACFE"],
     venue: ({ place, forum }) =>
-      `Fraud and tracing engagements in ${place} arise in civil fraud, fiduciary, partnership, and matrimonial matters heard in ${forum}, in the federal district courts serving ${place}, and in insurance recoveries that never reach a courtroom. The tracing is built from the entity's own bank, ledger, and payment records rather than from wage or market data, and the evidence trail is documented so the same schedule can support a civil claim, an insurance claim, or a referral.`,
+      `Fraud and tracing engagements in ${place} arise in civil fraud, fiduciary, partnership, and matrimonial matters heard in ${forum}, in ${federalDistrictCourts(place)}, and in insurance recoveries that never reach a courtroom. The tracing is built from the entity's own bank, ledger, and payment records rather than from wage or market data, and the evidence trail is documented so either side, an insurer, or an investigating authority can examine it.`,
   },
   "transfer-pricing-expert-witness": {
     measures: (cityA) =>
       `test the prices charged between related companies against the arm's length standard, from the group's own intercompany agreements and financial records and from comparables selected for the transactions at issue, with ${cityA}-area market conditions entering only where a comparability adjustment calls for them`,
     sources: ["IRC_482", "TREAS_REG_1_482_1", "OECD_TP_GUIDELINES"],
     venue: ({ place, attr, forum }) =>
-      `Transfer pricing disputes that involve ${place} reach several forums: the United States Tax Court and, on a refund claim, the federal district courts serving ${place} or the Court of Federal Claims for federal income tax; the ${attr} tax authority and its appeal process for a dispute over ${attr} tax; and ${forum} for the commercial, shareholder, and matrimonial claims that turn on an intercompany price. The arm's length analysis is built the same way for each forum; the forum sets the rule of decision, which counsel confirms, and the report presents the result so it can be applied under it.`,
-    familiar: (attr) => `the forums and disclosure rules that apply to transfer pricing disputes involving ${attr} businesses`,
+      `${
+        hasTerritorialIncomeTax(place)
+          ? `For a transfer pricing dispute that involves ${place}, counsel confirms the forum for an income tax dispute, federal or territorial; the commercial and shareholder claims that turn on an intercompany price are heard in ${forum}.`
+          : `Transfer pricing disputes that involve ${place} reach several forums: the United States Tax Court and, on a refund claim, ${federalDistrictCourts(place)} or the Court of Federal Claims for federal income tax; the ${attr} tax authority and its appeal process for a dispute over ${attr} tax; and ${forum} for the commercial and shareholder claims that turn on an intercompany price.`
+      } The arm's length analysis is built the same way for each forum; the forum sets the rule of decision, which counsel confirms, and the report presents the result so it can be applied under it.`,
   },
   // Intellectual property damages (2026-10-06): the federal district courts
   // first, the Federal Circuit and the place's regional circuit for the
@@ -273,24 +275,24 @@ const SERVICE_PAGE_PROSE: Record<string, ServicePageProse> = {
           : `a federal district court where venue lies for patent and copyright claims, which only the federal courts may hear, since ${placeP} has no federal district court of its own`;
       return `Intellectual property claims that involve ${placeP} reach several courts: ${federal}; ${appeals}; and ${ipForum} for ${localClaims} under ${attr} law brought on their own. The federal patent, trademark, and copyright measures do not change with the state, though the regional circuit's decisions govern how the copyright and trademark measures are applied, and ${placePossessive(place)} own law can govern the contract and license claims; the court fixes the interest and decides any enhancement of a patent or trademark award, and the report presents each measure so it can be applied to the claims the fact finder accepts.`;
     },
-    context: (cityA, attr) =>
-      `The analysis measures patent, trademark, copyright, and trade secret damages from the parties' own sales, cost, and license records, apportioned to the protected right, with ${cityA}-area market conditions entering only where the market for the accused product is local, and the report is built for the federal and ${attr} courts that hear intellectual property claims and for their disclosure rules.`,
+    context: (cityA) =>
+      `The analysis measures patent, trademark, copyright, and trade secret damages from the parties' own sales, cost, and license records, apportioned to the protected right, with ${cityA}-area market conditions entering only where the market for the accused product is local, and the report states which court's rules counsel has identified as governing.`,
   },
   "divorce-and-marital-financial-analysis": {
     measures: (cityA) =>
       `determine income available for support from the spouse's own records, value a marital business from its own statements and the ${cityA}-area market it serves, and trace separate and marital funds through accounts and assets`,
     sources: ["AICPA_SSVS1", "NACVA_STANDARDS", "BLS_OES"],
-    venue: ({ place, attr }) =>
-      `Matrimonial matters in ${place} are heard in the family or domestic relations part of the trial courts, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Whether the jurisdiction divides property equitably or as community property, which valuation date applies, and how the goodwill of a professional practice is treated are questions of ${attr} law as counsel confirms it; the report presents each finding so it can be applied under either party's position.`,
+    venue: ({ place, attr, stateSlug }) =>
+      `Matrimonial matters in ${place} are heard in ${divorceCourtsPhrase(stateSlug)}, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Whether the jurisdiction divides property equitably or as community property, which valuation date applies, and how the goodwill of a professional practice is treated are questions of ${attr} law as counsel confirms it; the report presents each finding so it can be applied under either party's position.`,
   },
   "expert-rebuttal-and-report-review": {
     measures: (cityA) =>
-      `test the opposing report's inputs against the record and the published data for the ${cityA} area, and quantify how its conclusion changes when each error is corrected`,
+      `test the opposing report's inputs against the record and the published data for the ${cityA} area, and quantify how its conclusion changes under supported inputs`,
     sources: ["FRE_702", "DAUBERT", "BLS_OES", "SKOOG_CIECKA_KRUEGER_2011", "TREASURY_YIELD"],
     venue: ({ place, forum, compensationForum }) =>
-      `A rebuttal engagement in ${place} reaches the same forum as the report it reviews: ${forum} for personal injury, wrongful death, employment, and commercial claims, the federal district courts serving ${place} where jurisdiction allows${
-        compensationForum ? `, and the ${compensationForum} where the dispute is over wage-loss benefits` : ""
-      }. The critique is written to the reliability standard that forum applies to expert opinion and to its disclosure practice, so it can be served as a rebuttal report or used to prepare cross-examination.`,
+      `A rebuttal engagement in ${place} reaches the same forum as the report it reviews: ${forum} for personal injury, wrongful death, employment, and commercial claims, ${federalDistrictCourts(place)} where jurisdiction allows${
+        compensationForum && !COMPENSATION_IS_TRIAL_COURT.has(compensationForum) ? `, and the ${compensationForum} where the dispute is over wage-loss benefits` : ""
+      }. The critique states its records, methods, and sources, and counsel confirms the forum's reliability standard and disclosure practice, so it can be served as a rebuttal report or kept as consulting analysis, as counsel decides.`,
   },
 };
 
@@ -333,12 +335,9 @@ export function serviceCityContextParagraph(service: Service, state: State, city
   const cityA = cityAttr(city.name);
   const prose = SERVICE_PAGE_PROSE[service.slug];
   const lead = `${ORG_NAME} serves counsel throughout ${city.name} and the surrounding ${city.county || state.name} area.`;
-  if (prose?.context) return `${lead} ${prose.context(cityA, placeAttr(state.name))}`;
+  if (prose?.context) return `${lead} ${prose.context(cityA)}`;
   const measures = prose?.measures(cityA) ?? defaultMeasures(cityA);
-  const familiar =
-    prose?.familiar?.(placeAttr(state.name)) ??
-    `the court system and disclosure requirements that affect ${proseName(service.shortName)} engagements in ${placeName(state.name)}`;
-  return `${lead} Our economists ${measures}, and are familiar with ${familiar}.`;
+  return `${lead} Our economists ${measures}; counsel confirms the court and disclosure requirements that apply.`;
 }
 
 /**

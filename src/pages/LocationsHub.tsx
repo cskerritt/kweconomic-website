@@ -12,7 +12,7 @@ import { ORG_NAME, SITE_URL } from "@/lib/brand";
 
 // The hero already leads with the definition; it doubles as the
 // CollectionPage description so the visible and structured-data summaries agree.
-const LEAD = `${ORG_NAME} accepts cases in all 50 states, the District of Columbia, and U.S. territories. Our economists understand each jurisdiction's damages rules, local wage levels and cost of living, and court standards wherever your case is filed.`;
+const LEAD = `${ORG_NAME} accepts cases in all 50 states, the District of Columbia, and U.S. territories. Analyses use wage and cost data for the place the case concerns; counsel confirms the damages rules and court standards that apply.`;
 
 const RELATED_RESOURCES = [
   { href: "/jurisdictions", label: "State and federal jurisdictions served" },

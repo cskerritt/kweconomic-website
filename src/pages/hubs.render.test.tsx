@@ -76,7 +76,7 @@ const HUBS: { path: string; Page: ComponentType; file: string; h1: string; count
   { path: "/locations", Page: LocationsHub, file: "LocationsHub.tsx", h1: "Forensic Economists in All 50 States, DC, and U.S. Territories", count: states.length, itemPrefix: `${SITE_URL}/locations/` },
   { path: "/knowledge", Page: KnowledgeHub, file: "KnowledgeHub.tsx", h1: "Knowledge Center: Economic Damages Guides for Attorneys", count: knowledgeGuides.length, itemPrefix: `${SITE_URL}/knowledge/` },
   { path: "/insights", Page: InsightsHub, file: "InsightsHub.tsx", h1: "Insights on Economic Damages and Expert Testimony", count: insightPosts.length, itemPrefix: `${SITE_URL}/insights/` },
-  { path: "/white-papers", Page: WhitePapersHub, file: "WhitePapersHub.tsx", h1: "White papers on defensible expert methodology", count: whitePapers.length, itemPrefix: `${SITE_URL}/white-papers/` },
+  { path: "/white-papers", Page: WhitePapersHub, file: "WhitePapersHub.tsx", h1: "White papers on expert methodology and documentation", count: whitePapers.length, itemPrefix: `${SITE_URL}/white-papers/` },
   { path: "/attorneys", Page: AttorneysHubPage, file: "hubs/AttorneysHubPage.tsx", h1: "Attorney Resources by Litigation Stage", count: ATTORNEY_STAGES.length, itemPrefix: `${SITE_URL}/attorneys/` },
   { path: "/case-types", Page: CaseTypesHubPage, file: "hubs/CaseTypesHubPage.tsx", h1: "Case Types We Analyze", count: caseTypes.length, itemPrefix: `${SITE_URL}/case-types/` },
   { path: "/compare", Page: ComparisonsHubPage, file: "hubs/ComparisonsHubPage.tsx", h1: "Economic Damages Comparisons", count: comparisons.length, itemPrefix: `${SITE_URL}/compare/` },
@@ -200,7 +200,7 @@ describe("grid headings added above the card lists", () => {
     ["/methods", MethodsHubPage, "All methods"],
     ["/guides", GuidesHubPage, "All guides"],
     ["/compare", ComparisonsHubPage, "All comparisons"],
-    ["/credentials", CredentialsHubPage, "The credentials"],
+    ["/credentials", CredentialsHubPage, "The credentials and role to review"],
     ["/white-papers", WhitePapersHub, "Available white papers"],
   ];
   for (const [path, Page, heading] of GRID_HEADINGS) {
@@ -348,4 +348,16 @@ describe("/compare cards", () => {
       expect(m[1], m[0].slice(0, 120)).not.toMatch(/<a\b/);
     }
   });
+});
+
+it("links the same four educational topics in visible copy and the credential index graph", () => {
+  const html = render("/credentials", CredentialsHubPage);
+  expect(html).not.toMatch(/No state licenses|there is no license|does not rest on a state license/i);
+  const page = graphOf(html).find((n) => n["@type"] === "CollectionPage") as JsonLd;
+  const entries = (page.mainEntity as JsonLd).itemListElement as JsonLd[];
+  expect(entries.map((v) => v.name)).toEqual(credentials.map((v) => v.guideTitle));
+  for (const credential of credentials) {
+    expect(withoutJsonLd(html)).toContain(credential.guideTitle);
+    expect(html).toContain(`href="/credentials/${credential.slug}"`);
+  }
 });

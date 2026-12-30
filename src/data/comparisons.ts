@@ -48,7 +48,7 @@ export const comparisons: Comparison[] = [
       "A forensic economist values losses to people and households; a forensic accountant works inside a company's records; the two meet on self-employed earnings.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Forensic Economist",
       summary:
@@ -73,7 +73,7 @@ export const comparisons: Comparison[] = [
     whenUseB:
       "Retain the forensic accountant when the question lives inside a company's records: whether money was diverted and where it went, what a business earned before and after an event, how owner compensation should be normalized, or what an interest in the business is worth under a stated standard of value.",
     overlap:
-      "Both disciplines quantify financial loss from documents and both testify to it. They meet in the self-employed claimant, whose tax returns mix labor income with the return on the business, and in the death of an owner, where the survivors' loss depends on both the owner's earnings and the company's prospects. Under one roof the practice fields both, and the report identifies which discipline's method was applied to each component so the foundation for every figure is clear.",
+      "Both disciplines quantify financial loss from documents and both testify to it. They meet in the self-employed claimant, whose tax returns mix labor income with the return on the business, and in the death of an owner, where the survivors' loss depends on both the owner's earnings and the company's prospects. The report identifies which method was applied to each component so the foundation for every figure is clear.",
     faqs: [
       {
         question: "Can the same expert serve as both?",
@@ -105,7 +105,7 @@ export const comparisons: Comparison[] = [
       "The vocational expert opines on what work a person can do and what it pays; the economist converts the resulting earnings gap into a present value figure.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Forensic Economist",
       summary:
@@ -130,7 +130,7 @@ export const comparisons: Comparison[] = [
     whenUseB:
       "Retain the vocational expert when the post-injury capacity to work is contested and the record does not settle it: what jobs remain open, what they pay, and whether retraining is realistic. The opinion supplies the post-event side of the earnings comparison.",
     overlap:
-      "Both experts address earning capacity, from different directions. The vocational opinion establishes what the person can earn; the economist converts the difference between that figure and the but-for earnings into a present value. In many injury matters both are retained and the reports reconcile: the economist adopts the vocational findings as inputs and states that reliance. Where only one is retained, the economist can present the loss under alternative post-event earnings assumptions drawn from the medical record, and the report says so. The [[/compare/lost-earnings-vs-lost-earning-capacity|lost earnings versus lost earning capacity]] comparison explains when the capacity question arises.",
+      "Both experts address earning capacity, from different directions. The vocational opinion establishes what the person can earn; the economist converts the difference between that figure and the but-for earnings into a present value. In many injury matters both are retained, and the economist adopts the vocational findings as stated inputs. Where only one is retained, the economist can present the loss under alternative post-event earnings assumptions drawn from the medical record, and the report says so. The [[/compare/lost-earnings-vs-lost-earning-capacity|lost earnings versus lost earning capacity]] comparison explains when the capacity question arises.",
     faqs: [
       {
         question: "Can the economist testify to what jobs the plaintiff can do?",
@@ -162,7 +162,7 @@ export const comparisons: Comparison[] = [
       "Lost earnings project a documented earnings history; lost earning capacity measures a reduced ability to earn when the history understates what was possible.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Lost Earnings",
       summary:
@@ -190,9 +190,9 @@ export const comparisons: Comparison[] = [
       "Both measures produce a but-for earnings stream and a post-event earnings stream and take the difference. The distinction is in the foundation for the but-for stream. In practice many reports blend the two: the history sets the starting point and capacity evidence supports growth beyond it, such as a promotion the person had already been offered. The report states which measure was applied to each period and why, so the trier of fact can see where the history ends and the capacity opinion begins.",
     faqs: [
       {
-        question: "Does a person who was unemployed at the time of injury have a claim?",
+        question: "How is a loss measured for a person who was unemployed at the time of injury?",
         answer:
-          "Often, yes, as lost earning capacity. The analysis asks what the person could have earned given education, skills, and the local labor market, and whether the record shows an intent and ability to work. The history of employment before the gap is relevant evidence.",
+          "As lost earning capacity, where the governing framework recognizes it. The analysis asks what the person could have earned given education, skills, and the local labor market, and whether the record shows an intent and ability to work. The history of employment before the gap is relevant evidence.",
       },
       {
         question: "Do courts recognize earning capacity as a separate measure?",
@@ -219,11 +219,11 @@ export const comparisons: Comparison[] = [
       "Lost profits apply when the business survives and recovers over a loss period; business valuation applies when it is destroyed or the interest is taken.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Lost Profits",
       summary:
-        "The profits a continuing business would have earned but for the wrongful act, measured over a defined loss period, net of avoided costs and mitigation, and [[/methods/lost-profits-but-for-analysis|discounted to present value]].",
+        "The profits a continuing business would have earned but for the act complained of, measured over a defined loss period, net of avoided costs and mitigation, and [[/methods/lost-profits-but-for-analysis|discounted to present value]].",
       url: "/services/lost-profits-and-commercial-damages",
     },
     b: {
@@ -249,7 +249,7 @@ export const comparisons: Comparison[] = [
       {
         question: "Can a plaintiff claim both lost profits and lost business value?",
         answer:
-          "Only for different periods. Lost profits can run from the wrongful act to the date the business was destroyed, and the business can be valued as of that date, but lost profits after the valuation date are already inside the value and cannot be added again.",
+          "Only for different periods. Lost profits can run from the act complained of to the date the business was destroyed, and the business can be valued as of that date, but lost profits after the valuation date are already inside the value and cannot be added again.",
       },
       {
         question: "Which is larger?",
@@ -277,7 +277,7 @@ export const comparisons: Comparison[] = [
       "The method is the same on both sides, with the same published data and discounting arithmetic; the two economists differ on which facts control each input.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Plaintiff Economist",
       summary:
@@ -302,12 +302,12 @@ export const comparisons: Comparison[] = [
     whenUseB:
       "Retain an economist to review the affirmative report when representing the defendant or the carrier. A useful rebuttal does more than list objections: it identifies which inputs the record supports, recalculates the loss under supportable alternatives, and gives the trier of fact a second number with its own foundation.",
     overlap:
-      "The method does not change with the retaining party, and a report that changes it has a credibility problem before the first question on cross-examination. Both economists use the same published wage, benefit, time-use, expenditure, and yield data and the same discounting arithmetic; they differ on which facts in the record control each input. KW Economics accepts engagements from both plaintiff and defense and applies the same method to each, which is what allows an economist to be believed when the analysis favors the retaining party and when it does not.",
+      "The method does not change with the retaining party, and a report that changes it has a credibility problem before the first question on cross-examination. Both economists use the same published wage, benefit, time-use, expenditure, and yield data and the same discounting arithmetic; they differ on which facts in the record control each input. KW Economics accepts engagements from both plaintiff and defense and applies the same method to each.",
     faqs: [
       {
         question: "Should I avoid an economist who usually works for the other side?",
         answer:
-          "Not categorically. An economist with a balanced record is often more credible under cross-examination, and the deposition and trial history is disclosed in most jurisdictions anyway. What matters is whether the method holds constant across engagements.",
+          "Not categorically. What matters is whether the method holds constant across engagements; the testimony history is disclosed in most jurisdictions.",
       },
       {
         question: "Do the two economists always disagree?",
@@ -334,7 +334,7 @@ export const comparisons: Comparison[] = [
       "Fair market value prices a hypothetical sale and usually applies minority discounts; fair value is a statutory shareholder standard that often excludes them.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Fair Market Value",
       summary:
@@ -359,7 +359,7 @@ export const comparisons: Comparison[] = [
     whenUseB:
       "Fair value applies where a statute or a court defines it for the matter at hand, most commonly when a shareholder dissents from a merger or claims oppression and the company or the majority must buy the shares. Many jurisdictions read the standard to exclude discounts for lack of control and marketability so the departing owner receives a proportionate share of the whole.",
     overlap:
-      "The two standards share the same approaches to value and often the same enterprise-level conclusion; they diverge in how the interest is treated after the enterprise is valued. The choice of standard is a legal question, and the valuator applies the one counsel identifies, states it in the report, and where the standard is unsettled presents the result under each. Applying the wrong standard is one of the most common reasons a valuation is rejected, so the [[/guides/business-valuation-in-litigation|business valuation in litigation]] guide treats the standard of value as the first decision of the engagement.",
+      "The two standards share the same approaches to value and often the same enterprise-level conclusion; they diverge in how the interest is treated after the enterprise is valued. The choice of standard is a legal question, and the valuator applies the one counsel identifies, states it in the report, and where the standard is unsettled presents the result under each. Applying the wrong standard is a frequent ground for challenging a valuation, so the [[/guides/business-valuation-in-litigation|business valuation in litigation]] guide treats the standard of value as the first decision of the engagement.",
     faqs: [
       {
         question: "Is fair value the same as the accounting term?",
@@ -448,7 +448,7 @@ export const comparisons: Comparison[] = [
       "The life care planner identifies and prices future care needs item by item; the economist applies growth and discount rates to that plan to reach present value.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Forensic Economist",
       summary:
@@ -466,14 +466,14 @@ export const comparisons: Comparison[] = [
       { dimension: "Foundation", a: "The plan's cost tables, growth data, discount rates, life expectancy", b: "Medical records, provider recommendations, cost research" },
       { dimension: "Output", a: "Present value schedule reconciled to the plan", b: "Itemized life care plan" },
       { dimension: "Contested inputs", a: "Growth rates, discount rate, horizon", b: "Medical foundation, frequency, duration, unit cost" },
-      { dimension: "Credential family", a: "Graduate economics or finance training, professional association membership", b: "Clinical license plus a planning certification" },
+      { dimension: "Credential family", a: "Training and experience in economic damages methods", b: "Clinical license plus a planning certification" },
     ],
     whenUseA:
       "Retain the economist once a plan exists, or is expected, and the future care cost must be presented as a single figure alongside the other economic losses. The economist also reviews an opposing valuation of a plan and reprices it under supportable growth and discount assumptions.",
     whenUseB:
       "Retain the life care planner when the case involves lifelong or long-term care needs that no treating provider has organized into a costed plan. The plan is the foundation; without it the economist has no item-level cost stream to value.",
     overlap:
-      "Both experts work on the same future-care number, and the two reports must reconcile. The plan supplies the items, frequencies, durations, unit costs, and the life expectancy basis; the economist supplies the growth rates by category, the discount rate, and the arithmetic that turns the schedule into a present value. Neither substitutes for the other: the economist does not add or remove care items, and the plan's author does not discount. The [[/services/life-care-plan-cost-projection|life care plan cost projection]] service describes the hand-off.",
+      "Both experts work on the same future-care number, and the valuation states which plan it prices. The plan supplies the items, frequencies, durations, unit costs, and the life expectancy basis; the economist supplies the growth rates by category, the discount rate, and the arithmetic that turns the schedule into a present value. Neither substitutes for the other: the economist does not add or remove care items, and the plan's author does not discount. The [[/services/life-care-plan-cost-projection|life care plan cost projection]] service describes the hand-off.",
     faqs: [
       {
         question: "Can the economist prepare the life care plan?",
@@ -622,17 +622,17 @@ export const comparisons: Comparison[] = [
       "Lost profits measure a shortfall that ends with recovery; diminished business value measures a lasting reduction in what a surviving business is worth.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-21",
-    dateModified: "2026-09-21",
+    dateModified: "2026-12-30",
     a: {
       label: "Lost Profits",
       summary:
-        "The profits a continuing business did not earn over a loss period that begins with the wrongful act and ends when the business recovered or would have recovered, measured through a [[/methods/lost-profits-but-for-analysis|but-for projection]] net of the costs the business avoided and the profits it recovered by mitigating, with any future portion reduced to present value.",
+        "The profits a continuing business did not earn over a loss period that begins with the act complained of and ends when the business recovered or would have recovered, measured through a [[/methods/lost-profits-but-for-analysis|but-for projection]] net of the costs the business avoided and the profits it recovered by mitigating, with any future portion reduced to present value.",
       url: "/services/lost-profits-and-commercial-damages",
     },
     b: {
       label: "Diminished Business Value",
       summary:
-        "The difference between what the business was worth immediately before the wrongful act and what it was worth after it, where the business continues to operate but has been left permanently smaller, riskier, or less profitable. It is measured by two [[/methods/business-valuation-approaches|valuations]] on the same standard of value, one on each side of the harm.",
+        "The difference between what the business was worth immediately before the act complained of and what it was worth after it, where the business continues to operate but has been left permanently smaller, riskier, or less profitable. It is measured by two [[/methods/business-valuation-approaches|valuations]] on the same standard of value, one on each side of the harm.",
       url: "/services/business-valuation",
     },
     rows: [
@@ -644,16 +644,16 @@ export const comparisons: Comparison[] = [
       { dimension: "Where the two meet", a: "Runs to the date the permanent impairment is measured", b: "Absorbs every profit after the measurement date" },
     ],
     whenUseA:
-      "Lost profits is the measure when the business was set back and then came back: a supplier's breach that stopped production for a season, a competitor's misconduct that diverted customers until the business won them back, a period of closure after a casualty. The economist establishes the revenue the business would have earned from its own history and the market, deducts the costs it did not incur, nets the profits it earned by mitigating, and closes the period when the record shows the business had recovered. The [[/services/lost-profits-and-commercial-damages|lost profits and commercial damages]] service page describes the analysis, and a [[/case-types/commercial-contract-dispute|contract dispute]] is its most common setting.",
+      "Lost profits is the measure when the business was set back and then came back: a supplier's breach that stopped production for a season, a competitor's alleged misconduct that diverted customers until the business won them back, a period of closure after a casualty. The economist establishes the revenue the business would have earned from its own history and the market, deducts the costs it did not incur, nets the profits it earned by mitigating, and closes the period when the record shows the business had recovered. The [[/services/lost-profits-and-commercial-damages|lost profits and commercial damages]] service page describes the analysis, and a [[/case-types/commercial-contract-dispute|contract dispute]] is its most common setting.",
     whenUseB:
       "Diminished value is the measure when the business kept operating but will never be what it was: a franchise whose territory was cut, a company whose key contract, license, or reputation was permanently lost, a firm whose customer base was taken by a departing owner and will not return. The economist values the business as it stood the day before the act and again as it stands with the impairment, on the same standard of value and the same valuation date, and the difference is the loss. The [[/guides/business-valuation-in-litigation|business valuation in litigation]] guide covers the standards the two valuations follow.",
     overlap:
       "Both measures rest on projected cash flows, and both ask what the business would have earned but for the act, so the same records, the same history, and the same market analysis feed each. The boundary is time: lost profits run from the act to the date the impairment is measured, and the diminished value as of that date already contains every profit the business will now fail to earn afterward, so a claim that carries lost profits past the measurement date counts those profits twice. The [[/compare/lost-profits-vs-business-valuation|lost profits versus business valuation]] comparison draws the same line where the business was destroyed rather than impaired, and the [[/guides/lost-profits-vs-lost-business-value|lost profits versus lost business value]] guide works through the choice.",
     faqs: [
       {
-        question: "Can a business that is still operating claim diminished value?",
+        question: "When is diminished value the measure for a business that is still operating?",
         answer:
-          "Yes, where the record shows the impairment is permanent. A business that lost a territory, a license, or a customer base it cannot rebuild has a lasting reduction in its cash flows, and the reduction is measured as the difference between its value before and after the act. A business that will recover has a lost profits claim instead, and the report says which the evidence supports.",
+          "Where the record shows the impairment is permanent. A business that lost a territory, a license, or a customer base it cannot rebuild has a lasting reduction in its cash flows, and the reduction is measured as the difference between its value before and after the act. For a business that will recover, lost profits is the measure instead, and the report says which the evidence supports.",
       },
       {
         question: "How is the value before the act established after the fact?",
@@ -681,7 +681,7 @@ export const comparisons: Comparison[] = [
       "Fair value pays the shareholder a pro rata share of the whole company, usually undiscounted; fair market value prices the minority block, with discounts.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-28",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     a: {
       label: "Fair Value",
       summary:
@@ -698,17 +698,17 @@ export const comparisons: Comparison[] = [
       { dimension: "What is being valued", a: "The shareholder's proportionate share of the enterprise", b: "The specific block of shares as a buyer would see it" },
       { dimension: "Discount for lack of control", a: "Usually not applied", b: "Ordinarily considered for a minority block" },
       { dimension: "Discount for lack of marketability", a: "Excluded in most jurisdictions, applied in a few in limited circumstances", b: "Ordinarily considered for shares with no ready market" },
-      { dimension: "Valuation date", a: "Immediately before the merger or the oppressive conduct", b: "The date the agreement, the statute, or the court fixes" },
-      { dimension: "Effect of the transaction itself", a: "Value arising from the merger is generally excluded; oppression cases may adjust for the wrongdoer's conduct", b: "Not a feature of the standard" },
+      { dimension: "Valuation date", a: "Immediately before the merger or the conduct complained of", b: "The date the agreement, the statute, or the court fixes" },
+      { dimension: "Effect of the transaction itself", a: "Value arising from the merger is generally excluded; oppression cases may adjust for the majority's conduct", b: "Not a feature of the standard" },
       { dimension: "Where it is written", a: "The state's corporation statute and the case law applying it", b: "Tax definitions, professional valuation standards, and the agreement that adopts it" },
       { dimension: "Result for a minority holder", a: "Higher, a pro rata share of the whole", b: "Lower, the discounted value of the block" },
     ],
     whenUseA:
       "Fair value governs where a statute gives it to the shareholder: the appraisal remedy when a shareholder dissents from a merger or a sale of substantially all the assets, and the buyout remedy when a minority holder proves oppression or a deadlock and the court orders the company or the majority to purchase the shares. In both settings the departing owner is not a willing seller and the majority is not a hypothetical buyer, which is why most courts reject the discounts that describe an arm's-length sale of a minority block. The economist values the enterprise as a whole under the standard the state's case law describes, multiplies by the shareholder's percentage, and states the treatment of each discount with the authority counsel identifies. A [[/case-types/partnership-and-shareholder-dispute|partnership and shareholder dispute]] is the setting, and the [[/services/business-valuation|business valuation]] service page describes the valuation the standard is applied to.",
     whenUseB:
-      "Fair market value governs where the parties chose it or the law imports it: a shareholder agreement or buy-sell provision that names the standard for a departing owner's shares, a voluntary sale between owners, a redemption priced by agreement, and the tax consequences of any of them. A minority holder who agreed in advance to be bought out at fair market value has usually agreed to the discounts that come with it, and the economist applies them from the evidence on the degree of control the block carries and the restrictions on its transfer. Where the agreement names the standard but the departing owner also pleads oppression, the two standards can both be in play, and the report presents the value under each so the court in a [[/case-types/partnership-and-shareholder-dispute/new-york|New York shareholder dispute]], or in any venue, can see what the choice of standard is worth. The [[/guides/business-valuation-in-litigation|business valuation in litigation]] guide covers the standards of value generally.",
+      "Fair market value governs where the parties chose it or the law imports it: a shareholder agreement or buy-sell provision that names the standard for a departing owner's shares, a voluntary sale between owners, a redemption priced by agreement, and the tax consequences of any of them. A minority holder who agreed in advance to be bought out at fair market value has usually agreed to the discounts that come with it, and the economist applies them from the evidence on the degree of control the block carries and the restrictions on its transfer. Where the agreement names the standard but the departing owner also pleads oppression, the two standards can both be in play, and the report presents the value under each so the court can see what the choice of standard is worth. The [[/guides/business-valuation-in-litigation|business valuation in litigation]] guide covers the standards of value generally.",
     overlap:
-      "Both standards begin from the same enterprise valuation: the same normalized financial statements, the same income and market approaches, and usually the same conclusion about what the whole company is worth. They part at the interest level, in whether the shareholder receives a proportionate share of that whole or the discounted value of the block. The general [[/compare/fair-market-value-vs-fair-value|fair market value versus fair value]] comparison sets out the definitions; the shareholder setting adds the questions of the valuation date, the exclusion of value created by the transaction, and the adjustments some courts make for the majority's conduct, each of which the report addresses expressly. Which standard applies is a legal question, and where it is unsettled the report carries both figures so that neither side has to argue the law from a number built for the other standard.",
+      "Both standards begin from the same enterprise valuation: the same normalized financial statements, the same income and market approaches, and usually the same conclusion about what the whole company is worth. They part at the interest level, in whether the shareholder receives a proportionate share of that whole or the discounted value of the block. The general [[/compare/fair-market-value-vs-fair-value|fair market value versus fair value]] comparison sets out the definitions; the shareholder setting adds the questions of the valuation date, the exclusion of value created by the transaction, and the adjustments some courts make for the conduct the court finds, each of which the report addresses expressly. Which standard applies is a legal question, and where it is unsettled the report carries both figures so that neither side has to argue the law from a number built for the other standard.",
     faqs: [
       {
         question: "Does a buy-sell agreement's price override the statutory fair value standard?",
@@ -733,6 +733,7 @@ export const comparisons: Comparison[] = [
       { title: "Fair Value Buyout Standards by State", href: "/jurisdictions/fair-value-buyout-standards", description: "The remedy, the standard, and the discounts, one row per state." },
       { title: "Fair Market Value vs. Fair Value", href: "/compare/fair-market-value-vs-fair-value", description: "The two standards defined across every setting." },
       { title: "Business Valuation", href: "/services/business-valuation", description: "Valuation of closely held interests for litigation." },
+      { title: "Partnership and Shareholder Dispute in New York", href: "/case-types/partnership-and-shareholder-dispute/new-york" },
     ],
   },
   {
@@ -743,11 +744,11 @@ export const comparisons: Comparison[] = [
       "On lost profits the forensic accountant rebuilds what the business earned from its books; the economist projects what it would have earned and discounts it.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     a: {
       label: "Forensic Economist",
       summary:
-        "An economist approaches a [[/services/lost-profits-and-commercial-damages|lost profits claim]] from the market the business operated in: the demand it faced, the prices and volumes comparable firms achieved, the industry's growth and margins, and the cost of capital that fits the risk of the projected stream. The economist's contribution is the but-for projection and its present value: what the business would have earned absent the wrongful act, over what period, discounted at what rate, and how sensitive the result is to each of those choices.",
+        "An economist approaches a [[/services/lost-profits-and-commercial-damages|lost profits claim]] from the market the business operated in: the demand it faced, the prices and volumes comparable firms achieved, the industry's growth and margins, and the cost of capital that fits the risk of the projected stream. The economist's contribution is the but-for projection and its present value: what the business would have earned absent the act complained of, over what period, discounted at what rate, and how sensitive the result is to each of those choices.",
       url: "/services/lost-profits-and-commercial-damages",
     },
     b: {
@@ -768,9 +769,9 @@ export const comparisons: Comparison[] = [
     whenUseA:
       "The economist is the right lead when the dispute is about the projection: a business whose market changed around the time of the event, a new or growing business whose own history does not show what it would have become, a claim whose loss period and growth rate are the contested inputs, or a defendant who argues that the downturn in results came from the economy rather than the breach. The [[/methods/lost-profits-but-for-analysis|but-for analysis]] is the economist's method, and the [[/guides/lost-profits-for-a-new-business|new business guide]] shows what the projection rests on when the books are thin. The economist also owns the present value step wherever the stream runs into the future, because the discount rate has to carry the risk of the profits themselves and that is a question about markets, not ledgers.",
     whenUseB:
-      "The forensic accountant is the right lead when the dispute is about the records: whether the historical results are reliable, whether revenues were shifted between periods or entities, how owner compensation and related-party dealings should be normalized, which costs were actually saved when the revenue stopped, and whether the post-event results reflect the event or a change in bookkeeping. A claim in a [[/case-types/commercial-contract-dispute/illinois|commercial contract dispute venued in Illinois]], or anywhere, in which the plaintiff's own statements are contested is one the accountant has to settle before any projection can begin, and a matter that also involves [[/services/fraud-and-asset-tracing|diverted funds]] is the accountant's from the start.",
+      "The forensic accountant is the right lead when the dispute is about the records: whether the historical results are reliable, whether revenues were shifted between periods or entities, how owner compensation and related-party dealings should be normalized, which costs were actually saved when the revenue stopped, and whether the post-event results reflect the event or a change in bookkeeping. A claim in a [[/case-types/commercial-contract-dispute|commercial contract dispute]] in which the plaintiff's own statements are contested is one the accountant has to settle before any projection can begin, and a matter that also involves [[/services/fraud-and-asset-tracing|diverted funds]] is the accountant's from the start.",
     overlap:
-      "Most lost profits claims need both kinds of work, and in a practice that fields both disciplines the question is one of sequence rather than of choosing. The reconstruction comes first: the historical results are tested and normalized so the projection has a reliable base and the actual results have a reliable comparison. The projection comes second, built from that base and from the market evidence, with the loss period, the growth, the incremental costs, and the discount rate each stated and sourced. The broader [[/compare/forensic-economist-vs-forensic-accountant|economist versus forensic accountant]] comparison draws the line between the two disciplines across every kind of claim; on lost profits the line is between what the books show and what the market would have allowed, and a report that reads only one side of it is the one an opposing expert takes apart. The report identifies which method produced each component so that the court can see the foundation under every figure.",
+      "Most lost profits claims need both kinds of work, and the question is one of sequence. The reconstruction comes first: the historical results are tested and normalized so the projection has a reliable base and the actual results have a reliable comparison. The projection comes second, built from that base and from the market evidence, with the loss period, the growth, the incremental costs, and the discount rate each stated and sourced. The broader [[/compare/forensic-economist-vs-forensic-accountant|economist versus forensic accountant]] comparison draws the line between the two disciplines across every kind of claim; on lost profits the line is between what the books show and what the market would have allowed, and a report that reads only one side of it is incomplete. The report identifies which method produced each component so that the court can see the foundation under every figure.",
     faqs: [
       {
         question: "Do an economist and a forensic accountant reach different lost profits figures from the same records?",
@@ -793,6 +794,7 @@ export const comparisons: Comparison[] = [
       { title: "Lost Profits and Commercial Damages", href: "/services/lost-profits-and-commercial-damages", description: "The but-for projection and its present value." },
       { title: "Forensic Economist vs. Forensic Accountant", href: "/compare/forensic-economist-vs-forensic-accountant", description: "The two disciplines across every kind of claim." },
       { title: "Lost Profits But-For Analysis", href: "/methods/lost-profits-but-for-analysis", description: "How the projection is built and tested." },
+      { title: "Commercial Contract Dispute in Illinois", href: "/case-types/commercial-contract-dispute/illinois" },
     ],
   },
   // Transfer pricing (owner request 2026-10-05): the tax-compliance study and
@@ -807,7 +809,7 @@ export const comparisons: Comparison[] = [
       "Transfer pricing documentation supports a tax return before any dispute; a litigation expert report states and defends opinions for the tribunal deciding one.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     a: {
       label: "Transfer Pricing Documentation",
       summary:
@@ -833,7 +835,7 @@ export const comparisons: Comparison[] = [
     whenUseA:
       "Documentation is the instrument before any dispute, prepared as each return is filed: it records the method the group applied, why it was the best method, and how the result was computed, so that an examination can be resolved on the record and the penalty protection is preserved. In an examination it is the record the examiners test the taxpayer's results against, and the IRS has said that documentation which explains the actual drivers of the results, including a downturn or a year-end adjustment, can support an early end to the inquiry. In a commercial, shareholder, or divorce case the documentation is evidence of the policy the group applied and of what it told the tax authorities, and a party may offer it as proof that the intercompany prices were fair; it answers the tax question it was written for, and the economist reads it for what it shows about the transactions rather than adopting its conclusion, as the [[/guides/transfer-pricing-disputes-explained|transfer pricing disputes guide]] explains.",
     whenUseB:
-      "The expert report is the instrument once a dispute exists and a tribunal will decide it: a [[/case-types/tax-and-transfer-pricing-dispute|Tax Court petition]], a refund suit, an arbitration under a contract, or a commercial action in which the intercompany price is part of the claim or the defense, such as a [[/case-types/commercial-contract-dispute|commercial contract dispute]] over an agreement between former affiliates or a [[/case-types/partnership-and-shareholder-dispute|shareholder dispute]] over profits shifted to entities the controlling owner holds. Treaty arbitration is different: under the treaties that provide it, a case the two competent authorities could not resolve through the mutual agreement procedure goes to an arbitration panel whose determination binds them only if the taxpayer accepts it, and the taxpayer's analysis reaches the panel through the U.S. competent authority, to the extent the treaty permits, rather than through testimony. The report is prepared under the tribunal's disclosure rules, for the transactions and years at issue, and it has to test the documentation rather than restate it: whether the delineation matched the conduct, whether the tested party and the comparables hold up, and what the result is under the alternatives the other side will press. The [[/methods/transfer-pricing-methods|transfer pricing methodology]] page lists the choices the report has to defend one by one.",
+      "The expert report is the instrument once a dispute exists and a tribunal will decide it: a [[/case-types/tax-and-transfer-pricing-dispute|Tax Court petition]], a refund suit, an arbitration under a contract, or a commercial action in which the intercompany price is part of the claim or the defense, such as a [[/case-types/commercial-contract-dispute|commercial contract dispute]] over an agreement between former affiliates or a [[/case-types/partnership-and-shareholder-dispute|shareholder dispute]] over profits shifted to entities the controlling owner holds. Treaty arbitration is different: under the treaties that provide it, a case the two competent authorities could not resolve through the mutual agreement procedure goes to an arbitration panel whose determination binds them only if the taxpayer accepts it, and the taxpayer's analysis reaches the panel through the U.S. competent authority, to the extent the treaty permits, rather than through testimony. The report is prepared under the tribunal's disclosure rules, for the transactions and years at issue, and it has to test the documentation rather than restate it: whether the delineation matched the conduct, whether the record supports the tested party and the comparables, and what the result is under the alternative assumptions the record supports. The [[/methods/transfer-pricing-methods|transfer pricing methodology]] page lists the choices the report has to explain one by one.",
     overlap:
       "Both documents apply the same regulations, the same methods, and often the same comparables, and an expert report may start from the documentation's delineation and functional analysis. They differ in what they are for and how they are tested. The documentation shows that a reasonable method was reasonably applied when the return was filed; the expert report shows what the arm's length result is on the full record and defends it under cross-examination against an opposing analysis. Documentation that was adequate for penalty protection can still be the weak point at trial, because a comparable set or a tested party that was reasonable for compliance may not survive an opposing expert's scrutiny, and an expert who adopts it without testing it inherits its weaknesses. A [[/services/transfer-pricing-expert-witness|testifying transfer pricing expert]] who did not prepare the documentation can test it as the other side will, and the [[/services/expert-rebuttal-and-report-review|report review]] service describes how an opposing transfer pricing report is examined one choice at a time.",
     faqs: [
@@ -947,7 +949,7 @@ export const comparisons: Comparison[] = [
       "Gross earnings are pay before taxes; net earnings are what remains after them; which one a damages claim uses is set by the venue, not the economist.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-12",
-    dateModified: "2026-10-12",
+    dateModified: "2026-12-30",
     a: {
       label: "Gross Earnings",
       summary:
@@ -972,7 +974,7 @@ export const comparisons: Comparison[] = [
     whenUseA:
       "Gross earnings are the measure wherever the governing framework measures the loss before tax, which is the rule in most state courts for a [[/case-types/personal-injury|personal injury]] or [[/case-types/wrongful-death|wrongful death]] claim: the jury is told the gross loss and nothing about the tax the person would have paid or the tax the award will not bear. Gross is also the right base for the components built on top of earnings, because the fringe benefit rate, the worklife horizon, and the growth rate are all published against gross pay, and a report that applies them to a net figure has mismatched its inputs. The [[/guides/how-lost-earnings-are-calculated|lost earnings guide]] builds the base in gross terms for that reason and converts only where the venue requires it.",
     whenUseB:
-      "Net earnings are the measure where the framework says so. The Supreme Court has held that in the federal statutory actions for injured railroad and maritime workers the lost earnings are measured after the taxes the worker would have paid, because the award itself is not taxed and a gross figure would overcompensate, and some states apply the same reasoning in their own tort actions or allow evidence of taxes to reach the jury. Net is also the measure in an [[/case-types/employment-discrimination|employment matter]] where the award will be taxed as wages and the court adjusts for it, and in a [[/case-types/wrongful-termination/california|wrongful termination matter venued in California]], or anywhere, counsel should identify the rule before the report is built, because converting a finished gross report to net is a second engagement rather than a footnote.",
+      "Net earnings are the measure where the framework says so. The Supreme Court has held that in the federal statutory actions for injured railroad and maritime workers the lost earnings are measured after the taxes the worker would have paid, because the award itself is not taxed and a gross figure would overcompensate, and some states apply the same reasoning in their own tort actions or allow evidence of taxes to reach the jury. In an [[/case-types/employment-discrimination|employment matter]] the award is usually taxable, so it is computed gross, and some courts add an adjustment for the tax effect of a lump sum. Counsel should identify the rule before the report is built, because converting a finished gross report to net is a second engagement rather than a footnote.",
     overlap:
       "The two measures are built from the same records and differ by one step, the tax computation, so a report prepared for either can show both: the but-for stream and the post-event stream in gross terms, then each netted for the income and payroll tax the person would have paid, with the loss stated on both bases. The economist does not choose between them; the venue does, and where the rule is unsettled the report presents both so the court can apply whichever it adopts. What the economist does control is consistency: whichever measure is used, it is applied to the but-for earnings and to the post-event earnings alike, the fringe benefits are added at the employer's cost either way, and the [[/compare/net-vs-gross-discount-rate|discount rate]], which is a different gross-and-net question entirely, is chosen on its own terms. A report that nets one stream and not the other, or that treats the taxable wage box on the wage form as the gross figure, has made an error that is visible on the face of the schedules whichever measure the venue requires.",
     faqs: [
@@ -997,6 +999,7 @@ export const comparisons: Comparison[] = [
       { title: "How Lost Earnings Are Calculated", href: "/guides/how-lost-earnings-are-calculated", description: "Where the earnings base sits in the full calculation." },
       { title: "Mitigation and Offsets", href: "/methods/mitigation-and-offsets", description: "How the post-event stream and the tax adjustment are computed." },
       { title: "Net vs. Gross Discount Rate", href: "/compare/net-vs-gross-discount-rate", description: "The other gross-and-net question, about the rate rather than the earnings." },
+      { title: "Wrongful Termination in California", href: "/case-types/wrongful-termination/california" },
     ],
   },
   // Wave 7 (2026-10-19), editorial batch 7: the two present value
@@ -1009,7 +1012,7 @@ export const comparisons: Comparison[] = [
       "Present value discounting grows future losses at one rate and discounts them at another; total offset assumes the two rates cancel and simply sums the losses.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-19",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-30",
     a: {
       label: "Present Value Discounting",
       summary:
@@ -1034,9 +1037,9 @@ export const comparisons: Comparison[] = [
     whenUseA:
       "Present value discounting is the method wherever the venue leaves the rates to the evidence, which is the position in federal practice and in most state courts for a [[/services/lost-earnings-and-earning-capacity|lost earnings]] or [[/services/wrongful-death-economic-loss|wrongful death]] claim. The Supreme Court's guidance for the federal statutory actions leaves the choice of rate to the trial court on the evidence, and the trial courts have accepted market rates, real rates, and, where the parties agree, total offset. The method is also the right one whenever the loss streams grow at different rates: a report with lost earnings, fringe benefits, and future medical costs discounts each stream at its own net rate, which the total offset convention cannot do, and the [[/compare/net-vs-gross-discount-rate|net versus gross discount rate]] comparison explains the choice between stating the rates separately and stating only their difference.",
     whenUseB:
-      "Total offset is the method where the governing framework directs it, as the highest court of Pennsylvania has done for future lost earnings, and in that venue the economist applies it as the rule and presents the market-rate figure only on request. Elsewhere it is a presentation rather than a method: a [[/services/personal-injury-economic-damages|personal injury]] schedule can be shown under a market net rate and again under total offset so that the trier of fact can see what the net rate assumption is worth, and counsel on either side may prefer the simpler presentation in a [[/case-types/personal-injury/pennsylvania|personal injury matter venued in Pennsylvania]] or in a venue that permits it. The convention is also a reasonable default for a short loss period, where the growth and discount rates have little room to diverge and the difference between the two methods is small.",
+      "Total offset is the method where the governing framework directs it, as the highest court of Pennsylvania has done for future lost earnings, except in medical professional liability actions, where a statute directs reduction to present value. Where total offset governs, the economist applies it as the rule and presents the market-rate figure only on request. Elsewhere it is a presentation rather than a method: a [[/services/personal-injury-economic-damages|personal injury]] schedule can be shown under a market net rate and again under total offset so that the trier of fact can see what the net rate assumption is worth, and counsel on either side may prefer the simpler presentation in a [[/case-types/personal-injury/pennsylvania|personal injury matter venued in Pennsylvania]] or in a venue that permits it. The convention is also a reasonable default for a short loss period, where the growth and discount rates have little room to diverge and the difference between the two methods is small.",
     overlap:
-      "The two methods are points on one scale, the net discount rate, and a report built for either can show the other in a single additional column: the present value method with a net rate of zero is total offset, and total offset with a stated net rate is the present value method. The economist's choice between them is the venue's where the venue has spoken and otherwise a matter of presentation, and the honest report shows the total under the venue's rule and under at least one alternative so that the fact finder is not asked to accept a single net rate on faith. What the economist controls is consistency: the growth rate and the discount rate treat inflation the same way, the same convention is applied to the but-for stream and the post-event stream, and each loss category that grows at its own rate is discounted at its own net rate rather than carried under a convention built for wages. The [[/methods/below-market-discount-rate|below-market discount rate]] method, which discounts at a real rate drawn from the history of safe yields net of inflation, sits between the two and is the form in which the dispute is most often argued.",
+      "The two methods are points on one scale, the net discount rate, and a report built for either can show the other in a single additional column: the present value method with a net rate of zero is total offset, and total offset with a stated net rate is the present value method. The economist's choice between them is the venue's where the venue has spoken and otherwise a matter of presentation, and the report shows the total under the venue's rule and under at least one alternative so that the fact finder is not asked to accept a single net rate on faith. What the economist controls is consistency: the growth rate and the discount rate treat inflation the same way, the same convention is applied to the but-for stream and the post-event stream, and each loss category that grows at its own rate is discounted at its own net rate rather than carried under a convention built for wages. The [[/methods/below-market-discount-rate|below-market discount rate]] method, which discounts at a real rate drawn from the history of safe yields net of inflation, sits between the two and is the form in which the dispute is most often argued.",
     faqs: [
       {
         question: "Is total offset the same as not discounting at all?",
@@ -1072,7 +1075,7 @@ export const comparisons: Comparison[] = [
       "A nominal discount rate includes expected inflation and pairs with nominal growth; a real rate removes it and pairs with real growth; matched pairs agree.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-26",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     a: {
       label: "Nominal Discount Rate",
       summary:
@@ -1097,14 +1100,14 @@ export const comparisons: Comparison[] = [
     whenUseA:
       "The nominal presentation is the usual one wherever the venue leaves the rates to the evidence, which is the position in federal practice and in most state courts for a [[/services/lost-earnings-and-earning-capacity|lost earnings]] or [[/services/wrongful-death-economic-loss|wrongful death]] claim. It fits a report that projects several loss streams at different growth rates, wages from the wage series, household replacement costs from the local wage for that work, and medical costs from the medical price series, because each stream can be grown on its own nominal series and the whole discounted at one nominal yield, with the growth assumption for each stream visible. It is also the form the reader checks most easily, since the yield is the number the market quotes and the growth rate is the number the published series reports, and neither has been adjusted before it appears in the schedule.",
     whenUseB:
-      "The real presentation is the method where the venue directs it or where the parties argue the discount rate as a real rate, which is how the below-market debate has been framed in the venues that adopted it. It fits a report with one loss stream, or several that grow at about the same real rate, because a single real rate net of a single real growth rate states the whole relationship in one number and the inflation forecast drops out of the dispute. It is also the natural form when the rate is read from inflation-protected securities, whose yields are quoted in real terms and need no inflation adjustment, and in a [[/case-types/wrongful-death/new-jersey|wrongful death matter venued in New Jersey]], or anywhere counsel wants the inflation assumption out of the cross-examination, the real presentation puts it there, provided the growth rate was converted to real terms on the same basis.",
+      "The real presentation is the method where the venue directs it or where the parties argue the discount rate as a real rate, which is how the below-market debate has been framed in the venues that adopted it. It fits a report with one loss stream, or several that grow at about the same real rate, because a single real rate net of a single real growth rate states the whole relationship in one number and the inflation forecast drops out of the dispute. It is also the natural form when the rate is read from inflation-protected securities, whose yields are quoted in real terms and need no inflation adjustment. The real presentation states no inflation forecast, provided the growth rate was converted to real terms on the same basis and the report shows that conversion.",
     overlap:
       "The two rates are one rate stated two ways, and the choice between them changes the presentation, not the present value, so long as the growth rate is stated in the same terms. A nominal yield that embeds a given expected inflation, applied to a stream grown at a nominal rate that embeds the same inflation, gives exactly the present value that the corresponding real yield gives when applied to the same stream grown at the real growth rate; the inflation cancels in the first case and was never there in the second. For example, with a 7% annual nominal yield, 5% annual nominal growth and 3% expected inflation, the corresponding real rates are approximately 3.8835% and 1.9417%. Using unrounded rates gives the same net rate of about 1.9048% under either convention. The report says which convention it uses, shows that the growth rate and the discount rate were drawn on that basis, states the inflation measure where one was used to convert a nominal series to real terms, and applies the same convention to every stream and to both the but-for and the post-event schedules. The [[/compare/net-vs-gross-discount-rate|net versus gross discount rate]] comparison explains the related choice between showing the two rates separately and showing their combined effect as a net rate, and the [[/compare/present-value-vs-total-offset|present value versus total offset]] comparison explains the convention under which the two are assumed to cancel entirely; both of those questions can be asked in either nominal or real terms, and the answer does not change.",
     faqs: [
       {
         question: "Can a report pair a nominal growth rate with a real discount rate?",
         answer:
-          "No, and the mismatch is the most common discounting error an opposing economist finds. A nominal growth rate carries expected inflation into the loss stream, and a real discount rate removes none of it, so the present value is overstated by the inflation left in the stream; the reverse pairing understates it by the same mechanism. The report has to show that the two rates were drawn on the same basis, both with inflation or both without.",
+          "No, and the mismatch is a discounting error. A nominal growth rate carries expected inflation into the loss stream, and a real discount rate removes none of it, so the present value is overstated by the inflation left in the stream; the reverse pairing understates it by the same mechanism. The report has to show that the two rates were drawn on the same basis, both with inflation or both without.",
       },
       {
         question: "Do inflation-protected government securities give a real discount rate directly?",
@@ -1122,6 +1125,7 @@ export const comparisons: Comparison[] = [
       { title: "Present Value and Discounting", href: "/methods/present-value-and-discounting", description: "The general mechanic and the choice of rates." },
       { title: "Below-Market Discount Rate", href: "/methods/below-market-discount-rate", description: "The real-rate approach and where it is argued." },
       { title: "Net vs. Gross Discount Rate", href: "/compare/net-vs-gross-discount-rate", description: "Showing the rates separately or combining them in a net rate." },
+      { title: "Wrongful Death in New Jersey", href: "/case-types/wrongful-death/new-jersey" },
     ],
   },
   // Wave 9 (2026-11-30), editorial batch 9: the two claims a death can give
@@ -1131,14 +1135,14 @@ export const comparisons: Comparison[] = [
     slug: "wrongful-death-vs-survival-damages",
     title: "Wrongful Death vs. Survival Damages",
     answer:
-      "A wrongful death claim measures the survivors' loss from the death; a survival action measures the decedent's own loss from injury to death, held by the estate.",
+      "Most states measure the survivors' loss in a wrongful death claim, some the estate's; a survival action measures the decedent's own loss, usually before death.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-11-30",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-30",
     a: {
       label: "Wrongful Death Claim",
       summary:
-        "A wrongful death claim belongs to the people who depended on the decedent, or to a representative suing for them, and it measures what the death took from them: the financial support the decedent would have provided from earnings and retirement income, less what the decedent would have spent on personal consumption, the household services the decedent would have performed, and, where the framework allows, the guidance, care, and companionship the survivors lost. The economic components run from the death forward over the decedent's worklife and life expectancy and over each survivor's period of dependency, and the [[/services/wrongful-death-economic-loss|wrongful death economic loss]] analysis describes how each is built.",
+        "In most states a wrongful death claim is brought by or for the people who depended on the decedent, and it measures what the death took from them: the financial support the decedent would have provided from earnings and retirement income, less what the decedent would have spent on personal consumption, the household services the decedent would have performed, and, where the framework allows, the guidance, care, and companionship the survivors lost. Some states measure the estate's or the decedent's loss, as the governing statute provides. The economic components run from the death forward over the decedent's worklife and life expectancy and over each survivor's period of dependency, and the [[/services/wrongful-death-economic-loss|wrongful death economic loss]] analysis describes how each is built.",
       url: "/services/wrongful-death-economic-loss",
     },
     b: {
@@ -1198,7 +1202,7 @@ export const comparisons: Comparison[] = [
       "The income approach values a business from the cash flows it is expected to earn; the market approach values it from the prices paid for comparable companies.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-07",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-30",
     a: {
       label: "Income Approach",
       summary:
@@ -1217,7 +1221,7 @@ export const comparisons: Comparison[] = [
       { dimension: "Where the data come from", a: "The company's statements, budgets, and records; capital market rates of return", b: "Public company filings and prices; private transaction databases; the company's own prior sales of stock" },
       { dimension: "The judgment that moves the value most", a: "The projection and the discount rate, each a forecast about risk and growth", b: "The selection of comparables and the adjustment of their multiples to the subject" },
       { dimension: "Control and marketability", a: "Depends on whether the cash flows are a controlling or a minority stream; marketability adjusted separately", b: "Public multiples carry a marketable minority basis; private sale prices usually carry control; each is adjusted toward the interest valued" },
-      { dimension: "Where it is strongest", a: "A company with a stable record or a defensible forecast and few true comparables", b: "An industry with many observable transactions and a subject that resembles them" },
+      { dimension: "Where it is strongest", a: "A company with a stable record or a documented forecast and few true comparables", b: "An industry with many observable transactions and a subject that resembles them" },
       { dimension: "Where it is weakest", a: "A start-up, or a company whose future turns on events the forecast cannot support", b: "A unique business, a thin market, or comparables that differ from the subject in size and risk" },
       { dimension: "How it is tested on cross", a: "Each projection input and each component of the discount rate against the record and the published rates", b: "Each comparable's fit to the subject and each adjustment to its multiple" },
     ],

@@ -1,11 +1,14 @@
 import { describe, expect, it } from "vitest";
 import { methods } from "./methods";
 import { guides } from "./guides";
+import { journeys } from "./journeys";
 import { comparisons } from "./comparisons";
 import { knowledgeGuides as knowledge } from "./knowledge";
 import { insightPosts as insights, formatPublishedDate, getRelatedPosts, insightBlocks, insightHeadings } from "./insights";
 import { whitePapers } from "./whitePapers";
 import { pillarServices } from "./services";
+import { statePageCaseTypes } from "./caseTypes";
+import { states } from "./states";
 import { faqs } from "./faqs";
 import { REFERENCES } from "./references";
 import { homepageFaqs } from "./home-faqs.mjs";
@@ -201,7 +204,7 @@ describe("economics editorial data", () => {
     expect(slugs(insights)).toContain("what-bank-statements-add-to-a-damages-claim");
     expect(slugs(insights)).toContain("what-quickbooks-exports-add-to-a-lost-profits-claim");
     expect(slugs(insights)).toContain("what-personnel-files-add-to-an-employment-damages-claim");
-    expect(slugs(whitePapers)).toEqual(["business-valuation-standards-in-litigation", "daubert-ready-economic-damages-report"]);
+    expect(slugs(whitePapers)).toEqual(["business-valuation-standards-in-litigation", "documenting-an-economic-damages-report"]);
     expect(whitePapers.every((w) => w.discipline === "Economic")).toBe(true);
   });
   it("faqs are economics-framed", () => {
@@ -368,7 +371,7 @@ describe("FAQ pairs are owned by one page", () => {
     const pairs: [string, RegExp, string, RegExp][] = [
       ["guides/how-lost-earnings-are-calculated", /before or after tax/, "methods/mitigation-and-offsets", /after-tax/],
       ["guides/household-services-in-personal-injury", /worked full time/, "methods/household-services-methodology", /employed full time/],
-      ["guides/household-services-in-personal-injury", /hire someone/, "methods/household-services-methodology", /actually paid/],
+      ["guides/household-services-in-personal-injury", /hiring someone/, "methods/household-services-methodology", /actually paid/],
     ];
     for (const [pa, qa, pb, qb] of pairs) {
       expect(overlap(answer(pa, qa), answer(pb, qb)), `${pa} vs ${pb}`).toBeLessThanOrEqual(FAQ_OVERLAP_CEILING);
@@ -406,6 +409,7 @@ describe("insight posts", () => {
     ...knowledge.map((k) => `/knowledge/${k.slug}`),
     ...whitePapers.map((w) => `/white-papers/${w.slug}`),
     ...pillarServices().map((s) => `/services/${s.slug}`),
+    ...statePageCaseTypes().flatMap((c) => states.map((s) => `/case-types/${c.slug}/${s.slug}`)),
   ]);
   it("are split into H2 sections with unique fragment ids (six or more per post)", () => {
     for (const p of insights) {
@@ -449,9 +453,9 @@ describe("insight posts", () => {
       "Two framework families",
       "The reliability framework",
       "The general-acceptance framework",
-      "Why the discipline itself is rarely excluded",
+      "Where challenges are usually directed",
       "The recurring grounds for challenge",
-      "The report is the defense",
+      "What the report shows",
       "Hybrid and codified state rules",
     ]);
     expect(byId["what-intercompany-agreements-add-to-a-transfer-pricing-dispute"]).toEqual([
@@ -652,7 +656,7 @@ describe("insight posts", () => {
       expect(field).toMatch(/Frye/);
     }
     expect(post.excerpt).toContain(
-      "Neither framework routinely excludes forensic economic testimony; challenges target inputs the record does not support.",
+      "Under either framework, challenges to economic testimony usually target inputs and their support in the record; admissibility is decided case by case.",
     );
     const guide = guides.find((g) => g.slug === "federal-vs-state-court-daubert")!;
     const body = (guide.sections ?? []).map((s) => s.bodyHtml).join(" ");
@@ -894,7 +898,7 @@ describe("intellectual property editorial: statements match the rules they descr
     cites(secrets.sources, ["DTSA_1839", "USPTO_TRADE_SECRET_POLICY", "GEORGIA_PACIFIC"]);
     // Avoided costs under the federal statute split the circuits (Syntel,
     // Motorola v. Hytera, and Computer Sciences v. Tata).
-    expect(t).toContain("Whether the federal statute allows avoided costs depends on the circuit: the Second and Seventh Circuits allow them as unjust enrichment only where the misappropriation harmed the owner beyond its actual loss, for example by diminishing the secret's value to the owner, while the Fifth Circuit has declined to require that showing");
+    expect(t).toContain("Whether the federal statute allows avoided costs depends on the circuit: the Second Circuit allows them as unjust enrichment only where the misappropriation harmed the owner beyond its actual loss, for example by diminishing the secret's value to the owner, the Seventh Circuit has allowed avoided development costs, and the Fifth Circuit has declined to require that showing");
     cites(secrets.sources, ["SYNTEL_TRIZETTO", "MOTOROLA_HYTERA", "CSC_TATA"]);
     cites(comparison.sources, ["DTSA_1836", "UNIFORM_TRADE_SECRETS_ACT"]);
   });
@@ -958,5 +962,60 @@ describe("intellectual property editorial: statements match the rules they descr
     expect(post.content).toContain(`[[${CASE}|patent case]]`);
     const butFor = methods.find((m) => m.slug === "lost-profits-but-for-analysis")!;
     expect(butFor.whenUsed).toContain(`[[${PILLAR}|intellectual property damages]]`);
+  });
+});
+
+describe("wording stays neutral (review reports 3 to 6)", () => {
+  const BANNED = [
+    /with proper (care|treatment)/i,
+    /honest competitor/i,
+    /the wrongful act\b/i,
+    /positioned to be examined/i,
+    /opposing (reports|valuations|analyses) (go wrong|diverge)/i,
+    /questions that expose/i,
+    /the other side (is likely to|will) (press|argue|contest)/i,
+    /findings organize the/i,
+    /Prepare the economist to/,
+    /common attacks/i,
+    // Reports 5 and 6.
+    /rehears/i,
+    /concede the opposing side/i,
+    /looks like a correction/i,
+    /takes the issue away from cross/i,
+    /not all or nothing/i,
+    /loses? (its )?force/i,
+    /something hidden/i,
+    /serves the number/i,
+    /before cross/i,
+    /could call unusual|opposing side will attack/i,
+    /looks like advocacy/i,
+    /framed by the other side/i,
+    /prepared at counsel's direction/i,
+    /(routinely|regularly|generally) admitted/i,
+    /courts rarely exclude/i,
+    /routinely excludes/i,
+    /rarely excluded/i,
+    /examined on cross rather than excluded/i,
+    /in a stronger position/i,
+    /the practical safeguard/i,
+    /The report is the defense|defense to those challenges/i,
+    /harder to attack/i,
+    /is the one that holds/i,
+    /is exposed (on|against)/i,
+    /\bor (anywhere|in any venue)\b/i,
+    /as (in any venue|anywhere|elsewhere)\b/i,
+    /fields both/i,
+    /Under one roof/i,
+    /two reports must reconcile/i,
+    /which is what allows an economist to be believed/i,
+    /about half of (the people|them)/i,
+    /tidied for the dispute/i,
+    /cleaned up its books/i,
+    /single most contested/i,
+    /most common (defect|error|reason|discounting error)/i,
+  ];
+  it("guides, methods, comparisons, knowledge, insights, and journeys carry none of the replaced phrases", () => {
+    const text = JSON.stringify({ guides, methods, comparisons, knowledge, insights, journeys });
+    for (const re of BANNED) expect(text.match(re)?.[0], String(re)).toBeUndefined();
   });
 });

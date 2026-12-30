@@ -96,7 +96,7 @@ function htmlToText(html) {
  * Read from src/data/service-faqs.mjs when that shared module exists; until
  * then the same sentences are built here with the shared prose helpers.
  */
-function pillarFaqsFor(service, prose, shared) {
+function pillarFaqsFor(service, prose, shared, turnaround) {
   if (shared?.pillarFaqs) return shared.pillarFaqs(ORG_NAME, ORG_SHORT, service);
   const work = prose.workPhrase(service.shortName);
   const name = prose.proseName(service.shortName);
@@ -115,7 +115,7 @@ function pillarFaqsFor(service, prose, shared) {
     },
     {
       question: `What is the typical turnaround for a full ${name} report?`,
-      answer: `Most reports are delivered within several weeks after the records are complete, depending on the number of loss components and scenarios to be analyzed. Rush turnarounds are accommodated case by case.`,
+      answer: `${turnaround.serviceTurnaround(service.slug)} Expedited work is by agreement.`,
     },
   ];
 }
@@ -153,7 +153,7 @@ async function main() {
     { insightPosts },
     { whitePapers },
     { journeys },
-    { ATTORNEY_STAGES, stageIndexIntro },
+    { ATTORNEY_STAGES, stageIndexIntro, journeyOtherSideNote },
     prose,
     sharedServiceFaqs,
     { federalDistricts },
@@ -162,6 +162,7 @@ async function main() {
     { jurisdictionTables, tableStates, unconfirmedSentence },
     { circuitCourts, circuitOpinionTable },
     { commercialCourts, commercialCourtsHub, commercialCourtTable },
+    turnaround,
   ] = await Promise.all([
     load("/src/data/services.ts"),
     load("/src/data/team.ts"),
@@ -186,6 +187,7 @@ async function main() {
     load("/src/data/jurisdictions/index.ts"),
     load("/src/data/courts/circuits.ts"),
     load("/src/data/courts/commercial-courts.ts"),
+    load("/src/lib/turnaround.ts"),
   ]);
 
   await server.close();
@@ -222,7 +224,7 @@ async function main() {
   const ABOUT =
     `${COMPANY} is a forensic economics, forensic accounting, and business valuation practice serving plaintiff and defense attorneys in all 50 states, the District of Columbia, and U.S. territories. Its economists measure economic damages for litigation - lost earnings and earning capacity, wrongful death economic loss, household services, the present value of a life care plan, employment and wage-loss damages, lost profits and commercial damages, and the value of business interests - and prepare fraud and asset-tracing, transfer pricing, intellectual property damages, marital financial, and rebuttal analyses. Every report states the question asked, the records relied on, and the assumption behind each figure, and the economists are available for deposition and trial testimony on their own work.`;
   const CREDENTIALS_NOTE =
-    "Reference pages on how a forensic economist is qualified to testify on damages: graduate training in economics, finance, and business, the professional standards of the national forensic economics associations, and a record of reports and testimony. No state licenses forensic economists. These pages describe the qualification and how courts weigh it; they do not list the roster and make no claim that the practice or any named person holds an association membership.";
+    "Review the professional role, verify degrees with the awarding institution and check any claimed association membership for the relevant period. Check the method and evidence for each opinion separately. Confirm any licensing or appearance requirements for the work and forum. These guides make no claim that the practice or any named person holds an association membership.";
   const SISTER_NOTE =
     `${COMPANY} is part of the Kincaid Wolstein family of expert practices. Employability and post-injury work-capacity opinions and life care plan authorship are performed by sister practices in the same group; this site links to them from its services pages and does not offer those services itself. When a matter needs both, the economist builds the loss on the sister practice's opinion so the reports reconcile.`;
 
@@ -259,7 +261,7 @@ async function main() {
   llms.push(CREDENTIALS_NOTE);
   llms.push("");
   for (const c of credentials) {
-    llms.push(`- ${c.name} (${c.abbreviation}): ${SITE}/credentials/${c.slug}`);
+    llms.push(`- ${c.guideTitle}: ${SITE}/credentials/${c.slug}`);
   }
   llms.push("");
   llms.push("## Team");
@@ -437,7 +439,8 @@ async function main() {
     }
     if (s.timeline && s.timeline.length) {
       full.push("Typical timeline:");
-      s.timeline.forEach((t) => full.push(`- ${t.phase}: ${t.duration}`));
+      s.timeline.forEach((t) => full.push(`- ${t.phase}: ${t.detail}`));
+      full.push(`- Schedule: ${turnaround.serviceTurnaround(s.slug)}`);
       full.push("");
     }
     if (s.cost && s.cost.range) {
@@ -453,7 +456,7 @@ async function main() {
     }
     // The hand-authored FAQ the pillar page renders (services.ts `faqs`); the
     // templated set is only a fallback.
-    faqBlock(s.faqs ?? pillarFaqsFor(s, prose, sharedServiceFaqs));
+    faqBlock(s.faqs ?? pillarFaqsFor(s, prose, sharedServiceFaqs, turnaround));
   }
 
   h2("Case Types");
@@ -477,11 +480,12 @@ async function main() {
   h2("Credentials and Standards");
   p(CREDENTIALS_NOTE);
   for (const c of credentials) {
-    h3(`${c.name} (${c.abbreviation})`);
+    h3(c.guideTitle);
     p(`URL: ${SITE}/credentials/${c.slug}`);
-    if (c.issuer) p(`Body: ${c.issuer}`);
+    if (c.association) p(`Association: ${c.association}`);
     p(c.scope);
-    if (c.admissibilityHistory) p(`How courts weigh it: ${c.admissibilityHistory}`);
+    if (c.degreeVerification) p(c.degreeVerification);
+    if (c.admissibilityHistory) p(c.admissibilityHistory);
     faqBlock(c.faqs);
   }
 
@@ -631,6 +635,9 @@ async function main() {
       full.push(`#### ${stage.label} for ${name} Cases`);
       p(`URL: ${SITE}/attorneys/${j.stage}/${j.caseTypeSlug}`);
       p(stripLinkMarkers(j.intro));
+      const journeyCase = caseTypes.find((c) => c.slug === j.caseTypeSlug);
+      const otherSide = journeyCase ? journeyOtherSideNote(j.stage, journeyCase) : "";
+      if (otherSide) p(otherSide);
       faqBlock(j.faqs);
     }
   }

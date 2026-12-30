@@ -121,7 +121,7 @@ const JOURNEY_DESCRIPTIONS: Record<string, (name: string, trialFocus?: string) =
   retaining: (name) =>
     `Retaining a forensic economist in ${name} matters: scope, conflict check, the records request, and the report deadline.`,
   "preparing-deposition": (name) =>
-    `The economist at deposition in ${name} cases: the assumptions that get tested, the reliance file, and the common attacks.`,
+    `The economist at deposition in ${name} cases: the assumptions examined, the reliance file, and the questions usually asked.`,
   trial: (name, trialFocus = "explaining present value") =>
     `The economist at trial in ${name} cases: demonstratives, ${trialFocus}, and rebutting the opposing economist.`,
 };
@@ -145,6 +145,19 @@ const lowerName = (name: string): string =>
 
 /** The audience tag every journey description closes on (see CaseTypeName.framing). */
 const journeySides = (caseType: CaseTypeName): string => (caseType.framing ? " Either side." : " Plaintiff and defense.");
+
+/**
+ * Sentence printed after the intro of every deposition and trial page: the
+ * pages describe a report under examination, and the economist may be retained
+ * to review one instead. "" for the other stages. A divorce or a tax matter
+ * (framing) has no plaintiff and defense, so its form names neither.
+ */
+export function journeyOtherSideNote(stage: string, caseType: CaseTypeName): string {
+  if (stage !== "preparing-deposition" && stage !== "trial") return "";
+  return caseType.framing
+    ? "The same preparation applies whichever side retains the economist; when the work is to test the other side's analysis, the checklist starts from that report."
+    : "The same preparation applies when the economist is retained by the defense to test a claimed loss; the checklist then starts from the opposing report.";
+}
 
 /** H1 of /attorneys/<stage>/<case-type>; "" for an unknown stage. */
 export function journeyHeading(stage: string, caseType: CaseTypeName): string {
@@ -187,7 +200,7 @@ const STAGE_INDEX_DESCRIPTIONS: Record<string, string> = {
   retaining:
     "Engaging a forensic economist, by case type: scope, the conflict check, the records request, and how the report fits with other experts. Plaintiff and defense.",
   "preparing-deposition":
-    "Preparing the economist for deposition, by case type: the assumptions that get tested, the reliance file, and the common attacks. Plaintiff and defense.",
+    "The economist's deposition, by case type: the assumptions that are examined, the reliance file, and the questions usually asked. Plaintiff and defense.",
   trial:
     "Presenting economic damages at trial, by case type: demonstratives, the present value explanation, and rebutting the opposing economist. Plaintiff and defense.",
 };
@@ -199,7 +212,7 @@ export const STAGE_INDEX_INTROS: Record<string, string> = {
   retaining:
     "Engaging the economist: scope, conflict check, the records request, and how the report fits with the opinions other experts supply. Pick your case type for a step-by-step retention checklist.",
   "preparing-deposition":
-    "Getting the economist and the report ready for deposition. Pick your case type for the assumptions that will be tested, the documents to assemble, and the common attacks.",
+    "What the economist's deposition covers and what the file must contain. Pick your case type for the assumptions that are examined, the documents to assemble, and the questions usually asked.",
   trial:
     "Presenting economic damages at trial. Pick your case type for demonstratives, the present value explanation for the fact finder, and rebuttal of the opposing economist.",
 };

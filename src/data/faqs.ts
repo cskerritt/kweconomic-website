@@ -6,7 +6,7 @@ const PHONE_DISPLAY = ORG_PHONE_DISPLAY;
 
 // Date the FAQ copy was last revised. Printed in the page byline and stamped
 // on the FAQPage node as dateModified; the static shell prints the same value.
-export const FAQ_DATE_MODIFIED = "2026-12-23";
+export const FAQ_DATE_MODIFIED = "2026-12-30";
 
 // Single source of truth for the site FAQ. Imported by the FAQ page
 // (src/pages/FAQ.tsx) and by the llms.txt generator (scripts/generate-llms.mjs),
@@ -88,13 +88,13 @@ export const faqs: Faq[] = [
     question: "Can a forensic economist rebut an opposing economist's report?",
     sources: refsToSources(["FRE_702", "FRCP_26"]),
     answer:
-      "Yes. An [[/services/expert-rebuttal-and-report-review|expert rebuttal and report review]] tests the opposing report input by input against the record: the earnings base, the growth rate, the worklife and life expectancy horizons, the fringe benefits and offsets, the consumption deduction in a death claim, the discount rate and its consistency with growth, and in a commercial report the but-for revenue, avoided costs, and causation. Where the record supports it, the review includes an alternative calculation, and the findings organize the deposition of the opposing economist. The [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] sets out the review in order.",
+      "Yes. An [[/services/expert-rebuttal-and-report-review|expert rebuttal and report review]] tests the opposing report input by input against the record: the earnings base, the growth rate, the worklife and life expectancy horizons, the fringe benefits and offsets, the consumption deduction in a death claim, the discount rate and its consistency with growth, and in a commercial report the but-for revenue, avoided costs, and causation. Where the record supports it, the review includes an alternative calculation, and the findings identify the inputs that carry the result. The [[/guides/how-to-rebut-an-economic-damages-report|rebuttal guide]] sets out the review in order.",
   },
   {
     question: "Is economic damages testimony admissible in state and federal court?",
     sources: refsToSources(["DAUBERT", "FRE_702", "FRYE"]),
     answer:
-      "Yes, when the opinion rests on the records and published data, applies the established methods of the field, and states its assumptions so they can be tested. Reliability-based and general-acceptance frameworks alike rarely exclude the discipline; they exclude inputs the record does not support. Reports are prepared to meet the most demanding framework that could apply, and the [[/guides/federal-vs-state-court-daubert|admissibility guide]] describes the frameworks. Attorneys confirm the governing framework for the specific case.",
+      "Admissibility is decided by the court in each case. The frameworks ask whether the opinion rests on sufficient facts or data and applies reliable methods reliably; reports state their records, methods, and assumptions so that question can be examined. The [[/guides/federal-vs-state-court-daubert|admissibility guide]] describes the frameworks. Attorneys confirm the governing framework for the specific case.",
   },
   {
     question: "Do forensic economists work for both plaintiff and defense?",
@@ -105,12 +105,12 @@ export const faqs: Faq[] = [
   {
     question: "Can a forensic economist testify in any state?",
     answer:
-      "Yes. Engagements are accepted for matters in [[/locations|all 50 states, the District of Columbia, and U.S. territories]], with wage, cost of living, and labor market data specific to each state and metropolitan area. The economists are familiar with the [[/guides/expert-witness-disclosure-rules|expert disclosure rules]] and admissibility frameworks applied in each jurisdiction, and the [[/jurisdictions|jurisdictions]] hub collects the state pages.",
+      "Engagements are accepted for matters in [[/locations|all 50 states, the District of Columbia, and U.S. territories]], with wage, cost of living, and labor market data specific to each state and metropolitan area. Each court decides whether an expert is qualified, and counsel confirms the [[/guides/expert-witness-disclosure-rules|disclosure rules]] and admissibility framework for the case; the [[/jurisdictions|jurisdictions]] hub collects the state pages.",
   },
   {
     question: "How long does an economic damages report take?",
     answer:
-      "Most reports are delivered within several weeks after the records are complete, depending on the number of loss components, whether a business must be valued, and whether the analysis must be run under alternative scenarios. A rebuttal review of an opposing report is usually faster because the framework and most inputs are already on the table. Shorter timelines are considered case by case; [[/contact|contact us]] to discuss a deadline. Each [[/services|service]] page states its typical timeline.",
+      "Reports are typically completed within 60 days of receiving the records. In complex fraud and embezzlement, intellectual property, and transfer pricing matters, the schedule is set at the start of the engagement. The work depends on the number of loss components, whether a business must be valued, and whether the analysis must be run under alternative scenarios. Expedited work is by agreement; [[/contact|contact us]] to discuss a deadline. Each [[/services|service]] page describes the phases of the work.",
   },
   {
     question: "How much does a forensic economist cost?",

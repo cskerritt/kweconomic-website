@@ -53,7 +53,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "personal-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "A personal injury claim needs an economist once the loss runs past what the pay records show on their face. A few weeks of documented lost wages can be presented from the pay stubs alone. When the person has not returned to the prior job, has returned at reduced hours or pay, faces future treatment, or can no longer do the household work they did before, the projection, growth, and present value questions call for an economic analysis. The decision turns on the size and duration of the loss, not on the severity label attached to the injury.",
     checklist: [
@@ -69,7 +69,7 @@ export const journeys: JourneyStage[] = [
       "How do you handle a case where the post-injury work capacity opinion has not been written yet?",
       "Can you provide a preliminary range before the full engagement so we can evaluate the claim?",
     ],
-    timeline: "One to two weeks from the first call to a preliminary view of the loss, once the earnings records are in hand. A full report follows the retention and records phases described on the services pages.",
+    timeline: "A preliminary view may be offered once the earnings records are in hand. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns for the years before and after the injury",
       "W-2s, 1099s, or pay stubs showing earnings history and any post-injury earnings",
@@ -78,8 +78,8 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Waiting until the disclosure deadline to ask whether an economist is needed, which compresses the records request and the analysis",
-      "Assuming a modest injury means a modest claim when the person's occupation cannot accommodate the restrictions",
-      "Overlooking household services and fringe benefits, which can rival the wage loss for some households",
+      "Judging the size of the claim from the injury label rather than from the occupation and the restrictions in the record",
+      "Leaving household services or fringe benefits unaddressed, or including them without records",
     ],
     faqs: [
       {
@@ -105,9 +105,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wrongful-death",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Nearly every wrongful death claim with a working-age decedent or a decedent who supported a household justifies an economist, because the loss is a stream of future contributions that must be projected over an expected life and reduced to present value. The claim measures what the decedent would have provided to the survivors in earnings, benefits, and household work, less what the decedent would have consumed personally where the venue requires that deduction. Counsel considering an economist should first establish who the survivors are and what the decedent was contributing at the time of death.",
+      "A wrongful death claim with a working-age decedent or a decedent who supported a household usually calls for an economist, because the loss is a stream of future contributions that must be projected over an expected life and reduced to present value. The claim measures what the decedent would have provided to the survivors in earnings, benefits, and household work, less what the decedent would have consumed personally where the venue requires that deduction. Counsel considering an economist should first establish who the survivors are and what the decedent was contributing at the time of death.",
     checklist: [
       "Identify the survivors entitled to recover and the framework the venue applies to their claim",
       "Gather the decedent's tax returns, W-2s, and benefit records for the years before death",
@@ -121,7 +121,7 @@ export const journeys: JourneyStage[] = [
       "What do you need to project earnings for a decedent who was early in a career or between jobs at death?",
       "Do you separate the loss by survivor when the framework requires it?",
     ],
-    timeline: "One to two weeks to a preliminary view once the earnings records and household information are available. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered once the earnings records and household information are in hand. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and W-2s or 1099s for several years before death",
       "Employer benefit statements, pension or retirement plan documents",
@@ -130,7 +130,7 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Treating the decedent's gross earnings as the loss without addressing consumption, benefits, and household services",
-      "Overlooking a homemaker decedent because there were no wages to lose, when household services can be the largest component",
+      "Treating a homemaker decedent's claim as having no economic component, or valuing household services without the household's account",
       "Delaying the household inventory until memories fade and the survivors' accounts become harder to document",
     ],
     faqs: [
@@ -157,11 +157,11 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "medical-malpractice",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "A medical malpractice claim needs an economist when the injury has changed what the patient can earn, created ongoing care costs, or ended the patient's ability to do household work. The added feature of these matters is the comparison: the loss is measured against the outcome the patient would have had with proper care, not against perfect health. Counsel considering an economist should be prepared to describe both paths, because the economist needs the causation opinions to define what the patient would have earned and needed regardless of the negligence.",
+      "A medical malpractice claim needs an economist when the injury has changed what the patient can earn, created ongoing care costs, or ended the patient's ability to do household work. The added feature of these matters is the comparison: the loss is measured against the outcome the patient would have had absent the alleged negligence, not against perfect health. Counsel considering an economist should be prepared to describe both paths, because the economist needs the causation opinions to define what the patient would have earned and needed regardless of the alleged negligence.",
     checklist: [
-      "Confirm the expected outcome with proper care from the causation opinions so the but-for path can be defined",
+      "Confirm the expected outcome absent the alleged negligence from the causation opinions so the but-for path can be defined",
       "Gather the patient's earnings history: tax returns, W-2s or 1099s, and pay stubs",
       "Identify any pre-existing condition that affected work or life expectancy independently of the injury",
       "Determine whether a life care plan or treating recommendations will define the incremental future care",
@@ -173,28 +173,28 @@ export const journeys: JourneyStage[] = [
       "How do you handle life expectancy when the underlying condition shortened it independently?",
       "Can you give a preliminary range before the medical opinions are final?",
     ],
-    timeline: "Two to three weeks to a preliminary view, because the but-for path depends on causation opinions that may still be in progress. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow; the but-for path depends on causation opinions that may still be in progress. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and wage records for the years before and after the injury",
       "Employer benefit summaries",
-      "Causation and treating opinions describing the expected outcome with proper care",
+      "Causation and treating opinions describing the expected outcome absent the alleged negligence",
       "Medical records bearing on the pre-existing condition and its effect on work",
     ],
     pitfalls: [
       "Retaining the economist before the causation opinions define the but-for path, so the report must be rebuilt later",
-      "Ignoring the pre-existing condition's own effect on earnings, which the opposing economist will raise",
+      "Ignoring the pre-existing condition's own effect on earnings",
       "Assuming the incremental care will be small when the underlying condition already required substantial treatment",
     ],
     faqs: [
       {
         question: "Why does the economist need the causation opinions before starting?",
         answer:
-          "Because the loss is the difference between two paths, and the but-for path in a malpractice case is not full health but the outcome proper care would have produced. Without a medical opinion on that outcome, the economist cannot state what earnings, care, and life expectancy the patient would have had regardless of the negligence.",
+          "Because the loss is the difference between two paths, and the but-for path in a malpractice case is not full health but the outcome the patient would have had absent the alleged negligence. Without a medical opinion on that outcome, the economist cannot state what earnings, care, and life expectancy the patient would have had regardless of the alleged negligence.",
       },
       {
         question: "Is the economic analysis different when the patient survived with a permanent injury rather than died?",
         answer:
-          "The structure differs, not the method. For a surviving patient the components are lost earnings and earning capacity, fringe benefits, household services, and incremental future care, each measured as the difference between the two paths. For a death the analysis becomes a wrongful death loss to the survivors, still measured against the outcome proper care would have produced. Both use the causation opinions to define the but-for path.",
+          "The structure differs, not the method. For a surviving patient the components are lost earnings and earning capacity, fringe benefits, household services, and incremental future care, each measured as the difference between the two paths. For a death the analysis becomes a wrongful death loss to the survivors, still measured against the outcome the patient would have had absent the alleged negligence. Both use the causation opinions to define the but-for path.",
       },
       {
         question: "Can a preliminary range be prepared before the causation opinions are written?",
@@ -209,9 +209,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "motor-vehicle-accident",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Motor vehicle accident claims span the full range of economic loss, and the need for an economist scales with the injury. A short absence from work with a documented return can be presented from the pay records. Once the person cannot return to the prior occupation, needs future surgery or treatment, or has lost the ability to do household work, the loss becomes a projection over a worklife and requires growth and present value assumptions that counsel should not be left to argue without an expert. The first step is to establish the work timeline: date of injury, date of any return, and the level of earnings on return.",
+      "Motor vehicle accident claims span the full range of economic loss, and the need for an economist scales with the injury. A short absence from work with a documented return can be presented from the pay records. Once the person cannot return to the prior occupation, needs future surgery or treatment, or has lost the ability to do household work, the loss becomes a projection over a worklife and requires growth and present value assumptions that call for an economic analysis. The first step is to establish the work timeline: date of injury, date of any return, and the level of earnings on return.",
     checklist: [
       "Establish the dates the person left work and returned, and whether the return was at full or reduced earnings",
       "Gather tax returns, W-2s or 1099s, and pay stubs for the years before the crash and every period since",
@@ -225,7 +225,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat overtime, seasonal work, or a second job in the earnings base?",
       "Can you provide a preliminary range for settlement discussions before the full report?",
     ],
-    timeline: "One to two weeks to a preliminary view from the earnings records and the work timeline. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, working from the earnings records and the dates of the work absence. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and W-2s or 1099s for the years before and after the crash",
       "Pay stubs or employer statements showing the absence and any return to work",
@@ -235,7 +235,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Presenting the claim from pay records alone when the person's return to work is at reduced hours and the gap will continue",
       "Overlooking self-employment or gig income that does not appear on a W-2",
-      "Leaving household services out of a claim for a person who did most of the unpaid work in the home",
+      "Leaving household services or fringe benefits unaddressed, or including them without records",
     ],
     faqs: [
       {
@@ -261,9 +261,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "traumatic-brain-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Traumatic brain injury claims almost always justify an economist, because cognitive and behavioral effects can end a career even when physical function returns, and because the care and supervision costs can extend over a lifetime. The economic claim combines lost earnings and earning capacity, lost fringe benefits, the replacement cost of household services, and the present value of the future care documented in a life care plan or treating recommendations. Counsel considering an economist should understand that the size of the claim depends on inputs prepared by others: the medical and work-capacity opinions define the post-injury path, and the economist prices it.",
+      "Traumatic brain injury claims often call for an economist, because cognitive and behavioral effects can end a career even when physical function returns, and because the care and supervision costs can extend over a lifetime. The economic claim combines lost earnings and earning capacity, lost fringe benefits, the replacement cost of household services, and the present value of the future care documented in a life care plan or treating recommendations. Counsel considering an economist should understand that the size of the claim depends on inputs prepared by others: the medical and work-capacity opinions define the post-injury path, and the economist prices it.",
     checklist: [
       "Gather the person's earnings history and, for a young person, the educational and occupational path they were on",
       "Determine whether the record contains an opinion on what work, if any, the person can do now",
@@ -277,7 +277,7 @@ export const journeys: JourneyStage[] = [
       "How do you reconcile attendant care in the life care plan with a household services claim to avoid double counting?",
       "What do you need from the neuropsychological and treating opinions to define the post-injury path?",
     ],
-    timeline: "Two to three weeks to a preliminary view, because the post-injury path depends on medical and work-capacity opinions that may not yet exist. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow; the post-injury path depends on medical and work-capacity opinions that may not yet exist. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, and pay stubs, or school records for a student",
       "Employer benefit summaries",
@@ -286,7 +286,7 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Retaining the economist before anyone has addressed what the person can do now, so the post-injury path has no basis in the record",
-      "Assuming a mild injury means a small claim when persistent symptoms keep the person out of skilled work",
+      "Judging the size of the claim from the severity label rather than from the work-capacity opinions",
       "Claiming both attendant care hours and household services for the same tasks without reconciling them",
     ],
     faqs: [
@@ -296,9 +296,9 @@ export const journeys: JourneyStage[] = [
           "No. That opinion comes from the medical record or from vocational findings supplied by other experts. The economist takes the post-injury capacity as given, prices it with occupational earnings data, and measures the gap against the but-for path. Retaining the economist alone does not close that gap in the record.",
       },
       {
-        question: "How long does it take to reach a preliminary view in a brain injury case?",
+        question: "What sets the schedule of the analysis in a brain injury case?",
         answer:
-          "Longer than in a straightforward injury case, because the post-injury path depends on neuropsychological and treating opinions that may not exist yet. The earnings base and the fringe benefit rate can be established from the financial records in the first weeks; the gap measurement waits for an opinion on what work the person can do. Counsel should expect a provisional range first and a full analysis after the medical picture settles.",
+          "The post-injury path depends on neuropsychological and treating opinions that may not exist yet. The earnings base and the fringe benefit rate can be established from the financial records at the outset; the gap measurement waits for an opinion on what work the person can do. Counsel should expect a provisional range first and a full analysis after the medical picture settles.",
       },
       {
         question: "Who supplies the supervision and care hours the economist prices?",
@@ -313,9 +313,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "spinal-cord-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Spinal cord injury claims justify an economist in nearly every case. The person's prior occupation has usually ended, attendant care and equipment recur for life, and the household work the person did before the injury now has to be replaced. Each of those components is a future stream with its own growth rate and duration, and the present value of the whole can only be built by an economist working from the medical, care, and earnings records. Counsel considering an economist should start by assembling the earnings history and identifying who will author the life care plan, because the plan's items and the person's post-injury work capacity are the inputs the economist prices.",
+      "Spinal cord injury claims usually call for an economist. The person's prior occupation has usually ended, attendant care and equipment recur for life, and the household work the person did before the injury now has to be replaced. Each of those components is a future stream with its own growth rate and duration, and the present value of the whole is built from the medical, care, and earnings records. Counsel considering an economist should start by assembling the earnings history and identifying who will author the life care plan, because the plan's items and the person's post-injury work capacity are the inputs the economist prices.",
     checklist: [
       "Gather the earnings history and the fringe benefits that came with the prior job",
       "Identify the life care plan's author and timing, since the plan supplies the care and equipment items to be valued",
@@ -329,7 +329,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat home and vehicle modifications that recur on replacement cycles?",
       "How do you keep the household services claim from overlapping the attendant care hours in the plan?",
     ],
-    timeline: "Two to three weeks to a preliminary earnings view; the care component waits for the life care plan. The full report follows the retention and records phases.",
+    timeline: "A preliminary view of the earnings component may be offered when the records allow; the care component waits for the life care plan. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, and pay stubs for the years before the injury",
       "Employer benefit summaries or plan documents",
@@ -365,7 +365,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "workers-compensation",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Workers' compensation matters call for an economist at specific points rather than in every claim: valuing a stream of future indemnity or medical benefits for a settlement, measuring the economic loss in a third-party action arising from the same injury, and quantifying the wage loss where the benefit itself turns on loss of earning capacity. Counsel considering an economist should identify which of those questions the matter presents, because the analysis is structured to the question the compensation system actually asks and the records needed differ for each.",
     checklist: [
@@ -381,7 +381,7 @@ export const journeys: JourneyStage[] = [
       "Can you express a loss of earning capacity as a percentage or a dollar figure as the compensation system requires?",
       "Do you prepare the medical treatment projection, or does that come from others?",
     ],
-    timeline: "One to two weeks to a preliminary present value of a benefit stream once the payment history and schedule are in hand. A third-party damages report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a present value of the benefit stream once the payment history and schedule are in hand. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Employer wage records and the claimant's tax returns for the years before the injury",
       "The carrier's indemnity and medical payment history",
@@ -405,9 +405,9 @@ export const journeys: JourneyStage[] = [
           "The treating providers, or a projection prepared by others from their recommendations. The economist takes the items, frequencies, and unit costs as given, applies medical cost growth, and reduces the stream to present value with the mortality and discount assumptions stated. The economist's testimony is confined to the valuation.",
       },
       {
-        question: "How quickly can the present value of a benefit stream be prepared for a settlement conference?",
+        question: "What is needed to prepare the present value of a benefit stream for a settlement conference?",
         answer:
-          "Quickly, once the carrier's payment history, the applicable benefit schedule, and the claimant's date of birth are in hand. The calculation is a defined stream with stated mortality and discount assumptions, so it moves faster than a full damages report. A third-party damages analysis follows the longer retention and records phases.",
+          "The carrier's payment history, the applicable benefit schedule, the claimant's date of birth, and the date of the conference. The calculation is a defined stream with stated mortality and discount assumptions, which is narrower than a full damages report. A third-party damages analysis needs the earnings and benefit records as well.",
       },
     ],
     sources: refsToSources(["BLS_CPS", "TREASURY_YIELD", "CDC_LIFE_TABLES"]),
@@ -417,9 +417,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "employment-discrimination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "An employment discrimination claim needs an economist when the loss extends beyond a short, documented period of back pay. Once front pay is claimed, once the lost compensation includes bonuses, equity, or benefit accruals that must be reconstructed, or once mitigation is contested, the analysis requires a year-by-year comparison of the but-for compensation path and the actual path that counsel should not present without an expert. The first step is to assemble the employee's compensation history and the employer's pay practices, because the but-for path is built from both.",
+      "An employment discrimination claim needs an economist when the loss extends beyond a short, documented period of back pay. Once front pay is claimed, once the lost compensation includes bonuses, equity, or benefit accruals that must be reconstructed, or once mitigation is contested, the claim rests on a year-by-year comparison of the but-for compensation path and the actual path that calls for an economic analysis. The first step is to assemble the employee's compensation history and the employer's pay practices, because the but-for path is built from both.",
     checklist: [
       "Gather the employee's pay history: W-2s, pay stubs, bonus and commission statements, and equity award records",
       "Obtain the employer's compensation policies, raise schedules, and benefit plan documents",
@@ -431,9 +431,9 @@ export const journeys: JourneyStage[] = [
       "How do you bound the front pay period, and what evidence do you rely on for it?",
       "How do you treat replacement earnings that are lower, higher, or from a different kind of work?",
       "How do you value lost equity awards, bonuses, and retirement contributions?",
-      "Can you provide a preliminary back pay figure quickly for mediation?",
+      "Can you provide a preliminary back pay figure for mediation?",
     ],
-    timeline: "One to two weeks to a preliminary back pay figure from the pay records. A full back pay, front pay, and benefits report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a back pay figure from the pay records. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "W-2s, pay stubs, and bonus or commission statements for the years before and after the adverse action",
       "Employer compensation policies and benefit plan documents",
@@ -442,7 +442,7 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Claiming back pay from the last pay rate alone, without the raises, bonuses, and benefit accruals the employee would have received",
-      "Leaving the front pay period unsupported, which is the assumption the opposing side attacks first",
+      "Leaving the front pay period unsupported, which is often a contested assumption",
       "Ignoring the mitigation record until the deposition, when the economist must explain it",
     ],
     faqs: [
@@ -469,7 +469,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wrongful-termination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "A wrongful termination claim needs an economist when the gap between the compensation the employee would have received and the compensation they have replaced runs into the future, or when the lost compensation includes pension accruals, retiree health coverage, or equity that cannot be read off a pay stub. For a long-tenured employee the benefit losses can rival the wage loss, and for an older employee the front pay period can be the largest and most contested component. Counsel considering an economist should first assemble the compensation history and the benefit plan documents that show what the employee was accruing.",
     checklist: [
@@ -485,7 +485,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat replacement work that pays less or carries fewer benefits?",
       "Can you produce a preliminary range before the full engagement?",
     ],
-    timeline: "One to two weeks to a preliminary back pay and benefits view from the pay and plan records. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a back pay and benefits figure from the pay and plan records. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "W-2s, pay stubs, and bonus or commission records",
       "Pension, retiree health, and equity plan documents and account statements",
@@ -495,7 +495,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Overlooking the benefit losses of a long-tenured employee, which can exceed the wage loss",
       "Asserting a front pay period with no support in the employee's age, occupation, or local job market",
-      "Failing to document the job search, which leaves the mitigation question to the opposing economist",
+      "Failing to document the job search, which leaves the mitigation question without a record",
     ],
     faqs: [
       {
@@ -511,7 +511,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "Can the economist address mitigation at this stage?",
         answer:
-          "The economist can describe what the mitigation record needs to contain and can show how replacement earnings at different levels would change the loss. Whether the employee's search was reasonable is a question for the fact finder. Documenting the search from the start keeps the question from being answered by the opposing side's assumptions.",
+          "The economist can describe what the mitigation record needs to contain and can show how replacement earnings at different levels would change the loss. Whether the employee's search was reasonable is a question for the fact finder. Documenting the search from the start gives the fact finder a record to decide the question on.",
       },
     ],
     sources: refsToSources(["BLS_CPS", "BLS_ECEC", "TREASURY_YIELD"]),
@@ -521,7 +521,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "commercial-contract-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "A commercial contract dispute needs an economist when the claimed loss is profits that would have been earned had the contract been performed, because that figure has to be reconstructed from the contract terms, the business's history, and the costs that would have been incurred to earn the revenue. A claim limited to a liquidated amount or an invoice may not require an expert. Once lost profits, lost related business, or the value of a destroyed business line are claimed, the but-for analysis and the incremental cost treatment call for an economist. Counsel should first gather the financial statements and the contract, because the analysis starts there.",
     checklist: [
@@ -537,7 +537,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat revenue the business replaced after the breach?",
       "Can you provide a preliminary range from the financial statements before a full engagement?",
     ],
-    timeline: "Two to three weeks to a preliminary lost profits range from the financial statements and the contract. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a lost profits range from the financial statements and the contract. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The contract, amendments, and correspondence bearing on performance and volume",
       "Financial statements and tax returns for several years before and after the breach",
@@ -556,9 +556,9 @@ export const journeys: JourneyStage[] = [
           "No. Lost profits measure the margin the business would have earned over a defined period; lost business value measures what the business or a business line was worth when it was destroyed. The two are alternative measures for the same harm in some matters and claiming both for the same period double counts. The economist identifies which measure fits the claim.",
       },
       {
-        question: "How long does a preliminary lost profits range take?",
+        question: "What does a preliminary lost profits range depend on?",
         answer:
-          "A few weeks once the contract and the financial statements are available, because the economist has to identify the revenue tied to the contract and separate the costs that would have been incurred to earn it. A full report follows the records request for general ledger detail and management reports. The timeline depends more on the condition of the business's records than on the size of the claim.",
+          "The contract and the financial statements, because the economist has to identify the revenue tied to the contract and separate the costs that would have been incurred to earn it. A full report follows the records request for general ledger detail and management reports. The work depends more on the condition of the business's records than on the size of the claim.",
       },
       {
         question: "Who decides which damages measure applies?",
@@ -573,7 +573,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "partnership-and-shareholder-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "A partnership or shareholder dispute needs an economist when the value of an ownership interest is at issue, when distributions or compensation are alleged to have been diverted, or when a buyout formula in the governing agreement has to be applied to normalized financial statements. The valuation date and the standard of value control the result, and the gap between fair value and fair market value can be substantial for a minority interest in a closely held company. Counsel considering an economist should start with the agreements, because they define the date, the standard, and any formula the analysis must follow.",
     checklist: [
@@ -589,7 +589,7 @@ export const journeys: JourneyStage[] = [
       "Which of the income, market, and asset approaches do you expect to carry the most weight for this company, and why?",
       "How do you quantify diverted distributions or excess compensation?",
     ],
-    timeline: "Two to three weeks to a preliminary value range from the financial statements and agreements. The full valuation follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a value range from the financial statements and agreements. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Governing agreements, amendments, and any buy-sell or valuation formula provisions",
       "Financial statements and tax returns for several years around the valuation date",
@@ -610,7 +610,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What drives the cost and timing of a valuation in a shareholder dispute?",
         answer:
-          "The condition of the company's records, the number of years to be normalized, and whether the engagement includes a separate quantification of diverted distributions or excess compensation. A company with clean statements and few related-party items can be valued more quickly than one whose books need reconstruction. The engagement letter scopes the work in phases so counsel can see the cost of each.",
+          "The condition of the company's records, the number of years to be normalized, and whether the engagement includes a separate quantification of diverted distributions or excess compensation. A company with clean statements and few related-party items takes less work to value than one whose books need reconstruction. The engagement letter scopes the work in phases so counsel can see the cost of each.",
       },
       {
         question: "Can the valuation date be changed after the analysis starts?",
@@ -625,7 +625,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "divorce-and-marital-dissolution",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "A divorce or marital dissolution matter needs an economist when a closely held business or professional practice must be valued, when a self-employed spouse's income for support purposes differs from the reported compensation, when separate and marital property must be traced through commingled accounts, or when a lifestyle analysis is needed to support or contest a support claim. Counsel considering an economist should gather the business records and the personal financial statements first, because the valuation, the income determination, and the tracing all start from them.",
     checklist: [
@@ -641,7 +641,7 @@ export const journeys: JourneyStage[] = [
       "What records do you need to trace separate property through commingled accounts?",
       "Can you provide a preliminary value range for mediation before the full engagement?",
     ],
-    timeline: "Two to three weeks to a preliminary value and income view from the business and personal records. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a value and income range from the business and personal records. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Business financial statements, tax returns, and general ledger detail",
       "Personal tax returns, bank, brokerage, and retirement account statements",
@@ -651,13 +651,13 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Accepting the owner spouse's reported compensation as income for support without analyzing the business's cash flow",
       "Valuing the business as of the wrong date for the framework that governs the division",
-      "Waiting to request the general ledger, which is the record that reveals personal expenses paid by the business",
+      "Waiting to request the general ledger, which is the record that shows whether personal expenses were paid by the business",
     ],
     faqs: [
       {
         question: "Does every divorce with a business interest need a valuation?",
         answer:
-          "Not always, but most contested ones do. Where the parties agree on value or the interest is minor relative to the estate, a valuation may not be worth its cost. Where the business is the largest marital asset, where one spouse controls its records, or where income for support is in dispute, an independent valuation and income analysis usually decides the outcome.",
+          "Not always, but most contested ones do. Where the parties agree on value or the interest is minor relative to the estate, a valuation may not be worth its cost. Where the business is the largest marital asset, where one spouse controls its records, or where income for support is in dispute, an independent valuation and income analysis is usually needed.",
       },
       {
         question: "Can one economist be retained jointly by both spouses?",
@@ -665,9 +665,9 @@ export const journeys: JourneyStage[] = [
           "Yes, where counsel and the court agree. A joint neutral engagement produces one valuation and income analysis both sides can examine, which often reduces cost and narrows the dispute to specific adjustments. The engagement letter states that the economist reports to both parties and applies the same method regardless of who retained the expert.",
       },
       {
-        question: "How long does a business valuation in a divorce take?",
+        question: "What sets the schedule of a business valuation in a divorce?",
         answer:
-          "A preliminary value range can follow within weeks of receiving the financial statements and tax returns. The full valuation depends on the general ledger detail, the owner compensation records, and the personal financial statements, and on whether tracing or a lifestyle analysis is also in scope. The records request, not the arithmetic, sets the schedule.",
+          "A preliminary value range may be offered when the financial statements and tax returns allow. The full valuation depends on the general ledger detail, the owner compensation records, and the personal financial statements, and on whether tracing or a lifestyle analysis is also in scope. The records request, not the arithmetic, sets the schedule.",
       },
     ],
     sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS", "BLS_OES"]),
@@ -677,7 +677,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "fraud-and-embezzlement",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "A fraud or embezzlement matter needs an economist or forensic accountant as soon as the amount taken, the period it ran, and where the funds went have to be established from the records rather than from an admission. The direct loss is reconstructed transaction by transaction, the consequential losses such as lost profits or penalties are measured separately, and the diverted funds are traced forward to the accounts and assets that received them. Counsel considering an expert should preserve the bank records, general ledger, and supporting documents immediately, because the reconstruction depends on them and they are easiest to obtain early.",
     checklist: [
@@ -693,7 +693,7 @@ export const journeys: JourneyStage[] = [
       "How do you trace diverted funds forward to assets that might be recovered?",
       "How do you separate the direct loss from consequential losses in the report?",
     ],
-    timeline: "Two to four weeks to a preliminary loss estimate once bank records and the general ledger are available; the length of the scheme drives the schedule. The full reconstruction follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, once bank records and the general ledger are available. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "Bank statements, cancelled checks, and wire and deposit records for the suspected period",
       "General ledger detail, payroll registers, and vendor master files",
@@ -701,7 +701,7 @@ export const journeys: JourneyStage[] = [
       "Records of the consequential effects: penalties, lost contracts, or borrowing",
     ],
     pitfalls: [
-      "Relying on the internal books, which the scheme may have altered, instead of confirming against bank and third-party records",
+      "Relying on the internal books, which may have been altered, instead of confirming against bank and third-party records",
       "Delaying the records preservation until accounts are closed or retention periods lapse",
       "Combining the direct loss and the consequential losses into one figure the fact finder cannot separate",
     ],
@@ -709,17 +709,17 @@ export const journeys: JourneyStage[] = [
       {
         question: "What is the difference between quantifying the loss and tracing the funds?",
         answer:
-          "Quantifying the loss establishes how much was taken, when, and by what mechanism, and it supports a damages or restitution figure. Tracing follows the diverted funds forward to the accounts, purchases, and assets that received them, and it supports recovery. The two use the same records but answer different questions, and counsel should decide early whether both are needed.",
+          "Quantifying the loss determines from the transaction record whether funds were diverted and, if so, how much, when, and by what mechanism, and states any resulting loss. Tracing follows the funds at issue forward to the accounts, purchases, and assets that received them. The two use the same records but answer different questions, and counsel should decide early whether both are needed.",
       },
       {
         question: "Who should be involved before the forensic accountant is retained?",
         answer:
-          "Counsel, so that the engagement and the records the expert receives are structured with privilege and the possible criminal or insurance proceedings in mind. The victim entity's bookkeeper or controller may be needed to explain the accounting system, unless that person is a subject of the investigation. The bank and third-party records should be requested by counsel in parallel.",
+          "Counsel, so that the engagement and the records the expert receives are structured with privilege and the possible criminal or insurance proceedings in mind. The claimant entity's bookkeeper or controller may be needed to explain the accounting system, unless that person is a subject of the investigation. The bank and third-party records should be requested by counsel in parallel.",
       },
       {
         question: "How is the cost of a loss reconstruction controlled?",
         answer:
-          "By fixing the period and the suspected mechanisms at the outset and by phasing the work: a preliminary estimate from the bank records first, then the full transaction-level reconstruction, then tracing if recovery is realistic. Each phase is scoped in the engagement letter so counsel can weigh the next step against the amount at stake. The length of the scheme and the volume of transactions drive the schedule.",
+          "By fixing the period and the suspected mechanisms at the outset and by phasing the work: a preliminary estimate from the bank records first, then the full transaction-level reconstruction, then tracing if recovery is realistic. Each phase is scoped in the engagement letter so counsel can weigh the next step against the amount at stake. The length of the period at issue and the volume of transactions drive the schedule.",
       },
     ],
     sources: refsToSources(["ACFE", "FRCP_26", "DAUBERT"]),
@@ -729,7 +729,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "product-liability",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "A product liability claim needs an economist under the same conditions as any injury or death claim: when the loss extends into the future, when future care has been projected, or when household work the person did before the injury must be replaced. The distinctive feature is the claimant. Product cases often involve children, students, homemakers, and retirees, whose but-for earnings path cannot be read from a wage history and must be built from educational attainment, occupational earnings data, or the household work the person performed. Counsel considering an economist should be ready to describe the claimant's circumstances, not just the injury.",
     checklist: [
@@ -745,7 +745,7 @@ export const journeys: JourneyStage[] = [
       "How do you apply life expectancy when the medical opinions address the injury's effect on it?",
       "Can you provide a preliminary range before the full engagement?",
     ],
-    timeline: "One to three weeks to a preliminary view depending on whether an earnings history exists. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow; what it covers depends on whether an earnings history exists. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and wage records, or school records and any training history",
       "Household composition and the claimant's role in the home before the injury",
@@ -753,7 +753,7 @@ export const journeys: JourneyStage[] = [
       "The life care plan or treating recommendations for future care, if any",
     ],
     pitfalls: [
-      "Assuming a claimant without wages has no economic loss, when household services and future earning capacity can both be substantial",
+      "Assuming a claimant without wages has no economic loss, or assuming a loss the record does not document",
       "Building a child's earnings path on an optimistic assumption without support in the family and school record",
       "Overlooking the future care component until the disclosure deadline approaches",
     ],
@@ -781,7 +781,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "tax-and-transfer-pricing-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     intro:
       "A tax or transfer pricing dispute needs an economist once the question is whether an intercompany price, or the profit it left in each company, matches what unrelated parties would have agreed to. That question arises when an examination team proposes an adjustment supported by its own economist, when an appeal or a Tax Court petition is in view, when a state challenges related-party royalties or fees, and when a commercial, shareholder, or divorce claim turns on a price set between affiliates. Counsel considering an economist should start with the intercompany agreements and the documentation for the years at issue, because the analysis starts there.",
     checklist: [
@@ -793,11 +793,11 @@ export const journeys: JourneyStage[] = [
     ],
     questionsToAsk: [
       "Does the dispute turn on the method, the comparables, or the facts of what each company did?",
-      "Can the group's own documentation be defended as written, or does the analysis need to be rebuilt?",
+      "Does the record support the group's own documentation as written, or does the analysis need to be rebuilt?",
       "Which records do you need first to give a preliminary view of the arm's length range?",
       "How would the analysis differ if the case goes to the Tax Court rather than a refund suit or a commercial court?",
     ],
-    timeline: "Two to three weeks from the first call to a preliminary view of the issues, once the agreements, the documentation, and the opposing position are in hand. A full analysis follows the retention and records phases described on the services pages.",
+    timeline: "A preliminary view may be offered once the agreements, the documentation, and the opposing position are in hand. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "Intercompany agreements, amendments, and side letters for the years at issue",
       "Transfer pricing documentation and the transfer pricing policy for each year",
@@ -818,7 +818,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "Can the economist review the documentation before a dispute becomes formal?",
         answer:
-          "Yes. A review during the examination can show whether the documentation supports the method it selected, where an examiner or an opposing expert is likely to press, and which records would answer the questions, and it can be done as consulting work before any decision about a testifying expert is made.",
+          "Yes. A review during the examination can show where the record supports the documentation and where it does not, and which records would answer the questions, and it can be done as consulting work before any decision about a testifying expert is made.",
       },
       {
         question: "What does a preliminary transfer pricing review cost relative to a full report?",
@@ -833,7 +833,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "intellectual-property-infringement",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-06",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     intro:
       "An intellectual property case needs an economist once the damages will be decided on a reconstruction rather than read from the records: a reasonable royalty that has to be built from licenses and the profit the invention made possible, lost profits that depend on what buyers would have done without the infringing product, an infringer's profits claim whose deductions and apportionment are contested, or a trade secret claim whose value runs to the end of a head start. Counsel considering an economist should start with the accused products' sales data, the licenses in the record, and the dates that set the damages period, because the measure is built from them and each is often disputed.",
     checklist: [
@@ -849,7 +849,7 @@ export const journeys: JourneyStage[] = [
       "What sales and cost data do you need first to give a preliminary view of the damages?",
       "How will the court's construction of the claims affect the accused products and the schedule?",
     ],
-    timeline: "Two to three weeks from the first call to a preliminary view of the measures and the issues, once the pleadings, the licenses, and the first sales data are in hand. A full analysis follows the retention and records phases described on the services pages.",
+    timeline: "A preliminary view may be offered once the pleadings, the licenses, and the first sales data are in hand. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "The complaint, the asserted claims or the identified trade secrets, and any infringement contentions",
       "Licenses to the rights in suit and to comparable technology, with the negotiation files",
@@ -870,7 +870,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "Can an economist give a view of the damages before discovery is complete?",
         answer:
-          "Yes, as consulting work. A preliminary review of the licenses, the public information on the accused products, and any sales data already produced can show which measures the record is likely to support, which records to request first, and where the other side is likely to press, before any decision about a testifying expert is made.",
+          "Yes, as consulting work. A preliminary review of the licenses, the public information on the accused products, and any sales data already produced can show which measures the record is likely to support, which records to request first, and which inputs are likely to be contested, before any decision about a testifying expert is made.",
       },
       {
         question: "What does a preliminary damages review cost relative to a full report?",
@@ -885,7 +885,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "trade-secret-and-unfair-competition",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
       "Bring in an economist when the case will turn on why customers or sales moved, not only on whether they did. A departing sales team, a competitor's sudden launch, or a disputed covenant can all produce a drop in revenue that looks like damages and may be ordinary competition. An early review costs little compared with a full report and answers the questions that shape the pleading: which accounts are plausibly tied to the conduct, how long the advantage could have lasted, and whether the loss, the defendant's gain, or a royalty is the measure the records can support. It is most useful before an injunction hearing, because evidence that harm can be measured in money, or cannot, bears on that motion too.",
     checklist: [
@@ -901,7 +901,7 @@ export const journeys: JourneyStage[] = [
       "What would you need from the defendant to test whether these accounts moved because of the information?",
       "How would your view change if the covenant is held unenforceable?",
     ],
-    timeline: "One to three weeks for a first view of the affected accounts and the likely measures, once customer sales data and the agreements are available. Emergency injunction schedules can call for a narrower review in days.",
+    timeline: "A preliminary view may be offered when the records allow, once customer sales data and the agreements are available. The schedule for the full analysis is set at the start of the engagement. Counsel should send any injunction hearing date first, because it can call for a narrower review.",
     requiredDocuments: [
       "Sales and margin by customer for at least three years before the events and to date",
       "The confidentiality, non-compete, and non-solicitation agreements at issue",
@@ -910,7 +910,7 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Counting every account that left after a resignation as an account that was taken",
-      "Pleading a loss period that runs past the covenant, or past the time an honest competitor would have needed, without a legal and factual basis for the longer period",
+      "Pleading a loss period that runs past the covenant, or past the time a competitor working without the information would have needed, without a legal and factual basis for the longer period",
       "Waiting to preserve customer relationship data until after the departing employee's records are overwritten",
     ],
     faqs: [
@@ -932,7 +932,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "business-interruption",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
       "An economist belongs in a business interruption matter as soon as the parties disagree about what the business would have earned, how long it should have taken to recover, or which expenses really stopped. Small, short closures with steady sales can often be resolved from the books by an accountant or an adjuster. Growth, seasonality, a new location, a partial shutdown, a supplier's failure, or a staged system recovery calls for a model. Early involvement also protects the evidence, because daily sales, staffing decisions, and restoration logs are easier to capture during the recovery than to reconstruct a year later. Whether the policy responds to the event is for coverage counsel, and the economist's first question is which terms to assume.",
     checklist: [
@@ -948,7 +948,7 @@ export const journeys: JourneyStage[] = [
       "How would the loss change if the restoration period is shorter than the actual closure?",
       "What should we be recording today that we will wish we had later?",
     ],
-    timeline: "About two weeks for a preliminary range once monthly financial statements and the event timeline are available. A claim with several locations or a long cyber recovery takes longer to scope.",
+    timeline: "A preliminary view may be offered when the records allow, once monthly financial statements and the event timeline are available. A claim with several locations or a long cyber recovery takes longer to scope. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Monthly profit and loss statements for three or more years before the event",
       "Sales records at the most detailed level available through the recovery period",
@@ -979,7 +979,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wage-and-hour-class-action",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
       "Consider an economist as soon as a wage claim is pleaded for a group, because the first contested questions are about data: which systems hold the hours, how far back they go, and whether they can answer the question for everyone at once. One employee's unpaid overtime can be worked out with a spreadsheet. A class of any size raises questions of sampling, uniformity, and regular rate that affect whether the case can be certified and what it is worth. An early exposure model helps the plaintiff's side decide which claims to press and helps the employer judge risk, preserve the right records, and evaluate mediation, often before either side has the full production.",
     checklist: [
@@ -995,7 +995,7 @@ export const journeys: JourneyStage[] = [
       "Which variation across sites or jobs could defeat a class-wide method?",
       "What data fields should the first request ask for, and in what format?",
     ],
-    timeline: "Two to three weeks for a first exposure range from a roster, a payroll extract, and counsel's assumptions. The range narrows as punch and system data arrive.",
+    timeline: "A preliminary view may be offered when the records allow, such as an exposure range from a roster, a payroll extract, and counsel's assumptions. The range narrows as punch and system data arrive. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The complaint and the proposed class and subclass definitions",
       "A roster with positions, locations, and employment dates",
@@ -1026,7 +1026,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "post-acquisition-and-earn-out-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "Before asking how large a post-acquisition claim is, find out what kind of claim it is. A buyer unhappy with the closing balance sheet, a seller who missed an earn-out, and a buyer who discovered a misstatement may all describe the problem as an overpayment, yet each may face a different deadline and a different decision maker. An economist helps at this point by sorting the items and putting a rough range on each, so counsel can judge which are worth pursuing and in what order. A small working-capital variance can often be settled between the finance teams. A dispute that reaches the earn-out metric or the valuation behind the price usually cannot.",
     checklist: [
@@ -1042,7 +1042,7 @@ export const journeys: JourneyStage[] = [
       "Would the misstatement have changed the earnings the buyer was valuing, or only the closing balance sheet?",
       "What could we learn from the documents we already have, before discovery?",
     ],
-    timeline: "One to two weeks for a first sort and a range, once the agreement, the closing statement, and the earn-out statement are in hand. Contractual objection periods can be shorter than that, so send the deadlines first.",
+    timeline: "A preliminary view may be offered once the agreement, the closing statement, and the earn-out statement are in hand. Contractual objection periods can be short, so send the deadlines first. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The purchase agreement, disclosure schedules, and sample calculation",
       "The estimated closing statement, the final statement, and any objection letter",
@@ -1073,7 +1073,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "shareholder-oppression",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "The first economic question in an oppression matter is whether the stake is worth the fight, and it should be asked before a petition is filed. In some states a petition to dissolve the company gives the other side the option to buy the petitioner's shares at fair value, so a filing meant as pressure can turn into a sale. For the company and the controlling owners the same point runs the other way: a response to the petition can commit them to a price nobody has yet estimated. An economist can give either side a range from limited records and point out which of the disputed rulings the range depends on.",
     checklist: [
@@ -1089,7 +1089,7 @@ export const journeys: JourneyStage[] = [
       "Is the company growing or shrinking, and what does that mean for the choice of date?",
       "Would a claim for lost salary or withheld distributions be larger than the dispute over price?",
     ],
-    timeline: "One to three weeks for a preliminary range from tax returns and financial statements. A demand to inspect the company's books may be needed first, and that step runs on the statute's schedule.",
+    timeline: "A preliminary view may be offered when the records allow, such as a range from tax returns and financial statements. A demand to inspect the company's books may be needed first, and that step runs on the statute's schedule. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Company tax returns and year-end financial statements for five years",
       "The owner's Schedules K-1, stock certificates, and any loan or guarantee to the company",
@@ -1120,7 +1120,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "franchise-and-dealership-termination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "The early question is what the operator stands to lose and whether money can replace it. If the store is still open, counsel may be weighing an injunction, and an economist can describe the effect of a shutdown on sales, debt, and staff while the brand is still on the building. If the store has closed, the question becomes whether it was making money after a fair wage for the owner. The claim can shrink at that step, or grow when shared overhead is treated correctly. Move quickly on data in either case, because access to the franchisor's reporting system may end on the termination date.",
     checklist: [
@@ -1136,7 +1136,7 @@ export const journeys: JourneyStage[] = [
       "Is this better described as a lost income stream or as a lost business?",
       "What did similar units in the area sell for in recent years?",
     ],
-    timeline: "A few days for a first look when an injunction hearing is near, working from existing statements. One to three weeks for a damages range with unit-level detail.",
+    timeline: "A preliminary view may be offered when the records allow, working from existing statements where an injunction hearing is near; a damages range needs unit-level detail. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The agreement, amendments, and all notices of default or termination",
       "Three years of unit-level financial statements and royalty reports",
@@ -1146,7 +1146,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Letting the termination date pass before the sales data is copied",
       "Estimating the claim from gross sales or from system averages the unit never reached",
-      "Turning down a replacement brand without recording why the terms were unreasonable",
+      "Turning down a replacement brand without recording the terms offered and the reasons",
     ],
     faqs: [
       {
@@ -1167,7 +1167,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "construction-delay-and-disruption",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "A late project does not always have a damages claim, and a finished one may still have a large claim nobody has priced. Before retaining an economist, counsel should find out whether the contract allows compensation for time at all, whether notice was given, and whether signed change orders released the impact. If those hurdles can be cleared, the next question is where the money went. A short look at the job cost report often answers it: overruns concentrated in labor point to disruption, and steady monthly site costs over added months point to delay. An early estimate for each keeps the parties from arguing over a single overrun figure that mixes the two.",
     checklist: [
@@ -1183,7 +1183,7 @@ export const journeys: JourneyStage[] = [
       "Which costs would you expect to have already been paid through change orders?",
       "Would a home office overhead claim be worth pursuing on this company's figures?",
     ],
-    timeline: "Two weeks for a first allocation of the overrun among time, productivity, and other causes, given job cost reports and payroll. Contract claim deadlines can expire while the project is still under way.",
+    timeline: "A preliminary view may be offered when the records allow, such as a first allocation of the overrun among time, productivity, and other causes from job cost reports and payroll. Contract claim deadlines can expire while the project is still under way. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The contract, general conditions, and signed change orders",
       "The bid estimate and the final or latest job cost report",
@@ -1215,7 +1215,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "personal-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a personal injury matter starts with a conflict check on the parties and counsel, then a written scope that names the components to be valued: past and future lost earnings, fringe benefits, household services, and the present value of future care if a life care plan or treating recommendations will supply it. The engagement letter should state the report deadline, the disclosure format, and which other experts will supply the post-injury work capacity and care inputs, so the economist can issue a records request that reaches every source at once.",
     checklist: [
@@ -1223,7 +1223,7 @@ export const journeys: JourneyStage[] = [
       "Agree on the loss components in scope and whether household services and future care are included",
       "Identify which experts will supply the work-capacity and care inputs and when their opinions are expected",
       "Send the economist's records list to the client, the employer, and the benefit plan administrators at the same time",
-      "Confirm the disclosure deadline and whether a draft review with counsel is planned",
+      "Confirm the disclosure deadline and whether a draft review with counsel for completeness and factual accuracy is planned",
     ],
     questionsToAsk: [
       "What is your records list for this kind of claim, and which items are essential rather than helpful?",
@@ -1231,7 +1231,7 @@ export const journeys: JourneyStage[] = [
       "Will the report state each assumption and source so it can be examined item by item?",
       "How do you treat self-employment income or a second job in the earnings base?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns for several years before the injury and every year since",
       "W-2s, 1099s, pay stubs, and the employer's personnel file",
@@ -1248,17 +1248,17 @@ export const journeys: JourneyStage[] = [
       {
         question: "What should the engagement letter cover?",
         answer:
-          "The parties and the conflict check, the components to be valued, the deadline and disclosure format, the fee schedule and retainer, who supplies the work-capacity and care inputs, and whether counsel will review a draft. A clear scope keeps the report aligned with the claim as pleaded.",
+          "The parties and the conflict check, the components to be valued, the deadline and disclosure format, the fee schedule and retainer, who supplies the work-capacity and care inputs, and whether counsel will review a draft for completeness and factual accuracy. A clear scope keeps the report aligned with the claim as pleaded.",
       },
       {
         question: "How is the economist's fee structured?",
         answer:
-          "Most engagements bill hourly against a retainer, with the fee basis, the retainer, and the rates for analysis, deposition, and trial time stated in the engagement letter. The fee should not be tied to the outcome, and the letter should say so, because a contingent fee would be raised on cross-examination. Counsel can scope phases so the cost of the preliminary work is known before the full report is authorized.",
+          "Most engagements bill hourly against a retainer, with the fee basis, the retainer, and the rates for analysis, deposition, and trial time stated in the engagement letter. The fee is not tied to the outcome, and the letter says so; a fee contingent on the result is inconsistent with independent testimony. Counsel can scope phases so the cost of the preliminary work is known before the full report is authorized.",
       },
       {
         question: "When should the economist be retained relative to the disclosure deadline?",
         answer:
-          "Early enough for the records request, the analysis, and the draft review to fit before the deadline, and after the other experts' schedules are known so their work-capacity and care opinions arrive first. The timeline on this page assumes the records come in promptly; employer and benefit plan records often take longer than the client's own documents. A late retention compresses every phase and shows in the report.",
+          "Early enough that at least 60 days remain between receipt of the records and the disclosure deadline, which leaves room for the analysis and a draft review for completeness and factual accuracy, and after the other experts' schedules are known so their work-capacity and care opinions arrive first. Counsel should add the time the records request will take, because employer and benefit plan records often take longer than the client's own documents. A late retention compresses every phase and shows in the report.",
       },
     ],
     sources: refsToSources(["BLS_CPS", "BLS_ECEC", "FRCP_26"]),
@@ -1268,7 +1268,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wrongful-death",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a wrongful death matter means defining the survivors whose loss is being measured, the framework the venue applies, and the components in scope: the decedent's net earnings and benefits, personal consumption, household services, and any financial support the decedent provided to specific survivors. Because the decedent cannot describe the household, the records request reaches further than in an injury case: employer files, benefit plan documents, and detailed information from the survivors about the decedent's work at home and the support the decedent gave.",
     checklist: [
@@ -1284,7 +1284,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat a decedent who was between jobs, self-employed, or early in a career?",
       "How do you handle a survivor's remarriage or a dependent reaching adulthood in the projection?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the earnings records and household information arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the earnings records and household information arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, and pay stubs for the years before death",
       "Employer personnel file and benefit plan documents, including pension and life insurance",
@@ -1309,9 +1309,9 @@ export const journeys: JourneyStage[] = [
           "The decedent's employer personnel file and benefit plan documents, because employer-paid health coverage, pension accruals, and life insurance are part of the loss; the household's expenditure pattern, because it supports the consumption deduction; and a survivor questionnaire on the decedent's schedule and tasks at home. Each item ties to a component of the report.",
       },
       {
-        question: "How long does a wrongful death report take after retention?",
+        question: "What sets the schedule of a wrongful death report after retention?",
         answer:
-          "About a week for the records request, then several weeks of analysis once the earnings records and the survivors' information arrive, then a draft and final report. The survivor questionnaire is usually the pacing item, because it depends on the family's availability. Counsel can shorten the schedule by circulating the questionnaire at retention.",
+          "The records request comes first, then the analysis once the earnings records and the survivors' information arrive, then a draft and final report. The survivor questionnaire is usually the pacing item, because it depends on the family's availability. Counsel can shorten the schedule by circulating the questionnaire at retention.",
       },
     ],
     sources: refsToSources(["BLS_ATUS", "BLS_CEX", "NCHS_LIFE_TABLES"]),
@@ -1321,12 +1321,12 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "medical-malpractice",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Retaining an economist in a medical malpractice matter requires coordinating the engagement with the causation and treating experts, because the economist's but-for path is defined by their opinion on the outcome proper care would have produced. The scope should state which components are claimed, whether the incremental future care will come from a life care plan or from treating recommendations, and how the pre-existing condition's own effect on earnings and life expectancy will be handled. The records request covers the earnings and benefit records and the medical opinions on both paths.",
+      "Retaining an economist in a medical malpractice matter requires coordinating the engagement with the causation and treating experts, because the economist's but-for path is defined by their opinion on the outcome the patient would have had absent the alleged negligence. The scope should state which components are claimed, whether the incremental future care will come from a life care plan or from treating recommendations, and how the pre-existing condition's own effect on earnings and life expectancy will be handled. The records request covers the earnings and benefit records and the medical opinions on both paths.",
     checklist: [
       "Run the conflict check on the patient, the providers, the institutions, and counsel",
-      "Confirm the causation opinions on the expected outcome with proper care and share them with the economist",
+      "Confirm the causation opinions on the expected outcome absent the alleged negligence and share them with the economist",
       "Agree on the components in scope and the source of the incremental future care figure",
       "Request the earnings, benefit, and household records",
       "Set the report deadline against the other experts' deadlines so their opinions arrive first",
@@ -1337,29 +1337,29 @@ export const journeys: JourneyStage[] = [
       "What do you need from the treating providers to define the care the patient would have required regardless?",
       "Will you show the result under alternative apportionment assumptions?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the records and the causation opinions arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the records and the causation opinions arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, and pay stubs for the years before and after the injury",
       "Employer benefit plan documents",
-      "Causation opinions on the expected outcome with proper care",
+      "Causation opinions on the expected outcome absent the alleged negligence",
       "Medical records and opinions bearing on the pre-existing condition, work capacity, and life expectancy",
       "The life care plan or the treating recommendations for incremental future care",
     ],
     pitfalls: [
       "Retaining the economist on a deadline that falls before the causation opinions are final",
       "Asking the economist to value total care rather than the incremental care attributable to the injury",
-      "Ignoring the earnings effect of the underlying condition, which the opposing side will quantify if the report does not",
+      "Ignoring the earnings effect of the underlying condition, which is part of the but-for path",
     ],
     faqs: [
       {
         question: "What does the economist need that a personal injury engagement would not require?",
         answer:
-          "A medical opinion on the outcome the patient would have had with proper care, including its effect on work and life expectancy, and a clear statement of which future care is incremental to the injury. Those inputs define the but-for path, and without them the report compares the injured path to full health, which overstates the loss.",
+          "A medical opinion on the outcome the patient would have had absent the alleged negligence, including its effect on work and life expectancy, and a clear statement of which future care is incremental to the injury. Those inputs define the but-for path, and without them the report compares the injured path to full health, which overstates the loss.",
       },
       {
         question: "Which experts should be retained before the economist?",
         answer:
-          "The causation and treating experts who will describe the outcome proper care would have produced, and whoever will author the incremental care projection. The economist's but-for path is built from those opinions, so the economic report is sequenced after them. Retaining the economist at the same time is fine as long as the report deadline is set after the medical opinions are due.",
+          "The causation and treating experts who will describe the outcome the patient would have had absent the alleged negligence, and whoever will author the incremental care projection. The economist's but-for path is built from those opinions, so the economic report is sequenced after them. Retaining the economist at the same time is fine as long as the report deadline is set after the medical opinions are due.",
       },
       {
         question: "How is the engagement scoped when the pre-existing condition is disputed?",
@@ -1374,7 +1374,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "motor-vehicle-accident",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a motor vehicle accident matter follows the same steps as any injury claim: conflict check, written scope, and a records request that reaches the employer and benefit plans at once. The scope should match the injury. For a bounded loss the engagement may be limited to past wages and a short future period; for a catastrophic crash it covers lost earnings and earning capacity, fringe benefits, household services, and the present value of a life care plan. Counsel should also identify the sources of post-injury work capacity and future care so the economist is not asked to supply either.",
     checklist: [
@@ -1390,7 +1390,7 @@ export const journeys: JourneyStage[] = [
       "What do you need from the employer beyond the pay records?",
       "How do you treat lost overtime or a second job?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the records arrive, then one to two weeks for the draft and final report. A bounded past-loss calculation can move faster.",
+    timeline: "Retention and the records request come first, then the analysis once the records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and W-2s or 1099s for the years before and after the crash",
       "Pay stubs and employer records documenting the absence and any return to work",
@@ -1399,7 +1399,7 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Scoping a full damages report for a claim whose loss is short and documented, which wastes fees and invites criticism",
-      "Scoping a narrow report for a claim whose loss will continue, which leaves front-end components unclaimed",
+      "Scoping a narrow report for a claim whose loss will continue, which leaves continuing components out of the analysis",
       "Failing to obtain the employer's attendance and return-to-work records, which anchor the past loss",
     ],
     faqs: [
@@ -1426,7 +1426,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "traumatic-brain-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a traumatic brain injury matter means building the engagement around the other experts' inputs. The post-injury earnings path comes from the neuropsychological and treating opinions and from vocational findings supplied by other experts; the future care comes from a life care plan; the household services and supervision hours come from the family's account and the plan. The economist's scope should name each input, its source, and its expected date, so the records request and the report deadline are sequenced correctly and the components reconcile with one another.",
     checklist: [
@@ -1442,7 +1442,7 @@ export const journeys: JourneyStage[] = [
       "What growth rate do you apply to the plan's care categories, and how do you support it?",
       "How do you handle a post-injury path that involves supported work or reduced hours?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the records, the work-capacity opinion, and the life care plan arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the records, the work-capacity opinion, and the life care plan arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, pay stubs, or school and training records",
       "Employer benefit plan documents",
@@ -1479,7 +1479,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "spinal-cord-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a spinal cord injury matter centers on the life care plan and the earnings record. The plan supplies the attendant care, equipment, supplies, and modification items that usually form the largest component; the earnings and benefit records define the but-for path; and the medical opinions on work capacity and life expectancy set the post-injury path and the duration of each stream. The scope should state that the economist values the plan as authored, reconciles it with the household services claim, and applies growth and discount assumptions by category.",
     checklist: [
@@ -1495,7 +1495,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat equipment replacement cycles and home and vehicle modifications?",
       "How do you present the report so each valued item ties to a plan line?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the plan and the records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the plan and the records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, and pay stubs for the years before the injury",
       "Employer benefit plan documents",
@@ -1520,9 +1520,9 @@ export const journeys: JourneyStage[] = [
           "That the economist values the plan as authored, item by item, with growth and discount assumptions by category, and refers questions about an item's content to the plan's author. It should also state the plan's expected delivery date and provide for a supplemental valuation if the plan is revised. That language keeps the economist's role clear at deposition.",
       },
       {
-        question: "How long does the economic report take once the plan is delivered?",
+        question: "What work remains on the economic report once the plan is delivered?",
         answer:
-          "Several weeks of analysis for the plan's present value, the earnings and benefit components, and the household services reconciliation, then a draft and final report. The item count in the plan and the number of care categories with different growth rates set the pace. Counsel should send the earnings and benefit records earlier so those components are finished before the plan arrives.",
+          "The analysis of the plan's present value, the earnings and benefit components, and the household services reconciliation, then a draft and final report. The item count in the plan and the number of care categories with different growth rates set the pace. Counsel should send the earnings and benefit records earlier so those components are finished before the plan arrives.",
       },
     ],
     sources: refsToSources(["BLS_CPI_MEDICAL", "CDC_LIFE_TABLES", "TREASURY_YIELD"]),
@@ -1532,7 +1532,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "workers-compensation",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a workers' compensation matter begins with naming the question: a present value of future benefits for settlement, an economic loss report for a third-party action, or a wage-loss analysis where the benefit turns on loss of earning capacity. The scope, the records, and the report format differ for each, and a third-party report must also separate what the compensation system pays from the components the civil claim adds so the lien and offset questions can be answered from the same numbers.",
     checklist: [
@@ -1548,7 +1548,7 @@ export const journeys: JourneyStage[] = [
       "How do you express a loss of earning capacity in the form the compensation system requires?",
       "How do you keep the compensation measure and the civil measure separate in one report?",
     ],
-    timeline: "About one week for retention and the records request, then one to three weeks for a benefit-stream present value or two to four weeks for a third-party damages analysis, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the benefit-stream present value or the third-party damages analysis, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Employer wage records and tax returns for the years before the injury",
       "The carrier's indemnity and medical payment history and the applicable benefit schedule",
@@ -1585,7 +1585,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "employment-discrimination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in an employment discrimination matter involves a records request that reaches the employer as well as the employee, because the but-for compensation path is built from the employer's pay practices, raise schedules, bonus patterns, and benefit accruals, often illustrated by comparators. The scope should state the claims and damages periods at issue, whether front pay is claimed, and how mitigation will be documented, and it should set the report deadline against the discovery schedule so the employer's compensation records are in hand before the analysis begins.",
     checklist: [
@@ -1601,7 +1601,7 @@ export const journeys: JourneyStage[] = [
       "How do you value lost equity awards and the vesting the employee would have reached?",
       "Will you update the back pay figure to the trial date?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the pay and policy records arrive, then one to two weeks for the draft and final report, with an update to the trial date if needed.",
+    timeline: "Retention and the records request come first, then the analysis once the pay and policy records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records. The figure is updated to the trial date if needed.",
     requiredDocuments: [
       "W-2s, pay stubs, and bonus or commission statements for the years before and after the adverse action",
       "Employer compensation policies, raise schedules, and comparator pay data",
@@ -1610,24 +1610,24 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Retaining the economist before the employer's compensation records are produced, so the but-for path rests on the employee's recollection",
-      "Leaving mitigation undocumented, which lets the opposing economist assume replacement earnings the employee never had",
+      "Leaving mitigation undocumented, so replacement earnings must be assumed",
       "Omitting equity and bonus components that the employee would have received on the but-for path",
     ],
     faqs: [
       {
         question: "What employer records matter most to the economist?",
         answer:
-          "The compensation policies and the pay histories of similarly situated employees, because they show the raises, promotions, bonuses, and benefit accruals the employee would have received. Without them the but-for path defaults to the last pay rate, which understates the loss for an employee whose compensation was rising.",
+          "The compensation policies and the pay histories of similarly situated employees, because they show the raises, promotions, bonuses, and benefit accruals the employee would have received. Without them the but-for path defaults to the last pay rate, which may not reflect the pay path the records would show.",
       },
       {
-        question: "How long does a back pay and front pay report take?",
+        question: "What sets the schedule of a back pay and front pay report?",
         answer:
-          "A preliminary back pay figure can follow soon after the employee's pay records arrive. The full report waits for the employer's compensation policies and comparator data through discovery, then takes several weeks for the year-by-year comparison, the benefit valuation, and the sensitivity tables. The report is usually updated to the trial date, which the engagement letter should anticipate.",
+          "A preliminary back pay figure may be offered when the employee's pay records allow. The full report waits for the employer's compensation policies and comparator data through discovery; the year-by-year comparison, the benefit valuation, and the sensitivity tables follow. The report is usually updated to the trial date, which the engagement letter should anticipate.",
       },
       {
         question: "What should the engagement letter say about mitigation?",
         answer:
-          "That the employee will keep a contemporaneous job search log and provide replacement pay records as they arise, and that the economist will credit replacement earnings actually received and show alternatives for any period the opposing side may contest. A documented search lets the report present mitigation from the record rather than from assumptions.",
+          "That counsel will provide the job search records and replacement pay records as they arise, and that the economist will credit replacement earnings actually received and show alternatives for any period the opposing side may contest. A documented search lets the report present mitigation from the record rather than from assumptions.",
       },
     ],
     sources: refsToSources(["BLS_CPS", "BLS_ECI", "FRCP_26"]),
@@ -1637,7 +1637,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wrongful-termination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a wrongful termination matter means scoping the engagement to the compensation the employee lost when the employment ended, including the benefit accruals that stopped, and to the replacement earnings that reduce it. The engagement letter should state the damages period, whether front pay and pension losses are claimed, and how the job search will be documented. The records request should reach the employer's pay and plan records early, because pension and retiree health losses for a long-tenured employee depend on plan terms the employee does not hold.",
     checklist: [
@@ -1653,7 +1653,7 @@ export const journeys: JourneyStage[] = [
       "What evidence do you rely on to bound the front pay period?",
       "How do you treat replacement work with lower pay or fewer benefits?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the pay and plan records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the pay and plan records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "W-2s, pay stubs, and bonus or commission records",
       "Pension, retiree health, and equity plan documents and account statements",
@@ -1662,8 +1662,8 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Overlooking the plan documents, so pension and retiree health losses cannot be valued",
-      "Setting the damages period without a stated basis, which the opposing side attacks first",
-      "Letting the job search go undocumented, which weakens the mitigation position at deposition",
+      "Setting the damages period without a stated basis, which is often contested",
+      "Leaving the job search undocumented, so replacement earnings must be assumed",
     ],
     faqs: [
       {
@@ -1689,7 +1689,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "commercial-contract-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a commercial contract dispute requires a scope that names the damages measure the claim relies on: lost profits over a defined period, reliance costs, or the value of a destroyed business line. The engagement letter should state the damages period, the discount rate convention counsel expects the venue to accept, and the records the business will produce, including the general ledger detail that separates incremental costs from fixed costs. The conflict check should extend to affiliated companies and the counterparty's affiliates.",
     checklist: [
@@ -1705,7 +1705,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat replaced revenue and avoided costs?",
       "What discount rate do you apply to future lost profits, and why?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the financial records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the financial records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The contract, amendments, and performance correspondence",
       "Financial statements and tax returns for several years before and after the breach",
@@ -1716,7 +1716,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Retaining for lost profits without the general ledger detail needed to separate incremental costs",
       "Leaving the damages period undefined, so the analysis and the pleadings diverge",
-      "Withholding post-breach results, which the opposing side will obtain and use to show replaced revenue",
+      "Withholding post-breach results, which show whether revenue was replaced and are part of the calculation",
     ],
     faqs: [
       {
@@ -1725,9 +1725,9 @@ export const journeys: JourneyStage[] = [
           "Because the financial statements aggregate costs, and the lost profits analysis depends on which costs would have been incurred to earn the lost revenue. The ledger shows cost behavior by account and period, which supports the incremental cost treatment the opposing side will test.",
       },
       {
-        question: "How long does a lost profits report take?",
+        question: "What sets the schedule of a lost profits report?",
         answer:
-          "About a week for retention and the records request, then several weeks of analysis after the financial statements, general ledger detail, and pre-dispute projections arrive, then a draft and final report. The account-level cost analysis is the longest step, and it moves faster when the business exports the ledger detail rather than summaries. Post-breach results should be produced at the same time.",
+          "Retention and the records request come first, then the analysis after the financial statements, general ledger detail, and pre-dispute projections arrive, then a draft and final report. The account-level cost analysis is the longest step, and it is less work when the business exports the ledger detail rather than summaries. Post-breach results should be produced at the same time.",
       },
       {
         question: "What does the engagement letter say about the discount rate?",
@@ -1742,7 +1742,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "partnership-and-shareholder-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a partnership or shareholder dispute means engaging a valuation that follows the agreements and the claim: the valuation date, the standard of value, any buyout formula, and the purpose of the valuation are stated in the engagement letter before the analysis starts. The records request covers several years of financial statements, tax returns, general ledger detail, owner compensation, and related-party transactions, because normalizing those items is what converts the company's books into the earnings a valuation can rely on.",
     checklist: [
@@ -1758,7 +1758,7 @@ export const journeys: JourneyStage[] = [
       "How do you address discounts for lack of control and marketability under the standard the claim requires?",
       "How do you quantify diverted distributions or excess compensation as a separate figure?",
     ],
-    timeline: "About one week for retention and the records request, then three to six weeks of analysis after the financial records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the financial records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Governing agreements, amendments, and buy-sell provisions",
       "Financial statements and tax returns for several years around the valuation date",
@@ -1768,7 +1768,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Engaging the valuation before the standard of value is fixed, so the report must be redone under a different standard",
       "Withholding related-party and compensation records, which the opposing valuation will obtain and use",
-      "Asking for a value without a purpose statement, which the opposing side will characterize as advocacy",
+      "Asking for a value without a purpose statement, which leaves the standard, date, and use of the valuation unclear",
     ],
     faqs: [
       {
@@ -1782,9 +1782,9 @@ export const journeys: JourneyStage[] = [
           "The interest to be valued, the valuation date, the standard and premise of value the claim requires, and the purpose of the valuation, all drawn from the governing agreements and the pleadings. Each of those shapes the method, and a change after the analysis starts means redoing date-specific work. The engagement letter records them so the report can state them on its first page.",
       },
       {
-        question: "How long does a valuation take?",
+        question: "What sets the schedule of a valuation?",
         answer:
-          "About a week for retention and the records request, then several weeks of analysis after the financial statements, general ledger detail, and owner compensation records arrive, then a draft and final report. Normalizing several years of statements and gathering market data for the rate are the longest steps. A company with related-party transactions to unwind takes longer than one with clean books.",
+          "Retention and the records request come first, then the analysis after the financial statements, general ledger detail, and owner compensation records arrive, then a draft and final report. Normalizing several years of statements and gathering market data for the rate are the longest steps. A company with related-party transactions to unwind takes more work than one with clean books.",
       },
     ],
     sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS", "FRCP_26"]),
@@ -1794,7 +1794,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "divorce-and-marital-dissolution",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a divorce or marital dissolution matter involves a scope that may include a business valuation, an income determination for support, a tracing of separate and marital property, and a lifestyle analysis, each with its own records. The engagement letter should state which are included, the valuation date the framework requires, and whether the economist is retained by one party or jointly. The records request reaches the business's general ledger and the parties' personal financial statements, because the personal expenses run through the business affect both the valuation and the income figure.",
     checklist: [
@@ -1810,7 +1810,7 @@ export const journeys: JourneyStage[] = [
       "What do you need to trace separate property through commingled accounts?",
       "Can you serve as a joint neutral expert, and how does that change the engagement?",
     ],
-    timeline: "About one week for retention and the records request, then three to six weeks of analysis after the business and personal records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the business and personal records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Business financial statements, tax returns, and general ledger detail",
       "Personal tax returns, bank, brokerage, and retirement account statements",
@@ -1831,7 +1831,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What changes when the economist is retained as a joint neutral?",
         answer:
-          "The engagement letter names both parties, the records request goes to both, and the report is delivered to both at once. The method is the same as in a one-sided engagement, but the economist communicates through both counsel and does not consult privately with either side about strategy. Courts often give a joint report more weight, and it can narrow the dispute to a few adjustments.",
+          "The engagement letter names both parties, the records request goes to both, and the report is delivered to both at once. The method is the same as in a one-sided engagement, but the economist communicates through both counsel and does not consult privately with either side about strategy. A joint report can narrow the dispute to a few adjustments.",
       },
       {
         question: "How is the cost of a divorce engagement controlled?",
@@ -1846,11 +1846,11 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "fraud-and-embezzlement",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist or forensic accountant in a fraud or embezzlement matter means agreeing on the period to be reconstructed, the mechanisms suspected, whether the funds are to be traced forward, and the form the result must take: a civil damages figure, a restitution figure, or both. The records request is broad and immediate, because bank records, the general ledger, and supporting documents are the reconstruction, and the engagement letter should address privilege and the chain of custody for records the expert receives.",
     checklist: [
-      "Run the conflict check on the victim entity, the suspected individuals, and counsel",
+      "Run the conflict check on the claimant entity, the suspected individuals, and counsel",
       "State the period, the suspected mechanisms, and whether tracing is in scope",
       "Request bank statements, cancelled checks, wire records, and the general ledger for the full period",
       "Obtain vendor files, payroll registers, invoices, and approval records",
@@ -1862,7 +1862,7 @@ export const journeys: JourneyStage[] = [
       "How do you present the direct loss, consequential losses, and traced assets separately?",
       "How do you coordinate with a parallel criminal proceeding or an insurance claim?",
     ],
-    timeline: "About one week for retention and the records request, then three to eight weeks of reconstruction depending on the length of the scheme and the volume of transactions, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the reconstruction, then the draft and final report. The schedule for the reconstruction is set at the start of the engagement. It depends on the length of the period at issue and the volume of transactions.",
     requiredDocuments: [
       "Bank statements, cancelled checks, and wire and deposit records for the period",
       "General ledger detail, payroll registers, and vendor master files",
@@ -1870,25 +1870,25 @@ export const journeys: JourneyStage[] = [
       "Records of consequential effects and any insurance or restitution correspondence",
     ],
     pitfalls: [
-      "Limiting the records request to the internal books, which the scheme may have altered",
-      "Scoping the period too narrowly, so the reconstruction stops where the scheme began",
+      "Limiting the records request to the internal books, which may have been altered",
+      "Scoping the period too narrowly, so the reconstruction leaves out transactions at issue",
       "Failing to address chain of custody, which the opposing side raises to challenge the reconstruction",
     ],
     faqs: [
       {
         question: "How does the expert deal with records the suspected individual controlled?",
         answer:
-          "By confirming every amount against records the individual could not alter: bank statements, cancelled checks, and third-party documents. The internal books are used to map the mechanism, but the loss figure rests on the external records so it withstands the argument that the books were manipulated.",
+          "By confirming every amount against records the individual could not alter: bank statements, cancelled checks, and third-party documents. The internal books are used to map the mechanism, but the loss figure rests on the external records so it does not depend on the internal books.",
       },
       {
         question: "How does the engagement handle privilege and a possible criminal referral?",
         answer:
-          "The expert is retained through counsel so the work product is prepared at counsel's direction, and the engagement letter addresses how records are received, logged, and stored. If a referral to law enforcement or an insurance claim is expected, counsel decides what is shared and when. The reconstruction is built so it can serve either proceeding without being redone.",
+          "The expert is retained through counsel, who advises on privilege, and the engagement letter addresses how records are received, logged, and stored. If a referral to law enforcement or an insurance claim is expected, counsel decides what is shared and when. The reconstruction is built so it can serve either proceeding without being redone.",
       },
       {
-        question: "How long does a reconstruction take?",
+        question: "What sets the schedule of a reconstruction?",
         answer:
-          "About a week for retention and the records request, then several weeks of transaction-level work depending on the length of the scheme and the volume of activity, then a draft and final report. Bank records that arrive in electronic form move faster than paper statements, and the schedule lengthens for each account and year added. A preliminary estimate can be provided before the full schedule is complete.",
+          "Retention and the records request come first, then transaction-level work that depends on the length of the period at issue and the volume of activity, then a draft and final report. Bank records that arrive in electronic form take less work than paper statements, and the schedule lengthens for each account and year added. A preliminary estimate may be offered when the records allow.",
       },
     ],
     sources: refsToSources(["ACFE", "FRCP_26", "FRE_702"]),
@@ -1898,7 +1898,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "product-liability",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a product liability matter follows the injury or death engagement pattern, with attention to the claimant's circumstances. For a child or student the scope covers lost earning capacity built from educational attainment and occupational data; for a homemaker or retiree it centers on household services and any lost income or support; for a worker it covers the full earnings, benefits, and household components. The scope should name the sources of post-injury capacity and future care, and the records request should reach the school, employer, or household as the claimant's situation requires.",
     checklist: [
@@ -1914,7 +1914,7 @@ export const journeys: JourneyStage[] = [
       "How do you value the lost support a retired claimant provided to others?",
       "How do you handle a life expectancy opinion that differs from the tables?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and wage records, or school and training records for a child or student",
       "Household composition and the claimant's pre-injury role in the home",
@@ -1951,7 +1951,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "tax-and-transfer-pricing-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a tax or transfer pricing dispute means fixing the transactions, the years, the entities, and the forum before the analysis begins, because each changes the record the economist needs and the form the report must take. The conflict check runs across the group's affiliates and the opposing parties, the records request starts with the intercompany agreements and the documentation, and the schedule is set by the forum: the examination or appeals timetable, the Tax Court's pretrial order, or the civil court's disclosure deadlines.",
     checklist: [
@@ -1967,7 +1967,7 @@ export const journeys: JourneyStage[] = [
       "Which sources of company financial data and license agreements will the comparables search draw on?",
       "How will you coordinate with any valuation or damages expert whose figures depend on your result?",
     ],
-    timeline: "About two weeks for retention and the first records transfer. The functional analysis and the comparables work follow once the agreements, the documentation, and the ledger detail are in hand.",
+    timeline: "Retention and the first records transfer come first. The functional analysis and the comparables work follow once the agreements, the documentation, and the ledger detail are in hand. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "Intercompany agreements and amendments, with the transfer pricing documentation for each year",
       "Legal-entity and segmented financial statements and general ledger detail",
@@ -2003,7 +2003,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "intellectual-property-infringement",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-06",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in an intellectual property case means fixing the rights, the accused products, the remedies, and the court's schedule before the analysis begins, because each changes the records the economist needs and the report the court will receive. The conflict check runs across the parties, their affiliates, and the licensees whose agreements the analysis will read; the records request starts with the accused products' sales and cost data and the licenses; and the schedule is set by the court, which in a patent case usually ties the expert reports to its construction of the claims.",
     checklist: [
@@ -2019,7 +2019,7 @@ export const journeys: JourneyStage[] = [
       "How will you obtain comparable licenses beyond those the parties produce?",
       "How will the analysis change if the court construes the claims more narrowly than we expect?",
     ],
-    timeline: "About two weeks for retention, the protective order acknowledgment, and the first records transfer. The license and market analysis follows once the sales, cost, and license data are in hand.",
+    timeline: "Retention, the protective order acknowledgment, and the first records transfer come first. The license and market analysis follows once the sales, cost, and license data are in hand. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "The licenses to the rights in suit and to comparable technology, with the negotiation files and royalty reports",
       "Sales, pricing, and cost data for the accused products by product, period, and customer",
@@ -2029,7 +2029,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Leaving the remedies and the accused products undefined, so the records request and the cost estimate drift",
       "Producing sales data without the cost detail needed to compute incremental profit or the infringer's deductible expenses",
-      "Retaining the damages expert after the technical experts have formed their views on design-arounds and apportionment, so the inputs cannot be coordinated",
+      "Retaining the damages expert after the technical experts have formed their views on design-arounds and apportionment, so the damages expert learns late which inputs the technical opinions supply",
     ],
     faqs: [
       {
@@ -2055,9 +2055,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "trade-secret-and-unfair-competition",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
-      "At retention, the scope should follow the claims rather than a single damages figure. State which wrongs the analysis covers, which customers or products are in dispute, which state's rules apply to each covenant, and which measures counsel wants computed in the alternative. The economist also needs to know who will define the secret and who will testify about how long an honest competitor would have needed to develop it, because the head start rests on that evidence. Access is the practical hurdle. Customer lists and margins are sensitive to both sides, so the protective order should name the economist and staff and say how the competitor's sales data may be used.",
+      "At retention, the scope should follow the claims rather than a single damages figure. State which wrongs the analysis covers, which customers or products are in dispute, which state's rules apply to each covenant, and which measures counsel wants computed in the alternative. The economist also needs to know who will define the secret and who will testify about how long a competitor working without the information would have needed to develop it, because the head start rests on that evidence. Access is the practical hurdle. Customer lists and margins are sensitive to both sides, so the protective order should name the economist and staff and say how the competitor's sales data may be used.",
     checklist: [
       "Clear conflicts for both companies, the departing employees, their new employer, and the major customers at issue",
       "Write the scope claim by claim, with the measures to be computed for each",
@@ -2071,7 +2071,7 @@ export const journeys: JourneyStage[] = [
       "How will your schedules show the total if one claim is dismissed?",
       "Have you worked for either company, the individuals, or the customers involved?",
     ],
-    timeline: "One to two weeks to clear conflicts, sign the protective order, and transfer the first files. Account-level work begins when both sides' customer data are available.",
+    timeline: "The conflict check, the protective order, and the transfer of the first files come first. Account-level work begins when both sides' customer data are available. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "The operative pleading and the identification of the trade secrets, if one has been served",
       "Customer-level sales, price, and cost data with a stable customer number",
@@ -2102,7 +2102,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "business-interruption",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
       "Engagements in business interruption matters go well when the terms of the measurement are written down before the modeling begins. Counsel should give the economist the period to assume, or the alternatives, along with the definition of loss in the policy or the damages rule in the liability claim, and any waiting period, limit, or coinsurance term. The economist should say in the same exchange what will not be offered: an opinion on whether the event is covered or on what the policy means. Other witnesses need to be lined up early, since a construction or engineering expert supports the repair time and a forensic technology expert supports the outage in a cyber claim.",
     checklist: [
@@ -2118,7 +2118,7 @@ export const journeys: JourneyStage[] = [
       "What will your schedules show if a coverage ruling removes part of the claim?",
       "Will you test expenses at the account level or by category, and why?",
     ],
-    timeline: "One to two weeks to settle instructions and collect the first data. The analysis commonly takes several weeks more, with the longest wait usually for sales detail and repair evidence.",
+    timeline: "Instructions and the first data come first, then the analysis, with the longest wait usually for sales detail and repair evidence. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Written instructions from counsel on the period, the definition of loss, and any terms to be applied",
       "The general ledger, payroll register, and sales detail in electronic form",
@@ -2149,7 +2149,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wage-and-hour-class-action",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
       "Retaining an economist in a wage and hour class case is largely a matter of agreeing on data, method, and stage. The stage matters because certification, mediation, and trial ask different questions: whether damages can be measured in common, what the exposure is likely to be, and what the class is owed. The engagement should name the systems to be produced, the fields required, and the person who can explain them, and it should settle early whether a sample or survey is likely, since a sound design takes time and may need the other side's cooperation or the court's approval. Counsel supplies the pay rules, the class definition, and the instruction on penalties.",
     checklist: [
@@ -2165,7 +2165,7 @@ export const journeys: JourneyStage[] = [
       "How will your damages method line up with each theory of liability we plan to certify?",
       "Who on your team will process the data, and can that work be reproduced by the other side?",
     ],
-    timeline: "Two weeks for retention and the data request, then several weeks to receive, join, and validate the files. A survey or a stratified sample adds time for design, fieldwork, and review.",
+    timeline: "Retention and the data request come first, then the files are received, joined, and validated. A survey or a stratified sample adds time for design, fieldwork, and review. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The class definition, the claims, and the certification schedule",
       "Punch, payroll, and human resources files with a common employee identifier",
@@ -2196,7 +2196,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "post-acquisition-and-earn-out-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "The engagement should be defined by role before it is defined by scope. An accountant appointed under the agreement as a neutral cannot also advise one of the parties, and an analyst who helps prepare a submission to the neutral may later be asked to testify in court on a warranty claim arising from the same books. Counsel should decide which of these the economist will do and record it in the engagement letter. Access is the second issue. After closing, the buyer holds the ledger, the staff, and the earn-out records, so a seller's economist depends on information rights in the agreement or on discovery, and a buyer's economist should expect every file reviewed to be requested.",
     checklist: [
@@ -2212,7 +2212,7 @@ export const journeys: JourneyStage[] = [
       "What would you need from the other side to recompute the earn-out metric from source records?",
       "Which valuation inputs from the deal would you adopt, and which would you test independently?",
     ],
-    timeline: "About a week to agree on the role, the instructions, and the information request. A submission to an independent accountant is often due within weeks, while a warranty or earn-out report follows the court or arbitration schedule.",
+    timeline: "The role, the instructions, and the information request are agreed first. A submission to an independent accountant is often due soon after the dispute notice, while a warranty or earn-out report follows the court or arbitration schedule, so send those dates at retention. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Counsel's instructions on the governing provisions, alleged breaches, and remedies to assume",
       "The closing workpapers and ledger detail in electronic form",
@@ -2243,7 +2243,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "shareholder-oppression",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "Three instructions should be settled before a valuation begins: the standard of value, the valuation date, and the interest to be valued. An economist who chooses them alone has made legal decisions that the court may reverse, and the whole report can fall with them. Where the law is unsettled, the engagement should call for alternatives from the start, since adding a second date later usually means a second set of normalizing adjustments. The company's outside accountant seldom suits the expert role, having prepared the statements at issue and often having advised the controlling owners. Both sides will be working from the same ledger, so an early agreement on what is produced and in what form saves repeated requests.",
     checklist: [
@@ -2259,7 +2259,7 @@ export const journeys: JourneyStage[] = [
       "If the company refuses an interview, what will your report say about it?",
       "Can you show the price at two valuation dates without doubling the work?",
     ],
-    timeline: "A valuation with forensic review often runs to a few months after the ledger and compensation records arrive. A single appraisal question takes less. Court-ordered appraisal schedules override both.",
+    timeline: "The valuation and any forensic review begin when the ledger and compensation records arrive. A court-ordered appraisal schedule governs where there is one. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Counsel's written instructions on standard, date, discounts, and any adjustments to model",
       "General ledger detail, payroll, and owner expense records",
@@ -2275,7 +2275,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "Can both owners agree on one appraiser?",
         answer:
-          "They can, and for a company with sound records it may resolve the matter faster. The parties should agree in writing on the standard, the date, discounts, access to records, and whether the result binds them. If they cannot agree on those points, the appraiser will be left to choose, and the losing side will attack the choice. Each party may still want an adviser to review the draft.",
+          "They can, and for a company with sound records it may narrow the dispute. The parties should agree in writing on the standard, the date, discounts, access to records, and whether the result binds them. If they cannot agree on those points, the appraiser will be left to choose, and either side may dispute the choice. Each party may still want an adviser to review the draft.",
       },
       {
         question: "What access to the company should a minority owner's economist expect?",
@@ -2290,9 +2290,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "franchise-and-dealership-termination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
-      "In a termination case much of the best evidence sits with the other side. The franchisor or manufacturer holds system averages, results for nearby units, closure rates, and its own forecast for the territory, and the operator holds the unit's true costs. An economist retained early can write requests that name the reports each system produces. The engagement letter should record the end dates to model, whether renewal is to be assumed or shown as an alternative, and whether the assignment covers one unit or a development agreement for several. Settle too whether an industry witness will speak to what a replacement brand would have accepted.",
+      "In a termination case each side holds records the other needs. The franchisor or manufacturer holds system averages, results for nearby units, closure rates, and its own forecast for the territory, and the operator holds the unit's cost records. An economist retained early can write requests that name the reports each system produces. The engagement letter should record the end dates to model, whether renewal is to be assumed or shown as an alternative, and whether the assignment covers one unit or a development agreement for several. Settle too whether an industry witness will speak to what a replacement brand would have accepted.",
     checklist: [
       "Set the base end date and each alternative in writing, with counsel's reason for each",
       "Clear conflicts across the brand, its parent, neighboring operators, lenders, and landlords",
@@ -2306,7 +2306,7 @@ export const journeys: JourneyStage[] = [
       "Will you value the business, project the profit, or prepare both for counsel to choose from?",
       "What would you treat as reasonable replacement income for this operator?",
     ],
-    timeline: "Two weeks to settle instructions and serve data requests. The wait for system-wide data, which often needs a protective order, usually sets the pace of the report.",
+    timeline: "Instructions and data requests come first. The wait for system-wide data, which often needs a protective order, usually sets the pace. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Counsel's instructions on the termination date, term, renewal, and remedies",
       "Unit ledgers and payroll in electronic form for each location at issue",
@@ -2337,9 +2337,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "construction-delay-and-disruption",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
-      "Retain the scheduling expert and the economist as a pair. If they work apart, the days in one report will not match the costs in the other, and the opposing side will exhibit the difference. Their instructions should name the same delay events, use the same data date for the schedule, and settle how concurrent periods will be labeled. The economist's own scope should say which cost categories are included and which forum's rule governs home office overhead. For a contractor, someone from the job must be available to explain cost codes, since the same code may hold work from several areas. For an owner or a surety, expect to work from an audit of the contractor's records and plan the access request early.",
+      "Give the scheduling expert and the economist the same list of delay events and dates. If their instructions differ, the days in one report will not match the costs in the other. Their instructions should name the same delay events, use the same data date for the schedule, and settle how concurrent periods will be labeled. The economist's own scope should say which cost categories are included and which forum's rule governs home office overhead. For a contractor, someone from the job must be available to explain cost codes, since the same code may hold work from several areas. For an owner or a surety, expect to work from an audit of the contractor's records and plan the access request early.",
     checklist: [
       "Give both experts one agreed list of events, dates, and affected activities",
       "State the governing law on home office overhead and any contractual daily rate",
@@ -2353,7 +2353,7 @@ export const journeys: JourneyStage[] = [
       "Which company overhead accounts would you remove before any allocation?",
       "How will you handle labor hours that no one coded to a task?",
     ],
-    timeline: "One to two weeks for scope and data requests. The productivity work is slowest, because payroll, quantities, and daily reports have to be matched by task, and it often has to wait for the schedule analysis to define the affected periods.",
+    timeline: "Scope and data requests come first. The productivity work is the longest step, because payroll, quantities, and daily reports have to be matched by task, and it often has to wait for the schedule analysis to define the affected periods. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The scheduling expert's event list and preliminary delay windows",
       "Payroll, job cost, and quantity data in native form, with a cost code dictionary",
@@ -2385,13 +2385,13 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "personal-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Preparing an economist for deposition in a personal injury matter means walking through the report the way opposing counsel will: the earnings base, the worklife assumption, the wage growth rate, the discount rate, the post-injury path, the fringe benefit rate, the household services hours and wage rates, and the growth rate applied to future care. Each assumption should be tied to a stated source and the report should show the result under alternatives, so the economist can explain what moves the number without conceding that the number is arbitrary. Counsel should also confirm that the economist's inputs match the current medical and work-capacity opinions.",
+      "The economist's deposition in a personal injury matter goes through the report section by section: the earnings base, the worklife assumption, the wage growth rate, the discount rate, the post-injury path, the fringe benefit rate, the household services hours and wage rates, and the growth rate applied to future care. Each assumption should be tied to a stated source and the report should show the result under alternatives, so the economist can explain what moves the number. Counsel should also confirm that the economist's inputs match the current medical and work-capacity opinions.",
     checklist: [
       "Review the report section by section and confirm every assumption has a stated source",
       "Confirm the post-injury path matches the latest work-capacity and medical opinions in the record",
-      "Prepare the economist to explain the worklife, growth, and discount choices and the sensitivity ranges",
+      "Confirm the report states the worklife, growth, and discount choices, their sources, and the sensitivity ranges",
       "Assemble the file the economist relied on and the list of materials considered for production",
       "Review the opposing economist's report, if served, for the assumptions that differ",
     ],
@@ -2401,7 +2401,7 @@ export const journeys: JourneyStage[] = [
       "What did you rely on for the post-injury earnings path, and what happens if that opinion changes?",
       "Which items in the report came from other experts, and did you check them for internal consistency?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the report and the reliance materials are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with its tables and the sources for each assumption",
       "The complete reliance file and the list of materials considered",
@@ -2410,14 +2410,14 @@ export const journeys: JourneyStage[] = [
     ],
     pitfalls: [
       "Serving a report whose inputs predate a changed work-capacity opinion, which the deposition exposes",
-      "Presenting a single figure with no sensitivity analysis, so every assumption looks like advocacy",
+      "Presenting a single figure with no sensitivity analysis, so the effect of each assumption cannot be seen",
       "Leaving the fringe benefit and household services components unsupported while the earnings component is fully sourced",
     ],
     faqs: [
       {
-        question: "What are the most common attacks on an economic damages report at deposition?",
+        question: "What questions are usually asked about an economic damages report at deposition?",
         answer:
-          "That the earnings base is inflated by an unusual year, that the worklife is too long, that wage growth is too high or the discount rate too low, that the post-injury path ignores what the person can do, and that household services or benefits are double counted. A report that states each assumption, sources it, and shows alternatives meets each attack on its own terms.",
+          "Whether the earnings base reflects an unusual year, whether the worklife, wage growth, and discount rate are supported, whether the post-injury path reflects what the person can do, and whether household services or benefits are double counted. A report that states each assumption, sources it, and shows alternatives lets each of those questions be examined on the record.",
       },
       {
         question: "What must be produced from the economist's file before the deposition?",
@@ -2425,9 +2425,9 @@ export const journeys: JourneyStage[] = [
           "Typically the report, the materials considered, the data sources relied on, the fee arrangement, and any list of prior testimony the disclosure rules require, subject to the protections counsel has confirmed for draft reports and attorney communications. The economist should keep the reliance file organized from the start so production is a copy rather than a reconstruction. Counsel reviews it before it goes out.",
       },
       {
-        question: "How much preparation time does the economist need?",
+        question: "What does the economist review before the deposition?",
         answer:
-          "One or two sessions in the two weeks before the deposition, after the report and the reliance file are final and the opposing report has been read. The sessions cover the assumptions most likely to be attacked, the sensitivity tables, and the sources of the inputs taken from other experts. Preparation that starts after a changed medical opinion is discovered is too late.",
+          "The report, the reliance file, the opposing report, the sensitivity tables, and the sources of the inputs taken from other experts. Before the deposition the economist confirms receipt of every record produced since the report, including any changed medical opinion; any change is made by supplemental report.",
       },
     ],
     sources: refsToSources(["SKOOG_CIECKA_KRUEGER_2011", "TREASURY_YIELD", "FRCP_26"]),
@@ -2437,14 +2437,14 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wrongful-death",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a wrongful death matter concentrates on the assumptions that scale the whole report: the personal consumption deduction, the worklife and life expectancy applied to the decedent, the wage growth and discount rates, and the hours and wage rates behind household services. Opposing counsel will test whether consumption was drawn from household expenditure data appropriate to the household's size and income, whether the decedent's earnings history supports the base, and whether the survivors' account of household services was documented rather than assumed. The economist should be ready to explain each choice and show the result under alternatives.",
+      "The economist's deposition in a wrongful death matter concentrates on the assumptions that scale the whole report: the personal consumption deduction, the worklife and life expectancy applied to the decedent, the wage growth and discount rates, and the hours and wage rates behind household services. Opposing counsel will test whether consumption was drawn from household expenditure data appropriate to the household's size and income, whether the decedent's earnings history supports the base, and whether the survivors' account of household services was documented rather than assumed. The economist should be ready to explain each choice and show the result under alternatives.",
     checklist: [
       "Review the consumption approach and confirm it fits the household's size and income",
       "Confirm the earnings base against the tax returns and the worklife against the decedent's age, education, and history",
       "Verify that household services rest on the survivors' documented account and time-use data",
-      "Prepare the economist to explain the framework's treatment of each survivor's loss",
+      "Confirm the report states how the framework treats each survivor's loss",
       "Assemble the reliance file and review the opposing economist's assumptions",
     ],
     questionsToAsk: [
@@ -2453,7 +2453,7 @@ export const journeys: JourneyStage[] = [
       "How did you document the decedent's household services, and what wage rates did you apply?",
       "Which of your inputs came from the survivors and how did you verify them?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the report and the reliance materials are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and the sources behind consumption, worklife, growth, and discount",
       "The survivor questionnaires or interview notes on household services and support",
@@ -2463,7 +2463,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Applying a consumption rate from a household of a different size or income level",
       "Presenting household services without documentation of the decedent's actual role",
-      "Ignoring the framework's treatment of consumption, which the opposing economist will apply if the report does not",
+      "Ignoring the framework's treatment of consumption",
     ],
     faqs: [
       {
@@ -2479,7 +2479,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the survivors' account of household services changes at their own depositions?",
         answer:
-          "The economist revises the hours and issues a supplemental calculation, and the preparation session should cover what the report would show under the revised account. The report ties the household services figure to the survivors' documented statements and time-use data, so a change traces to a specific input rather than undermining the method.",
+          "The economist revises the hours and issues a supplemental calculation that shows the result under the revised account. The report ties the household services figure to the survivors' documented statements and time-use data, so a change traces to a specific input.",
       },
     ],
     sources: refsToSources(["BLS_CEX", "NCHS_LIFE_TABLES", "SKOOG_CIECKA_KRUEGER_2011"]),
@@ -2489,13 +2489,13 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "medical-malpractice",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a medical malpractice matter turns on the two paths and the apportionment between them. Opposing counsel will press the economist on whether the but-for path reflects the outcome proper care would have produced rather than full health, whether the underlying condition's own effect on earnings and life expectancy was accounted for, and whether the future care valued is incremental to the injury. The economist should be able to point to the causation and treating opinions for each input, explain what was taken as given, and show the result under alternative apportionment assumptions.",
+      "The economist's deposition in a medical malpractice matter turns on the two paths and the apportionment between them. Opposing counsel usually asks whether the but-for path reflects the outcome the patient would have had absent the alleged negligence rather than full health, whether the underlying condition's own effect on earnings and life expectancy was accounted for, and whether the future care valued is incremental to the injury. The economist should be able to point to the causation and treating opinions for each input, explain what was taken as given, and show the result under alternative apportionment assumptions.",
     checklist: [
-      "Confirm the but-for path in the report matches the causation opinion on the expected outcome with proper care",
+      "Confirm the but-for path in the report matches the causation opinion on the expected outcome absent the alleged negligence",
       "Verify that only incremental future care was valued and that each item ties to a plan line or treating recommendation",
-      "Prepare the economist to explain the treatment of the pre-existing condition's own effect on earnings and life expectancy",
+      "Confirm the report states how the pre-existing condition's own effect on earnings and life expectancy was treated",
       "Review the sensitivity analysis under alternative apportionment assumptions",
       "Assemble the reliance file and the opposing report",
     ],
@@ -2505,7 +2505,7 @@ export const journeys: JourneyStage[] = [
       "How does the result change under the opposing side's causation and life expectancy positions?",
       "What did you rely on for the post-injury earnings path?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the causation opinions and the report are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and the causation and treating opinions it relies on",
       "The life care plan or treating recommendations with incremental items identified",
@@ -2513,7 +2513,7 @@ export const journeys: JourneyStage[] = [
       "The opposing economist's report",
     ],
     pitfalls: [
-      "Comparing the injured path to full health, which overstates the loss and is the first point opposing counsel makes",
+      "Comparing the injured path to full health, which overstates the loss",
       "Valuing the full life care plan when only part of it is incremental to the injury",
       "Leaving life expectancy to the general tables when the medical opinions address the underlying condition",
     ],
@@ -2541,9 +2541,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "motor-vehicle-accident",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a motor vehicle accident matter follows the report's structure: the earnings history and the base drawn from it, the dates out of work and the return, the post-injury path and its source, the fringe benefit rate, household services, and the growth and discount assumptions applied to each stream. Opposing counsel will look for an earnings base inflated by overtime or an unusual year, a return to work the report treats as a permanent loss without a supporting opinion, and household services hours that exceed the time-use data. The economist should be ready to explain each choice from the record.",
+      "The economist's deposition in a motor vehicle accident matter follows the report's structure: the earnings history and the base drawn from it, the dates out of work and the return, the post-injury path and its source, the fringe benefit rate, household services, and the growth and discount assumptions applied to each stream. Opposing counsel will look for an earnings base inflated by overtime or an unusual year, a return to work the report treats as a permanent loss without a supporting opinion, and household services hours that exceed the time-use data. The economist should be ready to explain each choice from the record.",
     checklist: [
       "Confirm the earnings base against the tax returns and explain any overtime or unusual year",
       "Verify the dates out of work and the return against the employer's records",
@@ -2557,7 +2557,7 @@ export const journeys: JourneyStage[] = [
       "How did you set the household services hours, and what wage rates did you apply?",
       "Which growth and discount rates did you apply, and what is the net effect?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the report and the reliance materials are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and its sources",
       "Tax returns, pay stubs, and the employer's attendance and return-to-work records",
@@ -2573,7 +2573,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the injured person's earnings recovered after the report was written?",
         answer:
-          "The economist updates the post-injury path and issues a supplemental calculation. The engagement should anticipate updates, and the deposition preparation should cover what the report would show under the recovered earnings so the economist is not surprised by the question.",
+          "The economist updates the post-injury path and issues a supplemental calculation. The engagement should anticipate updates, and the supplemental calculation shows the result under the recovered earnings.",
       },
       {
         question: "How does the economist respond to a question about the person's own account of their limitations?",
@@ -2581,9 +2581,9 @@ export const journeys: JourneyStage[] = [
           "By distinguishing the inputs the report relies on from the inputs it does not. The post-injury path rests on the medical or work-capacity opinions and on actual post-injury earnings; the household services hours rest on the person's documented pre-injury role and time-use data. The economist can explain how the result changes if a different limitation is assumed, without adopting the person's self-assessment as an opinion.",
       },
       {
-        question: "What does the preparation session cover for a bounded past-loss claim?",
+        question: "What does the deposition cover for a bounded past-loss claim?",
         answer:
-          "The dates out of work and the employer records that support them, the pay rate applied, any overtime or second job in the base, and the treatment of benefits during the absence. The session is shorter than for a full projection, but the same rule applies: every number ties to a record the economist can identify on the spot.",
+          "The dates out of work and the employer records that support them, the pay rate applied, any overtime or second job in the base, and the treatment of benefits during the absence. The examination is shorter than for a full projection, but the same rule applies: every number ties to a record the economist can identify.",
       },
     ],
     sources: refsToSources(["BLS_CPS", "BLS_ATUS", "TREASURY_YIELD"]),
@@ -2593,9 +2593,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "traumatic-brain-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a traumatic brain injury matter centers on the inputs the economist took from others and on how the components reconcile. Opposing counsel will ask where the post-injury work capacity came from, whether the earnings path for a young person rests on the record or on optimism, how attendant care and supervision hours in the life care plan relate to the household services claim, and which growth rate was applied to each care category. The economist should be able to name the source of every input, show that the components do not overlap, and explain the sensitivity of the total to the plan's largest items.",
+      "The economist's deposition in a traumatic brain injury matter centers on the inputs the economist took from others and on how the components reconcile. Opposing counsel will ask where the post-injury work capacity came from, whether the earnings path for a young person rests on the record or on optimism, how attendant care and supervision hours in the life care plan relate to the household services claim, and which growth rate was applied to each care category. The economist should be able to name the source of every input, show that the components do not overlap, and explain the sensitivity of the total to the plan's largest items.",
     checklist: [
       "Confirm the source of the post-injury work capacity used in the report and that it matches the current opinion",
       "Verify the but-for path for a young person against school records, family history, and occupational data",
@@ -2609,7 +2609,7 @@ export const journeys: JourneyStage[] = [
       "How does the total change if the largest care items are removed or reduced?",
       "What supports the educational attainment assumption for a young claimant?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the life care plan, the work-capacity opinion, and the report are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and the item-level tables tying each valued item to the plan",
       "The neuropsychological, treating, and work-capacity opinions",
@@ -2617,7 +2617,7 @@ export const journeys: JourneyStage[] = [
       "The opposing economist's report",
     ],
     pitfalls: [
-      "Letting the economist appear to have formed a work-capacity opinion, which invites a motion to limit the testimony",
+      "Having the economist offer a work-capacity opinion, which is outside the economist's field",
       "Valuing supervision in the plan and household services for overlapping hours",
       "Applying one growth rate to every care category without explaining why",
     ],
@@ -2630,7 +2630,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "Should the economist's deposition follow the neuropsychologist's and the plan author's?",
         answer:
-          "Yes. The economist's inputs come from those witnesses, and if their opinions shift at deposition the economic report changes with them. Scheduling the economist last lets the preparation session address the testimony actually given rather than the reports alone, and it keeps the economist from being asked to defend opinions that belong to others.",
+          "Yes. The economist's inputs come from those witnesses, and if their opinions shift at deposition the economic report changes with them. Scheduling the economist last lets the economist review the testimony actually given rather than the reports alone, and it keeps the economist from being asked to defend opinions that belong to others.",
       },
       {
         question: "What reliance materials matter most in a brain injury case?",
@@ -2645,15 +2645,15 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "spinal-cord-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a spinal cord injury matter focuses on the present value of the life care plan and the assumptions that drive it: the growth rate for each care category, the discount rate, the life expectancy applied, the replacement cycles for equipment and modifications, and the reconciliation of attendant care with household services. Because the plan is usually the largest component, opposing counsel will test whether the economist valued the plan as authored, whether the growth rates are supported by the medical price data appropriate to each category, and whether the life expectancy follows the medical opinion or the general tables.",
+      "The economist's deposition in a spinal cord injury matter focuses on the present value of the life care plan and the assumptions that drive it: the growth rate for each care category, the discount rate, the life expectancy applied, the replacement cycles for equipment and modifications, and the reconciliation of attendant care with household services. Because the plan is usually the largest component, opposing counsel will test whether the economist valued the plan as authored, whether the growth rates are supported by the medical price data appropriate to each category, and whether the life expectancy follows the medical opinion or the general tables.",
     checklist: [
       "Confirm every valued item ties to a plan line with the plan's frequency, duration, and unit cost",
       "Review the growth rate for each category and its source in the price data",
       "Confirm the life expectancy applied and its basis in the medical opinion or the tables",
       "Reconcile attendant care hours with the household services claim",
-      "Prepare the economist to show the total under alternative growth, discount, and life expectancy assumptions",
+      "Confirm the report shows the total under alternative growth, discount, and life expectancy assumptions",
     ],
     questionsToAsk: [
       "Why does attendant care grow at a different rate from equipment and supplies?",
@@ -2661,7 +2661,7 @@ export const journeys: JourneyStage[] = [
       "How did you treat items the plan lists as optional or conditional?",
       "What is the net effect of your growth and discount rates on the largest item?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the plan and the report are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with item-level present value tables",
       "The life care plan with its cost tables and life expectancy basis",
@@ -2677,7 +2677,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist explain the net discount rate?",
         answer:
-          "As the difference between how fast the cost of an item is expected to rise and how much a dollar invested today would earn over the same period. When the two are stated by category and their sources are given, the fact finder can see that the present value is a calculation, not a judgment call.",
+          "As the difference between how fast the cost of an item is expected to rise and how much a dollar invested today would earn over the same period. When the two are stated by category and their sources are given, the fact finder can see how the present value was computed and which rate choices it rests on.",
       },
       {
         question: "How should the economist answer a question about whether a plan item is medically necessary?",
@@ -2697,9 +2697,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "workers-compensation",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a workers' compensation matter depends on which question the report answers. For a benefit-stream present value the questions are the schedule applied, the mortality assumption, and the discount rate. For a third-party report they are the wage base, the post-injury path, the components the compensation system does not pay, and how paid benefits are presented. For a loss of earning capacity determination they are the pre-injury wage and the post-injury wage the record supports. The economist should be ready to keep the compensation measure and the civil measure separate and to explain how the same facts support both.",
+      "The economist's deposition in a workers' compensation matter depends on which question the report answers. For a benefit-stream present value the questions are the schedule applied, the mortality assumption, and the discount rate. For a third-party report they are the wage base, the post-injury path, the components the compensation system does not pay, and how paid benefits are presented. For a loss of earning capacity determination they are the pre-injury wage and the post-injury wage the record supports. The economist should be ready to keep the compensation measure and the civil measure separate and to explain how the same facts support both.",
     checklist: [
       "Confirm the report answers the question the proceeding actually presents",
       "Review the benefit schedule, mortality, and discount assumptions for a benefit-stream valuation",
@@ -2713,7 +2713,7 @@ export const journeys: JourneyStage[] = [
       "How did you set the post-injury wage, and what supports it?",
       "How do the compensation measure and the civil measure differ in your report, and why are both stated?",
     ],
-    timeline: "One preparation session in the week before the deposition for a benefit-stream valuation; one to two sessions in the two weeks before for a third-party damages report.",
+    timeline: "Before the deposition, whether on a benefit-stream valuation or a third-party damages report, the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and the schedule or payment history it relies on",
       "Employer wage records and tax returns",
@@ -2749,9 +2749,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "employment-discrimination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in an employment discrimination matter concentrates on the but-for compensation path, the front pay period, and mitigation. Opposing counsel will test whether the raises, bonuses, and promotions in the but-for path are supported by the employer's practices and comparator data, whether the front pay period rests on evidence about the employee's age, occupation, and job market, and whether replacement earnings were measured from the actual job search rather than assumed. The economist should be able to show the back pay, front pay, and benefit components separately and the result under alternative front pay periods and mitigation assumptions.",
+      "The economist's deposition in an employment discrimination matter concentrates on the but-for compensation path, the front pay period, and mitigation. Opposing counsel will test whether the raises, bonuses, and promotions in the but-for path are supported by the employer's practices and comparator data, whether the front pay period rests on evidence about the employee's age, occupation, and job market, and whether replacement earnings were measured from the actual job search rather than assumed. The economist should be able to show the back pay, front pay, and benefit components separately and the result under alternative front pay periods and mitigation assumptions.",
     checklist: [
       "Confirm each element of the but-for path is tied to a policy, a comparator, or the employee's own history",
       "Review the front pay period and its evidentiary basis",
@@ -2765,7 +2765,7 @@ export const journeys: JourneyStage[] = [
       "How did you treat periods when the employee was not searching for work?",
       "How did you value the equity awards the employee would have received?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the report and the employer's compensation records are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with back pay, front pay, and benefits shown separately",
       "The employer's compensation policies and comparator data relied on",
@@ -2801,9 +2801,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wrongful-termination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a wrongful termination matter covers the compensation the employee lost, the benefit accruals that stopped, the front pay period, and the replacement earnings. Opposing counsel will press on the expected tenure behind the front pay period, on whether pension and retiree health losses were valued from the plan terms rather than estimated, and on the job search. The economist should be able to show each component separately, explain the tenure and job market evidence behind the front pay period, and present the result under the alternatives the opposing side is likely to propose.",
+      "The economist's deposition in a wrongful termination matter covers the compensation the employee lost, the benefit accruals that stopped, the front pay period, and the replacement earnings. Opposing counsel usually asks about the expected tenure behind the front pay period, whether pension and retiree health losses were valued from the plan terms rather than estimated, and the job search. The economist should be able to show each component separately, explain the tenure and job market evidence behind the front pay period, and present the result under the alternative assumptions the record supports.",
     checklist: [
       "Confirm the pension and retiree health losses are valued from the plan documents",
       "Review the front pay period against the employee's age, occupation, tenure, and job market evidence",
@@ -2817,7 +2817,7 @@ export const journeys: JourneyStage[] = [
       "How did you treat replacement work with lower pay or fewer benefits?",
       "How did you handle the period before the employee found work?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the report and the plan records are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with each component shown separately",
       "Pension, retiree health, and equity plan documents",
@@ -2853,15 +2853,15 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "commercial-contract-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a commercial contract dispute focuses on the but-for revenue, the incremental cost treatment, the damages period, and the discount rate. Opposing counsel will test whether the revenue projection rests on the contract terms and the business's history or on the business's hopes, whether costs treated as fixed would in fact have been avoided, whether replaced revenue was credited, and whether the discount rate reflects the risk of the lost profits. The economist should be able to trace every figure to the ledger, the contract, or the pre-dispute projections and to show the result under alternative cost and period assumptions.",
+      "The economist's deposition in a commercial contract dispute focuses on the but-for revenue, the incremental cost treatment, the damages period, and the discount rate. Opposing counsel will test whether the revenue projection rests on the contract terms and the business's history or on the business's hopes, whether costs treated as fixed would in fact have been avoided, whether replaced revenue was credited, and whether the discount rate reflects the risk of the lost profits. The economist should be able to trace every figure to the ledger, the contract, or the pre-dispute projections and to show the result under alternative cost and period assumptions.",
     checklist: [
       "Confirm the but-for revenue ties to the contract terms, historical results, and pre-dispute projections",
       "Review the incremental cost treatment account by account against the ledger",
       "Verify that post-breach replacement revenue was credited",
       "Confirm the damages period matches the claim and the contract's remaining term",
-      "Prepare the economist to explain the discount rate and the risk it reflects",
+      "Confirm the report states the discount rate, its source, and the risk it reflects",
     ],
     questionsToAsk: [
       "What supports the but-for revenue, and how does the result change under the historical growth rate alone?",
@@ -2869,7 +2869,7 @@ export const journeys: JourneyStage[] = [
       "How did you account for revenue the business replaced after the breach?",
       "Why did you select this discount rate for the lost profits?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the report and the financial records are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with the revenue, cost, and present value schedules",
       "The contract, pre-dispute projections, and the general ledger detail relied on",
@@ -2883,14 +2883,14 @@ export const journeys: JourneyStage[] = [
     ],
     faqs: [
       {
-        question: "How does the economist defend the incremental cost treatment?",
+        question: "How is the incremental cost treatment supported?",
         answer:
           "By showing, account by account, how each cost behaved with volume in the business's own records before the breach. Costs that moved with revenue are treated as incremental and deducted; costs that did not are not. The ledger analysis is the support, and the report shows the margin under alternative treatments.",
       },
       {
         question: "How does the economist prepare for questions about causation?",
         answer:
-          "By separating the loss caused by the breach from the effects of other events in the same period: market conditions, the business's own decisions, or a lost customer unrelated to the contract. The report states what was attributed to the breach and why, and the preparation session covers how the result changes if part of the decline is assigned elsewhere. The economist does not opine on whether the breach occurred.",
+          "By separating the loss caused by the breach from the effects of other events in the same period: market conditions, the business's own decisions, or a lost customer unrelated to the contract. The report states what was attributed to the breach and why, and shows how the result changes if part of the decline is assigned elsewhere. The economist does not opine on whether the breach occurred.",
       },
       {
         question: "What should be produced from the economist's file?",
@@ -2905,13 +2905,13 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "partnership-and-shareholder-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a partnership or shareholder dispute covers the valuation report from the standard of value through the reconciliation of approaches. Opposing counsel will test the normalization adjustments, the capitalization or discount rate, the selection and adjustment of market comparables, the weighting of approaches, and any discounts for lack of control or marketability. The economist should be able to explain why the standard of value applied fits the claim, support each normalization adjustment from the records, and show the value under the alternative assumptions the opposing valuation adopts.",
+      "The economist's deposition in a partnership or shareholder dispute covers the valuation report from the standard of value through the reconciliation of approaches. Opposing counsel will test the normalization adjustments, the capitalization or discount rate, the selection and adjustment of market comparables, the weighting of approaches, and any discounts for lack of control or marketability. The economist should be able to explain why the standard of value applied fits the claim, support each normalization adjustment from the records, and show the value under the alternative assumptions the opposing valuation adopts.",
     checklist: [
       "Confirm the standard of value, valuation date, and premise in the report match the claim and the agreements",
       "Review each normalization adjustment and its support in the compensation and related-party records",
-      "Prepare the economist to explain the capitalization or discount rate and the market comparables",
+      "Confirm the report states the capitalization or discount rate, its source, and the market comparables",
       "Review the discounts applied or excluded and the basis for each under the standard",
       "Compare the opposing valuation's inputs and prepare a reconciliation",
     ],
@@ -2921,7 +2921,7 @@ export const journeys: JourneyStage[] = [
       "How did you select the comparables and adjust them for size and growth?",
       "How does the conclusion change if the opposing valuation's rate is applied?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the valuation report and the opposing valuation are served.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The valuation report with its schedules and reconciliation",
       "The normalized financial statements and the records supporting each adjustment",
@@ -2942,7 +2942,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist address a prior offer or transaction in the company's equity?",
         answer:
-          "By explaining whether it was considered and how much weight it received: an arm's-length transaction near the valuation date is strong evidence of value, while an offer made under different circumstances, for a different interest, or years earlier is not. The report states the treatment, and the preparation session covers why the transaction supports or does not support the conclusion.",
+          "By explaining whether it was considered and how much weight it received: an arm's-length transaction near the valuation date is strong evidence of value, while an offer made under different circumstances, for a different interest, or years earlier is not. The report states the treatment and why the transaction supports or does not support the conclusion.",
       },
       {
         question: "What should the reliance file contain for a valuation deposition?",
@@ -2957,9 +2957,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "divorce-and-marital-dissolution",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a divorce or marital dissolution matter covers the business valuation, the income determination, and any tracing or lifestyle analysis. Opposing counsel will test the valuation date, the goodwill treatment, the normalization of owner compensation and personal expenses, the income figure for support, and the documents relied on for tracing separate property. The economist should be able to show how the personal expenses run through the business affected both the valuation and the income figure, and how each tracing step ties to an account statement.",
+      "The economist's deposition in a divorce or marital dissolution matter covers the business valuation, the income determination, and any tracing or lifestyle analysis. Opposing counsel will test the valuation date, the goodwill treatment, the normalization of owner compensation and personal expenses, the income figure for support, and the documents relied on for tracing separate property. The economist should be able to show how the personal expenses run through the business affected both the valuation and the income figure, and how each tracing step ties to an account statement.",
     checklist: [
       "Confirm the valuation date and goodwill treatment match the framework the court applies",
       "Review the normalization adjustments for owner compensation and personal expenses against the ledger",
@@ -2973,7 +2973,7 @@ export const journeys: JourneyStage[] = [
       "How does the income for support differ from the reported compensation, and why?",
       "What documents support each step of the tracing?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the report and the opposing report are served.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The valuation and income report with its schedules",
       "The general ledger detail and the personal expense analysis",
@@ -2992,14 +2992,14 @@ export const journeys: JourneyStage[] = [
           "By showing the cash flow the business generated for the owner beyond salary: distributions, personal expenses paid by the business, and retained earnings available to the owner. Each item is tied to the ledger or the tax return so the fact finder can see where the difference comes from.",
       },
       {
-        question: "How does the economist respond when the owner spouse disputes the personal expense add-backs?",
+        question: "How are disputed personal expense add-backs examined?",
         answer:
-          "By pointing to the ledger entry, the supporting document, and the basis for treating each item as personal. Add-backs that rest on the ledger survive the question; those that rest on assumption do not, which is why the report lists each with its source. The preparation session should review every add-back the opposing side is likely to contest.",
+          "By pointing to the ledger entry, the supporting document, and the basis for treating each item as personal. The report lists each add-back with its source, and an add-back the records do not support is removed.",
       },
       {
-        question: "How is the tracing defended when statements are missing for some months?",
+        question: "How is a tracing presented when statements are missing for some months?",
         answer:
-          "By stating the gap, showing the balances on either side of it, and explaining the assumption used to bridge it and its effect on the result. A tracing that presents a gap openly holds up better than one that skips it, and the fact finder can decide how much weight the bridged period deserves. The economist should not present a bridged period as if it were documented.",
+          "By stating the gap, showing the balances on either side of it, and explaining the assumption used to bridge it and its effect on the result. The report states the gap, and the fact finder can decide how much weight the bridged period deserves. The economist should not present a bridged period as if it were documented.",
       },
     ],
     sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS", "FRCP_26"]),
@@ -3009,23 +3009,23 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "fraud-and-embezzlement",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a fraud or embezzlement matter focuses on the reconstruction: how each transaction was identified as part of the scheme, how the amounts were confirmed against external records, how periods with missing records were handled, and how the traced funds were followed forward. Opposing counsel will test whether transactions were included on assumption rather than evidence, whether the consequential losses were caused by the diversion, and whether the chain of custody for the records is intact. The economist should be able to walk through the method transaction type by transaction type and separate what was proven from what was estimated.",
+      "The economist's deposition in a fraud or embezzlement matter focuses on the reconstruction: how each transaction was identified as part of the alleged pattern, how the amounts were confirmed against external records, how periods with missing records were handled, and how the traced funds were followed forward. Opposing counsel will test whether transactions were included on assumption rather than evidence, whether the consequential losses were caused by the diversion, and whether the chain of custody for the records is intact. The economist should be able to walk through the method transaction type by transaction type and separate what was proven from what was estimated.",
     checklist: [
       "Confirm each transaction in the loss schedule ties to a bank record or third-party document",
       "Review the treatment of periods with missing records and the basis for any estimate",
       "Verify the causal link between the diversion and each consequential loss claimed",
       "Confirm the chain of custody for every record the expert received",
-      "Prepare the economist to distinguish the direct loss, consequential losses, and traced assets",
+      "Confirm the report distinguishes the direct loss, consequential losses, and traced assets",
     ],
     questionsToAsk: [
-      "How did you decide which transactions belonged to the scheme?",
+      "How did you decide which transactions fit the alleged pattern?",
       "What did you rely on to confirm amounts outside the internal books?",
       "How did you handle periods with no bank records, and how much of the total rests on estimate?",
       "How did you establish that each consequential loss was caused by the diversion?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the reconstruction and the opposing report are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The loss schedule with each transaction tied to its source document",
       "Bank statements, cancelled checks, and wire records for the period",
@@ -3039,9 +3039,9 @@ export const journeys: JourneyStage[] = [
     ],
     faqs: [
       {
-        question: "What is the most effective way to present a loss reconstruction at deposition?",
+        question: "How is a loss reconstruction organized for deposition?",
         answer:
-          "As a schedule where every line carries its source document and its transaction type, with proven and estimated amounts labeled separately. When opposing counsel can trace any line to a bank record, the argument shifts from whether the loss occurred to how much of the estimated portion should count.",
+          "As a schedule where every line carries its source document and its transaction type, with proven and estimated amounts labeled separately. Opposing counsel can then trace any line to a bank record and test the estimated portion separately.",
       },
       {
         question: "How does the expert prepare for questions about the inclusion criteria?",
@@ -3051,7 +3051,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "Who handles chain of custody questions?",
         answer:
-          "The expert, for the records the expert received and logged, and counsel or the custodian for how the records were obtained. The engagement should have produced a log of what was received, when, from whom, and in what form, and the preparation session should confirm it is complete. A gap in the log is better disclosed than discovered.",
+          "The expert, for the records the expert received and logged, and counsel or the custodian for how the records were obtained. The engagement should have produced a log of what was received, when, from whom, and in what form, and the economist confirms it is complete before the deposition. A gap in the log is better disclosed than discovered.",
       },
     ],
     sources: refsToSources(["ACFE", "FRE_702", "DAUBERT"]),
@@ -3061,9 +3061,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "product-liability",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Deposition preparation in a product liability matter follows the injury or death pattern with added attention to the claimant's but-for path. For a child or student, opposing counsel will test the educational attainment assumption and the occupational data used to price it; for a homemaker or retiree, the household services hours and wage rates; for a worker, the same earnings, benefits, and care assumptions as any injury claim. The economist should be able to support the attainment assumption from the family and school record, tie the household services to time-use data and the claimant's documented role, and show the result under alternatives.",
+      "The economist's deposition in a product liability matter follows the injury or death pattern with added attention to the claimant's but-for path. For a child or student, opposing counsel will test the educational attainment assumption and the occupational data used to price it; for a homemaker or retiree, the household services hours and wage rates; for a worker, the same earnings, benefits, and care assumptions as any injury claim. The economist should be able to support the attainment assumption from the family and school record, tie the household services to time-use data and the claimant's documented role, and show the result under alternatives.",
     checklist: [
       "Review the educational attainment assumption and its support for a child or student claimant",
       "Verify the household services hours and wage rates for a homemaker or retiree claimant",
@@ -3077,7 +3077,7 @@ export const journeys: JourneyStage[] = [
       "What life expectancy did you apply, and what changes under the opposing side's figure?",
       "Which inputs came from other experts?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the report and the reliance materials are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and the sources behind attainment, hours, and rates",
       "School records, family history, or the household documentation relied on",
@@ -3096,7 +3096,7 @@ export const journeys: JourneyStage[] = [
           "By stating the attainment assumption and its basis in the family and school record, pricing it with earnings data by educational level, applying a worklife expectancy, and showing the result under alternative attainment levels. The sensitivity table lets the fact finder choose the path the evidence supports.",
       },
       {
-        question: "How does the economist defend an educational attainment assumption for a child?",
+        question: "How is an educational attainment assumption for a child supported?",
         answer:
           "With the family's educational history, the child's school records where they exist, and the attainment data for children of similar background, and by showing the result under lower and higher attainment levels. The assumption is presented as a stated choice with its evidence, not as a prediction. Opposing counsel's alternative is usually already in the sensitivity table.",
       },
@@ -3113,9 +3113,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "tax-and-transfer-pricing-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     intro:
-      "Preparing the economist for deposition and cross-examination in a tax or transfer pricing dispute centers on the choices the other side will say were made to reach a result: the delineation of the transactions, the tested party, the method, the comparables screens and the companies they admitted or rejected, the profit level indicator, the years of data, and the point in the range. In the Tax Court the expert's written report is received as direct testimony, so preparation concentrates on the report and on cross-examination at trial; in a refund suit or a commercial case the deposition tests the disclosed report line by line. The economist should be able to explain every choice from the record and show the result under the alternatives.",
+      "The economist's deposition and cross-examination in a tax or transfer pricing dispute center on the choices behind the result: the delineation of the transactions, the tested party, the method, the comparables screens and the companies they admitted or rejected, the profit level indicator, the years of data, and the point in the range. In the Tax Court the expert's written report is received as direct testimony, so the examination of the report takes place at trial; in a refund suit or a commercial case the deposition tests the disclosed report line by line. The economist should be able to explain every choice from the record and show the result under the alternatives.",
     checklist: [
       "Confirm the delineation of each transaction ties to the agreements, the invoices, and the ledger",
       "Review the functional analysis against the interview notes and the operating records",
@@ -3129,7 +3129,7 @@ export const journeys: JourneyStage[] = [
       "Why did you prefer this method over the comparable price or profit split methods?",
       "What is the result under the opposing expert's comparable set?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition or the trial date, after the report, the workpapers, and the opposing report are final.",
+    timeline: "Before the deposition or the trial date the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report, the workpapers, and the comparables database extracts with the screening log",
       "The intercompany agreements, the documentation, and the financial statements relied on",
@@ -3143,14 +3143,14 @@ export const journeys: JourneyStage[] = [
     ],
     faqs: [
       {
-        question: "What is the most common line of attack on a transfer pricing expert's analysis?",
+        question: "What is most often questioned in a transfer pricing expert's analysis?",
         answer:
           "The comparables. Opposing counsel asks why each company was included or excluded, whether the screens were set before or after the results were seen, and whether the range would hold if one company were removed. The expert's answer is a screening log that records each criterion and each decision, and a sensitivity table that shows the range under the disputed choices.",
       },
       {
         question: "How is preparation different when the report is the expert's direct testimony?",
         answer:
-          "Because the report is read as the direct testimony, it has to answer in writing the questions the other side will ask: why the method was selected, why each comparable was kept or rejected, and what the result is under the alternatives. Preparation then concentrates on cross-examination, testing each section of the report against the record and the opposing report before the expert takes the stand.",
+          "Because the report is read as the direct testimony, it has to answer in writing the questions the analysis raises: why the method was selected, why each comparable was kept or rejected, and what the result is under the alternatives. Before trial the expert reviews each section of the report against the record and the opposing report.",
       },
       {
         question: "Should the expert be ready to address the group's documentation?",
@@ -3165,9 +3165,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "intellectual-property-infringement",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-06",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     intro:
-      "Preparing the economist for deposition in an intellectual property case centers on the inputs the other side will say were chosen to reach a result: the royalty base and its apportionment, the licenses treated as comparable and the ones set aside, the conversion of lump sums into rates, the design-around or substitute the infringer could have adopted, the market and capacity behind a lost profits claim, and the start and end of the damages period. Because courts decide many of these disputes as questions of admissibility, the deposition also builds the record for a reliability challenge, so the economist should be able to tie every input to a document or to another expert's stated opinion.",
+      "The economist's deposition in an intellectual property case centers on the inputs behind the result: the royalty base and its apportionment, the licenses treated as comparable and the ones set aside, the conversion of lump sums into rates, the design-around or substitute the infringer could have adopted, the market and capacity behind a lost profits claim, and the start and end of the damages period. Because courts decide many of these disputes as questions of admissibility, the deposition also builds the record for a reliability challenge, so the economist should be able to tie every input to a document or to another expert's stated opinion.",
     checklist: [
       "Confirm each royalty input, apportionment step, and sales figure ties to a produced document or an expert's stated opinion",
       "Prepare the reasons each license was treated as comparable or set aside, and how each adjustment was made",
@@ -3181,7 +3181,7 @@ export const journeys: JourneyStage[] = [
       "What does the result look like if the opposing expert's design-around is accepted?",
       "Which of your inputs come from another expert, and what happens if that opinion is excluded?",
     ],
-    timeline: "One to two preparation sessions in the two weeks before the deposition, after the report, the workpapers, and the opposing report are final.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report, the workpapers, and the license comparability analysis",
       "The licenses, the sales and cost data, and the forecasts relied on",
@@ -3195,14 +3195,14 @@ export const journeys: JourneyStage[] = [
     ],
     faqs: [
       {
-        question: "What is the most common line of attack on an intellectual property damages expert?",
+        question: "What is most often questioned in an intellectual property damages analysis?",
         answer:
           "The royalty base and the licenses. Opposing counsel asks whether the base reaches value the patent did not create, whether each license is comparable in technology, rights, and circumstances, and how a lump sum was turned into a per-unit rate. The expert's answer is a comparability analysis for each license and a sensitivity table that shows the result under the disputed choices.",
       },
       {
         question: "How does the deposition bear on a later challenge to the testimony?",
         answer:
-          "Courts decide many damages disputes in these cases as questions of whether the opinion rests on sufficient facts or data and on reliable methods reliably applied. Answers that tie each input to the record make that showing, while an answer that the expert assumed a rate or did not read a license can become the basis of a motion to exclude, so preparation goes through each input with the documents behind it.",
+          "Courts decide many damages disputes in these cases as questions of whether the opinion rests on sufficient facts or data and on reliable methods reliably applied. Answers that tie each input to the record bear on that showing, which the court decides, while an answer that the expert assumed a rate or did not read a license can become the basis of a motion to exclude, so the economist reviews each input with the documents behind it before the deposition.",
       },
       {
         question: "Should the expert be ready to address the technical and survey experts' opinions?",
@@ -3217,12 +3217,12 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "trade-secret-and-unfair-competition",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
       "Expect the deposition to go account by account. Opposing counsel will choose the customers with the weakest link to the alleged conduct and ask the economist to explain why each one is in the claim. The next line of questions is usually the head start, where the economist must be clear about which part of the opinion comes from a technical witness and which from market evidence, and after that the overlap between lost profits, the defendant's gain, and any contract claim. Preparation should therefore center on the disputed-customer list, the retention rate, the avoided costs, and the schedule that shows each dollar counted once.",
     checklist: [
       "Review the file for each large or doubtful account, including evidence that points the other way",
-      "Rehearse the source of the head start: technical evidence, comparable development, or market timing",
+      "Confirm the source of the head start: technical evidence, comparable development, or market timing",
       "Confirm that the reconciliation between loss, gain, and contract damages balances",
       "Know the result with the ten most contested accounts removed",
       "Check that the retention rate uses the period before the events and excludes the disputed customers",
@@ -3233,7 +3233,7 @@ export const journeys: JourneyStage[] = [
       "Which costs did you treat as avoided, and how did you test them?",
       "What happens to your opinion if the secret is defined more narrowly?",
     ],
-    timeline: "Two sessions over the ten days before the deposition work well: one on the customer files and one on the head start, overlap, and alternative results.",
+    timeline: "Before the deposition the economist reviews the customer files, the head start, the overlap, and the alternative results against every record produced since the report; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with the customer schedule and the overlap reconciliation",
       "The underlying file for each disputed account",
@@ -3249,7 +3249,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How should the economist answer questions about customers with no direct evidence of diversion?",
         answer:
-          "By saying plainly what the record shows and how the account was treated. Some accounts may be included because their timing and pattern match others that are documented, and that inference should be stated as one. The economist should also give the result without them. A witness who separates documented, inferred, and doubtful accounts is more credible than one who defends the whole list as a block.",
+          "By saying plainly what the record shows and how the account was treated. Some accounts may be included because their timing and pattern match others that are documented, and that inference should be stated as one. The economist should also give the result without them. The report separates documented, inferred, and doubtful accounts.",
       },
       {
         question: "What will opposing counsel ask about the head-start period?",
@@ -3264,9 +3264,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "business-interruption",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
-      "A business interruption deposition usually tests three things: whether the projected sales were realistic, whether the restoration period was assumed or proved, and whether the expense treatment was checked against the ledger. The economist should be ready to say which dates came from counsel, which came from a construction or technology witness, and what the loss would be under others. Questions that ask for an interpretation of the policy should be met with the instruction the economist was given, not with an opinion on coverage. The most useful preparation is to walk from the financial statements to the claimed figure and back without opening the model.",
+      "A business interruption deposition usually tests three things: whether the projected sales were realistic, whether the restoration period was assumed or proved, and whether the expense treatment was checked against the ledger. The economist should be ready to say which dates came from counsel, which came from a construction or technology witness, and what the loss would be under others. The economist does not interpret the policy; the report states the terms counsel asked to be assumed. The report should let a reader trace the claimed figure back to the financial statements.",
     checklist: [
       "Trace each month of but-for sales to the history, the trend, and any order or booking relied on",
       "List every assumption that came from counsel or another expert, with its source",
@@ -3280,7 +3280,7 @@ export const journeys: JourneyStage[] = [
       "Which expenses did you treat as partly variable, and on what evidence?",
       "Was the claimed extra expense necessary under the governing terms, and what income did it preserve?",
     ],
-    timeline: "One session to rebuild the calculation from source records and a second for likely questions, both in the two weeks before testimony.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and checks the calculation against the source records; any change is made by supplemental report.",
     requiredDocuments: [
       "The report, the native model, and the source financial records",
       "Counsel's written instructions on the period and the policy terms",
@@ -3299,9 +3299,9 @@ export const journeys: JourneyStage[] = [
           "The economist should say that policy interpretation is outside the assignment, identify the terms counsel asked to be assumed, and explain how the calculation applies them. It is fair to describe what the numbers would be under a different reading. It is not the economist's place to say which reading is correct, and an answer that strays into coverage gives the other side a reason to challenge the rest.",
       },
       {
-        question: "How are attacks on the but-for sales projection answered?",
+        question: "How is the but-for sales projection tested?",
         answer:
-          "With the record from before the event. The economist shows the trend, the seasonal pattern, capacity, and orders already booked, and explains what outside data confirmed them. If the projection exceeds anything the business had achieved, the reasons should be documented and an alternative without that growth should be ready. The point is to show that the projection was tested rather than chosen for its size.",
+          "With the record from before the event. The economist shows the trend, the seasonal pattern, capacity, and orders already booked, and explains what outside data confirmed them. If the projection exceeds anything the business had achieved, the reasons should be documented and an alternative without that growth should be ready. The report shows the tests applied to the projection.",
       },
     ],
     sources: refsToSources(["FINGER_FURNITURE", "CATLIN_IMPERIAL_PALACE", "FRE_702"]),
@@ -3311,9 +3311,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wage-and-hour-class-action",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
-      "In a wage and hour deposition the questions tend to follow the data trail. How many records were excluded, who decided, what the edited punches show, how the sample was drawn, how many people did not respond, and what the margin of error means for the class total are all fair subjects. The economist should be able to explain the join between payroll and time records in plain words, defend each filter, and say what the model assumes about liability and what it measures. Opposing counsel will also pick a real employee and ask for that person's result, so several individual records should be worked through by hand beforehand.",
+      "In a wage and hour deposition the questions tend to follow the data trail. How many records were excluded, who decided, what the edited punches show, how the sample was drawn, how many people did not respond, and what the margin of error means for the class total are all fair subjects. The economist should be able to explain the join between payroll and time records in plain words, explain each filter, and say what the model assumes about liability and what it measures. Opposing counsel will also pick a real employee and ask for that person's result, so several individual records should be worked through by hand beforehand.",
     checklist: [
       "Work through ten employees by hand, including some with no apparent loss",
       "Prepare a log of every record excluded, with the reason and the effect on the total",
@@ -3327,7 +3327,7 @@ export const journeys: JourneyStage[] = [
       "How did you test for bias from the people who did not respond?",
       "How does the total change if the violation rate is cut in half?",
     ],
-    timeline: "Allow three weeks: one to rerun and document the data processing, and two for preparation sessions with counsel and the person who wrote the code.",
+    timeline: "The economist reruns and documents the data processing and reviews the file before the deposition, so counsel should send the deposition date as soon as it is set; any change is made by supplemental report.",
     requiredDocuments: [
       "The report, the code or processing log, and the data dictionaries",
       "The sample design, the questionnaire, and the response records, if a survey was used",
@@ -3341,9 +3341,9 @@ export const journeys: JourneyStage[] = [
     ],
     faqs: [
       {
-        question: "How should an economist defend a sample in a wage and hour deposition?",
+        question: "How is a sample examined in a wage and hour deposition?",
         answer:
-          "By starting with the design. The witness explains who was in the population, how names were drawn, why the size was chosen, how many took part, and what was done about those who did not. The margin of error follows, together with what it does not cover, such as faulty memory or a poorly worded question. Admitting those limits, and showing how they were checked, is stronger than claiming precision.",
+          "By starting with the design. The witness explains who was in the population, how names were drawn, why the size was chosen, how many took part, and what was done about those who did not. The margin of error follows, together with what it does not cover, such as faulty memory or a poorly worded question. The witness states those limits and how they were checked.",
       },
       {
         question: "What if some class members have no damages under the model?",
@@ -3358,7 +3358,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "post-acquisition-and-earn-out-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "Deposition questions in these cases tend to go to cause and to circularity. On an earn-out, the economist will be asked how the effect of a disputed decision was separated from a soft market, a lost customer, or a target that was always ambitious. On a warranty claim, the challenge is whether the valuation assumes what it sets out to prove, by treating the price as the value promised and the later disappointment as the value received. The witness should be able to walk from the ledger to the metric, name the single input that differs between the two valuations, and say which facts were known or knowable at closing.",
     checklist: [
@@ -3374,7 +3374,7 @@ export const journeys: JourneyStage[] = [
       "Why does your valuation use this multiple, and who in the deal used it?",
       "What did the buyer's diligence show about this issue, and did you take it into account?",
     ],
-    timeline: "Two sessions in the weeks before testimony: one to rebuild the earn-out or adjustment from the ledger, and one on the valuation inputs and the documents each came from.",
+    timeline: "Before testimony the economist checks the earn-out or adjustment against the ledger and each valuation input against the document it came from; any change is made by supplemental report.",
     requiredDocuments: [
       "The report with its native schedules and reconciliations",
       "The deal model, diligence reports, and board or committee papers relied on",
@@ -3395,7 +3395,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the deal model and the economist's valuation disagree?",
         answer:
-          "The difference should be explained before anyone asks. A buyer's model may contain planned savings, financing assumptions, or a strategic premium that does not belong in the value of the business as warranted. The economist lists each departure, its effect, and the reason for it, and shows the damages with the deal model's own inputs so the questioner cannot present that result as something hidden.",
+          "The difference should be explained before anyone asks. A buyer's model may contain planned savings, financing assumptions, or a strategic premium that does not belong in the value of the business as warranted. The economist lists each departure, its effect, and the reason for it, and shows the damages with the deal model's own inputs so that result is already in the report.",
       },
     ],
     sources: refsToSources(["MERRILL_ALLEGHENY", "INTERIM_SPHERION", "WINSHALL_VIACOM"]),
@@ -3405,7 +3405,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "shareholder-oppression",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "The deposition will look for a legal conclusion hidden in a valuation. An economist who says that the law does not permit a discount, that a date is unfair, or that the owners behaved oppressively has stepped outside the assignment; one who says what counsel instructed, and what the price would be otherwise, has not. The second line of questions concerns restated earnings. Every adjustment for salary, rent, or personal expense should trace to a record and a market benchmark, and adjustments that lower the value should appear beside those that raise it. Review the subsequent events too, because the questioner will ask what the economist knew about them and whether they were used.",
     checklist: [
@@ -3421,7 +3421,7 @@ export const journeys: JourneyStage[] = [
       "Is there already an allowance for illiquidity in your rate or your multiples?",
       "What would your opinion be if the court selected the other side's date?",
     ],
-    timeline: "Allow two or three weeks. Reworking the adjustments from source records takes most of that time, and a second session should cover later events and prior statements about the company's value.",
+    timeline: "Before the deposition the economist reworks the adjustments from source records, which is the longest step, and reviews later events and prior statements about the company's value; any change is made by supplemental report.",
     requiredDocuments: [
       "The report, valuation model, and a source index for each adjustment",
       "Compensation surveys and comparable transactions relied on",
@@ -3452,7 +3452,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "franchise-and-dealership-termination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "Expect the examination to follow the projection year by year. Early years invite questions about growth the unit had not shown before; later years invite questions about renewal, remodeling the brand would have required, and new competition. Costs come next, and the usual target is an expense left out of the avoided list, such as a scheduled equipment replacement. The economist should know the unit's worst recent year as well as its best, be able to explain any departure from history, and be ready to state what changes if the loss ends sooner. On replacement income, the witness should separate what the operator did from what the operator could have done, and leave the reasonableness of the choice to the court.",
     checklist: [
@@ -3468,7 +3468,7 @@ export const journeys: JourneyStage[] = [
       "How did you choose the comparable units, and which did you reject?",
       "What replacement income did you assume, and where did the figure come from?",
     ],
-    timeline: "Two preparation sessions within the last two weeks: one on the year-by-year projection, and one on costs, replacement income, and prior statements by the operator.",
+    timeline: "Before the deposition the economist reviews the year-by-year projection, the costs, the replacement income, and prior statements by the operator; any change is made by supplemental report.",
     requiredDocuments: [
       "The report, the projection model, and the unit's monthly statements",
       "Royalty reports, tax returns, and loan applications, reconciled to each other",
@@ -3499,9 +3499,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "construction-delay-and-disruption",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
-      "Causation is usually the center of these depositions. The economist will be shown a week of low productivity and asked how much of it came from the other party, how much from weather, and how much from a crew that was new to the work. An answer that everything beyond the baseline belongs to the claim is hard to defend. On home office overhead, the witness should be able to state the conditions the forum requires, say who supplied the evidence for each, and admit that the formula allocates cost rather than tracing it. Working through two or three daily reports from the baseline period, and as many from the disrupted one, is better preparation than rereading the summary tables.",
+      "Causation is usually the center of these depositions. The economist will be shown a week of low productivity and asked how much of it came from the other party, how much from weather, and how much from a crew that was new to the work. Hours beyond the baseline are assigned to the claim only where the record supports it. On home office overhead, the witness should be able to state the conditions the forum requires, say who supplied the evidence for each, and admit that the formula allocates cost rather than tracing it. The daily reports from the baseline period and from the disrupted one are the source records behind the summary tables.",
     checklist: [
       "Verify the measured mile period against daily reports for hidden interference",
       "Quantify hours lost to weather, rework, turnover, and late subcontractors of the contractor's own",
@@ -3515,7 +3515,7 @@ export const journeys: JourneyStage[] = [
       "Did the company win or bid other jobs while this one was suspended?",
       "How does your number change if the scheduling expert's days are reduced?",
     ],
-    timeline: "Two or more sessions over the three weeks before testimony, with the scheduling expert present for at least one, so both can work through the overlap between days and dollars.",
+    timeline: "Before testimony the economist confirms that the days priced in the report are the days in the scheduling expert's served report; any change is made by supplemental report.",
     requiredDocuments: [
       "The report, the productivity data set, and a key to the cost codes",
       "Daily reports and photographs for the baseline and the affected periods",
@@ -3547,14 +3547,14 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "personal-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Trial testimony in a personal injury matter has three jobs: to show the jury what the loss consists of, component by component; to explain present value in plain terms so the jury understands why a future loss is stated as a smaller number today; and to answer the opposing economist's report point by point. Demonstratives should follow the report's structure, from the earnings base to the post-injury path to the present value of each component, and every figure on a board should be traceable to a table in the report. Counsel should plan the direct examination so the assumptions the opposing side will attack are explained before cross rather than after.",
+      "Trial testimony in a personal injury matter has three jobs: to show the jury what the loss consists of, component by component; to explain present value in plain terms so the jury understands why a future loss is stated as a smaller number today; and to answer the opposing economist's report point by point. Demonstratives should follow the report's structure, from the earnings base to the post-injury path to the present value of each component, and every figure on a board should be traceable to a table in the report. Counsel should plan the direct examination so the contested assumptions are explained along with their sources.",
     checklist: [
       "Prepare demonstratives showing the but-for path, the post-injury path, and the gap between them by year",
       "Prepare a plain-language present value explanation with a simple example the jury can follow",
       "Prepare a side-by-side of the two economists' assumptions and the effect of each difference",
-      "Rehearse direct examination on the assumptions most likely to be attacked on cross",
+      "Review the sources for the assumptions most likely to be questioned on cross",
       "Confirm every number on a demonstrative ties to a table in the report",
     ],
     questionsToAsk: [
@@ -3563,7 +3563,7 @@ export const journeys: JourneyStage[] = [
       "How will you handle a cross-examination question about an assumption you could have set differently?",
       "Can you present the loss under the jury's choice of assumptions if the court permits it?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
     requiredDocuments: [
       "The final report and its tables",
       "Draft demonstratives and the sensitivity tables behind them",
@@ -3573,7 +3573,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Presenting a single total with no visible components, which leaves the jury nothing to reason with",
       "Explaining present value with jargon rather than a concrete example",
-      "Ignoring the opposing report until cross, so the differences are framed by the other side",
+      "Leaving the differences from the opposing report unexplained on direct",
     ],
     faqs: [
       {
@@ -3589,7 +3589,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist handle a cross-examination question about being paid by one side?",
         answer:
-          "By stating the fee arrangement plainly: hourly, not contingent on the outcome, and the same method regardless of who retained the economist. The report's stated sources and sensitivity tables are the evidence of that, because they let the opposing side check every number. The question loses force when the economist has already shown the result under the other side's assumptions.",
+          "By stating the fee arrangement plainly: hourly, not contingent on the outcome, and the same method regardless of who retained the economist. The report's stated sources and sensitivity tables are the evidence of that, because they let the opposing side check every number.",
       },
     ],
     sources: refsToSources(["JONES_LAUGHLIN_PFEIFER", "TREASURY_YIELD", "FRE_702"]),
@@ -3599,14 +3599,14 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wrongful-death",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Trial testimony in a wrongful death matter asks the economist to translate a household's loss into a number the jury can follow: what the decedent earned and would have earned, what the decedent would have spent personally, what the decedent did in the home, and what each of those streams is worth today. Demonstratives should show the components separately and, where the framework requires it, by survivor. The opposing economist will usually differ on consumption, worklife, and household services, and the direct examination should explain those choices before cross so the jury hears the reasoning first.",
+      "Trial testimony in a wrongful death matter asks the economist to translate a household's loss into a number the jury can follow: what the decedent earned and would have earned, what the decedent would have spent personally, what the decedent did in the home, and what each of those streams is worth today. Demonstratives should show the components separately and, where the framework requires it, by survivor. The opposing economist will usually differ on consumption, worklife, and household services, and the direct examination should explain those choices and their sources.",
     checklist: [
       "Prepare demonstratives for the earnings stream, the consumption deduction, household services, and support by survivor",
       "Prepare a plain-language explanation of consumption and why it is deducted",
       "Prepare a comparison of the two economists' consumption, worklife, and household services assumptions",
-      "Rehearse direct examination on how the survivors' account of household services was documented",
+      "Review how the survivors' account of household services was documented",
       "Confirm the present value explanation and the discount rate source",
     ],
     questionsToAsk: [
@@ -3615,7 +3615,7 @@ export const journeys: JourneyStage[] = [
       "Where do you and the opposing economist differ, and what does each difference move?",
       "How will you present the loss by survivor if the framework requires it?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
     requiredDocuments: [
       "The final report with the consumption, worklife, and household services tables",
       "Draft demonstratives",
@@ -3641,7 +3641,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What should the economist avoid saying about the decedent?",
         answer:
-          "Anything that reads as a judgment about the decedent's worth as a person. The testimony is about earnings, consumption, household work, and support, each measured from records and data, and the consumption deduction should be explained as what the decedent would have spent on personal needs rather than as a reduction of the decedent's value. A measured tone serves the number better than advocacy.",
+          "Anything that reads as a judgment about the decedent's worth as a person. The testimony is about earnings, consumption, household work, and support, each measured from records and data, and the consumption deduction should be explained as what the decedent would have spent on personal needs rather than as a reduction of the decedent's value. The economist does not advocate.",
       },
     ],
     sources: refsToSources(["BLS_CEX", "BLS_ATUS", "JONES_LAUGHLIN_PFEIFER"]),
@@ -3651,15 +3651,15 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "medical-malpractice",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Trial testimony in a medical malpractice matter requires the economist to present the two paths clearly: what the patient would have earned and needed with proper care, what the patient will earn and need now, and the difference between them as a present value. Demonstratives should show both paths on the same chart so the jury sees that the loss is incremental, and the direct examination should identify which medical opinions each path relies on. The opposing economist will usually differ on apportionment and life expectancy, and the sensitivity tables let the jury see what each position moves.",
+      "Trial testimony in a medical malpractice matter requires the economist to present the two paths clearly: what the patient would have earned and needed absent the alleged negligence, what the patient will earn and need now, and the difference between them as a present value. Demonstratives should show both paths on the same chart so the jury sees that the loss is incremental, and the direct examination should identify which medical opinions each path relies on. The opposing economist will usually differ on apportionment and life expectancy, and the sensitivity tables let the jury see what each position moves.",
     checklist: [
       "Prepare a demonstrative showing the but-for path and the injured path on one chart",
       "Prepare demonstratives for the incremental care and its present value by category",
       "Identify on the record which medical opinion supports each input",
       "Prepare a comparison of the two economists' apportionment and life expectancy assumptions",
-      "Rehearse the present value explanation",
+      "Prepare a plain-language present value explanation",
     ],
     questionsToAsk: [
       "How will you show the jury that the loss is the difference between two paths rather than the whole injured path?",
@@ -3667,7 +3667,7 @@ export const journeys: JourneyStage[] = [
       "What does the total look like under the opposing side's life expectancy?",
       "Which inputs did you take from the medical experts, and how will you say so on direct?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the medical testimony order is set and the demonstratives are drafted.",
+    timeline: "Preparation sessions are held before testimony, after the medical testimony order is set and the demonstratives are drafted.",
     requiredDocuments: [
       "The final report with the two-path tables",
       "The causation and treating opinions relied on",
@@ -3693,7 +3693,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the medical witnesses have not testified before the economist is called?",
         answer:
-          "The economist's inputs would then lack a foundation in the trial record, and the testimony would rest on reports rather than evidence. Counsel should sequence the medical witnesses first, or, if the schedule cannot be changed, have the economist state the assumptions taken from each report so the jury can connect them to the later testimony. The preparation session should cover both possibilities.",
+          "The economist's inputs would then lack a foundation in the trial record, and the testimony would rest on reports rather than evidence. Counsel should sequence the medical witnesses first, or, if the schedule cannot be changed, have the economist state the assumptions taken from each report so the jury can connect them to the later testimony. Counsel tells the economist which of those opinions are in evidence.",
       },
     ],
     sources: refsToSources(["CDC_LIFE_TABLES", "FRE_702", "KUMHO_TIRE"]),
@@ -3703,9 +3703,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "motor-vehicle-accident",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Trial testimony in a motor vehicle accident matter scales with the claim. For a bounded loss the economist may need only a short direct examination on the past wages and a modest future period. For a catastrophic crash the testimony covers every component and the present value of each, with demonstratives showing the earnings gap by year, the household services replacement cost, and the life care plan's present value by category. In either case the jury needs to see where the numbers came from, and the opposing economist's differences should be explained on direct rather than discovered on cross.",
+      "Trial testimony in a motor vehicle accident matter scales with the claim. For a bounded loss the economist may need only a short direct examination on the past wages and a modest future period. For a catastrophic crash the testimony covers every component and the present value of each, with demonstratives showing the earnings gap by year, the household services replacement cost, and the life care plan's present value by category. In either case the jury needs to see where the numbers came from, and the opposing economist's differences should be explained on direct.",
     checklist: [
       "Scale the demonstratives to the claim: a single timeline for a bounded loss, component boards for a catastrophic one",
       "Prepare the earnings gap by year and the present value explanation",
@@ -3719,7 +3719,7 @@ export const journeys: JourneyStage[] = [
       "Which of the opposing economist's differences matter most, and how will you address them on direct?",
       "How will you handle cross on an unusual earnings year?",
     ],
-    timeline: "One preparation session in the week before testimony for a bounded loss; one to two sessions for a catastrophic claim.",
+    timeline: "Preparation is held before testimony and is shorter for a bounded loss than for a catastrophic claim.",
     requiredDocuments: [
       "The final report and its tables",
       "Draft demonstratives",
@@ -3727,15 +3727,15 @@ export const journeys: JourneyStage[] = [
       "The opposing economist's report and deposition transcript",
     ],
     pitfalls: [
-      "Overbuilding demonstratives for a modest claim, which suggests the loss is being inflated",
-      "Presenting the return to work as irrelevant rather than explaining why the reduced earnings continue the loss",
+      "Overbuilding demonstratives for a modest claim",
+      "Leaving the return to work out of the presentation instead of showing the actual earnings and any remaining difference",
       "Leaving the growth and discount rates unpaired, so the jury hears only one and doubts the other",
     ],
     faqs: [
       {
         question: "How should the economist address a return to work on direct examination?",
         answer:
-          "Directly: the person is working, the work pays less or offers less than the prior path, and the loss is the difference over the remaining worklife. Showing the two paths on one chart makes the point without overstatement and takes the issue away from cross.",
+          "Directly: the economist states what the person now earns, compares it with the but-for path, and shows any difference over the period the record supports. Showing the two paths on one chart lets the jury see the actual post-injury earnings beside the but-for path.",
       },
       {
         question: "How much of the testimony should be spent on present value in a moderate injury case?",
@@ -3745,7 +3745,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist handle cross on an unusual earnings year?",
         answer:
-          "By explaining why the base was set as it was, whether the unusual year was included, averaged, or excluded, and what the result looks like under the alternative. If the report already shows the base under more than one treatment, the question confirms the economist considered it rather than exposing an oversight. The preparation session should identify every year opposing counsel could call unusual.",
+          "By explaining why the base was set as it was, whether the unusual year was included, averaged, or excluded, and what the result looks like under the alternative. If the report already shows the base under more than one treatment, the reader can see what the choice of years does to the total. The report identifies any year that departs from the pattern and states how it was treated.",
       },
     ],
     sources: refsToSources(["BLS_CPS", "TREASURY_YIELD", "JONES_LAUGHLIN_PFEIFER"]),
@@ -3755,7 +3755,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "traumatic-brain-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Trial testimony in a traumatic brain injury matter asks the economist to present a large claim built from other experts' inputs without appearing to vouch for those inputs. The direct examination should state plainly which findings the economist relied on for work capacity, supervision, and care, and then show the jury how each was priced: the earnings gap by year, the supervision and attendant care hours and rates, and the present value of the plan by category. Demonstratives that separate the components and show the sensitivity to the largest items give the jury a way to adjust the number if it accepts only part of the plan.",
     checklist: [
@@ -3763,7 +3763,7 @@ export const journeys: JourneyStage[] = [
       "State on direct which expert supplied each input and what the economist did with it",
       "Prepare a sensitivity board showing the total under the largest alternative assumptions",
       "Prepare a comparison of the two economists' growth, discount, and worklife assumptions",
-      "Rehearse the present value explanation using a care item the jury can picture",
+      "Prepare the present value explanation using a care item the jury can picture",
     ],
     questionsToAsk: [
       "How will you make clear that you priced the work capacity finding rather than formed it?",
@@ -3771,7 +3771,7 @@ export const journeys: JourneyStage[] = [
       "How will you explain the growth rate for care against the discount rate?",
       "Which of the opposing economist's differences move the total most?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, sequenced after the medical and plan testimony so the economist's inputs are already in evidence.",
+    timeline: "Preparation sessions are held before testimony, sequenced after the medical and plan testimony so the economist's inputs are already in evidence.",
     requiredDocuments: [
       "The final report with item-level present value tables",
       "The work-capacity, neuropsychological, and plan testimony or reports",
@@ -3790,14 +3790,14 @@ export const journeys: JourneyStage[] = [
           "By explaining the worklife tables relied on, the age and education inputs, and what the shorter figure assumes about the person's but-for path. The side-by-side board shows the effect of the difference so the jury can weigh which assumption fits the evidence.",
       },
       {
-        question: "How does the economist present a sensitivity board without weakening the report?",
+        question: "What is a sensitivity board for?",
         answer:
-          "By framing it as the jury's tool: the report's figure rests on the plan and the work-capacity opinion as given, and the board shows how the total changes if the jury accepts only part of them. Presented that way the board shows that the economist did the arithmetic for every reasonable outcome, which supports the method rather than undercutting the number. The economist's own conclusion stays the report's figure.",
+          "It shows how the total changes if the jury accepts only part of the plan or the work-capacity opinion. The report's figure rests on those inputs as given, and the board states the result under the alternatives.",
       },
       {
         question: "How should the economist handle questions about the plan's medical content on cross?",
         answer:
-          "By returning each such question to the plan's author and the treating witnesses, and answering only the valuation part: frequency, cost, growth rate, and present value. An economist who starts defending the medical content of the plan invites a motion to strike and loses credibility on the valuation. The preparation session should rehearse that boundary.",
+          "By returning each such question to the plan's author and the treating witnesses, and answering only the valuation part: frequency, cost, growth rate, and present value. The medical content of the plan is outside the economist's testimony. The preparation session should confirm which questions belong to which witness.",
       },
     ],
     sources: refsToSources(["SKOOG_CIECKA_KRUEGER_2011", "BLS_CPI_MEDICAL", "FRE_702"]),
@@ -3807,9 +3807,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "spinal-cord-injury",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Trial testimony in a spinal cord injury matter centers on the present value of lifetime care and the earnings loss, both of which the jury needs to see built up from parts. Demonstratives should show attendant care hours and rates by year, equipment replacement cycles, and the growth and discount pair applied to each category, so that the total is the visible result of arithmetic the jury has watched. The opposing economist typically differs on life expectancy, growth rates, and the discount rate; the direct examination should present those choices and their sources before cross, and the sensitivity board should show the total under the alternatives.",
+      "Trial testimony in a spinal cord injury matter centers on the present value of lifetime care and the earnings loss, both of which the jury needs to see built up from parts. Demonstratives should show attendant care hours and rates by year, equipment replacement cycles, and the growth and discount pair applied to each category, so that the total is the visible result of arithmetic the jury has watched. The opposing economist typically differs on life expectancy, growth rates, and the discount rate; the direct examination should present those choices and their sources, and the sensitivity board should show the total under the alternatives.",
     checklist: [
       "Prepare demonstratives showing attendant care, equipment, supplies, and modifications by category and year",
       "Prepare a board pairing the growth rate and discount rate for each category with its source",
@@ -3823,7 +3823,7 @@ export const journeys: JourneyStage[] = [
       "What does the total look like under the opposing economist's rates?",
       "How will you show the jury what happens to the number if a large plan item is removed?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, sequenced after the medical and plan testimony.",
+    timeline: "Preparation sessions are held before testimony, sequenced after the medical and plan testimony.",
     requiredDocuments: [
       "The final report with item-level present value tables",
       "The life care plan and the medical opinions on life expectancy",
@@ -3839,7 +3839,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist handle a cross-examination about the discount rate?",
         answer:
-          "By stating its source, explaining that it is paired with a growth rate for each category, and showing the total under the opposing rate. When the jury sees that the economist has already computed the alternative, the question loses its force.",
+          "By stating its source, explaining that it is paired with a growth rate for each category, and showing the total under the opposing rate.",
       },
       {
         question: "How does the economist present attendant care so the jury can follow it?",
@@ -3859,7 +3859,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "workers-compensation",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Testimony in a workers' compensation matter is more often before a hearing officer or in a third-party trial than before a jury on the compensation claim itself. For a benefit determination or settlement hearing the economist presents the wage base, the post-injury wage, and the present value of the benefit stream with its assumptions stated. For a third-party trial the testimony resembles any personal injury case, with the added need to present the benefits already paid separately so the court can apply the lien and offset rules. Demonstratives should keep the compensation measure and the civil measure on separate boards.",
     checklist: [
@@ -3875,7 +3875,7 @@ export const journeys: JourneyStage[] = [
       "How will you handle cross about benefits already paid?",
       "What does the loss look like under the opposing post-injury wage?",
     ],
-    timeline: "One preparation session in the week before a hearing; one to two sessions before a third-party trial.",
+    timeline: "Preparation is held before the hearing or the third-party trial.",
     requiredDocuments: [
       "The final report and its tables",
       "The benefit schedule and the carrier's payment history",
@@ -3911,23 +3911,23 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "employment-discrimination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Trial testimony in an employment discrimination matter asks the economist to show the jury two compensation paths year by year: what the employee would have earned and accrued, and what the employee actually earned and can reasonably expect to earn. Demonstratives should separate back pay, front pay, and benefits, show the mitigation earnings credited, and make the front pay period visible as a choice with a stated basis. The opposing economist typically differs on the but-for raises, the front pay period, and mitigation, and the direct examination should present those choices and the evidence behind them before cross.",
+      "Trial testimony in an employment discrimination matter asks the economist to show the jury two compensation paths year by year: what the employee would have earned and accrued, and what the employee actually earned and can reasonably expect to earn. Demonstratives should separate back pay, front pay, and benefits, show the mitigation earnings credited, and make the front pay period visible as a choice with a stated basis. The opposing economist typically differs on the but-for raises, the front pay period, and mitigation, and the direct examination should present those choices and the evidence behind them.",
     checklist: [
       "Prepare a year-by-year board of the but-for path and the actual path with the gap",
       "Prepare separate boards for back pay, front pay, and benefits",
       "Prepare the mitigation board showing replacement earnings credited and the job search record",
       "Prepare a comparison of the two economists' front pay periods and but-for assumptions",
-      "Rehearse the present value explanation for the front pay component",
+      "Prepare the present value explanation for the front pay component",
     ],
     questionsToAsk: [
       "How will you explain the front pay period as a reasoned choice rather than a guess?",
-      "How will you show mitigation in a way that does not concede the opposing side's position?",
+      "How will you show the replacement earnings received and the loss under the opposing side's mitigation assumption?",
       "What does the total look like under the opposing economist's front pay period?",
       "How will you explain the value of lost equity or bonus components?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, with the back pay figure updated to the trial date.",
+    timeline: "Preparation sessions are held before testimony, with the back pay figure updated to the trial date.",
     requiredDocuments: [
       "The final report updated to the trial date",
       "Draft demonstratives",
@@ -3963,15 +3963,15 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wrongful-termination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Trial testimony in a wrongful termination matter presents the compensation the employee lost, the benefit accruals that ended, the front pay period, and the replacement earnings, with each component on its own board. For a long-tenured employee the pension and retiree health losses need a plain-language explanation of what the employee was accruing and how the termination cut it off. The opposing economist typically argues for a shorter front pay period and higher replacement earnings; the direct examination should present the tenure and job market evidence behind the economist's period and show the total under the alternative.",
+      "Trial testimony in a wrongful termination matter presents the compensation the employee lost, the benefit accruals that ended, the front pay period, and the replacement earnings, with each component on its own board. For a long-tenured employee the pension and retiree health losses need a plain-language explanation of what the employee was accruing and how the termination cut it off. The two economists typically differ on the front pay period and replacement earnings; the direct examination should present the tenure and job market evidence behind the economist's period and show the total under the alternative.",
     checklist: [
       "Prepare boards for back pay, front pay, benefits, and pension losses",
       "Prepare a plain-language explanation of the pension and retiree health losses",
       "Prepare the mitigation board with the job search record and replacement earnings",
       "Prepare a comparison of the two economists' front pay periods and replacement earnings assumptions",
-      "Rehearse the present value explanation",
+      "Prepare a plain-language present value explanation",
     ],
     questionsToAsk: [
       "How will you explain a pension loss to a jury that has never seen a plan formula?",
@@ -3979,7 +3979,7 @@ export const journeys: JourneyStage[] = [
       "What does the total look like under the opposing economist's period?",
       "How will you handle cross on a replacement job that pays less?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, with the back pay figure updated to the trial date.",
+    timeline: "Preparation sessions are held before testimony, with the back pay figure updated to the trial date.",
     requiredDocuments: [
       "The final report updated to the trial date",
       "The pension and retiree health plan documents relied on",
@@ -4015,9 +4015,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "commercial-contract-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Trial testimony in a commercial contract dispute asks the economist to show the fact finder the but-for revenue, the incremental costs, the resulting lost margin, and the present value of the future portion, each traceable to the contract, the ledger, or the pre-dispute projections. Demonstratives should show revenue and margin by period, with replaced revenue credited, and a board should pair the discount rate with the risk it reflects. The opposing expert typically differs on but-for revenue, cost treatment, and the discount rate; the direct examination should explain each of those choices from the business's own records before cross.",
+      "Trial testimony in a commercial contract dispute asks the economist to show the fact finder the but-for revenue, the incremental costs, the resulting lost margin, and the present value of the future portion, each traceable to the contract, the ledger, or the pre-dispute projections. Demonstratives should show revenue and margin by period, with replaced revenue credited, and a board should pair the discount rate with the risk it reflects. The opposing expert typically differs on but-for revenue, cost treatment, and the discount rate; the direct examination should explain each of those choices from the business's own records.",
     checklist: [
       "Prepare boards for but-for revenue, incremental costs, and lost margin by period",
       "Prepare a board showing replaced revenue and its credit against the loss",
@@ -4031,7 +4031,7 @@ export const journeys: JourneyStage[] = [
       "What does the total look like under the opposing expert's cost treatment?",
       "How will you present the discount rate and the risk it reflects?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
     requiredDocuments: [
       "The final report with revenue, cost, and present value schedules",
       "The contract, pre-dispute projections, and ledger detail relied on",
@@ -4057,7 +4057,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the fact finder accepts liability but not the damages period claimed?",
         answer:
-          "The schedules show the loss by period, so a shorter period can be read directly from them without a new calculation. The economist should say so on direct, because it tells the fact finder that the figure is not all or nothing. The preparation session should confirm the by-period totals are on the boards.",
+          "The schedules show the loss by period, so a shorter period can be read directly from them without a new calculation. The schedules are organized so the fact finder can apply its own findings to each part.",
       },
     ],
     sources: refsToSources(["AICPA_SSVS1", "TREASURY_YIELD", "AAEFE_JLE"]),
@@ -4067,23 +4067,23 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "partnership-and-shareholder-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
       "Trial testimony in a partnership or shareholder dispute presents a valuation to a fact finder who may not have seen one before. The economist explains the standard of value and why it fits the claim, walks through the normalization adjustments from the company's records, presents the approaches applied and their reconciliation, and addresses any discounts. Demonstratives should show the normalized earnings, the rate applied, and the resulting value, plus a reconciliation of the two valuations that shows how much of the gap each disagreement explains. The rebuttal of the opposing valuation should be organized by input, not by conclusion.",
     checklist: [
       "Prepare a plain-language explanation of the standard of value and why it applies",
       "Prepare boards for the normalization adjustments, the rate applied, and the value under each approach",
       "Prepare a reconciliation board showing the gap between the two valuations by input",
-      "Rehearse the explanation of discounts applied or excluded under the standard",
+      "Review the basis for each discount applied or excluded under the standard",
       "Confirm every board figure ties to a report schedule",
     ],
     questionsToAsk: [
       "How will you explain fair value versus fair market value to a fact finder?",
-      "How will you present the normalization adjustments so each looks like a correction rather than an opinion?",
+      "How will you show the record and the market data behind each normalization adjustment?",
       "How much of the gap between the two valuations does the rate explain, and how will you show it?",
       "How will you address a discount the opposing valuation applied and yours excluded?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the reconciliation of the two valuations is complete.",
+    timeline: "Preparation sessions are held before testimony, after the reconciliation of the two valuations is complete.",
     requiredDocuments: [
       "The valuation report with its schedules and reconciliation",
       "The normalized financial statements and supporting records",
@@ -4104,7 +4104,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist explain normalization adjustments to a fact finder?",
         answer:
-          "As corrections that show what the business earns for an owner, with each one tied to a record: the owner's compensation restated to what an outside manager would be paid, personal expenses removed, related-party rents put at market, and one-time items taken out. Each adjustment appears on the board with its source and its effect on earnings. Presented that way the adjustments read as method rather than opinion.",
+          "As adjustments that show what the business earns for an owner, with each one tied to a record: the owner's compensation restated to what an outside manager would be paid, personal expenses removed, related-party rents put at market, and one-time items taken out. Each adjustment appears on the board with its source and its effect on earnings. Each adjustment is a judgment, and the board shows the record it rests on.",
       },
       {
         question: "How does the economist handle a cross question about the size of the discount for lack of marketability?",
@@ -4119,15 +4119,15 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "divorce-and-marital-dissolution",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Trial testimony in a divorce or marital dissolution matter is usually before a judge, and the economist's presentation should be organized so the court can adopt findings directly from it: the business value under the framework's date and goodwill treatment, the income available for support with each adjustment shown, the tracing of separate property step by step, and any lifestyle analysis by category. Demonstratives should let the court see each adjustment and its source, and the rebuttal of the opposing expert should be organized by input so the court can rule on each disagreement.",
+      "Trial testimony in a divorce or marital dissolution matter is usually before a judge, and the economist's presentation should be organized line by line so the court can rule on each item: the business value under the framework's date and goodwill treatment, the income available for support with each adjustment shown, the tracing of separate property step by step, and any lifestyle analysis by category. Demonstratives should let the court see each adjustment and its source, and the rebuttal of the opposing expert should be organized by input so the court can rule on each disagreement.",
     checklist: [
       "Prepare a board for the valuation with the date, standard, goodwill treatment, and approaches applied",
       "Prepare the income for support schedule with each adjustment and its ledger source",
       "Prepare the tracing schedule with each step tied to an account statement",
       "Prepare a reconciliation of the two experts' valuations and income figures by input",
-      "Rehearse the explanation of personal versus enterprise goodwill",
+      "Prepare a plain-language explanation of personal versus enterprise goodwill",
     ],
     questionsToAsk: [
       "How will you present the income for support so the court can adopt it with findings?",
@@ -4135,7 +4135,7 @@ export const journeys: JourneyStage[] = [
       "How much of the gap between the two valuations does each disagreement explain?",
       "How will you present a tracing with a gap in the statements?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the opposing report has been reconciled.",
+    timeline: "Preparation sessions are held before testimony, after the opposing report has been reconciled.",
     requiredDocuments: [
       "The valuation and income report with its schedules",
       "The ledger detail, personal expense analysis, and account statements relied on",
@@ -4171,9 +4171,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "fraud-and-embezzlement",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Trial testimony in a fraud or embezzlement matter presents the reconstruction as a chain from mechanism to record to amount. The economist explains how the scheme worked, shows representative transactions with their bank and third-party records, presents the loss schedule with proven and estimated portions labeled, and follows the traced funds forward. Demonstratives should let the fact finder see one transaction end to end before seeing the totals, and the consequential losses should be presented separately with the causal link explained. The rebuttal of the opposing expert should address inclusion criteria and the estimated portion, where the disagreement usually lies.",
+      "Trial testimony in a fraud or embezzlement matter presents the reconstruction as a chain from mechanism to record to amount. The economist explains the alleged mechanism, shows representative transactions with their bank and third-party records, presents the loss schedule with documented and estimated portions labeled, and follows the traced funds forward. Demonstratives should let the fact finder see one transaction end to end before seeing the totals, and the consequential losses should be presented separately with the causal link explained. The rebuttal of the opposing expert should address inclusion criteria and the estimated portion, where the disagreement usually lies.",
     checklist: [
       "Prepare a demonstrative that walks one representative transaction from the mechanism to the bank record",
       "Prepare the loss schedule with proven and estimated amounts labeled by period",
@@ -4187,7 +4187,7 @@ export const journeys: JourneyStage[] = [
       "How will you explain the tracing to a fact finder without a banking background?",
       "Where does the opposing expert differ, and what does each difference move?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the records are admitted or stipulated.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the records are admitted or stipulated.",
     requiredDocuments: [
       "The loss schedule with source documents for each line",
       "The bank and third-party records to be shown",
@@ -4203,17 +4203,17 @@ export const journeys: JourneyStage[] = [
       {
         question: "How does the economist handle the portion of the loss that rests on estimate?",
         answer:
-          "By labeling it, explaining the basis for the estimate, and showing the proven amount separately so the fact finder can award the proven portion with confidence and decide the estimated portion on its stated basis. Blending the two invites the argument that none of the total is proven.",
+          "By labeling it, explaining the basis for the estimate, and showing the documented amount separately so the fact finder can consider the documented portion and the estimated portion separately. Blending the two invites the argument that none of the total is documented.",
       },
       {
         question: "How does the expert explain tracing to a jury?",
         answer:
-          "By following one diverted payment from the entity's account through each account it passed through to the asset it bought, on a single board with the bank records beside it. Once the jury has seen one path end to end, the summary of all traced funds is credible. The expert states which traced amounts are documented at every step and which rest on an assumption where records were unavailable.",
+          "By following one diverted payment from the entity's account through each account it passed through to the asset it bought, on a single board with the bank records beside it. The summary of all traced funds then follows the same steps. The expert states which traced amounts are documented at every step and which rest on an assumption where records were unavailable.",
       },
       {
         question: "How does the expert address consequential losses on cross?",
         answer:
-          "By separating them from the direct loss and stating the causal basis for each: a penalty incurred because a payment was missed, a loan taken to cover a shortfall, a contract lost because funds were unavailable. Losses the entity would have incurred regardless are excluded and the report says why. The direct loss stands on the bank records whatever the fact finder decides about the consequential items.",
+          "By separating them from the direct loss and stating the causal basis for each: a penalty incurred because a payment was missed, a loan taken to cover a shortfall, a contract lost because funds were unavailable. Losses the entity would have incurred regardless are excluded and the report says why. The direct loss is computed from the bank records and is shown apart from the consequential items.",
       },
     ],
     sources: refsToSources(["ACFE", "FRE_702", "DAUBERT"]),
@@ -4223,9 +4223,9 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "product-liability",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     intro:
-      "Trial testimony in a product liability matter presents the loss for a claimant whose circumstances the jury must understand before the numbers make sense: a child whose earning capacity rests on an educational path, a homemaker whose loss is the work in the home, a retiree whose loss is support and services, or a worker with the full set of components. Demonstratives should begin with the claimant's but-for path and then show each component's build-up and present value. The opposing economist typically differs on the attainment assumption, the household services hours, or life expectancy, and the direct examination should present those choices with their evidence before cross.",
+      "Trial testimony in a product liability matter presents the loss for a claimant whose circumstances the jury must understand before the numbers make sense: a child whose earning capacity rests on an educational path, a homemaker whose loss is the work in the home, a retiree whose loss is support and services, or a worker with the full set of components. Demonstratives should begin with the claimant's but-for path and then show each component's build-up and present value. The opposing economist typically differs on the attainment assumption, the household services hours, or life expectancy, and the direct examination should present those choices with their evidence.",
     checklist: [
       "Prepare a board showing the claimant's but-for path and the evidence supporting it",
       "Prepare component boards for earning capacity, household services, benefits, and future care as claimed",
@@ -4234,12 +4234,12 @@ export const journeys: JourneyStage[] = [
       "Prepare a comparison of the two economists' assumptions",
     ],
     questionsToAsk: [
-      "How will you present a child's earning capacity without appearing to speculate?",
+      "How will you show the basis for a child's earning capacity?",
       "How will you make a homemaker's household services concrete for the jury?",
       "What does the total look like under the opposing economist's life expectancy?",
       "Which inputs came from other experts, and how will you say so?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, sequenced after the medical and, if any, plan testimony.",
+    timeline: "Preparation sessions are held before testimony, sequenced after the medical and, if any, plan testimony.",
     requiredDocuments: [
       "The final report and its tables",
       "The school, family, or household documentation relied on for the but-for path",
@@ -4275,7 +4275,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "tax-and-transfer-pricing-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     intro:
       "Trial testimony in a tax or transfer pricing dispute presents an economic analysis to a judge in the Tax Court, or to a judge or jury in a refund suit or a commercial case. The economist explains the transactions and the companies' roles first, then the method and why it is the most reliable, then the comparables and the range, and finally where the controlled result falls and what adjustment, if any, follows. Demonstratives should show the functional analysis, the screening of the comparables, and the range with the controlled result marked, and a reconciliation of the two experts' results should show how much of the gap each disputed choice explains.",
     checklist: [
@@ -4291,7 +4291,7 @@ export const journeys: JourneyStage[] = [
       "What does the result look like under the opposing comparable set?",
       "How will you explain the point in the range the result is measured to?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
     requiredDocuments: [
       "The final report with the range, the adjustment, and the sensitivity schedules",
       "The agreements, the documentation, and the financial statements relied on",
@@ -4312,7 +4312,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the court accepts neither expert's analysis in full?",
         answer:
-          "The report's sensitivity tables let the court adopt one expert's method with the other's comparables, or exclude a disputed company, and read the result directly. The economist should say on direct that the analysis is built in steps that can be accepted or rejected one at a time, because it tells the court the result is not all or nothing.",
+          "The report's sensitivity tables let the court adopt one expert's method with the other's comparables, or exclude a disputed company, and read the result directly. The schedules are organized so the court can apply its own findings to each part.",
       },
       {
         question: "How is a transfer pricing analysis presented to a jury in a commercial case?",
@@ -4327,7 +4327,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "intellectual-property-infringement",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-06",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     intro:
       "Trial testimony in an intellectual property case presents the damages to a jury or a judge, usually after the liability evidence. The economist explains the measure the statute provides first, then the evidence behind it: for a reasonable royalty, the hypothetical negotiation, the licenses, the profit the protected feature made possible, and the alternatives that bound the bargain; for lost profits, the market, the substitutes, and the owner's capacity; for the infringer's profits, the revenue, the deductions, and the apportionment. Demonstratives should show the royalty base and the rate as separate steps and the result under the other side's choices, so the fact finder can see where the experts differ.",
     checklist: [
@@ -4343,7 +4343,7 @@ export const journeys: JourneyStage[] = [
       "What does the result look like under the opposing expert's licenses?",
       "How will you explain the damages period and the dates that limit it?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
     requiredDocuments: [
       "The final report with the measures, the damages period, and the sensitivity schedules",
       "The licenses, the sales data, and the cost records relied on",
@@ -4364,7 +4364,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What if the fact finder accepts only some of the claims or products?",
         answer:
-          "The report's schedules let the fact finder apply the measure to the claims, products, and periods it accepts and read the result directly. The economist should say on direct that the analysis is built claim by claim and product by product, because it tells the fact finder the damages are not all or nothing.",
+          "The report's schedules let the fact finder apply the measure to the claims, products, and periods it accepts and read the result directly. The schedules are organized claim by claim and product by product so the fact finder can apply its own findings to each part.",
       },
       {
         question: "Does the economist testify about enhanced or exemplary damages?",
@@ -4379,14 +4379,14 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "trade-secret-and-unfair-competition",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
-      "At trial the economist has to turn a tangle of claims into one story about customers and time. A chart that follows a few representative accounts from the owner to the defendant explains the case better than a table of totals, provided the accounts chosen are fair examples. The head start can be shown as a line on the same timeline, marking the date by which an honest competitor would have caught up. The final step is a short reconciliation that lets the jury or judge see what each claim contributes and that nothing is counted twice. The economist speaks to the amount and assumes liability without arguing for it.",
+      "At trial the economist has to organize the claims by customer and by time. A chart that follows a few representative accounts from the owner to the defendant explains the case better than a table of totals, provided the accounts chosen are fair examples. The head start can be shown as a line on the same timeline, marking the date by which a competitor working without the information would have caught up. The final step is a short reconciliation that lets the jury or judge see what each claim contributes and that nothing is counted twice. The economist speaks to the amount and assumes liability without arguing for it.",
     checklist: [
       "Choose representative accounts with counsel and be ready to say how they were chosen",
       "Show the departure, the launch, the covenant term, and the end of the head start on one timeline",
       "Prepare a verdict-form version of the schedule, claim by claim, with overlaps already removed",
-      "Rehearse the explanation of incremental profit without accounting terms",
+      "Prepare an explanation of incremental profit without accounting terms",
       "Prepare a side-by-side of the two experts' treatment of the disputed accounts",
     ],
     questionsToAsk: [
@@ -4395,7 +4395,7 @@ export const journeys: JourneyStage[] = [
       "If the jury rejects the covenant claim, which figure should it look at?",
       "What do you and the opposing economist agree on?",
     ],
-    timeline: "The week before testimony is for demonstratives and cross-examination, after rulings on which claims and which secrets will reach the fact finder.",
+    timeline: "Demonstratives are prepared and the file is reviewed after rulings on which claims and which secrets will reach the fact finder.",
     requiredDocuments: [
       "The final schedules by claim, customer, and period",
       "The exhibits that document the representative accounts",
@@ -4426,7 +4426,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "business-interruption",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
       "The aim at trial, or before an arbitration or appraisal panel, is to show two lines and the space between them: what the business would have sold and what it did sell. Everything else is an adjustment to that picture. The economist marks the event and the end of the restoration period, takes out the expenses that stopped, adds the extra expense that kept the doors open, and shows separately the effect of any policy term the court has construed. If coverage is still for the jury, the presentation has to avoid suggesting an answer. Clear alternatives matter, because the fact finder may accept a different reopening date than either side proposed.",
     checklist: [
@@ -4442,7 +4442,7 @@ export const journeys: JourneyStage[] = [
       "How will you show sales that were delayed rather than lost?",
       "Can the fact finder change one assumption and still use your schedule?",
     ],
-    timeline: "One to two weeks of preparation after rulings on policy interpretation, since those rulings may settle which alternatives remain in the case.",
+    timeline: "Preparation follows the rulings on policy interpretation, since those rulings may settle which alternatives remain in the case.",
     requiredDocuments: [
       "The weekly loss schedule with each alternative end date",
       "The orders and rulings that define the period and the measure of loss",
@@ -4473,7 +4473,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "wage-and-hour-class-action",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-23",
+    dateModified: "2026-12-30",
     intro:
       "Presenting class damages means showing a jury or judge a calculation that is fair to one person and then showing that the same steps were repeated for everyone. A single employee's week works well as the opening example: hours recorded, hours missing, the regular rate, and the unpaid premium. The economist then moves to the class, explains the sample or the system data behind any estimate, and gives the margin of error in ordinary words. Phased trials and representative testimony are common, and the presentation has to match the plan the court approved. Interest, liquidated damages, and penalties are shown apart from wages, because they may be for the court alone.",
     checklist: [
@@ -4489,7 +4489,7 @@ export const journeys: JourneyStage[] = [
       "What number applies if the jury finds fewer missed breaks than you assumed?",
       "Which amounts will the court, not the jury, decide?",
     ],
-    timeline: "Two weeks before testimony, once the trial plan, the final class list, and the court's rulings on representative proof are known.",
+    timeline: "Preparation begins once the trial plan, the final class list, and the court's rulings on representative proof are known.",
     requiredDocuments: [
       "The trial plan and the orders on representative evidence and class membership",
       "Final data for the class or collective, with exclusions, opt-ins or opt-outs, and releases applied",
@@ -4520,7 +4520,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "post-acquisition-and-earn-out-dispute",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "A judge, jury, or arbitration panel hearing a post-acquisition case has to follow the price as it moves. The clearest exhibit is a bridge that starts at the price paid and shows each claimed change as its own step: the working-capital adjustment, the earn-out, and the warranty loss. If an accountant has already determined one step, the bridge shows it as fixed. If a ruling removes another, the rest should still stand. The economist's testimony explains how large each step is and why. Whether the seller broke a promise, or the buyer ran the business as the agreement required, remains for the evidence and the court.",
     checklist: [
@@ -4536,7 +4536,7 @@ export const journeys: JourneyStage[] = [
       "Which steps in the bridge depend on each other?",
       "If the fact finder accepts part of the adjustment, can the total be read from your exhibit?",
     ],
-    timeline: "Two weeks of preparation after the pretrial rulings, with time held to revise the bridge if an accounting determination or a legal ruling arrives late.",
+    timeline: "Preparation follows the pretrial rulings, with time held to revise the bridge if an accounting determination or a legal ruling arrives late.",
     requiredDocuments: [
       "The price bridge and the schedules behind each step",
       "Rulings on arbitrability, contractual limits, and the measure of damages",
@@ -4567,7 +4567,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "shareholder-oppression",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "A buyout case is often decided by a judge, who has to end with a price, a date, and terms of payment. The economist helps most by making the choices visible. A short sequence works: the company's value, the owner's percentage, each discount still in dispute, and any adjustment the court may order. The judge can then stop at the step the law supports. Technical disagreement over a capitalization rate should be put in proportion, by showing how much of the gap between the experts it explains. If interest, installments, or security for payment are at issue, the economist can compute what each proposal is worth without recommending one.",
     checklist: [
@@ -4583,7 +4583,7 @@ export const journeys: JourneyStage[] = [
       "How will your numbers change if the court accepts some adjustments and rejects others?",
       "What would a payment plan over several years be worth on the valuation date?",
     ],
-    timeline: "One to two weeks before the hearing, longer if the court asks the experts to confer and file a joint statement of agreed and disputed points.",
+    timeline: "Preparation is held before the hearing and takes longer if the court asks the experts to confer and file a joint statement of agreed and disputed points.",
     requiredDocuments: [
       "The reconciliation of the two valuations and its supporting schedules",
       "Orders on the standard, the date, and the admissibility of later events",
@@ -4614,7 +4614,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "franchise-and-dealership-termination",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "Jurors know what a franchise looks like from the outside. The task at trial is to show them the inside: what is left from a sale after goods, wages, rent, royalties, and the owner's pay. One typical month, taken from the unit's own books, does that better than a chart of system averages. The economist then sets out the years at issue as separate columns, so the fact finder can stop at the end of the term, at a renewal date, or on the day a replacement business caught up. If the claim is for the value of the business, the presentation turns to a single date and what a buyer would have paid, and the years that follow are left off the board.",
     checklist: [
@@ -4630,7 +4630,7 @@ export const journeys: JourneyStage[] = [
       "Can you show the replacement income without arguing that it was enough?",
       "Which measure are you presenting, and why is the other one not added to it?",
     ],
-    timeline: "One to two weeks before trial, after counsel has settled which measure goes to the jury and which end dates the evidence will support.",
+    timeline: "Preparation is held before trial, after counsel has settled which measure goes to the jury and which end dates the evidence will support.",
     requiredDocuments: [
       "The annual loss schedule with a subtotal for every end date in evidence",
       "The unit's monthly statements and royalty reports as admitted",
@@ -4661,7 +4661,7 @@ export const journeys: JourneyStage[] = [
     caseTypeSlug: "construction-delay-and-disruption",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     intro:
       "A construction case can bury a fact finder in schedules. The economist's testimony should reduce it to two questions: what did an extra day cost, and how many extra hours did the work take. A calendar with daily site cost marked on it answers the first. For the second, compare one task, such as hanging a floor of ductwork, before and during the interference. The larger claim can then be presented as many instances of the same comparison. Boards, arbitrators, and judges who hear these cases often will want the ledger behind the picture, so keep it close. Days that the scheduling evidence leaves in doubt should be easy to remove from the exhibit.",
     checklist: [
@@ -4677,7 +4677,7 @@ export const journeys: JourneyStage[] = [
       "Which costs did you exclude, and how will you show that you looked for them?",
       "How will you describe the overhead formula to someone who has never kept books?",
     ],
-    timeline: "Two to three weeks before the hearing, after the scheduling expert's opinions are final and the parties have resolved any change orders still open.",
+    timeline: "Preparation is held before the hearing, after the scheduling expert's opinions are final and the parties have resolved any change orders still open.",
     requiredDocuments: [
       "The cost schedule for each delay window and the labor comparison for each task",
       "Admitted daily reports, payroll, and quantity records for the example task",
@@ -4685,7 +4685,7 @@ export const journeys: JourneyStage[] = [
       "Stipulations on daily rates or overhead, if any were reached",
     ],
     pitfalls: [
-      "Opening with the overall overrun, which invites the question of how much was the contractor's fault",
+      "Opening with the overall overrun before separating the contractor's own delays and inefficiencies",
       "Teaching critical path theory through the cost witness",
       "Leaving the tribunal without a figure for the hours if it rejects the claimed baseline",
     ],

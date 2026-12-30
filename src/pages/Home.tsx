@@ -23,7 +23,7 @@ const HOMEPAGE_FAQS = homepageFaqs(ORG_NAME, ORG_SHORT);
 const HOW_WE_WORK = [
   { icon: Shield, title: "Objective Analysis", text: "Plaintiff and defense engagements accepted. The analysis follows the records and the published data." },
   { icon: FileCheck, title: "Transparent Assumptions", text: "Every report states its base figures, its growth or projection assumptions, its discount rate, the standard of value where a business is valued, and its data sources so the other side can recompute the figure." },
-  { icon: Scale, title: "Established Methods", text: "Present value, worklife expectancy, and valuation methods drawn from the forensic economics literature and applied the same way in every venue." },
+  { icon: Scale, title: "Established Methods", text: "Present value, worklife expectancy, and valuation methods drawn from the forensic economics literature, applied the same way for either side, and adjusted only where the venue's rule requires it." },
   { icon: MapPin, title: "Nationwide Practice", text: "Engagements in all 50 states, the District of Columbia, and U.S. territories, with state and metro wage, cost of living, and damages-rule context." },
 ];
 
@@ -81,7 +81,7 @@ function ReportContentsCard() {
         <Link to="/calculators" className="kw-link font-semibold">economic damages calculators</Link>.
       </p>
       <div className="border-t border-neutral-200 mt-5 pt-4 flex items-center justify-between text-xs">
-        <span className="text-neutral-600">Same schedules in every venue, plaintiff or defense.</span>
+        <span className="text-neutral-600">Same schedules for plaintiff or defense.</span>
         <Link to="/methods" className="kw-label text-amber-dark hover:underline">
           See the methods
         </Link>

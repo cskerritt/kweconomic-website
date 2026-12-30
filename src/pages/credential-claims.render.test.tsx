@@ -44,22 +44,22 @@ describe("membership credential x state pages make no firm-level membership clai
 
       it("renders the page (not the 404)", () => {
         expect(html).toContain('<section id="recognition"');
-        expect(html).toContain("Recognized nationally; no state licensure applies");
+        expect(html).toContain("considers assignments nationwide");
       });
 
       it("body copy never attributes the membership to the firm or to a person", () => {
         expect(html).not.toMatch(FIRM_LEVEL_CLAIM);
         expect(html).not.toMatch(/Skerritt|Sperling/);
         expect(html).not.toMatch(NAMED_PERSON_LINK);
-        expect(html).toContain("economists apply nationally recognized methods");
-        expect(html).toContain("Forensic economists for");
+        expect(html).toContain("Confirm the proposed scope, timing and attendance arrangements");
+        expect(html).toContain("Checking availability for a matter in");
       });
 
-      it("JSON-LD calls the credential a membership, not a certification, and keeps the service membership-neutral", () => {
-        expect(html).toMatch(/"credentialCategory":"Professional Membership"/);
+      it("JSON-LD calls the credential a membership, not a certification, without advertising a local service", () => {
+        expect(html).toMatch(/"@type":"DefinedTerm"/);
         expect(html).not.toContain("Professional Certification");
         expect(html).not.toMatch(/Holding (NAFE|AAEFE)/);
-        expect(html).toMatch(/"name":"Forensic Economists for (New Jersey|Texas) Damages Matters \((NAFE|AAEFE)\)"/);
+        expect(html).not.toContain('"@type":"Service"');
       });
     });
   }
@@ -68,14 +68,15 @@ describe("membership credential x state pages make no firm-level membership clai
 describe("membership credential hub pages make no firm-level membership claim", () => {
   expect(MEMBERSHIP_SLUGS.sort()).toEqual(["aaefe-member", "nafe-member"]);
   for (const slug of MEMBERSHIP_SLUGS) {
-    it(`/credentials/${slug} names no member and stamps the membership category`, () => {
+    it(`/credentials/${slug} names no member and defines a membership topic`, () => {
       const html = render(`/credentials/${slug}`, HUB_ROUTE, CredentialHub);
       expect(html).toContain('<section id="by-state"');
       expect(html).not.toMatch(FIRM_LEVEL_CLAIM);
       expect(html).not.toMatch(/Skerritt|Sperling/);
       expect(html).not.toMatch(NAMED_PERSON_LINK);
       expect(html).not.toContain("planners");
-      expect(html).toMatch(/"credentialCategory":"Professional Membership"/);
+      expect(html).toMatch(/"@type":"DefinedTerm"/);
+      expect(html).not.toMatch(/recognizedBy|EducationalOccupationalCredential|credentialCategory|memberOf|Issued by/i);
       expect(html).not.toContain("Professional Certification");
     });
   }
@@ -89,9 +90,10 @@ describe("non-membership credential pages keep their own category", () => {
     expect(html).not.toMatch(FIRM_LEVEL_CLAIM);
   });
 
-  it("/credentials/forensic-economist is a professional qualification", () => {
+  it("/credentials/forensic-economist explains a professional role", () => {
     const html = render("/credentials/forensic-economist", HUB_ROUTE, CredentialHub);
-    expect(html).toMatch(/"credentialCategory":"Professional Qualification"/);
+    expect(html).toMatch(/"@type":"Occupation"/);
+    expect(html).not.toMatch(/recognizedBy|EducationalOccupationalCredential|credentialCategory|Issued by/i);
     expect(html).not.toContain("Professional Certification");
     expect(html).not.toContain("planners");
   });

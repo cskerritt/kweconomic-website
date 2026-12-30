@@ -1,3 +1,4 @@
+import { compensationCourtsSentence, compensationForumLine } from "@/lib/compensation-forum";
 import { useParams, Link } from "react-router-dom";
 import { placeName, placeAttr } from "@/data/geo-prose.mjs";
 import { pillarServices, servicesForCaseType } from "@/data/services";
@@ -155,7 +156,7 @@ export default function ServiceCaseTypeState() {
             answer: [
               expertStandard,
               caseType.category === "workers-comp"
-                ? `${caseType.name} claims in ${place} proceed before the ${regulations.compensationForum}, and third-party actions arising from the same injury are heard in ${courtList}, with final appeals to the ${courts.supremeCourt}.`
+                ? compensationCourtsSentence({ claims: caseType.name, place, forum: regulations.compensationForum, courtList, supremeCourt: courts.supremeCourt })
                 : caseTypeStateCourts(
                     caseType,
                     { place, courtList, supremeCourt: courts.supremeCourt, stateSlug: state.slug, federalDistricts: districts.map((d) => d.name), circuit },
@@ -245,12 +246,12 @@ export default function ServiceCaseTypeState() {
               {courts.venueNote && <p className="text-sm text-neutral-600 mt-1">{courts.venueNote}</p>}
               {regulations && caseType.category === "workers-comp" && (
                 <p className="text-neutral-700 mt-2">
-                  <strong className="text-navy">Compensation forum:</strong> {regulations.compensationForum}. Third-party actions arising from the same injury proceed in the civil courts listed above, and the report separates what the compensation system pays from what the civil claim adds.
+                  <strong className="text-navy">Compensation forum:</strong> {compensationForumLine(regulations.compensationForum)}
                 </p>
               )}
               {regulations && isInjury && caseType.category !== "workers-comp" && (
                 <p className="text-neutral-700 mt-2">
-                  Outside the civil courts, wage-loss disputes in workers&#x27; compensation matters proceed before the <strong>{regulations.compensationForum}</strong>.
+                  Wage-loss disputes in workers&#x27; compensation matters proceed before the <strong>{regulations.compensationForum}</strong>.
                 </p>
               )}
             </div>

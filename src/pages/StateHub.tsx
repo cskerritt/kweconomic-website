@@ -146,7 +146,7 @@ export default function StateHub() {
                   Expert Services in {place}
                 </h2>
                 <p className="text-neutral-600">
-                  Our forensic economists prepare lost earnings, wrongful death, household services, employment, and business damages analyses and rebuttals for {state.name} litigation. Each projection is anchored to the plaintiff's own records and to {state.name} wage data, and written to the jurisdiction's expert evidence standards.
+                  Our forensic economists prepare lost earnings, wrongful death, household services, employment, and business damages analyses and rebuttals for {state.name} litigation. Each projection is anchored to the plaintiff's own records and to {state.name} wage data where published. The report states its records, methods, and sources; counsel confirms the disclosure and damages rules of the forum.
                 </p>
                 {/* The professional responsible for the work, linked to the
                     profile that carries the CV (C02). */}
@@ -198,7 +198,7 @@ export default function StateHub() {
                     Where {state.name} Damages Claims Are Litigated
                   </h2>
                   <p className="text-neutral-600">
-                    An economic damages report is written for the forum that will examine it and around the damages rules that forum applies. Our economists are familiar with {place}'s civil and compensation forums, its expert evidence standards, and the disclosure practice that governs how reports are exchanged.
+                    Counsel confirms the disclosure and damages rules of the forum that will examine the report.
                   </p>
                 </div>
 

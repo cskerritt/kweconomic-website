@@ -25,7 +25,7 @@ function pillarText(s: (typeof services)[number]): string[] {
     s.name, s.shortName, s.description, ...s.keywords,
     s.cost?.range ?? "", s.cost?.billingStructure ?? "", ...(s.cost?.drivers ?? []),
     ...(s.process ?? []).flatMap((p) => [p.step, p.description]),
-    ...(s.timeline ?? []).flatMap((t) => [t.phase, t.duration]),
+    ...(s.timeline ?? []).flatMap((t) => [t.phase, t.detail]),
     s.metaDescription ?? "",
     s.handoff?.text ?? "", s.handoff?.linkLabel ?? "",
     ...(s.faqs ?? []).flatMap((f) => [f.question, f.answer]),

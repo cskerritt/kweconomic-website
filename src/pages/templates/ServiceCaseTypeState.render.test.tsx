@@ -151,7 +151,7 @@ describe("ServiceCaseTypeState template", () => {
       // The commercial selection, two courts deep: no Court of Claims (claims against the State).
       expect(text).not.toContain("Court of Claims");
       expect(text).toContain("Federal tax forums test expert testimony under the federal rules of evidence, which the Tax Court applies by statute");
-      expect(text).toContain("A transfer pricing report meets each of these inquiries");
+      expect(text).toContain("A transfer pricing report addresses each of these inquiries");
       expect(faqs).toContain("What do the forums that hear a tax or transfer pricing dispute involving New York ask of");
       expect(faqs).toContain("(for a business based in New York, the Second Circuit)");
       expect(faqs).toContain("The report states each transaction, method choice, and comparable screen with its source");
@@ -166,7 +166,7 @@ describe("ServiceCaseTypeState template", () => {
     for (const serviceSlug of ["divorce-and-marital-financial-analysis", "transfer-pricing-expert-witness"]) {
       const { html } = render(serviceSlug, "divorce-and-marital-dissolution", "new-york");
       const text = `${visibleText(html)} ${faqLdStrings(html).join(" ")}`;
-      expect(text).toContain("A financial analysis for a divorce meets that inquiry");
+      expect(text).toContain("A financial analysis for a divorce addresses that inquiry");
       expect(text).toContain("The report lists each normalization adjustment, valuation input, and tracing step with its source");
       expect(text, serviceSlug).not.toMatch(/damages report|lost earnings, household services|past and future amounts/);
     }

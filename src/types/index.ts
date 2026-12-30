@@ -40,7 +40,8 @@ export interface ServiceProcessStep {
 
 export interface ServiceTimelinePhase {
   phase: string;
-  duration: string;
+  /** What happens in the phase. No duration: src/lib/turnaround.ts states the schedule once. */
+  detail: string;
 }
 
 export interface Service {

@@ -1,5 +1,6 @@
 import { useParams, Link } from "react-router-dom";
 import { credentials, getCredential } from "@/data/credentials";
+import { REFERENCES } from "@/data/references";
 import PaginateNav from "@/components/PaginateNav";
 import { activeTeam } from "@/data/team";
 import { states } from "@/data/states";
@@ -9,7 +10,7 @@ import SourcesBlock from "@/components/SourcesBlock";
 import AuthorByline from "@/components/AuthorByline";
 import NextSteps from "@/components/NextSteps";
 import SchemaOrg from "@/components/SchemaOrg";
-import { graphSchema, credentialSchema, faqPageSchema, breadcrumbSchema, ORG_URL } from "@/lib/schema";
+import { graphSchema, credentialSchema, faqPageSchema, breadcrumbSchema, ORG_ID, ORG_URL } from "@/lib/schema";
 import { usePageMeta } from "@/hooks/use-page-meta";
 import NotFound from "@/pages/NotFound";
 
@@ -29,6 +30,16 @@ export default function CredentialHub() {
       : null,
   );
   if (!cred) return <NotFound />;
+  const degree = cred.category === "Academic Degree";
+  const affiliation = cred.category === "Professional Membership";
+  const subject = degree
+    ? credentialSchema({ slug: cred.slug, name: "Graduate degree", abbreviation: cred.abbreviation, category: cred.category, scope: cred.scope })
+    : {
+        "@type": affiliation ? "DefinedTerm" : "Occupation",
+        "@id": `${url}#subject`,
+        name: cred.guideTitle,
+        description: cred.scope,
+      };
   const idx = credentials.findIndex((c) => c.slug === slug);
   const prev = idx > 0 ? { label: credentials[idx - 1].abbreviation, href: `/credentials/${credentials[idx - 1].slug}` } : undefined;
   const next = idx < credentials.length - 1 ? { label: credentials[idx + 1].abbreviation, href: `/credentials/${credentials[idx + 1].slug}` } : undefined;
@@ -47,26 +58,33 @@ export default function CredentialHub() {
         { name: "Credentials", url: "/credentials" },
         { name: cred.abbreviation, url: `/credentials/${cred.slug}` },
       ]} />
-      <h1 className="font-serif text-4xl text-navy mb-4">{cred.name} ({cred.abbreviation})</h1>
-      <AuthorByline slug={reviewer?.slug} datePublished={cred.datePublished} dateModified={cred.dateModified} />
+      <h1 className="font-serif text-4xl text-navy mb-4">{cred.guideTitle}</h1>
+      <AuthorByline slug={reviewer?.slug} datePublished={cred.datePublished} />
       <p className="text-lg text-neutral-700 mb-8">{cred.scope}</p>
 
-      {cred.issuer && (
-        <section id="issuer" className="mb-6">
-          <h2 className="font-serif text-2xl text-navy mb-2">Issued by</h2>
+      {cred.association && (
+        <section id="association" className="mb-6">
+          <h2 className="font-serif text-2xl text-navy mb-2">Confirm the affiliation with the association</h2>
           <p className="text-neutral-700">
-            {cred.issuerUrl ? (
-              <a href={cred.issuerUrl} target="_blank" rel="noopener" className="kw-link">
-                {cred.issuer}
+            {cred.associationUrl ? (
+              <a href={cred.associationUrl} target="_blank" rel="noopener" className="kw-link">
+                {cred.association}
               </a>
-            ) : cred.issuer}
+            ) : cred.association}
           </p>
+        </section>
+      )}
+
+      {cred.degreeVerification && (
+        <section id="degree-verification" className="mb-6">
+          <h2 className="font-serif text-2xl text-navy mb-2">Verify each award</h2>
+          <p className="text-neutral-700">{cred.degreeVerification}</p>
         </section>
       )}
 
       {cred.requirements.length > 0 && (
         <section id="requirements" className="mb-6">
-          <h2 className="font-serif text-2xl text-navy mb-2">Requirements</h2>
+          <h2 className="font-serif text-2xl text-navy mb-2">What counsel can check</h2>
           <ul className="list-disc ml-5 text-neutral-700">
             {cred.requirements.map((r) => <li key={r}>{r}</li>)}
           </ul>
@@ -75,14 +93,14 @@ export default function CredentialHub() {
 
       {cred.admissibilityHistory && (
         <section id="daubert" className="mb-6">
-          <h2 className="font-serif text-2xl text-navy mb-2">Admissibility</h2>
+          <h2 className="font-serif text-2xl text-navy mb-2">Reviewing the proposed opinion</h2>
           <p className="text-neutral-700">{cred.admissibilityHistory}</p>
         </section>
       )}
 
       {experts.length > 0 && (
         <section id="experts" className="mb-6">
-          <h2 className="font-serif text-2xl text-navy mb-2">Our economists with this credential</h2>
+          <h2 className="font-serif text-2xl text-navy mb-2">Expert background to review</h2>
           <ul className="grid grid-cols-1 md:grid-cols-2 gap-3">
             {experts.map((m) => (
               <li key={m.slug}>
@@ -95,12 +113,12 @@ export default function CredentialHub() {
       )}
 
       <section id="by-state" className="mb-6">
-        <h2 className="font-serif text-2xl text-navy mb-2">{cred.abbreviation} by state</h2>
+        <h2 className="font-serif text-2xl text-navy mb-2">Review questions by jurisdiction</h2>
         <ul className="grid grid-cols-2 md:grid-cols-4 gap-2 text-sm">
           {states.map((s) => (
             <li key={s.slug}>
               <Link to={`/credentials/${cred.slug}/${s.slug}`} className="kw-link">
-                {cred.abbreviation} in {s.name}
+                {s.name}
               </Link>
             </li>
           ))}
@@ -108,17 +126,32 @@ export default function CredentialHub() {
       </section>
 
       <FAQBlock faqs={cred.faqs} />
-      <SourcesBlock sources={cred.sources} />
+      <SourcesBlock
+        sources={cred.sources}
+        wrapLinks={degree}
+        typeLabelsByUrl={slug === "forensic-economist" || slug === "graduate-economics-degree"
+          ? { [REFERENCES.FRE_702.url]: "Rule" }
+          : undefined}
+      />
+      <p className="mt-8">
+        KW Economics considers assignments nationwide. <Link to="/contact" className="kw-link">Ask about availability</Link> for the proposed work and date.
+        For testimony, confirm with counsel whether the forum permits an in-person or remote appearance.
+      </p>
       <div className="mt-12">
         <NextSteps />
       </div>
       <PaginateNav prev={prev} next={next} backHref="/credentials" backLabel="All credentials" />
 
       <SchemaOrg data={graphSchema([
-        credentialSchema({
-          slug: cred.slug, name: cred.name, abbreviation: cred.abbreviation, category: cred.category,
-          issuer: cred.issuer, issuerUrl: cred.issuerUrl, scope: cred.scope,
-        }),
+        subject,
+        {
+          "@type": "WebPage",
+          "@id": `${url}#webpage`,
+          url,
+          name: cred.guideTitle,
+          about: { "@id": subject["@id"] },
+          publisher: { "@id": ORG_ID },
+        },
         faqPageSchema(cred.faqs, url),
         breadcrumbSchema([
           { name: "Home", url: `${ORG_URL}/` },

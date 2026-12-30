@@ -10,7 +10,7 @@ import { ORG_NAME } from "@/lib/brand";
 // The hero already leads with the definition; it doubles as the
 // CollectionPage description so the visible and structured-data summaries agree.
 const LEAD =
-  "Economic damages testimony does not rest on a state license. It rests on graduate training in economics and finance, on the published standards of the profession's associations, and on a record of reports and testimony that have held up under cross-examination. These pages set out each of those foundations, what it does and does not establish, and how courts weigh it.";
+  "To assess an economic damages expert, start with the question the expert will answer. Check relevant training and experience, verify the field and institution for each degree, and confirm any claimed association membership for the period at issue.";
 
 const RELATED_RESOURCES = [
   { href: "/case-types", label: "Case types for economic damages analysis" },
@@ -23,7 +23,7 @@ export default function CredentialsHubPage() {
   usePageMeta({
     title: `Credentials of a Forensic Economist | ${ORG_NAME}`,
     description:
-      "What qualifies a forensic economist to testify on damages: graduate training, the standards of the forensic economics associations, and a testimony record.",
+      "Review the role of a forensic economist, how to verify degrees and association memberships, and what to ask about the method behind a damages opinion.",
     canonical: url,
   });
   return (
@@ -43,25 +43,22 @@ export default function CredentialsHubPage() {
       </div>
       <div className="mb-8 rounded-lg border border-navy/15 bg-navy/[0.03] p-5">
         <p className="text-sm text-neutral-700 leading-relaxed">
-          <strong className="text-navy">New to retaining an economist?</strong> No state licenses
-          forensic economists, so there is no license number to look up. Ask three questions instead:
-          what graduate training the economist has, whether the report follows the disclosure and
-          ethics standards of the forensic economics associations, and how the economist has fared at
-          deposition and trial. Membership in an association is an affiliation, not a certification, and
-          a degree matters only as far as it covers the{" "}
-          <strong className="text-navy">methods the report actually uses</strong>. Not sure what to ask?{" "}
-          <Link to="/contact" className="font-medium kw-link">Ask us and we will walk you through it</Link>.
+          <strong className="text-navy">Planning to retain an economist?</strong> Choose one disputed figure.
+          Ask where it came from, why the method fits the question and what changes if that assumption is removed.
+          Check the governing forum and any licensing requirements for the work. For an initial discussion,
+          confirm the assignment, timing and availability.{" "}
+          <Link to="/contact" className="font-medium kw-link">Ask about a consultation</Link>.
         </p>
       </div>
 
       <section aria-labelledby="credentials-heading">
-        <h2 id="credentials-heading" className="font-serif text-2xl text-navy mb-4">The credentials</h2>
+        <h2 id="credentials-heading" className="font-serif text-2xl text-navy mb-4">The credentials and role to review</h2>
         <ul className="grid grid-cols-1 md:grid-cols-2 gap-4">
           {credentials.map((c) => (
             <li key={c.slug}>
               <Link to={`/credentials/${c.slug}`} className="kw-lift block rounded-xl border border-neutral-200 hover:border-neutral-300 hover:shadow-raised p-4">
-                <div className="font-semibold text-navy">{c.name}</div>
-                {c.abbreviation !== c.name && (
+                <div className="font-semibold text-navy">{c.guideTitle}</div>
+                {c.abbreviation !== c.guideTitle && (
                   <div className="text-sm text-neutral-600 mt-1">{c.abbreviation}</div>
                 )}
               </Link>
@@ -107,7 +104,7 @@ export default function CredentialsHubPage() {
             itemListElement: credentials.map((c, i) => ({
               "@type": "ListItem",
               position: i + 1,
-              name: c.name,
+              name: c.guideTitle,
               url: `${url}/${c.slug}`,
             })),
           },

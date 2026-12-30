@@ -190,7 +190,7 @@ export default function ServiceCaseType() {
 
       <ContactCTA context={service.shortName} />
 
-      {note && <FAQBlock faqs={note.faqs} title={`Frequently asked: ${service.shortName} in ${caseType.name.toLowerCase()} matters`} />}
+      {note && <FAQBlock faqs={note.faqs} title={`Frequently asked: ${service.shortName === "Personal Injury" ? "integrated damages reports" : service.shortName} in ${caseType.name.toLowerCase()} matters`} />}
       <RelatedContent items={service.related.slice(0, 3)} heading="Guides and methods" />
       <SourcesBlock sources={service.sources.slice(0, 5)} />
 

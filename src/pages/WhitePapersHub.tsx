@@ -59,7 +59,7 @@ export default function WhitePapersHub() {
   usePageMeta({
     title: `White Papers | Economic Damages Methodology | ${ORG_NAME}`,
     description:
-      `In-depth white papers on the methodology behind defensible economic damages reports and litigation business valuations, written for attorneys by ${ORG_NAME}.`,
+      `In-depth white papers on the methodology behind documented economic damages reports and litigation business valuations, written for attorneys by ${ORG_NAME}.`,
     canonical: url,
   });
 
@@ -75,7 +75,7 @@ export default function WhitePapersHub() {
             "@type": "CollectionPage",
             "@id": `${url}#webpage`,
             url,
-            name: "White papers on defensible expert methodology",
+            name: "White papers on expert methodology and documentation",
             description: LEAD,
             isPartOf: { "@id": WEBSITE_ID },
             publisher: { "@id": ORG_ID },
@@ -111,7 +111,7 @@ export default function WhitePapersHub() {
             Methodology &middot; Research
           </p>
           <h1 className="font-serif text-4xl lg:text-5xl font-bold leading-[1.05] mb-4 max-w-3xl">
-            White papers on defensible expert methodology
+            White papers on expert methodology and documentation
           </h1>
           <p className="text-lg text-neutral-300 max-w-2xl">{LEAD}</p>
         </div>

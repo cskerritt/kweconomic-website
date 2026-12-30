@@ -213,8 +213,8 @@ describe("CityPage H1 and meta", () => {
     expect(text).toContain(
       "Washington is located in the District of Columbia. As the seat of the federal government, Washington is home to the District's courts and to federal agencies",
     );
-    expect(text).toContain("grounded in the District of Columbia's expert evidence standards");
-    expect(text).toContain("prepared for the District of Columbia's civil and compensation forums");
+    expect(text).toContain("The report states its records, methods, and sources; counsel confirms the disclosure and damages rules of the forum.");
+    expect(text).toContain("Counsel confirms the District of Columbia's expert evidence standards");
     expect(text).toContain("Seat of the federal government");
     expect(text).not.toContain("District of Columbia, District of Columbia");
     expect(text).not.toContain("State capital of District of Columbia");

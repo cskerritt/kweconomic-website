@@ -95,8 +95,8 @@ describe("CredentialState cross-links", () => {
     expect(html).toContain('href="/services/business-valuation/new-jersey"');
   });
 
-  it("renders the national-recognition label (no state licensure applies)", () => {
-    expect(html).toContain("Recognized nationally; no state licensure applies");
+  it("asks counsel to verify forum and licensing requirements", () => {
+    expect(html).toContain("any applicable licensing rules");
   });
 });
 
