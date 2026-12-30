@@ -1,10 +1,12 @@
 import { describe, it, expect } from "vitest";
 import { ALSO_HEARS_DAMAGES_CLAIMS, getCourtsByState, selectTrialCourts, stateCourts } from "./state-courts";
 import { DIVORCE_COURTS, divorceCourtsPhrase } from "./family-courts.mjs";
-import { caseTypeCourtSelection, caseTypes } from "../caseTypes";
+import { caseTypeCourtSelection, caseTypeStateFramework, caseTypes } from "../caseTypes";
 import { getRegulationsByState } from "../regulations/state-regs";
 import { americanSamoaCities } from "../cities/american-samoa";
-import { getCityNarrative, getStateNarrative } from "../narratives";
+import { getCityNarrative, getStateNarrative, serviceStateVenueParagraph } from "../narratives";
+import { placeName } from "../geo-prose.mjs";
+import { getServiceBySlug } from "../services";
 import { states } from "../states";
 
 // Written out here, not read from the data, so a change to either side fails:
@@ -122,6 +124,54 @@ describe("American Samoa's one court", () => {
         expect(t).toContain("the High Court of American Samoa.");
         expect(t).not.toContain("sitting in");
       }
+    }
+  });
+});
+
+describe("state law summaries corrected on 2026-12-30", () => {
+  const regs = (slug: string) => {
+    const r = getRegulationsByState(slug)!;
+    return [r.damagesContext, r.generalContext];
+  };
+  it("note a separate limit on total recovery in malpractice claims, without a figure", () => {
+    for (const slug of ["colorado", "indiana", "louisiana", "nebraska", "new-mexico"]) {
+      for (const t of regs(slug)) {
+        expect(t, slug).toMatch(/separate statute limits total recovery in some medical malpractice claims,? and counsel confirms whether it applies/);
+        expect(t, slug).not.toMatch(/\$|\d/);
+      }
+    }
+  });
+  it("state the fault bars as the Florida and Wyoming statutes do", () => {
+    for (const t of regs("florida")) {
+      expect(t).toContain("found more than half at fault for the plaintiff's own harm");
+      expect(t).toContain("other than medical negligence");
+      expect(t).not.toContain("more at fault than");
+    }
+    for (const t of regs("wyoming")) {
+      expect(t).toContain("more than half of the total fault of all actors");
+      expect(t).not.toContain("combined fault of the defendants");
+    }
+  });
+  it("leave the income tax forum to counsel in the three territories with their own income tax", () => {
+    const tax = caseTypes.find((c) => c.slug === "tax-and-transfer-pricing-dispute")!;
+    const FORUM = /Tax Court|Court of Federal Claims|\bCircuit\b/;
+    for (const s of states) {
+      const place = placeName(s.name);
+      const territory = ["guam", "northern-mariana-islands", "us-virgin-islands"].includes(s.slug);
+      const texts = [
+        caseTypeStateFramework(tax, place, ""),
+        getStateNarrative(s).legalContextTax,
+        getCityNarrative(s, "Sample City", "sample-city").taxAnchor,
+        serviceStateVenueParagraph(getServiceBySlug("transfer-pricing-expert-witness")!, s)!,
+      ];
+      for (const t of texts) {
+        expect(t, s.slug).toMatch(/^[A-Z]/);
+        if (territory) {
+          expect(t, s.slug).not.toMatch(FORUM);
+          expect(t, s.slug).toMatch(/counsel confirms/);
+        }
+      }
+      if (!territory) expect(texts[2], s.slug).toMatch(FORUM);
     }
   });
 });

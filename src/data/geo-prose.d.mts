@@ -11,6 +11,8 @@ export function placeAttr(name: string): string;
 export function prosePlace(name: string): string;
 /** The places with no federal district court of their own (American Samoa). */
 export const NO_FEDERAL_DISTRICT_COURT: ReadonlySet<string>;
+/** Whether a territory (Guam, the Northern Mariana Islands, the U.S. Virgin Islands) has an income tax of its own whose forum counsel confirms. */
+export function hasTerritorialIncomeTax(name: string): boolean;
 /** "the federal district courts serving Texas", or for a place with none, "a federal district court elsewhere (...)". */
 export function federalDistrictCourts(name: string): string;
 /** Alabama's wrongful death sentence, in place of the pecuniary-loss copy. */

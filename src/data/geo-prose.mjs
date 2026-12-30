@@ -121,6 +121,13 @@ export const prosePlace = (name) => placeName(name);
  * the two in step). */
 export const NO_FEDERAL_DISTRICT_COURT = new Set(["American Samoa"]);
 
+/** Territories with an income tax of their own beside the federal one, where
+ * the forum for a business's income tax dispute, and the appellate court whose
+ * decisions govern it, are left for counsel to confirm rather than named.
+ * Accepts a raw state name or a placeName() result. */
+const TERRITORIAL_INCOME_TAX = new Set(["Guam", "Northern Mariana Islands", "U.S. Virgin Islands"]);
+export const hasTerritorialIncomeTax = (name) => TERRITORIAL_INCOME_TAX.has(name.replace(/^the /, ""));
+
 /** The federal district courts a claim arising in the place can reach, as a
  * noun phrase. Accepts a raw state name or a placeName() result. */
 export const federalDistrictCourts = (name) =>
@@ -272,7 +279,9 @@ export function buildStateNarrative(input) {
   // state's own forum for the civil claims and its tax appeal process, then
   // the appellate and federal sentences.
   const legalContextTax = [
-    "Federal transfer pricing disputes are heard in the United States Tax Court or, on a refund claim, in a federal district court or the Court of Federal Claims; the same statute and regulations apply wherever the business is based, but where it is based decides which federal court of appeals' decisions govern.",
+    hasTerritorialIncomeTax(stateName)
+      ? `${capFirst(place)} has an income tax of its own beside the federal one, and counsel confirms the forum for an income tax dispute over a related-party price and the appellate decisions that govern it; the arm's length analysis is built the same way for each forum.`
+      : "Federal transfer pricing disputes are heard in the United States Tax Court or, on a refund claim, in a federal district court or the Court of Federal Claims; the same statute and regulations apply wherever the business is based, but where it is based decides which federal court of appeals' decisions govern.",
     `${forumPhrase(stateName, forum)} is the primary trial-level forum for the commercial and shareholder claims that turn on an intercompany price, and a dispute over ${placePossessive(stateName)} own tax follows its administrative and appeal process.`,
     appeals,
     federal,
@@ -387,7 +396,9 @@ export function buildCityNarrative(input) {
   // for the transactions rather than the city, so the labor-market anchor
   // has nothing to say about its number; where a dispute for a business based
   // in the city is heard does. The civil venue sentence stays in the hero.
-  const taxAnchor = `A federal tax dispute for a business based in ${cityName} is heard in the United States Tax Court, which holds trials in cities across the country, or, on a refund claim, in a federal district court or the Court of Federal Claims; a dispute over ${placePossessive(stateName)} own tax follows its administrative and appeal process.`;
+  const taxAnchor = hasTerritorialIncomeTax(stateName)
+    ? `For a business based in ${cityName}, counsel confirms the forum for an income tax dispute, federal or territorial.`
+    : `A federal tax dispute for a business based in ${cityName} is heard in the United States Tax Court, which holds trials in cities across the country, or, on a refund claim, in a federal district court or the Court of Federal Claims; a dispute over ${placePossessive(stateName)} own tax follows its administrative and appeal process.`;
   // The intellectual property pillar's place sentence: its licenses and
   // market data are chosen for the technology rather than the city, so the
   // labor-market anchor has nothing to say about its number; where the

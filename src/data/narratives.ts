@@ -39,6 +39,7 @@ import {
   placePossessive,
   prosePlace,
   federalDistrictCourts,
+  hasTerritorialIncomeTax,
   type CityNarrativeOutput,
   type StateNarrativeOutput,
 } from "./geo-prose.mjs";
@@ -244,7 +245,11 @@ const SERVICE_PAGE_PROSE: Record<string, ServicePageProse> = {
       `test the prices charged between related companies against the arm's length standard, from the group's own intercompany agreements and financial records and from comparables selected for the transactions at issue, with ${cityA}-area market conditions entering only where a comparability adjustment calls for them`,
     sources: ["IRC_482", "TREAS_REG_1_482_1", "OECD_TP_GUIDELINES"],
     venue: ({ place, attr, forum }) =>
-      `Transfer pricing disputes that involve ${place} reach several forums: the United States Tax Court and, on a refund claim, ${federalDistrictCourts(place)} or the Court of Federal Claims for federal income tax; the ${attr} tax authority and its appeal process for a dispute over ${attr} tax; and ${forum} for the commercial and shareholder claims that turn on an intercompany price. The arm's length analysis is built the same way for each forum; the forum sets the rule of decision, which counsel confirms, and the report presents the result so it can be applied under it.`,
+      `Transfer pricing disputes that involve ${place} reach several forums: ${
+        hasTerritorialIncomeTax(place)
+          ? `for an income tax dispute, federal or territorial, the forum counsel confirms`
+          : `the United States Tax Court and, on a refund claim, ${federalDistrictCourts(place)} or the Court of Federal Claims for federal income tax; the ${attr} tax authority and its appeal process for a dispute over ${attr} tax`
+      }; and ${forum} for the commercial and shareholder claims that turn on an intercompany price. The arm's length analysis is built the same way for each forum; the forum sets the rule of decision, which counsel confirms, and the report presents the result so it can be applied under it.`,
   },
   // Intellectual property damages (2026-10-06): the federal district courts
   // first, the Federal Circuit and the place's regional circuit for the

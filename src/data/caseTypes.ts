@@ -3,7 +3,8 @@ import type { RelatedItem } from "@/components/RelatedContent";
 import { refsToSources } from "./references";
 import { expertInquiryOf } from "./regulations/state-regs";
 import type { CourtSelection } from "./courts/state-courts";
-import { ALABAMA_WRONGFUL_DEATH, LOCAL_TRADE_SECRET_LAW_UNSTATED, NO_FEDERAL_DISTRICT_COURT, placeAttr, placeName, placePossessive, prosePlace } from "./geo-prose.mjs";
+import { capFirst } from "../lib/service-prose.mjs";
+import { ALABAMA_WRONGFUL_DEATH, LOCAL_TRADE_SECRET_LAW_UNSTATED, NO_FEDERAL_DISTRICT_COURT, hasTerritorialIncomeTax, placeAttr, placeName, placePossessive, prosePlace } from "./geo-prose.mjs";
 import { states } from "./states";
 
 /**
@@ -129,6 +130,9 @@ export interface CaseTypeFraming {
   /** Framework paragraph for a place with no federal district court of its own
    * (NO_FEDERAL_DISTRICT_COURT), where the entry's paragraph names one. */
   stateFrameworkNoDistrict?: string;
+  /** Framework paragraph for a territory with an income tax of its own
+   * (geo-prose.mjs hasTerritorialIncomeTax); it names no forum. */
+  stateFrameworkTerritory?: string;
   /** Text the framework paragraph's `{circuitNote}` slot takes, with
    * `{place}` and `{circuit}` slots ("the Second Circuit"); empty where the
    * place sits in no federal circuit (caseTypeStateFramework). */
@@ -1229,6 +1233,8 @@ export const caseTypes: CaseType[] = [
         "A federal transfer pricing dispute applies the same statute and regulations wherever the business is based, but where it is based decides which appellate decisions govern: an appeal from the Tax Court ordinarily goes to the federal court of appeals for the circuit where a corporation has its principal place of business{circuitNote}, whose precedent the Tax Court follows, and a refund suit is filed in the federal district where the business is based or in the Court of Federal Claims. Whether {place} reallocates income between related companies under its own tax, requires royalties or interest paid to an affiliate to be added back, or combines affiliates in one return, and whether a commercial, shareholder, or matrimonial claim in {place} adopts an arm's length benchmark, are questions counsel confirms; the report presents the analysis so it can be applied under either party's position.",
       stateFrameworkNoDistrict:
         "A federal transfer pricing dispute applies the same statute and regulations wherever the business is based. {place} has no federal district court of its own and lies in no federal judicial circuit, so counsel confirms the forum for a refund suit and the court of appeals whose decisions govern. Whether {place} reallocates income between related companies under its own tax, requires royalties or interest paid to an affiliate to be added back, or combines affiliates in one return, and whether a commercial, shareholder, or matrimonial claim in {place} adopts an arm's length benchmark, are questions counsel confirms; the report presents the analysis so it can be applied under either party's position.",
+      stateFrameworkTerritory:
+        "{placeP} has an income tax of its own beside the federal one, so counsel confirms the forum for an income tax dispute over a related-party price and the appellate decisions that govern it. Whether {placeP} reallocates income between related companies, requires royalties or interest paid to an affiliate to be added back, or combines affiliates in one return, and whether a commercial, shareholder, or matrimonial claim there adopts an arm's length benchmark, are also questions counsel confirms; the report presents the analysis so it can be applied under either party's position.",
       circuitNote: " (for a business based in {place}, {circuit})",
       stateFrameworkQuestion: "Which rules govern a tax or transfer pricing dispute involving {place}?",
       sections: {
@@ -2644,8 +2650,12 @@ export function caseTypeStateFramework(c: CaseType, place: string, stateFramewor
   if (!c.framing) return stateFrameworkText;
   const circuitNote =
     circuit && c.framing.circuitNote ? fillSlots(c.framing.circuitNote, { place, circuit: `the ${circuit} Circuit` }) : "";
-  const text = NO_FEDERAL_DISTRICT_COURT.has(place) ? c.framing.stateFrameworkNoDistrict : undefined;
-  return fillSlots(text ?? c.framing.stateFramework, { place, circuitNote });
+  const text = NO_FEDERAL_DISTRICT_COURT.has(place)
+    ? c.framing.stateFrameworkNoDistrict
+    : hasTerritorialIncomeTax(place)
+      ? c.framing.stateFrameworkTerritory
+      : undefined;
+  return capFirst(fillSlots(text ?? c.framing.stateFramework, { place, circuitNote }));
 }
 
 /**
