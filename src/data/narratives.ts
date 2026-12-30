@@ -22,6 +22,7 @@
 import { ORG_NAME } from "@/lib/brand";
 import { getMetroLabor } from "./labor/metro-labor";
 import { getCourtsByState, selectTrialCourts } from "./courts/state-courts";
+import { divorceCourtsPhrase } from "./courts/family-courts.mjs";
 import { circuitOfState } from "./courts/federal-districts";
 import { getRegulationsByState } from "./regulations/state-regs";
 import { credentials } from "./credentials";
@@ -100,6 +101,7 @@ export function getCityNarrative(
   return buildCityNarrative({
     orgName: ORG_NAME,
     stateName: state.name,
+    stateSlug: state.slug,
     cityName,
     county,
     msaName: extras.msaName,
@@ -242,7 +244,7 @@ const SERVICE_PAGE_PROSE: Record<string, ServicePageProse> = {
       `test the prices charged between related companies against the arm's length standard, from the group's own intercompany agreements and financial records and from comparables selected for the transactions at issue, with ${cityA}-area market conditions entering only where a comparability adjustment calls for them`,
     sources: ["IRC_482", "TREAS_REG_1_482_1", "OECD_TP_GUIDELINES"],
     venue: ({ place, attr, forum }) =>
-      `Transfer pricing disputes that involve ${place} reach several forums: the United States Tax Court and, on a refund claim, ${federalDistrictCourts(place)} or the Court of Federal Claims for federal income tax; the ${attr} tax authority and its appeal process for a dispute over ${attr} tax; and ${forum} for the commercial, shareholder, and matrimonial claims that turn on an intercompany price. The arm's length analysis is built the same way for each forum; the forum sets the rule of decision, which counsel confirms, and the report presents the result so it can be applied under it.`,
+      `Transfer pricing disputes that involve ${place} reach several forums: the United States Tax Court and, on a refund claim, ${federalDistrictCourts(place)} or the Court of Federal Claims for federal income tax; the ${attr} tax authority and its appeal process for a dispute over ${attr} tax; and ${forum} for the commercial and shareholder claims that turn on an intercompany price. The arm's length analysis is built the same way for each forum; the forum sets the rule of decision, which counsel confirms, and the report presents the result so it can be applied under it.`,
   },
   // Intellectual property damages (2026-10-06): the federal district courts
   // first, the Federal Circuit and the place's regional circuit for the
@@ -274,8 +276,8 @@ const SERVICE_PAGE_PROSE: Record<string, ServicePageProse> = {
     measures: (cityA) =>
       `determine income available for support from the spouse's own records, value a marital business from its own statements and the ${cityA}-area market it serves, and trace separate and marital funds through accounts and assets`,
     sources: ["AICPA_SSVS1", "NACVA_STANDARDS", "BLS_OES"],
-    venue: ({ place, attr }) =>
-      `Matrimonial matters in ${place} are heard in the family or domestic relations part of the trial courts, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Whether the jurisdiction divides property equitably or as community property, which valuation date applies, and how the goodwill of a professional practice is treated are questions of ${attr} law as counsel confirms it; the report presents each finding so it can be applied under either party's position.`,
+    venue: ({ place, attr, stateSlug }) =>
+      `Matrimonial matters in ${place} are heard in ${divorceCourtsPhrase(stateSlug)}, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Whether the jurisdiction divides property equitably or as community property, which valuation date applies, and how the goodwill of a professional practice is treated are questions of ${attr} law as counsel confirms it; the report presents each finding so it can be applied under either party's position.`,
   },
   "expert-rebuttal-and-report-review": {
     measures: (cityA) =>

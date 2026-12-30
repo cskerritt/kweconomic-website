@@ -288,14 +288,14 @@ describe("divorce financial analysis pages", () => {
     // forum, no federal forum) and the "one spouse, both, or the court" sides
     // sentence in place of "Plaintiff and defense."
     expect(stateLegal).toBe(
-      "Matrimonial matters in New Jersey are heard in the family or domestic relations part of the trial courts, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Final appeals in the New Jersey court system run to the Supreme Court of New Jersey.",
+      "Matrimonial matters in New Jersey are heard in the Superior Court, Chancery Division, Family Part, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Final appeals in the New Jersey court system run to the Supreme Court of New Jersey.",
     );
     // Hackensack carries employer data, so its anchor takes the employers form.
     expect(cityPlace).toMatch(/^Employers such as .* shape the Hackensack labor market, /);
     expect(cityPlace).toMatch(/ The report can be prepared for one spouse, for both, or for the court\.$/);
     expect(cityPlace).not.toContain("Plaintiff and defense");
     expect(cityHero).toBe(
-      "KW Economics provides divorce financial analysis for cases venued in Hackensack, New Jersey. For a matrimonial matter in Hackensack, the income analysis measures what a spouse actually receives in pay, business cash flow, and perquisites paid through a business, a marital business is valued from its own records and the Hackensack-area market it serves, and separate and marital funds are traced through accounts and assets to their source. What a spouse could earn in other work is a question for a vocational specialist rather than for the income analysis. Matrimonial matters in Hackensack are typically heard in the family or domestic relations part of the trial courts sitting in Bergen County. Deposition and trial testimony are available for Hackensack matters, in person or by remote appearance where the forum allows.",
+      "KW Economics provides divorce financial analysis for cases venued in Hackensack, New Jersey. For a matrimonial matter in Hackensack, the income analysis measures what a spouse actually receives in pay, business cash flow, and perquisites paid through a business, a marital business is valued from its own records and the Hackensack-area market it serves, and separate and marital funds are traced through accounts and assets to their source. What a spouse could earn in other work is a question for a vocational specialist rather than for the income analysis. Matrimonial matters in Hackensack are typically heard in the Superior Court, Chancery Division, Family Part sitting in Bergen County. Deposition and trial testimony are available for Hackensack matters, in person or by remote appearance where the forum allows.",
     );
     // The matrimonial venue replaces the civil one on this pillar only; the
     // civil sentence stays on the city narrative for the other pillars.
@@ -324,7 +324,7 @@ describe("divorce financial analysis pages", () => {
   it("names the matrimonial forum through the court's own name where that name carries the county (Washington)", () => {
     const { cityHero } = renderedProse("divorce-and-marital-financial-analysis", "district-of-columbia", districtOfColumbiaCities, "washington");
     expect(cityHero).toContain(
-      "Matrimonial matters in Washington are typically heard in the family or domestic relations part of the Superior Court of the District of Columbia.",
+      "Matrimonial matters in Washington are typically heard in the Family Court of the Superior Court of the District of Columbia.",
     );
     expect(cityHero).not.toMatch(/sitting in District of Columbia/);
   });
@@ -346,7 +346,7 @@ describe("transfer pricing pages", () => {
     // The federal tax forums lead the legal context; the state's trial court
     // hears the civil claims, and the compensation forum never appears.
     expect(stateLegal).toBe(
-      "Federal transfer pricing disputes are heard in the United States Tax Court or, on a refund claim, in a federal district court or the Court of Federal Claims; the same statute and regulations apply wherever the business is based, but where it is based decides which federal court of appeals' decisions govern. Texas's District Court is the primary trial-level forum for the commercial, shareholder, and matrimonial claims that turn on an intercompany price, and a dispute over Texas's own tax follows its administrative and appeal process. Final appeals in the Texas court system run to the Supreme Court of Texas. Texas is served by 4 federal district courts, where the same analyses are offered under the federal expert-disclosure framework.",
+      "Federal transfer pricing disputes are heard in the United States Tax Court or, on a refund claim, in a federal district court or the Court of Federal Claims; the same statute and regulations apply wherever the business is based, but where it is based decides which federal court of appeals' decisions govern. Texas's District Court is the primary trial-level forum for the commercial and shareholder claims that turn on an intercompany price, and a dispute over Texas's own tax follows its administrative and appeal process. Final appeals in the Texas court system run to the Supreme Court of Texas. Texas is served by 4 federal district courts, where the same analyses are offered under the federal expert-disclosure framework.",
     );
     for (const text of [stateHero, stateLegal]) expect(text).not.toMatch(/same federal rules|same federal arm's length rules/);
     // The city place paragraph says where a tax dispute for a business based
@@ -380,7 +380,7 @@ describe("transfer pricing pages", () => {
 
   it("read the District with its article in the legal context and the hero (Washington)", () => {
     const { stateHero, stateLegal } = renderedProse("transfer-pricing-expert-witness", "district-of-columbia", districtOfColumbiaCities, "washington");
-    expect(stateLegal).toContain("The Superior Court of the District of Columbia is the primary trial-level forum for the commercial, shareholder, and matrimonial claims");
+    expect(stateLegal).toContain("The Superior Court of the District of Columbia is the primary trial-level forum for the commercial and shareholder claims");
     expect(stateLegal).toContain("a dispute over the District of Columbia's own tax follows its administrative and appeal process");
     expect(stateHero).toContain("in the District of Columbia, the analysis also meets the jurisdiction's own tax on related-party income");
     for (const text of [stateHero, stateLegal]) expect(text).not.toMatch(/\b(a|an|the) (a|an|the)\b|in District of Columbia/i);
@@ -585,7 +585,7 @@ describe("the state legal context by pillar category", () => {
       expect(serviceStateLegalContext(shortName, al), shortName).toBe(al.legalContext);
     }
     expect(al.legalContext).toContain("primary trial-level forum for the personal injury, wrongful death, employment, and commercial damages claims");
-    expect(al.legalContext).toContain("Workers' compensation claims, where the dispute is over wage-loss benefits rather than tort damages, are handled by the Alabama Circuit Court.");
+    expect(al.legalContext).toContain("Workers' compensation claims, where the dispute is over wage-loss benefits rather than tort damages, are heard by the Alabama Circuit Court.");
   });
 
   it("gives the commercial pillars the claims they support and no compensation forum", () => {
@@ -606,7 +606,7 @@ describe("the state legal context by pillar category", () => {
     const text = serviceStateLegalContext("Divorce Financial Analysis", al);
     expect(text).toBe(al.legalContextFamily);
     expect(text).toBe(
-      "Matrimonial matters in Alabama are heard in the family or domestic relations part of the trial courts, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Final appeals in the Alabama court system run to the Supreme Court of Alabama.",
+      "Matrimonial matters in Alabama are heard in the Circuit Court, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided. Final appeals in the Alabama court system run to the Supreme Court of Alabama.",
     );
     expect(text).not.toMatch(SHARED_DAMAGES_LEAK);
     expect(text).not.toMatch(/federal/);

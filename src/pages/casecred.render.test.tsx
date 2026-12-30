@@ -337,16 +337,20 @@ describe("CaseTypeState category gates", () => {
     expect(texas).toContain("proceed in the United States District Courts for the Northern District of Texas, Southern District of Texas, Eastern District of Texas, and Western District of Texas.");
   });
 
-  it("a divorce page lists the family court and a wrongful death page does not", () => {
+  it("a divorce page lists only the courts that hear divorce and a wrongful death page lists the civil courts", () => {
     const divorce = section(render("/case-types/divorce-and-marital-dissolution/new-york", STATE_ROUTE, CaseTypeState).html, "jurisdictional-notes");
-    expect(divorce).toContain("<strong>Family Court</strong>");
+    // New York's Family Court cannot grant a divorce; its Supreme Court alone does.
+    expect(divorce).toContain("<strong>Supreme Court</strong> - General jurisdiction trial court; the only court in New York that hears divorce cases");
+    expect(divorce).not.toContain("<strong>Family Court</strong>");
+    expect(divorce).not.toContain("<strong>County Court</strong>");
     const death = section(render("/case-types/wrongful-death/new-york", STATE_ROUTE, CaseTypeState).html, "jurisdictional-notes");
-    expect(death).toContain("<strong>Supreme Court</strong> - General jurisdiction trial court for major civil cases and felonies");
+    expect(death).toContain("<strong>Supreme Court</strong> - General jurisdiction trial court; major civil cases, including divorce, separation and annulment");
     expect(death).not.toContain("<strong>Family Court</strong>");
     expect(death).not.toContain("Surrogate");
     expect(death).not.toContain("confusingly");
     const njDivorce = section(render("/case-types/divorce-and-marital-dissolution/new-jersey", STATE_ROUTE, CaseTypeState).html, "jurisdictional-notes");
-    expect(njDivorce).toContain("Superior Court, Family Division");
+    expect(njDivorce).toContain("<strong>Superior Court, Chancery Division, Family Part</strong>");
+    expect(njDivorce).not.toContain("Law Division");
   });
 
   it("the District keeps its article in place slots and drops it in attributive slots", () => {
@@ -765,16 +769,12 @@ describe("state-courts.ts rendered court data", () => {
   it("selectTrialCourts is case-type-aware and never returns an empty list", () => {
     const ny = getCourtsByState("new-york")!;
     expect(selectTrialCourts(njCourts, "general").map((c) => c.name)).toEqual(["Superior Court, Law Division"]);
-    expect(selectTrialCourts(njCourts, "family").map((c) => c.name)).toEqual([
-      "Superior Court, Chancery Division",
-      "Superior Court, Family Division",
-      "Superior Court, Law Division",
-    ]);
+    expect(selectTrialCourts(njCourts, "family").map((c) => c.name)).toEqual(["Superior Court, Chancery Division, Family Part"]);
     expect(selectTrialCourts(njCourts, "commercial").map((c) => c.name)[0]).toBe("Superior Court, Chancery Division");
-    expect(selectTrialCourts(ny, "general").map((c) => c.name)).toEqual(["Supreme Court", "County Court", "Court of Claims"]);
+    expect(selectTrialCourts(ny, "general").map((c) => c.name)).toEqual(["Supreme Court", "Court of Claims"]);
     expect(selectTrialCourts(getCourtsByState("texas")!, "general").map((c) => c.name)).toEqual(["District Court", "County Court at Law"]);
     expect(selectTrialCourts(getCourtsByState("georgia")!, "general").map((c) => c.name)).toEqual(["Superior Court", "State Court"]);
-    expect(selectTrialCourts(ny, "family").map((c) => c.name)[0]).toBe("Family Court");
+    expect(selectTrialCourts(ny, "family").map((c) => c.name)).toEqual(["Supreme Court"]);
     expect(selectTrialCourts(getCourtsByState("delaware")!, "commercial").map((c) => c.name)[0]).toBe("Court of Chancery");
     // Every general-jurisdiction court survives the general selection, and no
     // small-claims-tier court back-fills behind it.

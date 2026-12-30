@@ -8,6 +8,7 @@ import { pillarServices } from "@/data/services";
 import { getStateBySlug } from "@/data/states";
 import { retainableExperts } from "@/data/team";
 import { getRegulationsByState } from "@/data/regulations/state-regs";
+import { divorceCourtsPhrase } from "@/data/courts/family-courts.mjs";
 import { newJerseyCities } from "@/data/cities/new-jersey";
 import { texasCities } from "@/data/cities/texas";
 import { newYorkCities } from "@/data/cities/new-york";
@@ -275,12 +276,13 @@ describe("ServiceState hero, meta, credentials sidebar, and FAQ prose", () => {
           if (COMMERCIAL_AND_FAMILY.has(service.slug)) {
             expect(text).not.toMatch(SHARED_DAMAGES_LEAK);
             if (service.slug === "divorce-and-marital-financial-analysis") {
-              expect(legal).toMatch(/^Matrimonial matters in .* are heard in the family or domestic relations part of the trial courts/);
+              expect(legal).toContain(`Matrimonial matters in ${place} are heard in ${divorceCourtsPhrase(state.slug)}, where`);
+              expect(legal).not.toContain("part of the trial courts");
             } else if (service.slug === "transfer-pricing-expert-witness") {
               // The tax variant: the federal tax forums first, then the
               // state's forum for the civil claims and its own tax process.
               expect(legal).toMatch(/^Federal transfer pricing disputes are heard in the United States Tax Court or, on a refund claim, in a federal district court or the Court of Federal Claims; the same statute and regulations apply wherever the business is based, but where it is based decides which federal court of appeals(?:'|&#x27;) decisions govern\./);
-              expect(legal).toContain("primary trial-level forum for the commercial, shareholder, and matrimonial claims that turn on an intercompany price");
+              expect(legal).toContain("primary trial-level forum for the commercial and shareholder claims that turn on an intercompany price");
             } else if (service.slug === "intellectual-property-damages") {
               // The intellectual property variant: the federal courts that
               // alone hear patent and copyright claims, with the Federal

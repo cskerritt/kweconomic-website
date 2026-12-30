@@ -56,6 +56,8 @@ export function serviceStateLegalContext(serviceShortName: string | undefined, n
 export interface CityNarrativeInput {
   orgName: string;
   stateName: string;
+  /** Names the divorce courts (courts/family-courts.mjs) in `familyVenue`. */
+  stateSlug?: string;
   cityName: string;
   county?: string;
   msaName?: string;

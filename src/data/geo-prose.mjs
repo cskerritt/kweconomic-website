@@ -27,6 +27,7 @@
 // render after the hero's first sentence and in their FAQ blocks.
 
 import { capFirst, workPhrase } from "../lib/service-prose.mjs";
+import { divorceCourts, divorceCourtsPhrase } from "./courts/family-courts.mjs";
 
 /** The first five employer names for a metro, in data order. Context for the
  * local earnings picture on a metro page; never a statement about a party. */
@@ -239,7 +240,7 @@ export function buildStateNarrative(input) {
   const legalContext = [
     `${forumPhrase(stateName, forum)} is the primary trial-level forum for the personal injury, wrongful death, employment, and commercial damages claims these analyses support.`,
     compensationForum
-      ? `Workers' compensation claims, where the dispute is over wage-loss benefits rather than tort damages, are handled by the ${compensationForum}.`
+      ? `Workers' compensation claims, where the dispute is over wage-loss benefits rather than tort damages, are heard by the ${compensationForum}.`
       : "",
     appeals,
     federal,
@@ -259,7 +260,7 @@ export function buildStateNarrative(input) {
     .filter(Boolean)
     .join(" ");
   const legalContextFamily = [
-    `Matrimonial matters in ${place} are heard in the family or domestic relations part of the trial courts, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided.`,
+    `Matrimonial matters in ${place} are heard in ${divorceCourtsPhrase(stateSlug) || "the family or domestic relations part of the trial courts"}, where income available for support, the value of a business interest, and the character of an asset as separate or marital are decided.`,
     appeals,
   ]
     .filter(Boolean)
@@ -272,7 +273,7 @@ export function buildStateNarrative(input) {
   // the appellate and federal sentences.
   const legalContextTax = [
     "Federal transfer pricing disputes are heard in the United States Tax Court or, on a refund claim, in a federal district court or the Court of Federal Claims; the same statute and regulations apply wherever the business is based, but where it is based decides which federal court of appeals' decisions govern.",
-    `${forumPhrase(stateName, forum)} is the primary trial-level forum for the commercial, shareholder, and matrimonial claims that turn on an intercompany price, and a dispute over ${placePossessive(stateName)} own tax follows its administrative and appeal process.`,
+    `${forumPhrase(stateName, forum)} is the primary trial-level forum for the commercial and shareholder claims that turn on an intercompany price, and a dispute over ${placePossessive(stateName)} own tax follows its administrative and appeal process.`,
     appeals,
     federal,
   ]
@@ -364,6 +365,7 @@ export function buildCityNarrative(input) {
     hasMetroData = false,
     trialCourtName,
     ipTrialCourtNames,
+    stateSlug,
   } = input;
 
   const named = employers.slice(0, 3);
@@ -399,9 +401,8 @@ export function buildCityNarrative(input) {
   // pillar's own angle instead of re-parsing the blurb. `familyVenue` is the
   // matrimonial form the family-financial pillar takes instead: the courts
   // data names the general-jurisdiction court, and several states hear
-  // divorce in a separate family court, so that sentence names the family or
-  // domestic relations part of the county's trial courts rather than the
-  // civil court by name.
+  // divorce in a separate family court, so that sentence names the courts in
+  // courts/family-courts.mjs.
   let venue = "";
   let familyVenue = "";
   // The intellectual property form: patent and copyright claims are heard
@@ -414,7 +415,13 @@ export function buildCityNarrative(input) {
     // the District of Columbia"), the "sitting in" clause would only repeat it.
     let court;
     let familyCourt;
-    if (!trialCourtName) {
+    // American Samoa's High Court is one court for the whole territory, so
+    // no county or district is named for it.
+    const oneCourt = stateName === "American Samoa";
+    if (oneCourt) {
+      court = "the High Court of American Samoa";
+      familyCourt = court;
+    } else if (!trialCourtName) {
       court = `the trial court sitting in ${county}`;
       familyCourt = `the family or domestic relations part of the trial courts sitting in ${county}`;
     } else if (trialCourtName.includes(county)) {
@@ -424,10 +431,19 @@ export function buildCityNarrative(input) {
       court = `the ${trialCourtName} sitting in ${county}`;
       familyCourt = `the family or domestic relations part of the trial courts sitting in ${county}`;
     }
+    // The verified divorce court by name; the county follows only where one
+    // court hears divorce statewide and its name does not already carry the place.
+    const divorce = divorceCourtsPhrase(stateSlug);
+    if (divorce && !oneCourt) {
+      const sits = divorceCourts(stateSlug).length === 1 && !divorce.includes(county) && !courtNamesPlace(stateName, divorce);
+      familyCourt = sits ? `${divorce} sitting in ${county}` : divorce;
+    }
     venue = `Civil claims arising in ${cityName} are typically heard in ${court}.`;
     familyVenue = `Matrimonial matters in ${cityName} are typically heard in ${familyCourt}.`;
     const ipNames = ipTrialCourtNames?.length ? ipTrialCourtNames : trialCourtName ? [trialCourtName] : [];
-    const ipCourt = ipNames.length
+    const ipCourt = oneCourt
+      ? court
+      : ipNames.length
       ? `${ipNames.map((n) => `the ${n}`).join(" or ")}${ipNames.some((n) => n.includes(county)) ? "" : ` sitting in ${county}`}`
       : court;
     ipVenue = `Patent and copyright claims involving a business in ${cityName} are heard only in federal court, usually together with the related claims under ${placeAttr(stateName)} law; a license or royalty dispute brought on its own is typically heard in ${ipCourt}.`;

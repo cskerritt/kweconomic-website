@@ -1,0 +1,10 @@
+export interface DivorceCourt {
+  name: string;
+  description: string;
+  /** Set where the court exists, or hears divorce, only in some counties. */
+  where?: string;
+  phrase?: string;
+}
+export const DIVORCE_COURTS: Record<string, { courts: DivorceCourt[] }>;
+export function divorceCourts(stateSlug: string): DivorceCourt[];
+export function divorceCourtsPhrase(stateSlug: string): string;
