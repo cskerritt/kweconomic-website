@@ -12,7 +12,7 @@ import { graphSchema, organizationSchema, breadcrumbSchema, ORG_URL, ORG_ID, WEB
 const PAGE_URL = `${ORG_URL}/case-studies`;
 // Date the narratives were last revised; printed in the byline and stamped on
 // the CollectionPage node. The static shell prints the same value.
-export const CASE_STUDIES_DATE_MODIFIED = "2026-08-28";
+export const CASE_STUDIES_DATE_MODIFIED = "2026-12-30";
 
 // Illustrative, anonymized narratives. Each is a composite drawn from the
 // kinds of engagements a forensic economist handles; none describes a specific

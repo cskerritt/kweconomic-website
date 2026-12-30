@@ -100,7 +100,7 @@ export const credentials: Credential[] = [
       "Review the role of a forensic economist, trace a damages estimate to its records and ask how disputed assumptions change the result.",
     whatItEstablishes: "the forensic economist role involves",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     stateLead:
       "A forensic economist can explain how income, costs and timing affect a damages estimate. Ask which training and experience support the particular analysis.",
     stateAngle:
@@ -151,7 +151,7 @@ export const credentials: Credential[] = [
       "Verify a claimed NAFE membership for the relevant period, then check the assumptions, records and methods supporting the economic opinion.",
     whatItEstablishes: "NAFE membership establishes",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     stateLead:
       "Check whether a claimed NAFE membership was current for the year in question. Review the evidence behind the economic opinion separately.",
     stateAngle:
@@ -204,7 +204,7 @@ export const credentials: Credential[] = [
       "Review a claimed AAEFE affiliation and check whether the method, expenses and comparison period fit the commercial damages question.",
     whatItEstablishes: "AAEFE membership establishes",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     stateLead:
       "An AAEFE affiliation and the basis for an economic opinion are separate questions. Check the membership period and ask how a cited method applies to the record.",
     stateAngle:
@@ -257,7 +257,7 @@ export const credentials: Credential[] = [
       "Distinguish degree title, field and institution. Review which coursework and applied experience support the proposed damages method.",
     whatItEstablishes: "graduate economics and MBA degrees establish",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     stateLead: graduateDegreeScope,
     stateAngle:
       "For a lost earnings opinion in {place}, ask the economist to explain the choice of occupation and wage area. Would the same wage series fit a worker who changed duties or moved to a different market? Ask for the duties, work location and earnings history that support the comparison. If a promotion is proposed, request a second calculation that keeps the documented job and isolates the effect of the proposed change.",

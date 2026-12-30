@@ -44,7 +44,7 @@ export const insightPosts: InsightPost[] = [
     slug: "daubert-vs-frye-expert-testimony-standards",
     sources: refsToSources(["DAUBERT", "FRYE", "FRE_702", "KUMHO_TIRE", "GE_JOINER"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     title: "Daubert vs. Frye: Admissibility Frameworks for Economic Damages Testimony",
     metaTitle: "Daubert vs. Frye: Economic Damages Testimony",
     metaDescription:
@@ -92,7 +92,7 @@ Practitioners should be aware that several states apply modified or hybrid versi
     slug: "components-of-an-economic-damages-report",
     sources: refsToSources(["BLS_CPS", "BLS_ECEC", "BLS_ATUS", "BLS_CEX", "SKOOG_CIECKA_KRUEGER_2011", "TREASURY_YIELD", "NAFE_ETHICS"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     title: "Components of an Economic Damages Report",
     metaDescription:
       "A damages report's components in order: records and assumptions, earnings base, horizon, benefits, offsets, household services, present value, and sensitivity.",
@@ -147,7 +147,7 @@ Most disputes between opposing economists come down to a few of these inputs, no
     slug: "what-a-w-2-adds-to-a-lost-earnings-claim",
     sources: refsToSources(["BLS_CPS", "BLS_ECEC"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-07",
+    dateModified: "2026-12-30",
     title: "What a W-2 Adds to a Lost Earnings Claim",
     metaDescription:
       "A W-2 fixes an employee's gross wages, retirement deferrals, and health coverage cost for one year; the economist uses it to set and check the earnings base.",
@@ -194,7 +194,7 @@ The forms are most useful with their companions: the year-end pay stub for each 
     slug: "what-tax-returns-add-to-a-lost-earnings-claim",
     sources: refsToSources(["BLS_CPS", "BLS_ECI"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-14",
+    dateModified: "2026-12-30",
     title: "What Tax Returns Add to a Lost Earnings Claim",
     metaDescription:
       "A tax return shows every income source in a year, the self-employment income no wage form reports, and the other earners; here is how the economist reads it.",
@@ -241,7 +241,7 @@ Complete returns with every schedule, for several years before the event and for
     slug: "what-pay-stubs-add-to-a-lost-earnings-claim",
     sources: refsToSources(["BLS_CPS", "BLS_ECEC", "BLS_ECI"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-21",
+    dateModified: "2026-12-30",
     title: "What Pay Stubs Add to a Lost Earnings Claim",
     metaDescription:
       "A pay stub shows the hourly rate, the hours, the overtime, and the deductions that a year-end wage form averages away; here is how the economist reads one.",
@@ -292,7 +292,7 @@ Every stub for at least a year before the event, and every stub since, is the re
     slug: "what-union-contracts-add-to-a-lost-earnings-claim",
     sources: refsToSources(["BLS_CPS", "BLS_ECEC", "BLS_ECI"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-09-28",
+    dateModified: "2026-12-30",
     title: "What Union Contracts Add to a Lost Earnings Claim",
     metaTitle: "What a Union Contract Adds to a Wage Claim",
     metaDescription:
@@ -349,7 +349,7 @@ The current agreement and every prior agreement covering the person's years in t
     slug: "what-benefit-summaries-add-to-a-lost-earnings-claim",
     sources: refsToSources(["BLS_ECEC","BLS_ECI","BLS_CPS"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     title: "What Benefit Summaries Add to a Lost Earnings Claim",
     metaTitle: "What Benefit Summaries Add to a Wage Claim",
     metaDescription:
@@ -538,7 +538,7 @@ Every license and covenant not to sue for the patents, secrets, marks, or works 
     slug: "what-business-tax-returns-add-to-a-lost-profits-claim",
     sources: refsToSources(["AICPA_SSVS1","NACVA_STANDARDS","ACFE"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-10-12",
+    dateModified: "2026-12-30",
     title: "What Business Tax Returns Add to a Lost Profits Claim",
     metaTitle: "Business Tax Returns in a Lost Profits Claim",
     metaDescription:
@@ -598,7 +598,7 @@ The entity's complete returns with every schedule, statement, and attachment for
     slug: "what-general-ledgers-add-to-a-lost-profits-claim",
     sources: refsToSources(["AICPA_SSVS1","NACVA_STANDARDS","ACFE"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-30",
     title: "What the General Ledger Adds to a Lost Profits Claim",
     metaTitle: "General Ledgers in a Lost Profits Claim",
     metaDescription:
@@ -659,7 +659,7 @@ The complete general ledger for several years before the event and every period 
     slug: "what-bank-statements-add-to-a-damages-claim",
     sources: refsToSources(["ACFE","AICPA_SSVS1","BLS_CPS"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-10-26",
+    dateModified: "2026-12-30",
     title: "What Bank Statements Add to an Economic Damages Claim",
     metaTitle: "Bank Statements in a Damages Claim",
     metaDescription:
@@ -716,7 +716,7 @@ Every statement for every account the person or the business held, personal and 
     slug: "what-quickbooks-exports-add-to-a-lost-profits-claim",
     sources: refsToSources(["AICPA_SSVS1","ACFE","NAFE_JFE"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-30",
     title: "What QuickBooks Exports Add to a Lost Profits Claim",
     metaTitle: "QuickBooks Exports in a Lost Profits Claim",
     metaDescription:
@@ -773,7 +773,7 @@ The company file itself, as a full backup or a portable copy in the program's ow
     slug: "what-personnel-files-add-to-an-employment-damages-claim",
     sources: refsToSources(["BLS_ECI","BLS_ECEC","BLS_CPS","NAFE_JFE"]),
     authorSlug: "christopher-skerritt",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-30",
     title: "What Personnel Files Add to an Employment Damages Claim",
     metaTitle: "Personnel Files in an Employment Claim",
     metaDescription:

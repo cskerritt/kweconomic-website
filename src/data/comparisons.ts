@@ -48,7 +48,7 @@ export const comparisons: Comparison[] = [
       "A forensic economist values losses to people and households; a forensic accountant works inside a company's records; the two meet on self-employed earnings.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Forensic Economist",
       summary:
@@ -105,7 +105,7 @@ export const comparisons: Comparison[] = [
       "The vocational expert opines on what work a person can do and what it pays; the economist converts the resulting earnings gap into a present value figure.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Forensic Economist",
       summary:
@@ -162,7 +162,7 @@ export const comparisons: Comparison[] = [
       "Lost earnings project a documented earnings history; lost earning capacity measures a reduced ability to earn when the history understates what was possible.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Lost Earnings",
       summary:
@@ -219,7 +219,7 @@ export const comparisons: Comparison[] = [
       "Lost profits apply when the business survives and recovers over a loss period; business valuation applies when it is destroyed or the interest is taken.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Lost Profits",
       summary:
@@ -277,7 +277,7 @@ export const comparisons: Comparison[] = [
       "The method is the same on both sides, with the same published data and discounting arithmetic; the two economists differ on which facts control each input.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Plaintiff Economist",
       summary:
@@ -334,7 +334,7 @@ export const comparisons: Comparison[] = [
       "Fair market value prices a hypothetical sale and usually applies minority discounts; fair value is a statutory shareholder standard that often excludes them.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Fair Market Value",
       summary:
@@ -448,7 +448,7 @@ export const comparisons: Comparison[] = [
       "The life care planner identifies and prices future care needs item by item; the economist applies growth and discount rates to that plan to reach present value.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     a: {
       label: "Forensic Economist",
       summary:
@@ -622,7 +622,7 @@ export const comparisons: Comparison[] = [
       "Lost profits measure a shortfall that ends with recovery; diminished business value measures a lasting reduction in what a surviving business is worth.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-21",
-    dateModified: "2026-09-21",
+    dateModified: "2026-12-30",
     a: {
       label: "Lost Profits",
       summary:
@@ -681,7 +681,7 @@ export const comparisons: Comparison[] = [
       "Fair value pays the shareholder a pro rata share of the whole company, usually undiscounted; fair market value prices the minority block, with discounts.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-28",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     a: {
       label: "Fair Value",
       summary:
@@ -744,7 +744,7 @@ export const comparisons: Comparison[] = [
       "On lost profits the forensic accountant rebuilds what the business earned from its books; the economist projects what it would have earned and discounts it.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     a: {
       label: "Forensic Economist",
       summary:
@@ -809,7 +809,7 @@ export const comparisons: Comparison[] = [
       "Transfer pricing documentation supports a tax return before any dispute; a litigation expert report states and defends opinions for the tribunal deciding one.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     a: {
       label: "Transfer Pricing Documentation",
       summary:
@@ -949,7 +949,7 @@ export const comparisons: Comparison[] = [
       "Gross earnings are pay before taxes; net earnings are what remains after them; which one a damages claim uses is set by the venue, not the economist.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-12",
-    dateModified: "2026-10-12",
+    dateModified: "2026-12-30",
     a: {
       label: "Gross Earnings",
       summary:
@@ -1012,7 +1012,7 @@ export const comparisons: Comparison[] = [
       "Present value discounting grows future losses at one rate and discounts them at another; total offset assumes the two rates cancel and simply sums the losses.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-19",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-30",
     a: {
       label: "Present Value Discounting",
       summary:
@@ -1075,7 +1075,7 @@ export const comparisons: Comparison[] = [
       "A nominal discount rate includes expected inflation and pairs with nominal growth; a real rate removes it and pairs with real growth; matched pairs agree.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-26",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     a: {
       label: "Nominal Discount Rate",
       summary:
@@ -1138,7 +1138,7 @@ export const comparisons: Comparison[] = [
       "In most states a wrongful death claim measures the survivors' loss, in some the estate's; a survival action measures the decedent's own loss before death.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-11-30",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-30",
     a: {
       label: "Wrongful Death Claim",
       summary:
@@ -1202,7 +1202,7 @@ export const comparisons: Comparison[] = [
       "The income approach values a business from the cash flows it is expected to earn; the market approach values it from the prices paid for comparable companies.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-07",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-30",
     a: {
       label: "Income Approach",
       summary:

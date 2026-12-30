@@ -338,7 +338,7 @@ export const caseTypes: CaseType[] = [
     category: "personal-injury",
     titleBase: "Personal Injury Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     summaryShort:
       "A personal injury economic claim consists of the lost earnings and fringe benefits the record attributes to the injury, the household work the person can no longer do, and the present value of the future care the record supports, each tied to the person's own records.",
     inShort: [
@@ -398,7 +398,7 @@ export const caseTypes: CaseType[] = [
     category: "wrongful-death",
     titleBase: "Wrongful Death Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     summaryShort:
       "A wrongful death economic claim measures what the decedent would have contributed to the household over an expected life: earnings and benefits net of personal consumption, household services, and support to each dependent, reduced to present value under the framework counsel identifies.",
     inShort: [
@@ -458,7 +458,7 @@ export const caseTypes: CaseType[] = [
     category: "med-mal",
     titleBase: "Medical Malpractice Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     summaryShort:
       "A medical malpractice economic claim measures the earnings, benefits, household services, and care costs the record attributes to the injury against the outcome the patient would have had absent the alleged negligence, as the causation opinions in the record define it.",
     inShort: [
@@ -513,7 +513,7 @@ export const caseTypes: CaseType[] = [
     category: "personal-injury",
     titleBase: "Motor Vehicle Accident Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     summaryShort:
       "A motor vehicle accident economic claim ranges from a documented period of lost pay to lifetime earnings, household services, and care losses after a catastrophic crash, and the analysis is scaled to the injury the record describes.",
     inShort: [
@@ -568,7 +568,7 @@ export const caseTypes: CaseType[] = [
     category: "personal-injury",
     titleBase: "Traumatic Brain Injury Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     summaryShort:
       "A traumatic brain injury economic claim measures the lost earnings, benefits, and household contributions the record attributes to the injury and reduces the care plan to present value, with the supervision hours and the residual work capacity stated so they can be tested.",
     inShort: [
@@ -628,7 +628,7 @@ export const caseTypes: CaseType[] = [
     category: "personal-injury",
     titleBase: "Spinal Cord Injury Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     summaryShort:
       "A spinal cord injury economic claim brings together lost earnings and benefits, the household work the person can no longer do, and the present value of a lifetime care plan dominated by attendant care and equipment replacement cycles.",
     inShort: [
@@ -683,7 +683,7 @@ export const caseTypes: CaseType[] = [
     category: "workers-comp",
     titleBase: "Workers' Compensation Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     summaryShort:
       "A workers' compensation economic analysis values the future indemnity and medical benefits at issue in a settlement, measures the wage loss that determines a benefit, or quantifies the loss in a third-party action, each structured to the question the compensation system asks.",
     inShort: [
@@ -738,7 +738,7 @@ export const caseTypes: CaseType[] = [
     category: "employment",
     titleBase: "Employment Discrimination Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     summaryShort:
       "An employment discrimination economic claim measures the gap between the compensation the employee would have received absent the adverse action and the compensation actually received, as back pay, front pay, and lost benefits net of mitigation.",
     inShort: [
@@ -796,7 +796,7 @@ export const caseTypes: CaseType[] = [
     category: "employment",
     titleBase: "Wrongful Termination Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     summaryShort:
       "A wrongful termination economic claim measures what the employee lost when the employment ended, as back pay, front pay, and lost benefits, and how much of that loss has been or should be replaced by other work.",
     inShort: [
@@ -854,7 +854,7 @@ export const caseTypes: CaseType[] = [
     category: "commercial",
     titleBase: "Commercial Contract Dispute Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     summaryShort:
       "A commercial contract damages claim measures the profits a business lost, or the costs it incurred, because the other party did not perform, as the difference between the performed-contract path and what the business actually earned or could have earned by mitigating.",
     inShort: [
@@ -920,7 +920,7 @@ export const caseTypes: CaseType[] = [
       "Partnership and shareholder disputes: buyout formulas, partner exits, and diverted profits, with the records behind each figure. Plaintiff and defense.",
     titleBase: "Partnership and Shareholder Dispute Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     summaryShort:
       "A partnership or shareholder dispute turns on what an ownership interest is worth under the standard of value that applies and whether the business's earnings have been fairly shared, both answered from the agreements and the financial records.",
     inShort: [
@@ -978,7 +978,7 @@ export const caseTypes: CaseType[] = [
     category: "family",
     titleBase: "Divorce and Marital Dissolution Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     // A family-law matter is an income, valuation, and tracing assignment, not
     // a damages claim; these strings replace the shared damages framing on the
     // hub and state pages (see CaseTypeFraming).
@@ -1085,7 +1085,7 @@ export const caseTypes: CaseType[] = [
     category: "commercial",
     titleBase: "Fraud and Embezzlement Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     summaryShort:
       "A fraud or embezzlement economic claim asks whether the transaction record shows funds were diverted and, if so, how much, over what period, by what mechanism, and where they went, and quantifies any resulting loss.",
     inShort: [
@@ -1140,7 +1140,7 @@ export const caseTypes: CaseType[] = [
     category: "personal-injury",
     titleBase: "Product Liability Economist",
     datePublished: "2026-08-27",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     summaryShort:
       "A product liability economic claim measures lost earnings and benefits, household services, and the present value of future care, or the survivors' loss when the injury was fatal, built from the injured person's own path rather than from an occupation the product happened to involve.",
     inShort: [
@@ -1199,7 +1199,7 @@ export const caseTypes: CaseType[] = [
     category: "tax",
     titleBase: "Tax and Transfer Pricing Dispute Economist",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     // A tax or transfer pricing dispute is an arm's length or valuation
     // question, not a damages claim; these strings replace the shared damages
     // framing on the hub, state, and service x case type x state pages (see
@@ -1329,8 +1329,8 @@ export const caseTypes: CaseType[] = [
     category: "intellectual-property",
     titleBase: "Intellectual Property Infringement Economist",
     datePublished: "2026-10-06",
-    dateModified: "2026-10-06",
-    hubDateModified: "2026-12-24",
+    dateModified: "2026-12-30",
+    hubDateModified: "2026-12-30",
     // Owner request 2026-10-06. An infringement or misappropriation claim is
     // a damages claim, so the hub title, the H1s, and the section headings
     // keep the shared damages strings; the venue framing replaces only the
@@ -1531,7 +1531,7 @@ export const caseTypes: CaseType[] = [
       "Trade secret and unfair competition damages: diverted customers, unjust enrichment, the head start, and overlap between claims. Plaintiff and defense.",
     titleBase: "Trade Secret and Unfair Competition Economist",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     summaryShort:
       "A trade secret and unfair competition case measures what a business lost, and what a competitor or departing employee gained, through misused information, broken restrictive covenants, or deceptive marketing. Each dollar is counted once, whichever claim supports it, and only for the period the wrong affected.",
     inShort: [
@@ -1802,7 +1802,7 @@ export const caseTypes: CaseType[] = [
       "Wage and hour class action damages: overtime, misclassification, off-the-clock and break exposure, and sampling. Plaintiff and defense.",
     titleBase: "Wage and Hour Class Action Economist",
     datePublished: "2026-12-23",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     summaryShort:
       "A wage and hour class action measures pay a group of employees earned but did not receive, by rebuilding the hours each worked and applying the pay rule that governs them. The economist supplies the exposure model and the statistics, and counsel supplies the legal rules, the class definition, and the penalties.",
     inShort: [
@@ -2072,7 +2072,7 @@ export const caseTypes: CaseType[] = [
       "Shareholder oppression buyouts: fair value, minority and marketability discounts, the valuation date, and equitable adjustments. Plaintiff and defense.",
     titleBase: "Shareholder Oppression Economist",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     summaryShort:
       "A shareholder oppression case often ends in a buyout, so the economic question is the price: what the whole company was worth on the date the law selects, what share of it the minority owner held, and whether any discount or adjustment comes between the two.",
     inShort: [
@@ -2202,7 +2202,7 @@ export const caseTypes: CaseType[] = [
       "Franchise and dealership termination damages: lost profits or lost business value, term remaining, avoided costs, and mitigation. Plaintiff and defense.",
     titleBase: "Franchise and Dealer Termination Economist",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     summaryShort:
       "When a franchise or dealership is ended early, the loss is measured either as the profits the operator would have earned over the time the law recognizes or as the value of the business that was lost. The two overlap, so a claim that uses both has to keep them apart.",
     inShort: [

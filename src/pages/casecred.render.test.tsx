@@ -82,10 +82,10 @@ describe("CaseTypeHub /case-types/wrongful-death", () => {
   it("carries the named, dated byline and resolves the Article author to a compact Person node", () => {
     expect(html).toMatch(/<span>By <\/span><a [^>]*href="\/team\/christopher-skerritt"/);
     expect(html).toContain('<time dateTime="2026-08-27">2026-08-27</time>');
-    expect(html).toContain('<time dateTime="2026-09-02">2026-09-02</time>');
+    expect(html).toContain('<time dateTime="2026-12-30">2026-12-30</time>');
     const article = node(html, "Article")!;
     expect(article.datePublished).toBe("2026-08-27");
-    expect(article.dateModified).toBe("2026-09-02");
+    expect(article.dateModified).toBe("2026-12-30");
     // The author is a compact Person embedded by articleSchema (name, job
     // title, profile URL); the biography stays on the profile page and no
     // second Person node repeats it.
@@ -162,10 +162,18 @@ describe("CaseTypeHub across all 23 case types", () => {
 
 it("does not copy the national IP illustration or its update date to a state page", () => {
   const ct = getCaseType("intellectual-property-infringement")!;
-  const { html } = render(`/case-types/${ct.slug}/new-jersey`, STATE_ROUTE, CaseTypeState);
-  expect(html).not.toContain('id="worked-example"');
-  expect(html).toContain(`<time dateTime="${ct.dateModified}">`);
-  expect(html).not.toContain(`<time dateTime="${ct.hubDateModified}">`);
+  // The hub and the state pages were both revised on 2026-12-30, so give the
+  // hub its own later date here to see that it never reaches a state page.
+  const recorded = ct.hubDateModified;
+  ct.hubDateModified = "2027-01-15";
+  try {
+    const { html } = render(`/case-types/${ct.slug}/new-jersey`, STATE_ROUTE, CaseTypeState);
+    expect(html).not.toContain('id="worked-example"');
+    expect(html).toContain(`<time dateTime="${ct.dateModified}">`);
+    expect(html).not.toContain("2027-01-15");
+  } finally {
+    ct.hubDateModified = recorded;
+  }
 });
 
 describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
@@ -253,7 +261,7 @@ describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
         "@type": "WebPage",
         "@id": `${url}#webpage`,
         url,
-        dateModified: "2026-09-02",
+        dateModified: "2026-12-30",
       },
     });
     expect(service.areaServed).toEqual({ "@type": "State", name: "New Jersey" });
@@ -270,7 +278,7 @@ describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
     expect(html).toContain("(wrongful death cases in New Jersey)");
     expect(html).toContain('href="/contact"');
     expect(html).toMatch(/<span>By <\/span><a [^>]*href="\/team\/christopher-skerritt"/);
-    expect(html).toContain('<time dateTime="2026-09-02">');
+    expect(html).toContain('<time dateTime="2026-12-30">');
     expect(text).not.toMatch(/[–—]/);
     expect(excerpt(text, DOUBLED_WORD)).toBeUndefined();
   });

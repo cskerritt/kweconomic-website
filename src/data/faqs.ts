@@ -6,7 +6,7 @@ const PHONE_DISPLAY = ORG_PHONE_DISPLAY;
 
 // Date the FAQ copy was last revised. Printed in the page byline and stamped
 // on the FAQPage node as dateModified; the static shell prints the same value.
-export const FAQ_DATE_MODIFIED = "2026-12-23";
+export const FAQ_DATE_MODIFIED = "2026-12-30";
 
 // Single source of truth for the site FAQ. Imported by the FAQ page
 // (src/pages/FAQ.tsx) and by the llms.txt generator (scripts/generate-llms.mjs),

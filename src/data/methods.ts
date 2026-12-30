@@ -99,7 +99,7 @@ export const methods: Methodology[] = [
     name: "Worklife Expectancy",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-30",
     metaDescription: "Worklife expectancy is the expected years of labor force activity for a person's age, sex, education, and status, from published tables, not a retirement age.",
     summary:
       "Worklife expectancy is the number of additional years a person of a given age, sex, education, and labor force status is expected to be employed or actively seeking work over the rest of a lifetime. It sets the horizon for a lost earnings projection and is drawn from published tables built on labor force transition data rather than from an assumed retirement age.",
@@ -147,7 +147,7 @@ export const methods: Methodology[] = [
     name: "Wage Growth and Earnings Projection",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     metaDescription: "An earnings projection carries a documented base forward year by year at a stated growth rate over the worklife horizon, for the but-for and post-event streams.",
     summary:
       "An earnings projection starts from a documented earnings base and carries it forward over the worklife horizon with a growth rate that reflects general wage inflation, the person's stage of career, and any documented promotions or credentials. The projection is stated year by year so the growth assumption can be seen and tested rather than buried in a single multiplier.",
@@ -210,7 +210,7 @@ export const methods: Methodology[] = [
     name: "Fringe Benefits Valuation",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-30",
     metaDescription: "Fringe benefits are valued at the employer's cost from plan documents, or from published employer cost data where none exist, and added to the earnings streams.",
     summary:
       "Fringe benefits are the part of compensation paid in something other than wages: employer contributions to health insurance and retirement plans, legally required payroll contributions, paid leave, and similar items. The economist values the benefits the person actually received or would have received and adds them to the earnings projection, so that lost compensation is measured as a whole.",
@@ -271,7 +271,7 @@ export const methods: Methodology[] = [
     name: "Household Services Methodology",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-30",
     metaDescription: "Household services are valued as lost hours by task, from the household's account and time-use data, at local replacement wages, projected over life expectancy.",
     summary:
       "Household services are the unpaid work a person performs for the household: cooking, cleaning, shopping, home and yard maintenance, household management, transportation, and care of children or other family members. The economist measures the hours the person can no longer perform, or that a decedent would have performed, and values them at the cost of replacing that work with paid labor in the local market.",
@@ -319,7 +319,7 @@ export const methods: Methodology[] = [
     name: "Business Valuation Approaches",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-30",
     metaDescription: "A business interest is valued under the income, market, and asset approaches, reconciled to one conclusion under a stated standard of value and valuation date.",
     summary:
       "A business interest is valued under three recognized approaches: the income approach, which converts expected future cash flows into a present value; the market approach, which draws on prices paid for comparable companies or interests; and the asset approach, which values the company's assets net of its liabilities. The valuator applies the approaches that fit the company, reconciles the indications, and states the standard of value and the valuation date.",
@@ -368,7 +368,7 @@ export const methods: Methodology[] = [
     name: "Lost Profits and But-For Analysis",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     metaDescription: "Lost profits are but-for profits minus actual profits over a loss period, net of avoided costs and mitigation, tested for causation, and discounted for risk.",
     summary:
       "Lost profits measure the difference between the profits a business would have earned had the act complained of not occurred and the profits it actually earned or will earn. The economist builds the but-for scenario from the company's own history, its market, and the terms of the disrupted relationship, subtracts actual results and avoided costs, and reduces future losses to present value.",
@@ -417,7 +417,7 @@ export const methods: Methodology[] = [
     name: "Mitigation and Offsets",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     metaDescription:
       "How do replacement earnings and benefits affect back pay and front pay? Follow a six-month employment loss through reemployment and a future projection.",
     summary:
@@ -487,7 +487,7 @@ export const methods: Methodology[] = [
     name: "Personal Consumption Deduction",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-07",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     metaDescription:
       "How does a personal maintenance deduction change a wrongful death calculation? Compare two expense definitions applied to the same household income.",
     summary:
@@ -550,7 +550,7 @@ export const methods: Methodology[] = [
     name: "Earnings Growth Rate Selection",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-14",
-    dateModified: "2026-09-14",
+    dateModified: "2026-12-30",
     metaDescription: "The growth rate carrying an earnings base forward is chosen from published wage series and the person's career stage, in the same terms as the discount rate.",
     summary:
       "The growth rate is the annual percentage by which the economist carries a documented earnings base forward over the projection, and it has three possible components: general wage inflation, which every worker's pay tends to follow; the real gain that comes with experience early in a career; and any documented step, such as a promotion or a licensing milestone, specific to the person. The rate is drawn from published wage series and the person's record, stated in the same nominal or real terms as the discount rate, and shown year by year so the assumption can be tested.",
@@ -600,7 +600,7 @@ export const methods: Methodology[] = [
     name: "Total Offset Discounting",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-21",
-    dateModified: "2026-09-21",
+    dateModified: "2026-12-30",
     metaDescription: "Under the total offset method the growth rate and the discount rate are assumed to cancel, so future losses are summed in today's dollars without discounting.",
     summary:
       "The total offset method is a present value convention under which the rate at which future losses would have grown and the rate at which they are discounted are assumed to be equal, so the two cancel and the present value of a future loss stream is the sum of the annual losses stated in the dollars of the valuation date. It replaces two contested inputs with one assumption, that the net discount rate is zero, and it is directed by decision or statute in a few venues and offered as an alternative presentation elsewhere.",
@@ -650,7 +650,7 @@ export const methods: Methodology[] = [
     name: "Below-Market Discount Rate",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-28",
-    dateModified: "2026-09-28",
+    dateModified: "2026-12-30",
     metaDescription: "The below-market discount rate removes expected inflation from both growth and discounting and applies a small real rate to real losses; here is how it is set.",
     summary:
       "The below-market discount rate is a present value convention under which future losses are projected without the inflation component of wage growth and discounted at a real rate of return, the yield on low-risk investments less expected inflation, rather than at the full market rate. It rests on the observation that a market interest rate contains a payment for the inflation the future losses will also carry, so removing inflation from both sides leaves the real growth of earnings against the real return on the award, a net rate that has historically been small and positive.",
@@ -700,7 +700,7 @@ export const methods: Methodology[] = [
     name: "Age-Earnings Profile",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     metaDescription: "The age-earnings profile shapes a lost earnings projection to the rise, plateau, and decline of earnings over a working life; here is how it is built and used.",
     summary:
       "The age-earnings profile is the pattern of average earnings by age for workers who share an education level, an occupation, or both: earnings rise steeply through the twenties and thirties as skills and tenure accumulate, flatten through the middle years, and level off or decline toward the end of a working life. In a lost earnings projection the profile replaces a single flat growth rate with a path that reflects where the person stood on that curve at the event and how earnings for people like them move from there, so that a young worker's projection carries the real raises that experience would have brought and an older worker's does not.",
@@ -754,7 +754,7 @@ export const methods: Methodology[] = [
     name: "Transfer Pricing Methodology",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     metaDescription: "Transfer pricing methods test an intercompany price against comparable prices, margins, or profits; the best method rule picks the most reliable for the facts.",
     summary:
       "Transfer pricing methodology is the set of methods used to test whether a price charged between companies under common control matches what unrelated parties would have agreed to. Some methods compare the price itself with prices in comparable uncontrolled transactions; some compare the gross margin a reseller or a manufacturer earned with the margins of comparable independent firms; some compare the operating profit of the simpler party with the profits of comparable companies; and the profit split divides the combined profit by each party's contribution. The best method rule selects the method that gives the most reliable measure of an arm's length result on the facts, and where several comparables are equally reliable the result is a range, narrowed to the interquartile range when the comparables are inexact.",
@@ -813,7 +813,7 @@ export const methods: Methodology[] = [
     name: "Reasonable Royalty Methodology",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-06",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     metaDescription:
       "Compare patent lost profits with a reasonable royalty on separate sales. See how apportionment and accessories affect the analysis in a worked example.",
     summary:
@@ -904,7 +904,7 @@ export const methods: Methodology[] = [
     name: "Capitalization of Earnings",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-12",
-    dateModified: "2026-10-12",
+    dateModified: "2026-12-30",
     metaDescription: "Capitalization of earnings converts one sustainable earnings figure into a value by dividing it by a rate built from risk and growth; here is how it is done.",
     summary:
       "The capitalization of earnings method values a business by dividing a single representative measure of its earnings by a capitalization rate. The earnings figure is the level the business can be expected to sustain, built from its normalized history rather than from a projection; the capitalization rate is the rate of return a buyer would require for the risk of those earnings, less the rate at which they are expected to grow. Because one year's earnings and one rate produce the value, the method is the simplest form of the income approach, and everything turns on how well the two inputs are chosen and explained.",
@@ -957,7 +957,7 @@ export const methods: Methodology[] = [
     name: "Discounted Cash Flow",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-19",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-30",
     metaDescription: "The discounted cash flow method values a business from a year-by-year projection of its cash flows and a terminal value; here is how each input is built.",
     summary:
       "The discounted cash flow method values a business as the present value of the cash flows it is expected to produce: a year-by-year projection over a discrete period, a terminal value for the years beyond it, and a discount rate that converts each amount to the valuation date. It is the income approach in its general form. Where the capitalization of earnings method compresses the future into one sustainable figure and one rate, the discounted cash flow method projects each year on its own, which lets it value a business whose cash flows are expected to change, and it puts the valuation's judgments where they can be seen, in the projection and in the rate.",
@@ -1011,7 +1011,7 @@ export const methods: Methodology[] = [
     name: "Yardstick and Before-and-After",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-26",
-    dateModified: "2026-10-26",
+    dateModified: "2026-12-30",
     metaDescription: "The before-and-after method projects but-for revenue from the business's own history, the yardstick method from a comparable; here is how each is tested.",
     summary:
       "The before-and-after method and the yardstick method are the two ways an economist establishes the revenue a business would have earned but for the act complained of, using evidence from outside the dispute. The before-and-after method uses the business's own results in the period before the act, and after it where the business recovered, to project what the interrupted period would have produced. The yardstick method uses the results of a comparable business, a comparable location, or the market as a whole over the same period to show what the business would have done had it moved with them. Both produce a but-for revenue stream that is then carried through the lost profits analysis, and the choice between them is decided by which evidence the record contains and which other causes have to be controlled for.",
@@ -1135,7 +1135,7 @@ export const methods: Methodology[] = [
     name: "Life Expectancy Tables",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-07",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-30",
     metaDescription: "The national life tables give the expected years of life remaining at each age; the economist reads the horizon for care, services, and support from them.",
     summary:
       "A life table is a statistical table that follows a hypothetical population from birth, applying the death rates observed at each age in a reference year, and reports for every age the probability of dying before the next birthday, the number still alive, and the expected years of life remaining. The federal vital statistics agency publishes the national tables each year by age and sex, and in some editions by population group, from the death certificates and the population estimates of the reference year. In a damages report the table supplies the horizon for every loss that continues as long as the person lives, and the survivorship column supplies the probabilities that weight a stream presented as an expected value. The economist reads the current edition at the person's exact age on the valuation date, states the row and the edition, departs from the table only on a medical opinion in the record, and keeps the life horizon distinct from the shorter worklife horizon that governs earnings.",
@@ -1189,7 +1189,7 @@ export const methods: Methodology[] = [
     name: "Head Start Damages",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     metaDescription:
       "How head start damages are measured in a trade secret case: the start date, the time an independent competitor needed, sales inside the window, and limits.",
     summary:
@@ -1430,7 +1430,7 @@ export const methods: Methodology[] = [
     name: "Extended Home Office Overhead",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     metaDescription:
       "How home office overhead is claimed on a delayed construction contract: the Eichleay steps, the conditions tested first, the overhead pool, and the limits.",
     summary:

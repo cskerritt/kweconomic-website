@@ -137,7 +137,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Lost earnings and earning capacity analysis for plaintiff and defense counsel nationwide: earnings base, worklife, wage growth, and present value, each stated.",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     faqs: [
       {
         question: "What records does a lost earnings analysis need?",
@@ -311,7 +311,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Wrongful death economic loss analysis for plaintiff and defense counsel nationwide: net lost earnings, personal consumption, household services, and support.",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     nationalExample: {
       revised: "2026-12-25",
       question: "Can you add lost support to the same lost earnings?",
@@ -434,7 +434,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Integrated personal injury economic damages reports for plaintiff and defense counsel nationwide: earnings, benefits, household services, and future care.",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     faqs: [
       {
         question: "What does an integrated economic damages report include?",
@@ -590,7 +590,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Household services valuation for plaintiff and defense counsel nationwide: replacement cost of the household work an injured or deceased person no longer does.",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     nationalExample: {
       revised: "2026-12-25",
       question: "Does the care plan already cover the missing household work?",
@@ -776,7 +776,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Life care plan cost projection and present value for plaintiff and defense counsel nationwide: medical cost growth by category, discounting, life expectancy.",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     faqs: [
       {
         question: "What does the economist do with a life care plan?",
@@ -924,7 +924,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Employment and wage-loss damages for plaintiff and defense counsel nationwide: back pay, front pay, lost benefits, mitigation, and wage-and-hour reconstruction.",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     faqs: [
       {
         question: "What is the difference between back pay and front pay?",
@@ -1014,7 +1014,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Business valuation for litigation, plaintiff and defense, nationwide: income, market, and asset approaches under the governing standard of value, documented.",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     faqs: [
       {
         question: "Which standard of value applies?",
@@ -1150,7 +1150,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Lost profits and commercial damages for plaintiff and defense counsel nationwide: but-for revenue and costs, causation, mitigation, and the period of loss.",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     nationalExample: {
       revised: "2026-12-25",
       question: "How much of a canceled order was lost profit?",
@@ -1282,7 +1282,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Fraud investigation and asset tracing for plaintiff and defense counsel nationwide: funds-flow reconstruction, tracing of funds, and amounts by pattern.",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     faqs: [
       {
         question: "How is an embezzlement loss quantified?",
@@ -1410,7 +1410,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the tribunal" },
     ],
     metaDescription: "Transfer pricing expert witness for plaintiff and defense counsel nationwide and either side of a tax dispute: arm's length analysis of intercompany prices.",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     faqs: [
       {
         question: "What does a transfer pricing expert witness analyze?",
@@ -1561,7 +1561,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Intellectual property damages expert for plaintiff and defense counsel nationwide: patent royalty and lost profits, infringer's profits, and trade secret loss.",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     faqs: [
       {
         question: "What does an intellectual property damages expert measure?",
@@ -1683,7 +1683,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Divorce and marital financial analysis for either spouse or the court, nationwide: income for support, business valuation, lifestyle analysis, and tracing.",
-    dateModified: "2026-09-02",
+    dateModified: "2026-12-30",
     faqs: [
       {
         question: "How is income for support determined for a self-employed spouse?",
@@ -1772,7 +1772,7 @@ export const services: ServiceEntry[] = [
       { phase: "Deposition and trial support", detail: "As scheduled by counsel and the court" },
     ],
     metaDescription: "Expert rebuttal and report review for plaintiff and defense counsel nationwide: the opposing economic report tested input by input and recalculated.",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     faqs: [
       {
         question: "What does a rebuttal review test in an opposing report?",

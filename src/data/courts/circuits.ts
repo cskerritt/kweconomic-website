@@ -38,11 +38,13 @@ const NEW_BUSINESS = { title: "New Business Rule by State", href: "/jurisdiction
 
 interface Draft extends Pick<CircuitCourt, "slug" | "circuit" | "metaDescription" | "tldr" | "coverage" | "opinions" | "sections" | "faqs"> {
   service: CourtPage["related"][number];
+  /** Set when the page's own copy changes after the sources were read; `readOn` stays the day they were read. */
+  dateModified?: string;
   /** Opinions discussed in the text and not in the table. */
   alsoRead?: CourtPage["sources"];
 }
 
-function page({ service, alsoRead = [], ...d }: Draft): CircuitCourt {
+function page({ service, alsoRead = [], dateModified = READ, ...d }: Draft): CircuitCourt {
   const name = `${d.circuit ?? "Federal"} Circuit`;
   return {
     ...d,
@@ -51,7 +53,7 @@ function page({ service, alsoRead = [], ...d }: Draft): CircuitCourt {
     metaTitle: `${name}: Economic Expert Testimony`,
     authorSlug: "christopher-skerritt",
     datePublished: READ,
-    dateModified: READ,
+    dateModified,
     readOn: READ,
     sources: [
       ...d.opinions.map((o) => ({ label: `${o.name}, ${o.cite}`, url: o.url })),
@@ -112,6 +114,7 @@ export const circuitCourts: CircuitCourt[] = [
   }),
   page({
     slug: "third-circuit",
+    dateModified: "2026-12-30",
     circuit: "Third",
     service: LOST_PROFITS,
     metaDescription: "Third Circuit decisions on economic experts: Elcock on lost earnings assumptions and ZF Meritor on business plan projections, with the districts it covers.",
@@ -254,6 +257,7 @@ export const circuitCourts: CircuitCourt[] = [
   }),
   page({
     slug: "ninth-circuit",
+    dateModified: "2026-12-30",
     circuit: "Ninth",
     service: LOST_PROFITS,
     metaDescription: "Ninth Circuit decisions on damages experts: Alaska Rent-A-Car and the October 2026 Sunday Ticket opinion on yardstick models, with the districts it covers.",
@@ -277,6 +281,7 @@ export const circuitCourts: CircuitCourt[] = [
   }),
   page({
     slug: "tenth-circuit",
+    dateModified: "2026-12-30",
     circuit: "Tenth",
     service: LOST_PROFITS,
     metaDescription: "Tenth Circuit decisions on damages proof: TK-7 on adopted market projections and the 2025 Snyder opinion on wage evidence, with the districts it covers.",

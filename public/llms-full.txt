@@ -4265,49 +4265,49 @@ Sections: The Role of the Economic Expert; Reliability and General-Acceptance Fr
 ### Daubert vs. Frye: Admissibility Frameworks for Economic Damages Testimony
 URL: https://kweconomics.com/insights/daubert-vs-frye-expert-testimony-standards
 
-Published: 2025-02-18; updated 2026-09-02
+Published: 2025-02-18; updated 2026-12-30
 
 Daubert and Frye are the two framework families that govern expert testimony in U.S. courts: Daubert asks whether a method is reliable and reliably applied, and Frye asks whether it is generally accepted in the field. Under either framework, challenges to economic testimony usually target inputs and their support in the record; admissibility is decided case by case.
 
 ### Components of an Economic Damages Report
 URL: https://kweconomics.com/insights/components-of-an-economic-damages-report
 
-Published: 2026-08-27; updated 2026-09-02
+Published: 2026-08-27; updated 2026-12-30
 
 An economic damages report is a set of schedules connected by stated assumptions. This post walks through the components in the order they appear in a well-organized report, what each one rests on, and where opposing economists usually disagree, so counsel can read a report critically in an hour.
 
 ### What a W-2 Adds to a Lost Earnings Claim
 URL: https://kweconomics.com/insights/what-a-w-2-adds-to-a-lost-earnings-claim
 
-Published: 2026-09-07
+Published: 2026-09-07; updated 2026-12-30
 
 The W-2 is the first record an economist asks for in a lost earnings claim, because it fixes what an employer actually paid a person in a year, and it says more than the wage figure most readers stop at. This post explains what each box adds to the earnings base, what the form cannot tell you, and which records fill the gaps.
 
 ### What Tax Returns Add to a Lost Earnings Claim
 URL: https://kweconomics.com/insights/what-tax-returns-add-to-a-lost-earnings-claim
 
-Published: 2026-09-14
+Published: 2026-09-14; updated 2026-12-30
 
 The tax return is the one record that shows all of a person's income in a year, from every employer and every business, alongside the income of a spouse and the deductions that reveal how a business was run. This post explains what each part of the return adds to the earnings base, where it misleads, and which records it points to next.
 
 ### What Pay Stubs Add to a Lost Earnings Claim
 URL: https://kweconomics.com/insights/what-pay-stubs-add-to-a-lost-earnings-claim
 
-Published: 2026-09-21
+Published: 2026-09-21; updated 2026-12-30
 
 The pay stub is the only record that shows how a year's wages were earned: the rate, the hours, the overtime and premium pay, the raise and its date, and the deductions that reveal which benefits the person carried. This post explains what each part of the stub adds to the earnings base, where it misleads, and which records it points to next.
 
 ### What Union Contracts Add to a Lost Earnings Claim
 URL: https://kweconomics.com/insights/what-union-contracts-add-to-a-lost-earnings-claim
 
-Published: 2026-09-28
+Published: 2026-09-28; updated 2026-12-30
 
 For a union member, the collective bargaining agreement is the one record that states in advance what the person would have been paid: the wage scale and its scheduled increases, the steps and the seniority that drive them, the overtime and shift premiums, and the employer's contributions to health, pension, and annuity funds. This post explains what each article of the contract adds to the earnings projection, what the contract cannot show, and which records it points to next.
 
 ### What Benefit Summaries Add to a Lost Earnings Claim
 URL: https://kweconomics.com/insights/what-benefit-summaries-add-to-a-lost-earnings-claim
 
-Published: 2026-10-05
+Published: 2026-10-05; updated 2026-12-30
 
 The benefits summary an employer hands a new hire, and the summary plan descriptions and annual statements behind it, are the records that show what coverage the person actually had and what the employer paid to provide it: the health plan and the share of the premium the employer carried, the retirement plan and its matching or contribution formula, the vesting schedule, the life and disability coverage, and the paid leave. This post explains what each part of the package adds to the fringe benefit component of a lost earnings claim, what the summaries cannot show, and which records they point to next.
 
@@ -4328,35 +4328,35 @@ A license agreement is the record of what someone actually agreed to pay for the
 ### What Business Tax Returns Add to a Lost Profits Claim
 URL: https://kweconomics.com/insights/what-business-tax-returns-add-to-a-lost-profits-claim
 
-Published: 2026-10-12
+Published: 2026-10-12; updated 2026-12-30
 
 The return a business files each year is the one financial record prepared under penalty for a reader with no interest in making the business look good, and in a lost profits claim it is the record against which the financial statements, the projections, and the owner's account of the business are all tested. This post explains what each part of the return adds to the claim, where the tax figures differ from the economic ones, and which records the return points to next.
 
 ### What the General Ledger Adds to a Lost Profits Claim
 URL: https://kweconomics.com/insights/what-general-ledgers-add-to-a-lost-profits-claim
 
-Published: 2026-10-19
+Published: 2026-10-19; updated 2026-12-30
 
 The general ledger is the record of every transaction a business posted, by date, account, and amount, and it is the one record from which the financial statements and the tax returns were both built. In a lost profits claim it is where the economist goes to test the annual figures, to find the month the loss began, to isolate the part of the business the dispute concerns, and to see what was changed after the fact. This post explains what the ledger adds, what it cannot show, and which records to produce with it.
 
 ### What Bank Statements Add to an Economic Damages Claim
 URL: https://kweconomics.com/insights/what-bank-statements-add-to-a-damages-claim
 
-Published: 2026-10-26
+Published: 2026-10-26; updated 2026-12-30
 
 A bank statement is the record of what actually moved: every deposit, withdrawal, transfer, and payment, dated and in an amount, kept by a third party with no stake in the dispute. In a lost earnings claim it corroborates income the forms do not show, in a lost profits claim it tests the ledger and the return against the cash, in a tracing engagement it is the trail itself, and in a divorce it shows the spending the stated income has to explain. This post explains what the statements add to each, what they cannot show, and which records to produce with them.
 
 ### What QuickBooks Exports Add to a Lost Profits Claim
 URL: https://kweconomics.com/insights/what-quickbooks-exports-add-to-a-lost-profits-claim
 
-Published: 2026-11-30
+Published: 2026-11-30; updated 2026-12-30
 
 Most small and mid-sized businesses keep their books in QuickBooks or a similar accounting program, and the printed general ledger is a report the program generates, not the record itself. The export of the company file carries what the report leaves out: every transaction with the user who entered it and the date it was last changed, the audit trail of edits and deletions, the customer, item, and class detail behind each posting, the reconciliation history, and both the accrual and the cash view of the same entries. This post explains what each of those adds to a lost profits claim, what the export cannot show, and which records to produce with it.
 
 ### What Personnel Files Add to an Employment Damages Claim
 URL: https://kweconomics.com/insights/what-personnel-files-add-to-an-employment-damages-claim
 
-Published: 2026-12-07
+Published: 2026-12-07; updated 2026-12-30
 
 The personnel file is the employer's own record of the employment: the offer letter and the pay rate it set, every raise and the review that preceded it, the promotions and the ones passed over, the discipline and the warnings, the benefit elections, and the separation documents. In an employment damages claim it fixes the earnings base, the path the earnings were on, and the dates that bound the back pay period, and in an injury claim it supplies the career history the projection rests on. This post explains what each part of the file adds, what the file cannot show, and which records to produce with it.
 

@@ -60,7 +60,7 @@ export const whitePapers: WhitePaper[] = [
     ],
     readingTime: "12 min read",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-30",
     authorSlug: "christopher-skerritt",
     sections: [
       {
@@ -121,7 +121,7 @@ export const whitePapers: WhitePaper[] = [
     ],
     readingTime: "11 min read",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-30",
     authorSlug: "christopher-skerritt",
     sections: [
       {

@@ -47,7 +47,7 @@ export const guides: Guide[] = [
       "A forensic economist measures economic losses for litigation: lost earnings and benefits, household services, support to survivors, the present value of future care, lost profits, and business value. The work is built from the records in the case and published government data, follows the methods published in the field's literature, and is presented so that every input can be traced and tested by the other side.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-the-discipline-covers",
@@ -112,7 +112,7 @@ export const guides: Guide[] = [
       "Lost earnings are the difference between two projected streams: the earnings and benefits a person would have received but for the event, and the earnings and benefits the person can now expect. Each stream starts from documented records, grows at a stated rate over a published worklife horizon, includes fringe benefits, and the future difference is reduced to present value. This guide walks through the calculation input by input.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "the-two-streams",
@@ -203,7 +203,7 @@ export const guides: Guide[] = [
       "In a wrongful death matter the question is what the decedent would have contributed over the rest of an expected life, measured to the survivors or to the estate as the governing framework provides. The analysis projects earnings and benefits, deducts the decedent's personal consumption, adds the replacement value of household services and other support, measures each survivor's loss over that survivor's period of dependency, and reduces the future portion to present value. The components are presented separately because states differ on which are recoverable and by whom.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "whose-loss-it-is",
@@ -275,7 +275,7 @@ export const guides: Guide[] = [
       "Household services are the unpaid work an injured person can no longer perform at home. The loss is measured as the hours no longer performed, established from the household's account and time-use data, multiplied by the cost of replacing that work with paid labor in the local market, and projected over life expectancy as the household changes. This guide describes what counts, how hours and rates are established, and which records support the claim.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-counts",
@@ -418,7 +418,7 @@ export const guides: Guide[] = [
       "Pre-trial expert disclosure typically requires a written statement of the expert's identity, opinions, the bases for those opinions, the facts or data considered, qualifications, prior testimony, and compensation. Content and timing vary by jurisdiction, and a missed requirement is a common basis for excluding an economist. This guide outlines the elements, the timing, the duty to supplement, and the points specific to economic damages reports.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-is-disclosure",
@@ -490,7 +490,7 @@ export const guides: Guide[] = [
       "Federal courts apply the Daubert framework, a reliability-based gatekeeping test that considers testability, peer review, error rate, controlling standards, and general acceptance. State courts vary: many apply Daubert or a close variant, some retain the narrower Frye general-acceptance test, and several use hybrids. For economic testimony the frameworks rarely exclude the discipline; they exclude inputs the record does not support. Attorneys confirm the governing framework against primary sources.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "federal-framework",
@@ -551,7 +551,7 @@ export const guides: Guide[] = [
       "An economic expert is commonly retained when a claim includes a loss that runs into the future: earnings, benefits, household services, support to survivors, future care costs, lost profits, or the value of a business. Courts generally allow such testimony where projection and discounting call for specialized knowledge; each court decides qualification and admissibility. Early retention lets the economist identify the records and learn which other experts' opinions will be stated inputs to the analysis.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "the-governing-rule",
@@ -688,7 +688,7 @@ export const guides: Guide[] = [
       "A litigation valuation begins with four decisions the governing framework shapes: the interest being valued, the valuation date, the standard of value, and the premise of value. The valuator then normalizes the financial statements, applies the income, market, and asset approaches as the company warrants, considers discounts and premiums appropriate to the standard and the interest, and reconciles the indications into a conclusion documented to professional standards. This guide walks through each decision and where valuations are contested.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-08-27",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "standard-of-value",
@@ -759,7 +759,7 @@ export const guides: Guide[] = [
       "Lost profits measure what a continuing business would have earned but for the act complained of over a defined loss period. Lost business value measures what the business or the owner's interest was worth on a valuation date when the act destroyed it. Both rest on projected cash flows, so claiming both for the same period counts the loss twice. This guide explains when each measure applies, where the boundary lies, and how the proof and the discounting differ.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "two-measures",
@@ -903,7 +903,7 @@ export const guides: Guide[] = [
       "Support in a divorce depends on each spouse's income, and for a business owner or a high earner the tax return rarely tells the whole story. The economist determines income from cash flow rather than taxable income, normalizes owner compensation and perquisites, analyzes the marital lifestyle where the framework uses it, and addresses the earning capacity of a spouse who is not working. Where a business interest is marital property, the income analysis and the valuation are coordinated so the same dollars are not counted twice.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "why-income-is-contested",
@@ -994,7 +994,7 @@ export const guides: Guide[] = [
       "A rebuttal tests an opposing economic report input by input against the record: the records considered and the assumptions adopted, the earnings base and growth rate, the worklife and life expectancy horizons, the fringe benefits and offsets, the consumption deduction in a death claim, the discount rate and its consistency with growth, and, in a commercial report, the but-for revenue, avoided costs, and causation. The findings can be stated in a rebuttal report with an alternative calculation; how they are used is for counsel.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-08-27",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-a-rebuttal-is",
@@ -1097,7 +1097,7 @@ export const guides: Guide[] = [
       "Worklife expectancy is the number of years a person is expected to remain in the labor force from a given age, and it sets the horizon of a lost earnings projection. The economist reads it from published worklife tables for the person's age, sex, education, and labor force status, decides whether to apply it as a single figure or year by year, adjusts it only where the record supports an adjustment, and states the choice so that the other side can test it. This guide explains each of those decisions and where reports go wrong.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-07",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-it-measures",
@@ -1174,7 +1174,7 @@ export const guides: Guide[] = [
       "Compensation is wages plus the benefits the employer pays for, and a lost earnings claim that stops at wages understates the loss. Fringe benefits are the employer's cost of health coverage, retirement contributions, legally required payroll contributions, and paid leave, valued from the person's own plan documents where they exist and from published employer cost data where they do not, added to both the but-for and the post-event streams, and carried over the worklife horizon. This guide explains what counts, where the value comes from, and the double-counting errors that show up in reports.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-07",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-counts",
@@ -1259,7 +1259,7 @@ export const guides: Guide[] = [
       "A wrongful death claim compensates the survivors for the support they lost, not for everything the decedent would have earned, and part of every earner's income goes to the earner's own needs. The personal consumption deduction is the share of income the decedent would have spent on food, clothing, transportation, and the other costs of one person, removed from the projected earnings so that what remains is the support the household actually lost. This guide explains where the percentage comes from, what it is applied to, how it changes over the projection, and where reports go wrong with it.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-14",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "why-the-deduction-exists",
@@ -1332,7 +1332,7 @@ export const guides: Guide[] = [
       "A person whose work was the household rather than the labor market has an economic loss when an injury or a death ends that work, and the loss is measured the same way an employer's payroll is: by the hours of work removed and what it costs to replace them. The economist establishes the hours a homemaker spent on each category of household work from the family's account and published time-use data, prices each category at the local wage for the occupation that does that work, and carries the value over the years the work would have continued, adjusting as the household changes. This guide explains each step and the arguments that recur on both sides.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-14",
-    dateModified: "2026-09-14",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "the-loss-is-real",
@@ -1404,7 +1404,7 @@ export const guides: Guide[] = [
       "Mitigation in an employment case is the principle that a terminated or demoted employee's damages are reduced by what the employee earned, or with reasonable effort could have earned, after the adverse action. Whether the employee's efforts were reasonable is a question for the trier of fact; what the interim earnings were, what comparable work paid, and how the answer changes the loss are questions for the economist. This guide explains which earnings are netted, how a lower-paying or self-employed replacement is handled, what the defense's failure-to-mitigate argument looks like in numbers, and how the report presents the loss under each version so counsel on either side can argue the facts.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-21",
-    dateModified: "2026-09-21",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-mitigation-means-here",
@@ -1477,7 +1477,7 @@ export const guides: Guide[] = [
       "When an employee wins an employment claim, the future loss can be remedied by putting the employee back in the position, by ordering front pay in its place, or by neither. Reinstatement ends the future wage loss on the day it takes effect but can leave a residual loss in seniority, pension accrual, and the gap before the return. Front pay is the discounted difference between the position lost and the employee's expected earnings without it, over a period the court fixes from the evidence. The choice between them belongs to the court; the economist's job is to calculate what each is worth so the choice is made with the numbers in view. This guide explains the inputs to the front pay figure, the residual loss that survives reinstatement, and how the report presents both.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-21",
-    dateModified: "2026-09-21",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "two-remedies-for-one-loss",
@@ -1544,7 +1544,7 @@ export const guides: Guide[] = [
       "A new or unestablished business can claim lost profits, but it cannot prove them from its own past results, because it has few or none. The economist builds the but-for projection from other evidence: signed contracts and orders, the early-year performance of comparable businesses, industry data for the market the business was entering, the financing the venture attracted and the terms it was offered on, and whatever operating history the business accumulated before or after the event. This guide explains which of those sources carry weight, how the projection is shaped for a business that had not reached steady state, how the risk of failure and the discount rate are handled together, when the right measure is the value of the venture rather than a stream of profits, and where opposing reports on new-business claims go wrong.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-28",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "why-a-new-business-is-different",
@@ -1618,7 +1618,7 @@ export const guides: Guide[] = [
       "Goodwill is the part of a business's value that exceeds the value of its identifiable tangible and intangible assets, and in a divorce involving a closely held business it is often the largest and most contested component of the marital estate. Most frameworks divide it into enterprise goodwill, which belongs to the business and would transfer to a buyer, and personal goodwill, which attaches to the owner's skill, reputation, and relationships and in many states is not divisible property. Which rule applies is a legal question for counsel and the court; measuring the total goodwill, allocating it between the two kinds on evidence rather than assertion, and keeping the allocation consistent with the income used for support are the economist's tasks. This guide explains how each is done and where valuations diverge.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-09-28",
-    dateModified: "2026-09-28",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-goodwill-is",
@@ -1691,7 +1691,7 @@ export const guides: Guide[] = [
       "A discount for lack of marketability reduces the indicated value of an ownership interest to reflect that it cannot be converted to cash quickly, at a known price, through an established market. Shares of a closely held company have no exchange to sell on, often carry transfer restrictions, and may wait years for a buyer, and a hypothetical purchaser pays less for them than for an otherwise identical interest that could be sold tomorrow. This guide explains what the discount measures and what it does not, which standards of value permit it and which exclude it, the evidence the economist draws on to size it for the specific interest, how it is kept separate from the discount for lack of control, how it is handled in divorce, shareholder, and damages matters, and where valuations go wrong when they apply it.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-the-discount-measures",
@@ -1765,7 +1765,7 @@ export const guides: Guide[] = [
       "Tracing is the reconstruction of where identified money came from and where it went, through every account it passed, from the bank, brokerage, and accounting records that recorded each movement. Funds are commingled when money with one character, a spouse's premarital savings or a sum diverted from a company, is deposited into an account that also holds money of another character, so that the balance no longer shows which dollars are which. The analysis assigns the mixed balance and every withdrawal from it under a stated convention, follows the money into the assets it bought, and states where the trail breaks and what carries it across. This guide explains what tracing is and is not, the records it is built from, the conventions used to divide a mixed account and why the choice of convention is a legal question, how the analysis differs between divorce and fraud matters, and how the result is presented so it can be tested.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-tracing-is",
@@ -1842,7 +1842,7 @@ export const guides: Guide[] = [
       "A transfer pricing dispute is a disagreement over the price one company in a commonly controlled group charged another for goods, services, the use of intangibles, or financing, judged against what unrelated parties would have agreed to in the same transaction under the same circumstances. In the United States the governing rule is section 482 of the Internal Revenue Code and the Treasury regulations under it, which apply that arm's length standard through a best method rule, a comparability analysis, and an arm's length range; the tax administrations of many other countries apply or draw on the OECD Transfer Pricing Guidelines, which rest on the same principle. Disputes arise in IRS examinations and the U.S. Tax Court, in state tax audits, between the tax authorities of two countries, and in commercial, shareholder, and divorce litigation in which an intercompany price is alleged to have moved profit away from someone with a claim to it. This guide explains the standard, the forums, the economic analysis each side presents, what a testifying transfer pricing expert does, and where that analysis is contested.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-05",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-a-transfer-pricing-dispute-is",
@@ -1928,7 +1928,7 @@ export const guides: Guide[] = [
       "An intercompany royalty is the rate one company in a group pays another for the right to use a patent, a trademark, software, know-how, or another intangible, and in a dispute it is measured against what an unrelated licensor and licensee would have agreed to for the same rights on the same terms. The rate is benchmarked in three ways: directly, from licenses of comparable intangibles between unrelated parties; indirectly, by testing whether the licensee keeps the routine return its own functions would earn after paying the royalty; and, where both sides contribute unique intangibles, by splitting the combined profit according to each side's contribution. This guide explains how the licensed rights and their owner are identified, how each benchmark is built and where it fails, the commensurate-with-income rule and the realistic alternatives the parties had, how royalty rates arise in tax, commercial, shareholder, and divorce disputes, and where analyses go wrong.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-05",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-is-licensed",
@@ -2013,7 +2013,7 @@ export const guides: Guide[] = [
       "Patent damages compensate the patent owner for infringement, and the Patent Act sets their floor: damages adequate to compensate for the infringement, but never less than a reasonable royalty for the use the infringer made of the invention, together with interest and costs. A patentee that would have made the infringer's sales can claim the profits it lost on them, including price erosion and certain related sales, if it proves it would have made them; every patentee can claim a reasonable royalty, the license fee a willing licensor and a willing licensee would have agreed to in a hypothetical negotiation on the date the infringement began. Both measures turn on apportionment, because the damages must reflect the value of the patented invention and not the unpatented features of the product it sits in. This guide explains where patent cases are heard and how the damages period is set, how lost profits and the reasonable royalty are built, how design patents differ, what a patent damages expert does for the patentee or the accused infringer, and where the analysis is contested.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-06",
-    dateModified: "2026-10-06",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-patent-damages-compensate",
@@ -2131,7 +2131,7 @@ export const guides: Guide[] = [
       "Trade secret damages compensate the owner of confidential business information that was acquired, used, or disclosed by improper means. Under the federal Defend Trade Secrets Act and the state statutes modeled on the Uniform Trade Secrets Act, the owner can recover its actual loss and the misappropriator's unjust enrichment to the extent the two do not overlap, or, in place of both, a reasonable royalty for the unauthorized use or disclosure, and exemplary damages of up to twice that award can be added where the misappropriation was willful and malicious. Every measure shares one limit: it runs only for the period the information deserved protection, plus any head start the misappropriator kept over competitors who developed the information independently. This guide explains where trade secret claims are heard, how each measure is built, how the period is set, what a trade secret damages expert does for the owner or the accused party, and where the analysis is contested.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-06",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-a-trade-secret-is",
@@ -2241,7 +2241,7 @@ export const guides: Guide[] = [
       "Reading an opposing economist's report is a different task from rebutting it. The reading comes first, it is done by counsel or by the retained economist, and its product is a short list: the inputs that drive the total, the source each one rests on or lacks, the records the report did not consider, and the questions that follow. Done in a fixed order, from the summary schedule back through each input to the records list, the reading takes a report of any length apart into a handful of choices that can be tested one at a time. This guide sets out that order, what to mark at each step, how to separate the method from the inputs, and what the reading should produce before any decision about a rebuttal report is made.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-12",
-    dateModified: "2026-10-12",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "start-with-the-schedules",
@@ -2314,7 +2314,7 @@ export const guides: Guide[] = [
       "An economic damages report is priced by the time it takes a qualified economist to build it, and that time is set by three things: the condition of the records, the number of loss components the claim carries, and the testimony the case will require. The fee is hourly, applied against a retainer, with a written estimate before the work begins and a disclosed compensation arrangement in the report itself; it is never contingent on the outcome. This guide explains what the hours are spent on, why one claim takes a fraction of the time another does, how testimony is priced and why it is the least predictable part, how the fee is structured, and what counsel can do to keep the cost in proportion to the claim.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-12",
-    dateModified: "2026-10-12",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-is-being-paid-for",
@@ -2392,7 +2392,7 @@ export const guides: Guide[] = [
       "The economist in a medical malpractice case measures the earnings, benefits, household services, and care costs the injury added to the outcome the patient would have had absent the alleged negligence, and the right time to retain one is the point at which the medical opinions that define that outcome exist in some form: after the causation and prognosis opinions are available, and before the expert disclosure deadline leaves no room to build the schedules on them. Retained earlier, the economist works from assumptions the physicians have not yet made; retained later, the report is compressed into the disclosure window and revised as the medical opinions settle. This guide explains what the economist needs from the medical record before the work can begin, how the claim differs from an ordinary injury or death claim, what changes when the patient has died, what the defense retains an economist to do, and how the engagement proceeds from retention to report.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-19",
-    dateModified: "2026-10-19",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-the-economist-measures",
@@ -2474,7 +2474,7 @@ export const guides: Guide[] = [
       "A minor plaintiff's economic claim is built without the record that anchors every adult claim, the earnings history, so the economist projects what the child would likely have earned from the education the record supports and the published earnings of people with that education, then carries the projection across a worklife that has not yet begun. The claim consists of the lost earning capacity, the fringe benefits that would have come with it, the household services the child will be unable to perform as an adult, and the present value of the incremental future care, each measured against the path the child was on before the injury. This guide explains how the educational path is established, how the earnings base is built from published data rather than from records, why the long horizon makes the growth and discount assumptions decisive, how the care costs and the parents' claims are separated from the child's, and what each side should expect to see in a report.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-19",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-is-different-about-a-child",
@@ -2563,7 +2563,7 @@ export const guides: Guide[] = [
       "An undocumented worker's economic claim is built from the same components as any other injury or death claim, lost earnings and earning capacity, fringe benefits, household services, and future care, but two questions that are settled in the ordinary case are open in this one. The first is evidentiary: the earnings history is often paid in cash, reported under another name, or not reported at all, so the base has to be proved from records other than the wage forms. The second is legal: whether the future loss is measured against the wages the person was earning in the United States or against the wages available in the country of origin, and that question belongs to the venue, not to the economist. This guide explains how the earnings base is documented when the usual forms are missing, how the two labor market paths are built, why the report presents the loss under each rather than choosing, how taxes, fringe benefits, household services, and the worklife horizon are treated, and what each side should expect to see in a report.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-26",
-    dateModified: "2026-10-26",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-is-different-about-the-claim",
@@ -2646,7 +2646,7 @@ export const guides: Guide[] = [
       "A self-employed plaintiff's economic claim starts from a figure that is not earnings at all. The net income on a sole proprietor's schedule, or the distributions from a closely held company, combine what the owner's labor earned with what the owner's capital, the equipment, the goodwill, and the employees earned, and only the first is a lost earnings claim. The economist separates the return on the owner's labor from the return on the business, documents it from the business's records rather than from a single return, and then measures the loss along the path the business actually took after the injury: it hired a replacement for the owner's work, it declined while the owner worked less, or it closed. Each path has its own measure, the cost of the replacement labor, the lost profits, or the lost value of the business, and the report has to choose the one the record supports and avoid counting the same dollar twice. This guide explains the separation, the records, the three post-injury paths, the treatment of self-employment taxes and benefits, the worklife horizon for an owner, and what each side should expect to see.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-10-26",
-    dateModified: "2026-12-25",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "why-business-income-is-not-earnings",
@@ -2742,7 +2742,7 @@ export const guides: Guide[] = [
       "Life expectancy is the number of additional years a person is expected to live from a given age, and in a damages report it sets the horizon for every loss that continues as long as the person does: household services, future care, retirement income, and the support a decedent would have provided. The economist reads it from the current published life tables and departs from the table only on a medical opinion in the record that the injury, or a condition unrelated to it, has shortened the person's life. This guide explains which streams run over life expectancy and which over worklife, how the table value is read, how a medical opinion of reduced expectancy is applied without the economist making a medical judgment, why the but-for and post-injury streams can carry different horizons, how a survival-weighted stream differs from a single horizon, and where reports go wrong.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-11-30",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-life-expectancy-sets",
@@ -2825,7 +2825,7 @@ export const guides: Guide[] = [
       "Hedonic damages compensate the loss of the enjoyment of life: the pleasure of living, the activities and relationships an injury takes away, apart from the earnings, benefits, services, and care that an economist measures. They are non-economic damages, valued by the fact finder from the evidence about the person's life rather than from records and data, and the calculation sometimes offered for them, which scaled studies of what populations pay to reduce small risks of death into a value for one person's enjoyment, has been criticized in the literature as not measuring one person's loss and has been excluded by many courts, though some state courts have admitted it. This guide explains what the category is, what the proposed calculation does and the criticisms of it, how courts have treated the testimony, what the economist measures instead and how the boundary is kept, and what each side should expect in a report.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-11-30",
-    dateModified: "2026-11-30",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-hedonic-damages-are",
@@ -2895,7 +2895,7 @@ export const guides: Guide[] = [
       "Prejudgment interest is the amount added to a damages award to compensate for the time between the date a loss was suffered and the date of the judgment that pays for it, and it is the mirror image of present value discounting: discounting brings future losses back to the valuation date, and prejudgment interest brings past losses forward to it. Whether it is awarded, from what date, at what rate, and on which elements of the damages are questions of law the venue answers, and counsel identifies the rule; the economist's work is to build the past-loss schedule so that the interest can be applied to it without counting the time value of money twice. This guide explains what prejudgment interest compensates, how past and future losses are treated on each side of the valuation date, who sets the rate and what the economist does with it, where double counting hides, how the past-loss schedule is built, how commercial and employment claims differ, and what each side should expect in the report.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-07",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-it-compensates",
@@ -2978,7 +2978,7 @@ export const guides: Guide[] = [
       "Taxes enter a lost earnings claim through one question: whether the earnings the plaintiff lost are measured before or after the income and payroll taxes that would have been withheld from them. An award for a personal physical injury is generally not taxed as income, so an award measured on gross earnings replaces income the plaintiff would have paid tax on with a sum the plaintiff keeps whole, while an award measured after tax replaces only what the plaintiff would have taken home. Which measure governs is a question of law that differs by venue and by the kind of claim, and counsel identifies it; the economist builds the measure the venue requires, states the tax assumptions behind it, and keeps the discount rate and the fringe benefits on the same basis as the earnings. This guide explains why the question arises, what each measure contains, how an after-tax projection is built, how fringe benefits and the discount rate interact with it, why employment awards are treated differently, where reports go wrong, and what each side should expect.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-07",
-    dateModified: "2026-12-07",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "why-the-question-arises",
@@ -3067,7 +3067,7 @@ export const guides: Guide[] = [
       "Under Rule 702 as amended in 2023, the party offering an expert must show the court that it is more likely than not that each requirement is met: a qualified witness, help to the fact finder, sufficient facts or data, reliable methods, and an opinion that reflects a reliable application of those methods to the case. For a lost profits model or a business valuation that means the base period, the projections, the comparables, the causation analysis, and the discount rate each need support that the court can find in the report. The checklist below takes them one at a time.",
     authorSlug: "christopher-skerritt",
     datePublished: "2026-12-24",
-    dateModified: "2026-12-24",
+    dateModified: "2026-12-30",
     sections: [
       {
         id: "what-the-2023-amendment-changed",
