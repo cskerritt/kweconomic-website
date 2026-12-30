@@ -19,3 +19,20 @@ const LABELS: Record<TurnaroundOption, string> = {
 export function turnaroundLabel(opt: TurnaroundOption): string {
   return LABELS[opt];
 }
+
+/** The schedule for finished work, stated once wherever a page describes its
+ * phases. Standard matters carry the 60 days; no page promises a shorter
+ * period or a time for a single phase. */
+export const STANDARD_TURNAROUND = "Reports are typically completed within 60 days of receiving the records.";
+export const COMPLEX_TURNAROUND = "The schedule for this work is set at the start of the engagement.";
+
+/** The pillars whose schedule is set matter by matter. */
+export const COMPLEX_PILLARS: ReadonlySet<string> = new Set([
+  "fraud-and-asset-tracing",
+  "intellectual-property-damages",
+  "transfer-pricing-expert-witness",
+]);
+
+export function serviceTurnaround(serviceSlug: string): string {
+  return COMPLEX_PILLARS.has(serviceSlug) ? COMPLEX_TURNAROUND : STANDARD_TURNAROUND;
+}

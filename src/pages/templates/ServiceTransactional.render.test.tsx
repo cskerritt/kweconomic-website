@@ -5,6 +5,7 @@ import { usePageMeta } from "@/hooks/use-page-meta";
 import { pillarServices } from "@/data/services";
 import { proseName } from "@/lib/service-prose.mjs";
 import { ORG_URL } from "@/lib/schema";
+import { COMPLEX_PILLARS, serviceTurnaround } from "@/lib/turnaround";
 import { expectServiceIdentity } from "@/test-utils/jsonld";
 import { renderRoute, visibleText, jsonLdBlocks, DOUBLED_WORD, MIS_ARTICLE, excerpt } from "@/test-utils/markup";
 
@@ -62,7 +63,7 @@ describe("ServiceTransactional meta descriptions", () => {
       "How a fraud and tracing engagement runs: conflict check and retention, records request, analysis, draft review with counsel, then the final report.",
     );
     expect(renderVariant("fraud-and-asset-tracing", "timeline").description).toBe(
-      "How long fraud and tracing analysis takes: 1 to 2 weeks for intake, 4 to 8 weeks of analysis, 1 to 2 weeks to the report, then testimony. Plaintiff and defense.",
+      "How long fraud and tracing analysis takes: the schedule is set at the start of the engagement, once the scope and the records are known. Plaintiff and defense.",
     );
   });
 
@@ -78,7 +79,7 @@ describe("ServiceTransactional meta descriptions", () => {
       "What personal injury economic damages analysis costs: hourly billing against a retainer, the factors that set the scope, and a written estimate up front.",
     );
     expect(renderVariant("personal-injury-economic-damages", "timeline").description).toBe(
-      "How long personal injury economic damages analysis takes: about 1 week for intake, 2 to 4 weeks of analysis, 1 to 2 weeks to the report, then testimony.",
+      "How long personal injury economic damages analysis takes: reports are typically completed within 60 days of receiving the records. Intake through final report.",
     );
   });
 });
@@ -159,6 +160,11 @@ describe("ServiceTransactional body", () => {
         expect(list).toBeGreaterThan(lead);
         expect(html.slice(0, list)).toContain(`href="/services/${service.slug}/process"`);
         expect(html).toContain("What the engagement delivers");
+        // The schedule is stated once, and no phase carries a duration.
+        expect(html.split(serviceTurnaround(service.slug)).length - 1).toBe(1);
+        const phases = visibleText(html.slice(list, html.indexOf("</section>", list)));
+        expect(phases).not.toMatch(/\b(day|week|month)s?\b/i);
+        if (COMPLEX_PILLARS.has(service.slug)) expect(html).not.toContain("60 days");
       });
     });
   }

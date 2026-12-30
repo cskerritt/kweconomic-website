@@ -1066,9 +1066,9 @@ export const guides: Guide[] = [
           "Usually. An alternative calculation grounded in the same record gives the trier of fact a supported number rather than only a critique, and it demonstrates that the reviewer applied the method rather than simply rejecting the result. Where the record does not support any loss, the rebuttal says so and explains why.",
       },
       {
-        question: "How quickly can a rebuttal be prepared?",
+        question: "What sets the schedule of a rebuttal?",
         answer:
-          "Faster than an affirmative report, because the framework and most inputs are already on the table. The timeline depends on the length of the opposing report, the state of the record, and whether an alternative calculation is required.",
+          "Reports are typically completed within 60 days of receiving the records, and a rebuttal's disclosure date is often fixed by the scheduling order, so counsel should send it with the report. The work depends on the length of the opposing report, the state of the record, and whether an alternative calculation is required.",
       },
       {
         question: "Can the rebuttal address the medical or vocational assumptions?",
@@ -2410,7 +2410,7 @@ export const guides: Guide[] = [
         id: "the-earnings-and-household-work-can-start-early",
         heading: "The earnings and household work can start before the medical opinions settle",
         bodyHtml:
-          "<p>The part of the engagement that does not wait on the physicians is the financial record. The earnings history from the wage forms, tax returns, and pay records, the fringe benefits from the plan documents, and the household services from the household composition can all be assembled and reconciled while the causation opinions are being written, and the <a href=\"/guides/how-lost-earnings-are-calculated\">lost earnings guide</a> describes what that base consists of. An economist retained once the medical theory of the case is clear, even before the opinions are in final form, uses the interval to build the base and to identify the records still missing, so that when the opinions arrive the only work left is the two paths and the difference between them.</p><p>That sequencing also protects the disclosure schedule. In federal practice and in most state courts the economist's report is due on a fixed date with the other expert disclosures, and the <a href=\"/guides/expert-witness-disclosure-rules\">disclosure rules guide</a> explains what the written report has to contain. A report whose base was built months earlier can absorb a late change in the apportionment opinion in days; a report that starts from nothing when the opinions arrive cannot, and the result is a disclosure that is either late or built on inputs no one has checked.</p>",
+          "<p>The part of the engagement that does not wait on the physicians is the financial record. The earnings history from the wage forms, tax returns, and pay records, the fringe benefits from the plan documents, and the household services from the household composition can all be assembled and reconciled while the causation opinions are being written, and the <a href=\"/guides/how-lost-earnings-are-calculated\">lost earnings guide</a> describes what that base consists of. An economist retained once the medical theory of the case is clear, even before the opinions are in final form, uses the interval to build the base and to identify the records still missing, so that when the opinions arrive the only work left is the two paths and the difference between them.</p><p>That sequencing also protects the disclosure schedule. In federal practice and in most state courts the economist's report is due on a fixed date with the other expert disclosures, and the <a href=\"/guides/expert-witness-disclosure-rules\">disclosure rules guide</a> explains what the written report has to contain. A report whose base was built before the opinions arrived can be updated for a late change in the apportionment opinion; one that starts when the opinions arrive has less time for its inputs to be checked before the disclosure date.</p>",
       },
       {
         id: "how-the-claim-differs-from-an-ordinary-injury-claim",
@@ -2451,7 +2451,7 @@ export const guides: Guide[] = [
       {
         question: "What happens to the economic report if the medical opinions change after it is served?",
         answer:
-          "The schedules are rerun on the new opinion and a supplemental report is served, which is why the report is built with the apportionment, the horizon, and the care plan as stated inputs rather than buried assumptions. A report whose base was assembled early can absorb a changed opinion quickly; the disclosure rules in most venues require the supplement, and the opposing economist will have the earlier version in any event.",
+          "The schedules are rerun on the new opinion and a supplemental report is served, which is why the report is built with the apportionment, the horizon, and the care plan as stated inputs rather than buried assumptions. A report whose base was assembled early needs only the affected schedules revised; the disclosure rules in most venues require the supplement, and the opposing economist will have the earlier version in any event.",
       },
     ],
     sources: refsToSources(["NCHS_LIFE_TABLES","CDC_LIFE_TABLES","FRCP_26","BLS_CPS"]),

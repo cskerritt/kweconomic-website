@@ -82,10 +82,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report and provide deposition and trial testimony, rebuttal of opposing economic opinions, and updated calculations as new records arrive.
 
 Typical timeline:
-- Retention and records intake: About 1 week
-- Analysis and modeling: 2 to 4 weeks after records are received
-- Draft and final report: 1 to 2 weeks after the analysis
+- Retention and records intake: Conflict check, engagement letter, disclosure dates, and the records request
+- Analysis and modeling: Begins when the records arrive: the earnings base, benefits, worklife, offsets, and present value
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: Reports are typically completed within 60 days of receiving the records.
 
 Fee scope: Lost earnings engagements are scoped to the components of the claim and the records available to support them. A wage earner with a stable earnings history and a clear return-to-work date is the narrowest scope; a self-employed claimant, a career still in training, or a contested post-injury capacity widens it. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -109,7 +110,7 @@ Q: How is lost earning capacity measured when the person is still working?
 A: As the gap between the but-for path and the post-injury path. The but-for path is projected from the earnings history with wage growth; the post-injury path is drawn from actual earnings after the injury and the work-capacity opinions in the record. Lost advancement, reduced hours, and lost benefits are part of the gap, and the difference is discounted to present value over the remaining worklife.
 
 Q: How long does a lost earnings report take?
-A: Retention and the records request take about a week, the analysis two to four weeks once the records arrive, and the draft and final report one to two weeks after that. Disclosure deadlines are set at retention, and the report can be supplemented when new records or a revised trial date arrive.
+A: Reports are typically completed within 60 days of receiving the records. Retention and the records request come first, then the analysis, then the draft and final report. Disclosure deadlines are set at retention, and the report can be supplemented when new records or a revised trial date arrive.
 
 ### Wrongful Death Economic Loss
 Page: https://kweconomics.com/services/wrongful-death-economic-loss
@@ -140,10 +141,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report and provide deposition and trial testimony, rebuttal of opposing opinions, and supplemental calculations if the framework or the record changes.
 
 Typical timeline:
-- Retention and records intake: About 1 week
-- Analysis and modeling: 2 to 4 weeks after records are received
-- Draft and final report: 1 to 2 weeks after the analysis
+- Retention and records intake: Conflict check, engagement letter, disclosure dates, and the records request
+- Analysis and modeling: Begins when the records arrive: the decedent's earnings, benefits, personal consumption, household services, and present value
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: Reports are typically completed within 60 days of receiving the records.
 
 Fee scope: Wrongful death engagements are scoped to the number of loss components, the number of survivors whose support must be modeled, and the depth of the decedent's earnings and household record. A single wage earner with dependents and a clear work history is the narrowest scope; a self-employed decedent, a homemaker whose services must be reconstructed, or several survivor classes with different support periods widen it. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -190,10 +192,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report and provide deposition and trial testimony, rebuttal of opposing economic reports, and recalculation when the life care plan or the medical record is updated.
 
 Typical timeline:
-- Retention and records intake: About 1 week
-- Analysis and modeling: 2 to 4 weeks after records are received
-- Draft and final report: 1 to 2 weeks after the analysis
+- Retention and records intake: Conflict check, engagement letter, disclosure dates, and the records request
+- Analysis and modeling: Begins when the records arrive: each loss component, its offsets, and its present value
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: Reports are typically completed within 60 days of receiving the records.
 
 Fee scope: Integrated damages engagements are scoped to the number of loss components and the records behind each. A claim limited to lost earnings is the narrowest scope; adding household services, fringe benefits, and a future medical cost stream drawn from a life care plan or treating provider recommendations widens both the record and the modeling. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -248,10 +251,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report and provide deposition and trial testimony and rebuttal of opposing household services opinions.
 
 Typical timeline:
-- Retention and records intake: About 1 week
-- Analysis and modeling: 1 to 3 weeks after records are received
-- Draft and final report: 1 to 2 weeks after the analysis
+- Retention and records intake: Conflict check, engagement letter, disclosure dates, and the records request
+- Analysis and modeling: Begins when the records arrive: the tasks, the hours lost, the replacement rates, and present value
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: Reports are typically completed within 60 days of receiving the records.
 
 Fee scope: Household services engagements are scoped to whether the loss is total or partial, the number of service categories affected, and how much the household's pre-injury division of labor must be documented. A stand-alone valuation for a single household is the narrowest scope; a partial loss that must be apportioned by category, or a valuation that has to reconcile with a life care plan's attendant care hours, widens it. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -298,10 +302,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report and provide deposition and trial testimony, rebuttal of opposing present value opinions, and revaluation when the plan is updated.
 
 Typical timeline:
-- Retention and plan hand-off: About 1 week
-- Present value analysis: 1 to 3 weeks after the plan is received
-- Draft and final report: 1 to 2 weeks after the analysis
+- Retention and plan hand-off: Conflict check, engagement letter, disclosure dates, and receipt of the life care plan
+- Present value analysis: Begins when the plan is received: growth by care category, then present value
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: Reports are typically completed within 60 days of receiving the records.
 
 Fee scope: Present value engagements are scoped to the length and structure of the plan and the number of scenarios to value. A single plan with one care scenario and an agreed life expectancy is the narrowest scope; multiple scenarios, contested life expectancy, category-specific growth rates, or a plan that is revised during the litigation widen it. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -348,10 +353,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report and provide deposition and trial testimony, rebuttal of opposing damages opinions, and updated calculations as the trial date moves.
 
 Typical timeline:
-- Retention and records intake: About 1 week
-- Analysis and modeling: 2 to 4 weeks after records are received
-- Draft and final report: 1 to 2 weeks after the analysis
+- Retention and records intake: Conflict check, engagement letter, disclosure dates, and the records request
+- Analysis and modeling: Begins when the records arrive: back pay, front pay, benefits, and mitigation earnings
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: Reports are typically completed within 60 days of receiving the records.
 
 Fee scope: Employment damages engagements are scoped to the number of claimants, the complexity of the compensation structure, and how contested mitigation is. A single salaried employee with a documented pay history and a short back pay period is the narrowest scope; variable compensation, equity or bonus plans, multiple claimants, or a disputed front pay horizon widen it. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -398,10 +404,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report and provide deposition and trial testimony and critique of opposing valuation reports.
 
 Typical timeline:
-- Retention and records intake: About 1 week
-- Financial analysis and valuation: 3 to 6 weeks after records are received
-- Draft and final report: 1 to 2 weeks after the analysis
+- Retention and records intake: Conflict check, engagement letter, disclosure dates, and the records request
+- Financial analysis and valuation: Begins when the records arrive: normalized earnings, the valuation approaches, and any discounts
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: Reports are typically completed within 60 days of receiving the records.
 
 Fee scope: Valuation engagements are scoped to the size and complexity of the business, the quality of its financial records, and the purpose and standard of value. A single operating company with clean financial statements and one valuation date is the narrowest scope; multiple entities, related-party transactions, normalization of owner compensation, or several valuation dates widen it. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -456,10 +463,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report and provide deposition and trial testimony and rebuttal of opposing damages models.
 
 Typical timeline:
-- Retention and records intake: About 1 week
-- Analysis and modeling: 3 to 6 weeks after records are received
-- Draft and final report: 1 to 2 weeks after the analysis
+- Retention and records intake: Conflict check, engagement letter, disclosure dates, and the records request
+- Analysis and modeling: Begins when the records arrive: but-for revenue, avoided costs, and the loss period
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: Reports are typically completed within 60 days of receiving the records.
 
 Fee scope: Lost profits engagements are scoped to the length of the loss period, the complexity of the business, and how much of the but-for case must be built from market data rather than the company's own history. A single product line with an established sales history and a defined loss period is the narrowest scope; a new venture, multiple revenue streams, disputed causation, or an open-ended loss period widen it. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -506,10 +514,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report and provide deposition and trial testimony, support for insurance or restitution claims, and rebuttal of opposing accounting analyses.
 
 Typical timeline:
-- Retention and records intake: 1 to 2 weeks
-- Reconstruction and tracing: 4 to 8 weeks, depending on transaction volume
-- Draft and final report: 1 to 2 weeks after the analysis
+- Retention and records intake: Conflict check, engagement letter, disclosure dates, and the records request
+- Reconstruction and tracing: Begins when the records arrive: transactions rebuilt from bank and accounting records and followed through the accounts
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: The schedule for this work is set at the start of the engagement.
 
 Fee scope: Fraud and tracing engagements are scoped to the number of accounts and years involved, the volume of transactions to be reconstructed, and how far the diverted funds moved. A single account and a defined scheme over a short period is the narrowest scope; multiple entities, commingled accounts, cash transactions, or funds moved through several intermediaries widen it considerably. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -556,10 +565,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report in the form the forum requires and provide deposition and trial testimony, critique of the opposing transfer pricing analysis, and updated calculations as the record develops.
 
 Typical timeline:
-- Retention and records intake: 1 to 2 weeks
-- Functional analysis and comparables: 4 to 8 weeks after records are received
-- Draft and final report: 2 to 3 weeks after the analysis
+- Retention and records intake: Conflict check, engagement letter, disclosure dates, and the records request
+- Functional analysis and comparables: Begins when the records arrive: the controlled transactions, the functional analysis, and the search for comparables
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the tribunal
+- Schedule: The schedule for this work is set at the start of the engagement.
 
 Fee scope: Transfer pricing engagements are scoped to the controlled transactions and years at issue, the forum, and how much of the record must be rebuilt. A review of one intercompany arrangement over a defined period, with the group's documentation and segmented financial statements in hand, is the narrowest scope; several transaction types, intangibles whose ownership or value is contested, a comparables search built from the ground up, or parallel tax and commercial proceedings widen it. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -612,10 +622,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report on the disclosure schedule and provide deposition and trial testimony, critique of the opposing damages analysis, and updated calculations as the court construes any patent claims and the record develops.
 
 Typical timeline:
-- Retention and records intake: 1 to 2 weeks
-- License, market, and sales analysis: 4 to 8 weeks after the sales and license data are produced
-- Draft and final report: 2 to 3 weeks after the analysis
+- Retention and records intake: Conflict check, engagement letter, disclosure dates, and the records request
+- License, market, and sales analysis: Begins when the sales and license data are produced: the royalty, lost profit, and profit measures the claims allow
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: The schedule for this work is set at the start of the engagement.
 
 Fee scope: Intellectual property damages engagements are scoped to the rights asserted, the accused products and the damages period, and how much of the record must be built. A royalty analysis for one patent and one accused product line, with the infringer's sales data and the relevant licenses in hand, is the narrowest scope; several patents or marks, lost profits or price erosion claims that require the market to be reconstructed, trade secrets that must be valued one by one, apportionment that depends on survey or technical evidence, or parallel infringement and license claims widen it. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -671,10 +682,11 @@ Engagement process:
 5. Final report and testimony support: We issue the final report and provide deposition and trial testimony, settlement conference support, and rebuttal of opposing financial analyses.
 
 Typical timeline:
-- Retention and records intake: About 1 week
-- Analysis and modeling: 2 to 4 weeks after records are received
-- Draft and final report: 1 to 2 weeks after the analysis
+- Retention and records intake: Conflict check, engagement letter, disclosure dates, and the records request
+- Analysis and modeling: Begins when the records arrive: income available for support, business value, and tracing
+- Draft and final report: Calculations and factual statements are checked for accuracy, then the final report is issued
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: Reports are typically completed within 60 days of receiving the records.
 
 Fee scope: Matrimonial engagements are scoped to the questions counsel asks and the complexity of the marital finances. A single income determination for a self-employed spouse is the narrowest scope; adding a business valuation, a lifestyle analysis, or tracing of separate property through years of commingled accounts widens the record and the work. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -724,10 +736,11 @@ Engagement process:
 5. Rebuttal report and testimony support: We issue a rebuttal report where one is disclosed and provide deposition and trial testimony on it.
 
 Typical timeline:
-- Retention and report intake: About 1 week
-- Review and recalculation: 1 to 3 weeks after the report and workpapers are received
-- Findings memo or rebuttal report: 1 to 2 weeks after the review
+- Retention and report intake: Conflict check, engagement letter, disclosure dates, and receipt of the report and its workpapers
+- Review and recalculation: Begins when the report and workpapers arrive: the arithmetic, the inputs, and the sources are tested
+- Findings memo or rebuttal report: The findings are stated in the form counsel requests
 - Deposition and trial support: As scheduled by counsel and the court
+- Schedule: Reports are typically completed within 60 days of receiving the records.
 
 Fee scope: Rebuttal engagements are scoped to the length and complexity of the report under review and whether counsel needs a written rebuttal or consulting support only. A review of a single lost earnings report with a memo of findings is the narrowest scope; a valuation or lost profits report with extensive schedules, multiple opposing experts, or a full alternative calculation widens it. We provide a written fee schedule and a cost estimate before work begins.
 
@@ -2591,8 +2604,8 @@ The 80 disputed hours explain $3,600 of the $7,600 difference. The remaining $4,
 Q: Should the rebuttal include an alternative calculation?
 A: Usually. An alternative calculation grounded in the same record gives the trier of fact a supported number rather than only a critique, and it demonstrates that the reviewer applied the method rather than simply rejecting the result. Where the record does not support any loss, the rebuttal says so and explains why.
 
-Q: How quickly can a rebuttal be prepared?
-A: Faster than an affirmative report, because the framework and most inputs are already on the table. The timeline depends on the length of the opposing report, the state of the record, and whether an alternative calculation is required.
+Q: What sets the schedule of a rebuttal?
+A: Reports are typically completed within 60 days of receiving the records, and a rebuttal's disclosure date is often fixed by the scheduling order, so counsel should send it with the report. The work depends on the length of the opposing report, the state of the record, and whether an alternative calculation is required.
 
 Q: Can the rebuttal address the medical or vocational assumptions?
 A: The economist identifies where the opposing report's assumptions depart from the medical and vocational evidence and shows the effect of using the evidence instead. Whether the underlying opinions are correct is for the medical and vocational witnesses.
@@ -2878,7 +2891,7 @@ Q: Does the economist measure the loss against perfect health?
 A: No. The loss in a medical malpractice claim is measured against the outcome the patient would have had absent the alleged negligence, as the causation opinions describe it. A patient whose condition would have limited work or shortened life on its own has that limitation on the but-for path, and the report measures only what the alleged negligence added. Where the physicians disagree about the but-for outcome, the report shows the loss under each opinion.
 
 Q: What happens to the economic report if the medical opinions change after it is served?
-A: The schedules are rerun on the new opinion and a supplemental report is served, which is why the report is built with the apportionment, the horizon, and the care plan as stated inputs rather than buried assumptions. A report whose base was assembled early can absorb a changed opinion quickly; the disclosure rules in most venues require the supplement, and the opposing economist will have the earlier version in any event.
+A: The schedules are rerun on the new opinion and a supplemental report is served, which is why the report is built with the apportionment, the horizon, and the care plan as stated inputs rather than buried assumptions. A report whose base was assembled early needs only the affected schedules revised; the disclosure rules in most venues require the supplement, and the opposing economist will have the earlier version in any event.
 
 ### Economic Damages for a Minor Plaintiff
 URL: https://kweconomics.com/guides/economic-damages-for-a-minor-plaintiff
@@ -4354,7 +4367,7 @@ URL: https://kweconomics.com/white-papers/documenting-an-economic-damages-report
 
 Foundation, inputs, discounting, and documentation for a damages opinion whose inputs a court can examine.
 
-Abstract: Admissibility frameworks ask whether an expert opinion rests on sufficient facts or data, applies reliable methods, and applies them reliably to the case. For economic damages testimony the discipline's methods are well established, so challenges target the inputs: an earnings base that departs from the records, a growth rate inconsistent with the discount rate, a horizon no table supports, offsets ignored, or a projection with no foundation. This paper sets out how a damages report is built so that each input is visible, sourced, and testable, and how the report, the work file, and the sensitivity analysis together address the questions a gatekeeping court asks.
+Abstract: Admissibility frameworks ask whether an expert opinion rests on sufficient facts or data, applies reliable methods, and applies them reliably to the case. For economic damages testimony, challenges often concern the inputs: an earnings base that departs from the records, a growth rate inconsistent with the discount rate, a horizon no table supports, offsets ignored, or a projection with no foundation. This paper sets out how a damages report is built so that each input is visible, sourced, and testable, and how the report, the work file, and the sensitivity analysis together address the questions a gatekeeping court asks.
 
 Key takeaways:
 - The frameworks rarely exclude the discipline; they exclude inputs the record does not support.
@@ -4450,8 +4463,8 @@ Traumatic brain injury claims often call for an economist, because cognitive and
 Q: Can the economist estimate what the injured person can still earn?
 A: No. That opinion comes from the medical record or from vocational findings supplied by other experts. The economist takes the post-injury capacity as given, prices it with occupational earnings data, and measures the gap against the but-for path. Retaining the economist alone does not close that gap in the record.
 
-Q: How long does it take to reach a preliminary view in a brain injury case?
-A: Longer than in a straightforward injury case, because the post-injury path depends on neuropsychological and treating opinions that may not exist yet. The earnings base and the fringe benefit rate can be established from the financial records in the first weeks; the gap measurement waits for an opinion on what work the person can do. Counsel should expect a provisional range first and a full analysis after the medical picture settles.
+Q: What sets the schedule of the analysis in a brain injury case?
+A: The post-injury path depends on neuropsychological and treating opinions that may not exist yet. The earnings base and the fringe benefit rate can be established from the financial records at the outset; the gap measurement waits for an opinion on what work the person can do. Counsel should expect a provisional range first and a full analysis after the medical picture settles.
 
 Q: Who supplies the supervision and care hours the economist prices?
 A: The life care plan or the treating providers supply the care and supervision items, and the family's account documents the unpaid hours now being provided at home. The economist prices those hours at replacement rates, reconciles them with the household services claim so no hour is counted twice, and states the source of every input. The economist does not decide how much supervision the person needs.
@@ -4481,8 +4494,8 @@ A: Usually not. The economist adds value when a long stream of future benefits i
 Q: Who prepares the future medical projection in a compensation claim?
 A: The treating providers, or a projection prepared by others from their recommendations. The economist takes the items, frequencies, and unit costs as given, applies medical cost growth, and reduces the stream to present value with the mortality and discount assumptions stated. The economist's testimony is confined to the valuation.
 
-Q: How quickly can the present value of a benefit stream be prepared for a settlement conference?
-A: Quickly, once the carrier's payment history, the applicable benefit schedule, and the claimant's date of birth are in hand. The calculation is a defined stream with stated mortality and discount assumptions, so it moves faster than a full damages report. A third-party damages analysis follows the longer retention and records phases.
+Q: What is needed to prepare the present value of a benefit stream for a settlement conference?
+A: The carrier's payment history, the applicable benefit schedule, the claimant's date of birth, and the date of the conference. The calculation is a defined stream with stated mortality and discount assumptions, which is narrower than a full damages report. A third-party damages analysis needs the earnings and benefit records as well.
 
 #### Considering an Economist for Employment Discrimination Cases
 URL: https://kweconomics.com/attorneys/considering/employment-discrimination
@@ -4520,8 +4533,8 @@ A commercial contract dispute needs an economist when the claimed loss is profit
 Q: Is lost profits the same as the value of the business?
 A: No. Lost profits measure the margin the business would have earned over a defined period; lost business value measures what the business or a business line was worth when it was destroyed. The two are alternative measures for the same harm in some matters and claiming both for the same period double counts. The economist identifies which measure fits the claim.
 
-Q: How long does a preliminary lost profits range take?
-A: A few weeks once the contract and the financial statements are available, because the economist has to identify the revenue tied to the contract and separate the costs that would have been incurred to earn it. A full report follows the records request for general ledger detail and management reports. The timeline depends more on the condition of the business's records than on the size of the claim.
+Q: What does a preliminary lost profits range depend on?
+A: The contract and the financial statements, because the economist has to identify the revenue tied to the contract and separate the costs that would have been incurred to earn it. A full report follows the records request for general ledger detail and management reports. The work depends more on the condition of the business's records than on the size of the claim.
 
 Q: Who decides which damages measure applies?
 A: Counsel does, from the contract and the governing law; the economist measures the loss under the measure counsel identifies and can present alternatives where the pleadings preserve them. Lost profits, reliance costs, and the value of a destroyed business line are built from different records and cannot be added together for the same period. Fixing the measure before the engagement keeps the report aligned with the claim.
@@ -4535,7 +4548,7 @@ Q: Why does the standard of value matter so much in a shareholder dispute?
 A: Because fair market value assumes a hypothetical sale between willing parties and may apply minority and marketability discounts, while a fair value standard in an oppression or dissenters' setting may exclude them. For a minority interest in a closely held company the difference can be a large share of the result. The economist identifies the standard the claim requires and states how it was applied.
 
 Q: What drives the cost and timing of a valuation in a shareholder dispute?
-A: The condition of the company's records, the number of years to be normalized, and whether the engagement includes a separate quantification of diverted distributions or excess compensation. A company with clean statements and few related-party items can be valued more quickly than one whose books need reconstruction. The engagement letter scopes the work in phases so counsel can see the cost of each.
+A: The condition of the company's records, the number of years to be normalized, and whether the engagement includes a separate quantification of diverted distributions or excess compensation. A company with clean statements and few related-party items takes less work to value than one whose books need reconstruction. The engagement letter scopes the work in phases so counsel can see the cost of each.
 
 Q: Can the valuation date be changed after the analysis starts?
 A: It can, but much of the work is date-specific: the financial statements normalized, the market data, and the rate applied all belong to the valuation date. A change after the analysis is under way means revisiting each of those, which adds time and cost. Fixing the date from the agreements and the claim before retention avoids that.
@@ -4551,8 +4564,8 @@ A: Not always, but most contested ones do. Where the parties agree on value or t
 Q: Can one economist be retained jointly by both spouses?
 A: Yes, where counsel and the court agree. A joint neutral engagement produces one valuation and income analysis both sides can examine, which often reduces cost and narrows the dispute to specific adjustments. The engagement letter states that the economist reports to both parties and applies the same method regardless of who retained the expert.
 
-Q: How long does a business valuation in a divorce take?
-A: A preliminary value range can follow within weeks of receiving the financial statements and tax returns. The full valuation depends on the general ledger detail, the owner compensation records, and the personal financial statements, and on whether tracing or a lifestyle analysis is also in scope. The records request, not the arithmetic, sets the schedule.
+Q: What sets the schedule of a business valuation in a divorce?
+A: A preliminary value range may be offered when the financial statements and tax returns allow. The full valuation depends on the general ledger detail, the owner compensation records, and the personal financial statements, and on whether tracing or a lifestyle analysis is also in scope. The records request, not the arithmetic, sets the schedule.
 
 #### Considering an Economist for Fraud and Embezzlement Cases
 URL: https://kweconomics.com/attorneys/considering/fraud-and-embezzlement
@@ -4702,7 +4715,7 @@ Q: How is the economist's fee structured?
 A: Most engagements bill hourly against a retainer, with the fee basis, the retainer, and the rates for analysis, deposition, and trial time stated in the engagement letter. The fee is not tied to the outcome, and the letter says so; a fee contingent on the result is inconsistent with independent testimony. Counsel can scope phases so the cost of the preliminary work is known before the full report is authorized.
 
 Q: When should the economist be retained relative to the disclosure deadline?
-A: Early enough for the records request, the analysis, and a draft review for completeness and factual accuracy to fit before the deadline, and after the other experts' schedules are known so their work-capacity and care opinions arrive first. The timeline on this page assumes the records come in promptly; employer and benefit plan records often take longer than the client's own documents. A late retention compresses every phase and shows in the report.
+A: Early enough that at least 60 days remain between receipt of the records and the disclosure deadline, which leaves room for the analysis and a draft review for completeness and factual accuracy, and after the other experts' schedules are known so their work-capacity and care opinions arrive first. Counsel should add the time the records request will take, because employer and benefit plan records often take longer than the client's own documents. A late retention compresses every phase and shows in the report.
 
 #### Retaining an Economist for Wrongful Death Cases
 URL: https://kweconomics.com/attorneys/retaining/wrongful-death
@@ -4715,8 +4728,8 @@ A: Because the household services and support components depend on what the dece
 Q: What does the economist's records request include that counsel may not expect?
 A: The decedent's employer personnel file and benefit plan documents, because employer-paid health coverage, pension accruals, and life insurance are part of the loss; the household's expenditure pattern, because it supports the consumption deduction; and a survivor questionnaire on the decedent's schedule and tasks at home. Each item ties to a component of the report.
 
-Q: How long does a wrongful death report take after retention?
-A: About a week for the records request, then several weeks of analysis once the earnings records and the survivors' information arrive, then a draft and final report. The survivor questionnaire is usually the pacing item, because it depends on the family's availability. Counsel can shorten the schedule by circulating the questionnaire at retention.
+Q: What sets the schedule of a wrongful death report after retention?
+A: The records request comes first, then the analysis once the earnings records and the survivors' information arrive, then a draft and final report. The survivor questionnaire is usually the pacing item, because it depends on the family's availability. Counsel can shorten the schedule by circulating the questionnaire at retention.
 
 #### Retaining an Economist for Medical Malpractice Cases
 URL: https://kweconomics.com/attorneys/retaining/medical-malpractice
@@ -4771,8 +4784,8 @@ A: No. Plan authorship and medical judgment stay with the professional who wrote
 Q: What should the engagement letter say about the life care plan?
 A: That the economist values the plan as authored, item by item, with growth and discount assumptions by category, and refers questions about an item's content to the plan's author. It should also state the plan's expected delivery date and provide for a supplemental valuation if the plan is revised. That language keeps the economist's role clear at deposition.
 
-Q: How long does the economic report take once the plan is delivered?
-A: Several weeks of analysis for the plan's present value, the earnings and benefit components, and the household services reconciliation, then a draft and final report. The item count in the plan and the number of care categories with different growth rates set the pace. Counsel should send the earnings and benefit records earlier so those components are finished before the plan arrives.
+Q: What work remains on the economic report once the plan is delivered?
+A: The analysis of the plan's present value, the earnings and benefit components, and the household services reconciliation, then a draft and final report. The item count in the plan and the number of care categories with different growth rates set the pace. Counsel should send the earnings and benefit records earlier so those components are finished before the plan arrives.
 
 #### Retaining an Economist for Workers' Compensation Cases
 URL: https://kweconomics.com/attorneys/retaining/workers-compensation
@@ -4796,8 +4809,8 @@ Retaining an economist in an employment discrimination matter involves a records
 Q: What employer records matter most to the economist?
 A: The compensation policies and the pay histories of similarly situated employees, because they show the raises, promotions, bonuses, and benefit accruals the employee would have received. Without them the but-for path defaults to the last pay rate, which may not reflect the pay path the records would show.
 
-Q: How long does a back pay and front pay report take?
-A: A preliminary back pay figure can follow soon after the employee's pay records arrive. The full report waits for the employer's compensation policies and comparator data through discovery, then takes several weeks for the year-by-year comparison, the benefit valuation, and the sensitivity tables. The report is usually updated to the trial date, which the engagement letter should anticipate.
+Q: What sets the schedule of a back pay and front pay report?
+A: A preliminary back pay figure may be offered when the employee's pay records allow. The full report waits for the employer's compensation policies and comparator data through discovery; the year-by-year comparison, the benefit valuation, and the sensitivity tables follow. The report is usually updated to the trial date, which the engagement letter should anticipate.
 
 Q: What should the engagement letter say about mitigation?
 A: That counsel will provide the job search records and replacement pay records as they arise, and that the economist will credit replacement earnings actually received and show alternatives for any period the opposing side may contest. A documented search lets the report present mitigation from the record rather than from assumptions.
@@ -4824,8 +4837,8 @@ Retaining an economist in a commercial contract dispute requires a scope that na
 Q: Why does the economist need the general ledger rather than the financial statements alone?
 A: Because the financial statements aggregate costs, and the lost profits analysis depends on which costs would have been incurred to earn the lost revenue. The ledger shows cost behavior by account and period, which supports the incremental cost treatment the opposing side will test.
 
-Q: How long does a lost profits report take?
-A: About a week for retention and the records request, then several weeks of analysis after the financial statements, general ledger detail, and pre-dispute projections arrive, then a draft and final report. The account-level cost analysis is the longest step, and it moves faster when the business exports the ledger detail rather than summaries. Post-breach results should be produced at the same time.
+Q: What sets the schedule of a lost profits report?
+A: Retention and the records request come first, then the analysis after the financial statements, general ledger detail, and pre-dispute projections arrive, then a draft and final report. The account-level cost analysis is the longest step, and it is less work when the business exports the ledger detail rather than summaries. Post-breach results should be produced at the same time.
 
 Q: What does the engagement letter say about the discount rate?
 A: That the economist will select a rate reflecting the risk the lost profits would have carried, state its basis, and show the result under the alternative conventions the venue may accept. Counsel should flag any convention the court has applied in similar matters. Agreeing on how the rate will be presented avoids a late dispute over the method.
@@ -4841,8 +4854,8 @@ A: A statement of the interest valued, the date, the standard and premise of val
 Q: What should counsel confirm before the valuation engagement is signed?
 A: The interest to be valued, the valuation date, the standard and premise of value the claim requires, and the purpose of the valuation, all drawn from the governing agreements and the pleadings. Each of those shapes the method, and a change after the analysis starts means redoing date-specific work. The engagement letter records them so the report can state them on its first page.
 
-Q: How long does a valuation take?
-A: About a week for retention and the records request, then several weeks of analysis after the financial statements, general ledger detail, and owner compensation records arrive, then a draft and final report. Normalizing several years of statements and gathering market data for the rate are the longest steps. A company with related-party transactions to unwind takes longer than one with clean books.
+Q: What sets the schedule of a valuation?
+A: Retention and the records request come first, then the analysis after the financial statements, general ledger detail, and owner compensation records arrive, then a draft and final report. Normalizing several years of statements and gathering market data for the rate are the longest steps. A company with related-party transactions to unwind takes more work than one with clean books.
 
 #### Retaining an Economist for Divorce and Marital Dissolution Cases
 URL: https://kweconomics.com/attorneys/retaining/divorce-and-marital-dissolution
@@ -4869,8 +4882,8 @@ A: By confirming every amount against records the individual could not alter: ba
 Q: How does the engagement handle privilege and a possible criminal referral?
 A: The expert is retained through counsel, who advises on privilege, and the engagement letter addresses how records are received, logged, and stored. If a referral to law enforcement or an insurance claim is expected, counsel decides what is shared and when. The reconstruction is built so it can serve either proceeding without being redone.
 
-Q: How long does a reconstruction take?
-A: About a week for retention and the records request, then several weeks of transaction-level work depending on the length of the period at issue and the volume of activity, then a draft and final report. Bank records that arrive in electronic form move faster than paper statements, and the schedule lengthens for each account and year added. A preliminary estimate can be provided before the full schedule is complete.
+Q: What sets the schedule of a reconstruction?
+A: Retention and the records request come first, then transaction-level work that depends on the length of the period at issue and the volume of activity, then a draft and final report. Bank records that arrive in electronic form take less work than paper statements, and the schedule lengthens for each account and year added. A preliminary estimate may be offered when the records allow.
 
 #### Retaining an Economist for Product Liability Cases
 URL: https://kweconomics.com/attorneys/retaining/product-liability
@@ -4964,7 +4977,7 @@ URL: https://kweconomics.com/attorneys/retaining/shareholder-oppression
 Three instructions should be settled before a valuation begins: the standard of value, the valuation date, and the interest to be valued. An economist who chooses them alone has made legal decisions that the court may reverse, and the whole report can fall with them. Where the law is unsettled, the engagement should call for alternatives from the start, since adding a second date later usually means a second set of normalizing adjustments. The company's outside accountant seldom suits the expert role, having prepared the statements at issue and often having advised the controlling owners. Both sides will be working from the same ledger, so an early agreement on what is produced and in what form saves repeated requests.
 
 Q: Can both owners agree on one appraiser?
-A: They can, and for a company with sound records it may resolve the matter faster. The parties should agree in writing on the standard, the date, discounts, access to records, and whether the result binds them. If they cannot agree on those points, the appraiser will be left to choose, and the losing side will attack the choice. Each party may still want an adviser to review the draft.
+A: They can, and for a company with sound records it may narrow the dispute. The parties should agree in writing on the standard, the date, discounts, access to records, and whether the result binds them. If they cannot agree on those points, the appraiser will be left to choose, and either side may dispute the choice. Each party may still want an adviser to review the draft.
 
 Q: What access to the company should a minority owner's economist expect?
 A: Enough to test the earnings and no more than the court orders. That usually means ledger detail, tax returns, payroll for the owners, related-party contracts, and a chance to question management. Customer names and pricing may be produced under a confidentiality order, particularly if the departing owner might compete. A refusal should be documented when it happens, along with the assumption used in place of the missing record.
@@ -5008,7 +5021,7 @@ Q: What must be produced from the economist's file before the deposition?
 A: Typically the report, the materials considered, the data sources relied on, the fee arrangement, and any list of prior testimony the disclosure rules require, subject to the protections counsel has confirmed for draft reports and attorney communications. The economist should keep the reliance file organized from the start so production is a copy rather than a reconstruction. Counsel reviews it before it goes out.
 
 Q: What does the economist review before the deposition?
-A: The report, the reliance file, the opposing report, the sensitivity tables, and the sources of the inputs taken from other experts. In the two weeks before the deposition the economist confirms receipt of every record produced since the report, including any changed medical opinion; any change is made by supplemental report.
+A: The report, the reliance file, the opposing report, the sensitivity tables, and the sources of the inputs taken from other experts. Before the deposition the economist confirms receipt of every record produced since the report, including any changed medical opinion; any change is made by supplemental report.
 
 #### Preparing for Deposition for Wrongful Death Cases
 URL: https://kweconomics.com/attorneys/preparing-deposition/wrongful-death
@@ -5741,7 +5754,7 @@ Yes. Engagements are accepted from plaintiff counsel, defense counsel, and carri
 Engagements are accepted for matters in all 50 states, the District of Columbia, and U.S. territories, with wage, cost of living, and labor market data specific to each state and metropolitan area. Each court decides whether an expert is qualified, and counsel confirms the disclosure rules and admissibility framework for the case; the jurisdictions hub collects the state pages.
 
 ### How long does an economic damages report take?
-Most reports are delivered within several weeks after the records are complete, depending on the number of loss components, whether a business must be valued, and whether the analysis must be run under alternative scenarios. A rebuttal review of an opposing report is usually faster because the framework and most inputs are already on the table. Shorter timelines are considered case by case; contact us to discuss a deadline. Each service page states its typical timeline.
+Reports are typically completed within 60 days of receiving the records. In complex fraud and embezzlement, intellectual property, and transfer pricing matters, the schedule is set at the start of the engagement. The work depends on the number of loss components, whether a business must be valued, and whether the analysis must be run under alternative scenarios. Expedited work is by agreement; contact us to discuss a deadline. Each service page describes the phases of the work.
 
 ### How much does a forensic economist cost?
 Fees are hourly, billed against a retainer set at the outset, for records review, the analysis, the report, and any deposition or trial testimony. What drives the total is the number of loss components (earnings, benefits, household services, a business interest), the state of the records, and whether testimony is required; a rebuttal review of an opposing report is usually the smaller engagement. Scope and fee are confirmed in writing before any work begins, and each service page lists its fee drivers and billing structure.

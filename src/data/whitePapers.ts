@@ -51,7 +51,7 @@ export const whitePapers: WhitePaper[] = [
     icon: "Scale",
     serviceSlug: "lost-earnings-and-earning-capacity",
     summary:
-      "Admissibility frameworks ask whether an expert opinion rests on sufficient facts or data, applies reliable methods, and applies them reliably to the case. For economic damages testimony the discipline's methods are well established, so challenges target the inputs: an earnings base that departs from the records, a growth rate inconsistent with the discount rate, a horizon no table supports, offsets ignored, or a projection with no foundation. This paper sets out how a damages report is built so that each input is visible, sourced, and testable, and how the report, the work file, and the sensitivity analysis together address the questions a gatekeeping court asks.",
+      "Admissibility frameworks ask whether an expert opinion rests on sufficient facts or data, applies reliable methods, and applies them reliably to the case. For economic damages testimony, challenges often concern the inputs: an earnings base that departs from the records, a growth rate inconsistent with the discount rate, a horizon no table supports, offsets ignored, or a projection with no foundation. This paper sets out how a damages report is built so that each input is visible, sourced, and testable, and how the report, the work file, and the sensitivity analysis together address the questions a gatekeeping court asks.",
     keyTakeaways: [
       "The frameworks rarely exclude the discipline; they exclude inputs the record does not support.",
       "Every input in a well-documented report is stated, sourced to the records or a published series, and reproducible.",

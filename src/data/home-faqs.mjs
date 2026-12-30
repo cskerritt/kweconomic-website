@@ -25,7 +25,7 @@ export function homepageFaqs(orgName, orgShort) {
     {
       question: "How long does an economic damages report take?",
       answer:
-        "Most reports are delivered within several weeks after the records are complete, depending on the number of loss components, whether a business must be valued, and whether the analysis must be run under alternative scenarios. Rebuttal reviews of an opposing report are usually faster. Expedited timelines are considered case by case.",
+        "Reports are typically completed within 60 days of receiving the records. In complex fraud and embezzlement, intellectual property, and transfer pricing matters, the schedule is set at the start of the engagement. The work depends on the number of loss components, whether a business must be valued, and whether the analysis must be run under alternative scenarios. Expedited work is by agreement.",
     },
     {
       question: "How much does an economic damages analysis cost?",

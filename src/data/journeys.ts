@@ -69,7 +69,7 @@ export const journeys: JourneyStage[] = [
       "How do you handle a case where the post-injury work capacity opinion has not been written yet?",
       "Can you provide a preliminary range before the full engagement so we can evaluate the claim?",
     ],
-    timeline: "One to two weeks from the first call to a preliminary view of the loss, once the earnings records are in hand. A full report follows the retention and records phases described on the services pages.",
+    timeline: "A preliminary view may be offered when the records allow, once the earnings records are in hand. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns for the years before and after the injury",
       "W-2s, 1099s, or pay stubs showing earnings history and any post-injury earnings",
@@ -121,7 +121,7 @@ export const journeys: JourneyStage[] = [
       "What do you need to project earnings for a decedent who was early in a career or between jobs at death?",
       "Do you separate the loss by survivor when the framework requires it?",
     ],
-    timeline: "One to two weeks to a preliminary view once the earnings records and household information are available. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, once the earnings records and household information are in hand. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and W-2s or 1099s for several years before death",
       "Employer benefit statements, pension or retirement plan documents",
@@ -173,7 +173,7 @@ export const journeys: JourneyStage[] = [
       "How do you handle life expectancy when the underlying condition shortened it independently?",
       "Can you give a preliminary range before the medical opinions are final?",
     ],
-    timeline: "Two to three weeks to a preliminary view, because the but-for path depends on causation opinions that may still be in progress. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow; the but-for path depends on causation opinions that may still be in progress. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and wage records for the years before and after the injury",
       "Employer benefit summaries",
@@ -225,7 +225,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat overtime, seasonal work, or a second job in the earnings base?",
       "Can you provide a preliminary range for settlement discussions before the full report?",
     ],
-    timeline: "One to two weeks to a preliminary view from the earnings records and the work timeline. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, working from the earnings records and the dates of the work absence. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and W-2s or 1099s for the years before and after the crash",
       "Pay stubs or employer statements showing the absence and any return to work",
@@ -277,7 +277,7 @@ export const journeys: JourneyStage[] = [
       "How do you reconcile attendant care in the life care plan with a household services claim to avoid double counting?",
       "What do you need from the neuropsychological and treating opinions to define the post-injury path?",
     ],
-    timeline: "Two to three weeks to a preliminary view, because the post-injury path depends on medical and work-capacity opinions that may not yet exist. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow; the post-injury path depends on medical and work-capacity opinions that may not yet exist. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, and pay stubs, or school records for a student",
       "Employer benefit summaries",
@@ -296,9 +296,9 @@ export const journeys: JourneyStage[] = [
           "No. That opinion comes from the medical record or from vocational findings supplied by other experts. The economist takes the post-injury capacity as given, prices it with occupational earnings data, and measures the gap against the but-for path. Retaining the economist alone does not close that gap in the record.",
       },
       {
-        question: "How long does it take to reach a preliminary view in a brain injury case?",
+        question: "What sets the schedule of the analysis in a brain injury case?",
         answer:
-          "Longer than in a straightforward injury case, because the post-injury path depends on neuropsychological and treating opinions that may not exist yet. The earnings base and the fringe benefit rate can be established from the financial records in the first weeks; the gap measurement waits for an opinion on what work the person can do. Counsel should expect a provisional range first and a full analysis after the medical picture settles.",
+          "The post-injury path depends on neuropsychological and treating opinions that may not exist yet. The earnings base and the fringe benefit rate can be established from the financial records at the outset; the gap measurement waits for an opinion on what work the person can do. Counsel should expect a provisional range first and a full analysis after the medical picture settles.",
       },
       {
         question: "Who supplies the supervision and care hours the economist prices?",
@@ -329,7 +329,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat home and vehicle modifications that recur on replacement cycles?",
       "How do you keep the household services claim from overlapping the attendant care hours in the plan?",
     ],
-    timeline: "Two to three weeks to a preliminary earnings view; the care component waits for the life care plan. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow for the earnings component; the care component waits for the life care plan. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, and pay stubs for the years before the injury",
       "Employer benefit summaries or plan documents",
@@ -381,7 +381,7 @@ export const journeys: JourneyStage[] = [
       "Can you express a loss of earning capacity as a percentage or a dollar figure as the compensation system requires?",
       "Do you prepare the medical treatment projection, or does that come from others?",
     ],
-    timeline: "One to two weeks to a preliminary present value of a benefit stream once the payment history and schedule are in hand. A third-party damages report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a present value of the benefit stream once the payment history and schedule are in hand. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Employer wage records and the claimant's tax returns for the years before the injury",
       "The carrier's indemnity and medical payment history",
@@ -405,9 +405,9 @@ export const journeys: JourneyStage[] = [
           "The treating providers, or a projection prepared by others from their recommendations. The economist takes the items, frequencies, and unit costs as given, applies medical cost growth, and reduces the stream to present value with the mortality and discount assumptions stated. The economist's testimony is confined to the valuation.",
       },
       {
-        question: "How quickly can the present value of a benefit stream be prepared for a settlement conference?",
+        question: "What is needed to prepare the present value of a benefit stream for a settlement conference?",
         answer:
-          "Quickly, once the carrier's payment history, the applicable benefit schedule, and the claimant's date of birth are in hand. The calculation is a defined stream with stated mortality and discount assumptions, so it moves faster than a full damages report. A third-party damages analysis follows the longer retention and records phases.",
+          "The carrier's payment history, the applicable benefit schedule, the claimant's date of birth, and the date of the conference. The calculation is a defined stream with stated mortality and discount assumptions, which is narrower than a full damages report. A third-party damages analysis needs the earnings and benefit records as well.",
       },
     ],
     sources: refsToSources(["BLS_CPS", "TREASURY_YIELD", "CDC_LIFE_TABLES"]),
@@ -431,9 +431,9 @@ export const journeys: JourneyStage[] = [
       "How do you bound the front pay period, and what evidence do you rely on for it?",
       "How do you treat replacement earnings that are lower, higher, or from a different kind of work?",
       "How do you value lost equity awards, bonuses, and retirement contributions?",
-      "Can you provide a preliminary back pay figure quickly for mediation?",
+      "Can you provide a preliminary back pay figure for mediation when the records allow?",
     ],
-    timeline: "One to two weeks to a preliminary back pay figure from the pay records. A full back pay, front pay, and benefits report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a back pay figure from the pay records. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "W-2s, pay stubs, and bonus or commission statements for the years before and after the adverse action",
       "Employer compensation policies and benefit plan documents",
@@ -485,7 +485,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat replacement work that pays less or carries fewer benefits?",
       "Can you produce a preliminary range before the full engagement?",
     ],
-    timeline: "One to two weeks to a preliminary back pay and benefits view from the pay and plan records. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a back pay and benefits figure from the pay and plan records. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "W-2s, pay stubs, and bonus or commission records",
       "Pension, retiree health, and equity plan documents and account statements",
@@ -537,7 +537,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat revenue the business replaced after the breach?",
       "Can you provide a preliminary range from the financial statements before a full engagement?",
     ],
-    timeline: "Two to three weeks to a preliminary lost profits range from the financial statements and the contract. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a lost profits range from the financial statements and the contract. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The contract, amendments, and correspondence bearing on performance and volume",
       "Financial statements and tax returns for several years before and after the breach",
@@ -556,9 +556,9 @@ export const journeys: JourneyStage[] = [
           "No. Lost profits measure the margin the business would have earned over a defined period; lost business value measures what the business or a business line was worth when it was destroyed. The two are alternative measures for the same harm in some matters and claiming both for the same period double counts. The economist identifies which measure fits the claim.",
       },
       {
-        question: "How long does a preliminary lost profits range take?",
+        question: "What does a preliminary lost profits range depend on?",
         answer:
-          "A few weeks once the contract and the financial statements are available, because the economist has to identify the revenue tied to the contract and separate the costs that would have been incurred to earn it. A full report follows the records request for general ledger detail and management reports. The timeline depends more on the condition of the business's records than on the size of the claim.",
+          "The contract and the financial statements, because the economist has to identify the revenue tied to the contract and separate the costs that would have been incurred to earn it. A full report follows the records request for general ledger detail and management reports. The work depends more on the condition of the business's records than on the size of the claim.",
       },
       {
         question: "Who decides which damages measure applies?",
@@ -589,7 +589,7 @@ export const journeys: JourneyStage[] = [
       "Which of the income, market, and asset approaches do you expect to carry the most weight for this company, and why?",
       "How do you quantify diverted distributions or excess compensation?",
     ],
-    timeline: "Two to three weeks to a preliminary value range from the financial statements and agreements. The full valuation follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a value range from the financial statements and agreements. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Governing agreements, amendments, and any buy-sell or valuation formula provisions",
       "Financial statements and tax returns for several years around the valuation date",
@@ -610,7 +610,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What drives the cost and timing of a valuation in a shareholder dispute?",
         answer:
-          "The condition of the company's records, the number of years to be normalized, and whether the engagement includes a separate quantification of diverted distributions or excess compensation. A company with clean statements and few related-party items can be valued more quickly than one whose books need reconstruction. The engagement letter scopes the work in phases so counsel can see the cost of each.",
+          "The condition of the company's records, the number of years to be normalized, and whether the engagement includes a separate quantification of diverted distributions or excess compensation. A company with clean statements and few related-party items takes less work to value than one whose books need reconstruction. The engagement letter scopes the work in phases so counsel can see the cost of each.",
       },
       {
         question: "Can the valuation date be changed after the analysis starts?",
@@ -641,7 +641,7 @@ export const journeys: JourneyStage[] = [
       "What records do you need to trace separate property through commingled accounts?",
       "Can you provide a preliminary value range for mediation before the full engagement?",
     ],
-    timeline: "Two to three weeks to a preliminary value and income view from the business and personal records. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, such as a value and income range from the business and personal records. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Business financial statements, tax returns, and general ledger detail",
       "Personal tax returns, bank, brokerage, and retirement account statements",
@@ -665,9 +665,9 @@ export const journeys: JourneyStage[] = [
           "Yes, where counsel and the court agree. A joint neutral engagement produces one valuation and income analysis both sides can examine, which often reduces cost and narrows the dispute to specific adjustments. The engagement letter states that the economist reports to both parties and applies the same method regardless of who retained the expert.",
       },
       {
-        question: "How long does a business valuation in a divorce take?",
+        question: "What sets the schedule of a business valuation in a divorce?",
         answer:
-          "A preliminary value range can follow within weeks of receiving the financial statements and tax returns. The full valuation depends on the general ledger detail, the owner compensation records, and the personal financial statements, and on whether tracing or a lifestyle analysis is also in scope. The records request, not the arithmetic, sets the schedule.",
+          "A preliminary value range may be offered when the financial statements and tax returns allow. The full valuation depends on the general ledger detail, the owner compensation records, and the personal financial statements, and on whether tracing or a lifestyle analysis is also in scope. The records request, not the arithmetic, sets the schedule.",
       },
     ],
     sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS", "BLS_OES"]),
@@ -693,7 +693,7 @@ export const journeys: JourneyStage[] = [
       "How do you trace diverted funds forward to assets that might be recovered?",
       "How do you separate the direct loss from consequential losses in the report?",
     ],
-    timeline: "Two to four weeks to a preliminary loss estimate once bank records and the general ledger are available; the length of the period at issue drives the schedule. The full reconstruction follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow, once bank records and the general ledger are available. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "Bank statements, cancelled checks, and wire and deposit records for the suspected period",
       "General ledger detail, payroll registers, and vendor master files",
@@ -745,7 +745,7 @@ export const journeys: JourneyStage[] = [
       "How do you apply life expectancy when the medical opinions address the injury's effect on it?",
       "Can you provide a preliminary range before the full engagement?",
     ],
-    timeline: "One to three weeks to a preliminary view depending on whether an earnings history exists. The full report follows the retention and records phases.",
+    timeline: "A preliminary view may be offered when the records allow and an earnings history exists. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and wage records, or school records and any training history",
       "Household composition and the claimant's role in the home before the injury",
@@ -797,7 +797,7 @@ export const journeys: JourneyStage[] = [
       "Which records do you need first to give a preliminary view of the arm's length range?",
       "How would the analysis differ if the case goes to the Tax Court rather than a refund suit or a commercial court?",
     ],
-    timeline: "Two to three weeks from the first call to a preliminary view of the issues, once the agreements, the documentation, and the opposing position are in hand. A full analysis follows the retention and records phases described on the services pages.",
+    timeline: "A preliminary view may be offered when the records allow, once the agreements, the documentation, and the opposing position are in hand. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "Intercompany agreements, amendments, and side letters for the years at issue",
       "Transfer pricing documentation and the transfer pricing policy for each year",
@@ -849,7 +849,7 @@ export const journeys: JourneyStage[] = [
       "What sales and cost data do you need first to give a preliminary view of the damages?",
       "How will the court's construction of the claims affect the accused products and the schedule?",
     ],
-    timeline: "Two to three weeks from the first call to a preliminary view of the measures and the issues, once the pleadings, the licenses, and the first sales data are in hand. A full analysis follows the retention and records phases described on the services pages.",
+    timeline: "A preliminary view may be offered when the records allow, once the pleadings, the licenses, and the first sales data are in hand. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "The complaint, the asserted claims or the identified trade secrets, and any infringement contentions",
       "Licenses to the rights in suit and to comparable technology, with the negotiation files",
@@ -901,7 +901,7 @@ export const journeys: JourneyStage[] = [
       "What would you need from the defendant to test whether these accounts moved because of the information?",
       "How would your view change if the covenant is held unenforceable?",
     ],
-    timeline: "One to three weeks for a first view of the affected accounts and the likely measures, once customer sales data and the agreements are available. Emergency injunction schedules can call for a narrower review in days.",
+    timeline: "A preliminary view may be offered when the records allow, once customer sales data and the agreements are available. The schedule for the full analysis is set at the start of the engagement. Counsel should send any injunction hearing date first, because it can call for a narrower review.",
     requiredDocuments: [
       "Sales and margin by customer for at least three years before the events and to date",
       "The confidentiality, non-compete, and non-solicitation agreements at issue",
@@ -948,7 +948,7 @@ export const journeys: JourneyStage[] = [
       "How would the loss change if the restoration period is shorter than the actual closure?",
       "What should we be recording today that we will wish we had later?",
     ],
-    timeline: "About two weeks for a preliminary range once monthly financial statements and the event timeline are available. A claim with several locations or a long cyber recovery takes longer to scope.",
+    timeline: "A preliminary view may be offered when the records allow, once monthly financial statements and the event timeline are available. A claim with several locations or a long cyber recovery takes longer to scope. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Monthly profit and loss statements for three or more years before the event",
       "Sales records at the most detailed level available through the recovery period",
@@ -995,7 +995,7 @@ export const journeys: JourneyStage[] = [
       "Which variation across sites or jobs could defeat a class-wide method?",
       "What data fields should the first request ask for, and in what format?",
     ],
-    timeline: "Two to three weeks for a first exposure range from a roster, a payroll extract, and counsel's assumptions. The range narrows as punch and system data arrive.",
+    timeline: "A preliminary view may be offered when the records allow, such as an exposure range from a roster, a payroll extract, and counsel's assumptions. The range narrows as punch and system data arrive. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The complaint and the proposed class and subclass definitions",
       "A roster with positions, locations, and employment dates",
@@ -1042,7 +1042,7 @@ export const journeys: JourneyStage[] = [
       "Would the misstatement have changed the earnings the buyer was valuing, or only the closing balance sheet?",
       "What could we learn from the documents we already have, before discovery?",
     ],
-    timeline: "One to two weeks for a first sort and a range, once the agreement, the closing statement, and the earn-out statement are in hand. Contractual objection periods can be shorter than that, so send the deadlines first.",
+    timeline: "A preliminary view may be offered when the records allow, once the agreement, the closing statement, and the earn-out statement are in hand. Contractual objection periods can be short, so send the deadlines first. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The purchase agreement, disclosure schedules, and sample calculation",
       "The estimated closing statement, the final statement, and any objection letter",
@@ -1089,7 +1089,7 @@ export const journeys: JourneyStage[] = [
       "Is the company growing or shrinking, and what does that mean for the choice of date?",
       "Would a claim for lost salary or withheld distributions be larger than the dispute over price?",
     ],
-    timeline: "One to three weeks for a preliminary range from tax returns and financial statements. A demand to inspect the company's books may be needed first, and that step runs on the statute's schedule.",
+    timeline: "A preliminary view may be offered when the records allow, such as a range from tax returns and financial statements. A demand to inspect the company's books may be needed first, and that step runs on the statute's schedule. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Company tax returns and year-end financial statements for five years",
       "The owner's Schedules K-1, stock certificates, and any loan or guarantee to the company",
@@ -1136,7 +1136,7 @@ export const journeys: JourneyStage[] = [
       "Is this better described as a lost income stream or as a lost business?",
       "What did similar units in the area sell for in recent years?",
     ],
-    timeline: "A few days for a first look when an injunction hearing is near, working from existing statements. One to three weeks for a damages range with unit-level detail.",
+    timeline: "A preliminary view may be offered when the records allow, working from existing statements where an injunction hearing is near; a damages range needs unit-level detail. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The agreement, amendments, and all notices of default or termination",
       "Three years of unit-level financial statements and royalty reports",
@@ -1183,7 +1183,7 @@ export const journeys: JourneyStage[] = [
       "Which costs would you expect to have already been paid through change orders?",
       "Would a home office overhead claim be worth pursuing on this company's figures?",
     ],
-    timeline: "Two weeks for a first allocation of the overrun among time, productivity, and other causes, given job cost reports and payroll. Contract claim deadlines can expire while the project is still under way.",
+    timeline: "A preliminary view may be offered when the records allow, such as a first allocation of the overrun among time, productivity, and other causes from job cost reports and payroll. Contract claim deadlines can expire while the project is still under way. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The contract, general conditions, and signed change orders",
       "The bid estimate and the final or latest job cost report",
@@ -1231,7 +1231,7 @@ export const journeys: JourneyStage[] = [
       "Will the report state each assumption and source so it can be examined item by item?",
       "How do you treat self-employment income or a second job in the earnings base?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns for several years before the injury and every year since",
       "W-2s, 1099s, pay stubs, and the employer's personnel file",
@@ -1258,7 +1258,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "When should the economist be retained relative to the disclosure deadline?",
         answer:
-          "Early enough for the records request, the analysis, and a draft review for completeness and factual accuracy to fit before the deadline, and after the other experts' schedules are known so their work-capacity and care opinions arrive first. The timeline on this page assumes the records come in promptly; employer and benefit plan records often take longer than the client's own documents. A late retention compresses every phase and shows in the report.",
+          "Early enough that at least 60 days remain between receipt of the records and the disclosure deadline, which leaves room for the analysis and a draft review for completeness and factual accuracy, and after the other experts' schedules are known so their work-capacity and care opinions arrive first. Counsel should add the time the records request will take, because employer and benefit plan records often take longer than the client's own documents. A late retention compresses every phase and shows in the report.",
       },
     ],
     sources: refsToSources(["BLS_CPS", "BLS_ECEC", "FRCP_26"]),
@@ -1284,7 +1284,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat a decedent who was between jobs, self-employed, or early in a career?",
       "How do you handle a survivor's remarriage or a dependent reaching adulthood in the projection?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the earnings records and household information arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the earnings records and household information arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, and pay stubs for the years before death",
       "Employer personnel file and benefit plan documents, including pension and life insurance",
@@ -1309,9 +1309,9 @@ export const journeys: JourneyStage[] = [
           "The decedent's employer personnel file and benefit plan documents, because employer-paid health coverage, pension accruals, and life insurance are part of the loss; the household's expenditure pattern, because it supports the consumption deduction; and a survivor questionnaire on the decedent's schedule and tasks at home. Each item ties to a component of the report.",
       },
       {
-        question: "How long does a wrongful death report take after retention?",
+        question: "What sets the schedule of a wrongful death report after retention?",
         answer:
-          "About a week for the records request, then several weeks of analysis once the earnings records and the survivors' information arrive, then a draft and final report. The survivor questionnaire is usually the pacing item, because it depends on the family's availability. Counsel can shorten the schedule by circulating the questionnaire at retention.",
+          "The records request comes first, then the analysis once the earnings records and the survivors' information arrive, then a draft and final report. The survivor questionnaire is usually the pacing item, because it depends on the family's availability. Counsel can shorten the schedule by circulating the questionnaire at retention.",
       },
     ],
     sources: refsToSources(["BLS_ATUS", "BLS_CEX", "NCHS_LIFE_TABLES"]),
@@ -1337,7 +1337,7 @@ export const journeys: JourneyStage[] = [
       "What do you need from the treating providers to define the care the patient would have required regardless?",
       "Will you show the result under alternative apportionment assumptions?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the records and the causation opinions arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the records and the causation opinions arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, and pay stubs for the years before and after the injury",
       "Employer benefit plan documents",
@@ -1348,7 +1348,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Retaining the economist on a deadline that falls before the causation opinions are final",
       "Asking the economist to value total care rather than the incremental care attributable to the injury",
-      "Ignoring the earnings effect of the underlying condition, which the opposing side will quantify if the report does not",
+      "Ignoring the earnings effect of the underlying condition, which is part of the but-for path and is quantified in the report",
     ],
     faqs: [
       {
@@ -1390,7 +1390,7 @@ export const journeys: JourneyStage[] = [
       "What do you need from the employer beyond the pay records?",
       "How do you treat lost overtime or a second job?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the records arrive, then one to two weeks for the draft and final report. A bounded past-loss calculation can move faster.",
+    timeline: "Retention and the records request come first, then the analysis once the records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and W-2s or 1099s for the years before and after the crash",
       "Pay stubs and employer records documenting the absence and any return to work",
@@ -1442,7 +1442,7 @@ export const journeys: JourneyStage[] = [
       "What growth rate do you apply to the plan's care categories, and how do you support it?",
       "How do you handle a post-injury path that involves supported work or reduced hours?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the records, the work-capacity opinion, and the life care plan arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the records, the work-capacity opinion, and the life care plan arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, pay stubs, or school and training records",
       "Employer benefit plan documents",
@@ -1495,7 +1495,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat equipment replacement cycles and home and vehicle modifications?",
       "How do you present the report so each valued item ties to a plan line?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the plan and the records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the plan and the records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns, W-2s or 1099s, and pay stubs for the years before the injury",
       "Employer benefit plan documents",
@@ -1520,9 +1520,9 @@ export const journeys: JourneyStage[] = [
           "That the economist values the plan as authored, item by item, with growth and discount assumptions by category, and refers questions about an item's content to the plan's author. It should also state the plan's expected delivery date and provide for a supplemental valuation if the plan is revised. That language keeps the economist's role clear at deposition.",
       },
       {
-        question: "How long does the economic report take once the plan is delivered?",
+        question: "What work remains on the economic report once the plan is delivered?",
         answer:
-          "Several weeks of analysis for the plan's present value, the earnings and benefit components, and the household services reconciliation, then a draft and final report. The item count in the plan and the number of care categories with different growth rates set the pace. Counsel should send the earnings and benefit records earlier so those components are finished before the plan arrives.",
+          "The analysis of the plan's present value, the earnings and benefit components, and the household services reconciliation, then a draft and final report. The item count in the plan and the number of care categories with different growth rates set the pace. Counsel should send the earnings and benefit records earlier so those components are finished before the plan arrives.",
       },
     ],
     sources: refsToSources(["BLS_CPI_MEDICAL", "CDC_LIFE_TABLES", "TREASURY_YIELD"]),
@@ -1548,7 +1548,7 @@ export const journeys: JourneyStage[] = [
       "How do you express a loss of earning capacity in the form the compensation system requires?",
       "How do you keep the compensation measure and the civil measure separate in one report?",
     ],
-    timeline: "About one week for retention and the records request, then one to three weeks for a benefit-stream present value or two to four weeks for a third-party damages analysis, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the benefit-stream present value or the third-party damages analysis, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Employer wage records and tax returns for the years before the injury",
       "The carrier's indemnity and medical payment history and the applicable benefit schedule",
@@ -1601,7 +1601,7 @@ export const journeys: JourneyStage[] = [
       "How do you value lost equity awards and the vesting the employee would have reached?",
       "Will you update the back pay figure to the trial date?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the pay and policy records arrive, then one to two weeks for the draft and final report, with an update to the trial date if needed.",
+    timeline: "Retention and the records request come first, then the analysis once the pay and policy records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records. The figure is updated to the trial date if needed.",
     requiredDocuments: [
       "W-2s, pay stubs, and bonus or commission statements for the years before and after the adverse action",
       "Employer compensation policies, raise schedules, and comparator pay data",
@@ -1620,9 +1620,9 @@ export const journeys: JourneyStage[] = [
           "The compensation policies and the pay histories of similarly situated employees, because they show the raises, promotions, bonuses, and benefit accruals the employee would have received. Without them the but-for path defaults to the last pay rate, which may not reflect the pay path the records would show.",
       },
       {
-        question: "How long does a back pay and front pay report take?",
+        question: "What sets the schedule of a back pay and front pay report?",
         answer:
-          "A preliminary back pay figure can follow soon after the employee's pay records arrive. The full report waits for the employer's compensation policies and comparator data through discovery, then takes several weeks for the year-by-year comparison, the benefit valuation, and the sensitivity tables. The report is usually updated to the trial date, which the engagement letter should anticipate.",
+          "A preliminary back pay figure may be offered when the employee's pay records allow. The full report waits for the employer's compensation policies and comparator data through discovery; the year-by-year comparison, the benefit valuation, and the sensitivity tables follow. The report is usually updated to the trial date, which the engagement letter should anticipate.",
       },
       {
         question: "What should the engagement letter say about mitigation?",
@@ -1653,7 +1653,7 @@ export const journeys: JourneyStage[] = [
       "What evidence do you rely on to bound the front pay period?",
       "How do you treat replacement work with lower pay or fewer benefits?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the pay and plan records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the pay and plan records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "W-2s, pay stubs, and bonus or commission records",
       "Pension, retiree health, and equity plan documents and account statements",
@@ -1705,7 +1705,7 @@ export const journeys: JourneyStage[] = [
       "How do you treat replaced revenue and avoided costs?",
       "What discount rate do you apply to future lost profits, and why?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the financial records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the financial records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The contract, amendments, and performance correspondence",
       "Financial statements and tax returns for several years before and after the breach",
@@ -1716,7 +1716,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Retaining for lost profits without the general ledger detail needed to separate incremental costs",
       "Leaving the damages period undefined, so the analysis and the pleadings diverge",
-      "Withholding post-breach results, which the opposing side will obtain and use to show replaced revenue",
+      "Withholding post-breach results, which show whether revenue was replaced and are part of the calculation",
     ],
     faqs: [
       {
@@ -1725,9 +1725,9 @@ export const journeys: JourneyStage[] = [
           "Because the financial statements aggregate costs, and the lost profits analysis depends on which costs would have been incurred to earn the lost revenue. The ledger shows cost behavior by account and period, which supports the incremental cost treatment the opposing side will test.",
       },
       {
-        question: "How long does a lost profits report take?",
+        question: "What sets the schedule of a lost profits report?",
         answer:
-          "About a week for retention and the records request, then several weeks of analysis after the financial statements, general ledger detail, and pre-dispute projections arrive, then a draft and final report. The account-level cost analysis is the longest step, and it moves faster when the business exports the ledger detail rather than summaries. Post-breach results should be produced at the same time.",
+          "Retention and the records request come first, then the analysis after the financial statements, general ledger detail, and pre-dispute projections arrive, then a draft and final report. The account-level cost analysis is the longest step, and it is less work when the business exports the ledger detail rather than summaries. Post-breach results should be produced at the same time.",
       },
       {
         question: "What does the engagement letter say about the discount rate?",
@@ -1758,7 +1758,7 @@ export const journeys: JourneyStage[] = [
       "How do you address discounts for lack of control and marketability under the standard the claim requires?",
       "How do you quantify diverted distributions or excess compensation as a separate figure?",
     ],
-    timeline: "About one week for retention and the records request, then three to six weeks of analysis after the financial records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the financial records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Governing agreements, amendments, and buy-sell provisions",
       "Financial statements and tax returns for several years around the valuation date",
@@ -1768,7 +1768,7 @@ export const journeys: JourneyStage[] = [
     pitfalls: [
       "Engaging the valuation before the standard of value is fixed, so the report must be redone under a different standard",
       "Withholding related-party and compensation records, which the opposing valuation will obtain and use",
-      "Asking for a value without a purpose statement, which the opposing side will characterize as advocacy",
+      "Asking for a value without a purpose statement, which leaves the standard, date, and use of the valuation unclear",
     ],
     faqs: [
       {
@@ -1782,9 +1782,9 @@ export const journeys: JourneyStage[] = [
           "The interest to be valued, the valuation date, the standard and premise of value the claim requires, and the purpose of the valuation, all drawn from the governing agreements and the pleadings. Each of those shapes the method, and a change after the analysis starts means redoing date-specific work. The engagement letter records them so the report can state them on its first page.",
       },
       {
-        question: "How long does a valuation take?",
+        question: "What sets the schedule of a valuation?",
         answer:
-          "About a week for retention and the records request, then several weeks of analysis after the financial statements, general ledger detail, and owner compensation records arrive, then a draft and final report. Normalizing several years of statements and gathering market data for the rate are the longest steps. A company with related-party transactions to unwind takes longer than one with clean books.",
+          "Retention and the records request come first, then the analysis after the financial statements, general ledger detail, and owner compensation records arrive, then a draft and final report. Normalizing several years of statements and gathering market data for the rate are the longest steps. A company with related-party transactions to unwind takes more work than one with clean books.",
       },
     ],
     sources: refsToSources(["AICPA_SSVS1", "NACVA_STANDARDS", "FRCP_26"]),
@@ -1810,7 +1810,7 @@ export const journeys: JourneyStage[] = [
       "What do you need to trace separate property through commingled accounts?",
       "Can you serve as a joint neutral expert, and how does that change the engagement?",
     ],
-    timeline: "About one week for retention and the records request, then three to six weeks of analysis after the business and personal records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the business and personal records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Business financial statements, tax returns, and general ledger detail",
       "Personal tax returns, bank, brokerage, and retirement account statements",
@@ -1862,7 +1862,7 @@ export const journeys: JourneyStage[] = [
       "How do you present the direct loss, consequential losses, and traced assets separately?",
       "How do you coordinate with a parallel criminal proceeding or an insurance claim?",
     ],
-    timeline: "About one week for retention and the records request, then three to eight weeks of reconstruction depending on the length of the period at issue and the volume of transactions, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the reconstruction, then the draft and final report. The schedule for the reconstruction is set at the start of the engagement. It depends on the length of the period at issue and the volume of transactions.",
     requiredDocuments: [
       "Bank statements, cancelled checks, and wire and deposit records for the period",
       "General ledger detail, payroll registers, and vendor master files",
@@ -1886,9 +1886,9 @@ export const journeys: JourneyStage[] = [
           "The expert is retained through counsel, who advises on privilege, and the engagement letter addresses how records are received, logged, and stored. If a referral to law enforcement or an insurance claim is expected, counsel decides what is shared and when. The reconstruction is built so it can serve either proceeding without being redone.",
       },
       {
-        question: "How long does a reconstruction take?",
+        question: "What sets the schedule of a reconstruction?",
         answer:
-          "About a week for retention and the records request, then several weeks of transaction-level work depending on the length of the period at issue and the volume of activity, then a draft and final report. Bank records that arrive in electronic form move faster than paper statements, and the schedule lengthens for each account and year added. A preliminary estimate can be provided before the full schedule is complete.",
+          "Retention and the records request come first, then transaction-level work that depends on the length of the period at issue and the volume of activity, then a draft and final report. Bank records that arrive in electronic form take less work than paper statements, and the schedule lengthens for each account and year added. A preliminary estimate may be offered when the records allow.",
       },
     ],
     sources: refsToSources(["ACFE", "FRCP_26", "FRE_702"]),
@@ -1914,7 +1914,7 @@ export const journeys: JourneyStage[] = [
       "How do you value the lost support a retired claimant provided to others?",
       "How do you handle a life expectancy opinion that differs from the tables?",
     ],
-    timeline: "About one week for retention and the records request, then two to four weeks of analysis after the records arrive, then one to two weeks for the draft and final report.",
+    timeline: "Retention and the records request come first, then the analysis once the records arrive, then the draft and final report. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Tax returns and wage records, or school and training records for a child or student",
       "Household composition and the claimant's pre-injury role in the home",
@@ -1967,7 +1967,7 @@ export const journeys: JourneyStage[] = [
       "Which sources of company financial data and license agreements will the comparables search draw on?",
       "How will you coordinate with any valuation or damages expert whose figures depend on your result?",
     ],
-    timeline: "About two weeks for retention and the first records transfer. The functional analysis and the comparables work follow once the agreements, the documentation, and the ledger detail are in hand.",
+    timeline: "Retention and the first records transfer come first. The functional analysis and the comparables work follow once the agreements, the documentation, and the ledger detail are in hand. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "Intercompany agreements and amendments, with the transfer pricing documentation for each year",
       "Legal-entity and segmented financial statements and general ledger detail",
@@ -2019,7 +2019,7 @@ export const journeys: JourneyStage[] = [
       "How will you obtain comparable licenses beyond those the parties produce?",
       "How will the analysis change if the court construes the claims more narrowly than we expect?",
     ],
-    timeline: "About two weeks for retention, the protective order acknowledgment, and the first records transfer. The license and market analysis follows once the sales, cost, and license data are in hand.",
+    timeline: "Retention, the protective order acknowledgment, and the first records transfer come first. The license and market analysis follows once the sales, cost, and license data are in hand. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "The licenses to the rights in suit and to comparable technology, with the negotiation files and royalty reports",
       "Sales, pricing, and cost data for the accused products by product, period, and customer",
@@ -2071,7 +2071,7 @@ export const journeys: JourneyStage[] = [
       "How will your schedules show the total if one claim is dismissed?",
       "Have you worked for either company, the individuals, or the customers involved?",
     ],
-    timeline: "One to two weeks to clear conflicts, sign the protective order, and transfer the first files. Account-level work begins when both sides' customer data are available.",
+    timeline: "The conflict check, the protective order, and the transfer of the first files come first. Account-level work begins when both sides' customer data are available. The schedule for the full analysis is set at the start of the engagement.",
     requiredDocuments: [
       "The operative pleading and the identification of the trade secrets, if one has been served",
       "Customer-level sales, price, and cost data with a stable customer number",
@@ -2118,7 +2118,7 @@ export const journeys: JourneyStage[] = [
       "What will your schedules show if a coverage ruling removes part of the claim?",
       "Will you test expenses at the account level or by category, and why?",
     ],
-    timeline: "One to two weeks to settle instructions and collect the first data. The analysis commonly takes several weeks more, with the longest wait usually for sales detail and repair evidence.",
+    timeline: "Instructions and the first data come first, then the analysis, with the longest wait usually for sales detail and repair evidence. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Written instructions from counsel on the period, the definition of loss, and any terms to be applied",
       "The general ledger, payroll register, and sales detail in electronic form",
@@ -2165,7 +2165,7 @@ export const journeys: JourneyStage[] = [
       "How will your damages method line up with each theory of liability we plan to certify?",
       "Who on your team will process the data, and can that work be reproduced by the other side?",
     ],
-    timeline: "Two weeks for retention and the data request, then several weeks to receive, join, and validate the files. A survey or a stratified sample adds time for design, fieldwork, and review.",
+    timeline: "Retention and the data request come first, then the files are received, joined, and validated. A survey or a stratified sample adds time for design, fieldwork, and review. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The class definition, the claims, and the certification schedule",
       "Punch, payroll, and human resources files with a common employee identifier",
@@ -2212,7 +2212,7 @@ export const journeys: JourneyStage[] = [
       "What would you need from the other side to recompute the earn-out metric from source records?",
       "Which valuation inputs from the deal would you adopt, and which would you test independently?",
     ],
-    timeline: "About a week to agree on the role, the instructions, and the information request. A submission to an independent accountant is often due within weeks, while a warranty or earn-out report follows the court or arbitration schedule.",
+    timeline: "The role, the instructions, and the information request are agreed first. A submission to an independent accountant is often due soon after the dispute notice, while a warranty or earn-out report follows the court or arbitration schedule, so send those dates at retention. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Counsel's instructions on the governing provisions, alleged breaches, and remedies to assume",
       "The closing workpapers and ledger detail in electronic form",
@@ -2259,7 +2259,7 @@ export const journeys: JourneyStage[] = [
       "If the company refuses an interview, what will your report say about it?",
       "Can you show the price at two valuation dates without doubling the work?",
     ],
-    timeline: "A valuation with forensic review often runs to a few months after the ledger and compensation records arrive. A single appraisal question takes less. Court-ordered appraisal schedules override both.",
+    timeline: "The valuation and any forensic review begin when the ledger and compensation records arrive. A court-ordered appraisal schedule governs where there is one. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Counsel's written instructions on standard, date, discounts, and any adjustments to model",
       "General ledger detail, payroll, and owner expense records",
@@ -2275,7 +2275,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "Can both owners agree on one appraiser?",
         answer:
-          "They can, and for a company with sound records it may resolve the matter faster. The parties should agree in writing on the standard, the date, discounts, access to records, and whether the result binds them. If they cannot agree on those points, the appraiser will be left to choose, and the losing side will attack the choice. Each party may still want an adviser to review the draft.",
+          "They can, and for a company with sound records it may narrow the dispute. The parties should agree in writing on the standard, the date, discounts, access to records, and whether the result binds them. If they cannot agree on those points, the appraiser will be left to choose, and either side may dispute the choice. Each party may still want an adviser to review the draft.",
       },
       {
         question: "What access to the company should a minority owner's economist expect?",
@@ -2306,7 +2306,7 @@ export const journeys: JourneyStage[] = [
       "Will you value the business, project the profit, or prepare both for counsel to choose from?",
       "What would you treat as reasonable replacement income for this operator?",
     ],
-    timeline: "Two weeks to settle instructions and serve data requests. The wait for system-wide data, which often needs a protective order, usually sets the pace of the report.",
+    timeline: "Instructions and data requests come first. The wait for system-wide data, which often needs a protective order, usually sets the pace. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "Counsel's instructions on the termination date, term, renewal, and remedies",
       "Unit ledgers and payroll in electronic form for each location at issue",
@@ -2353,7 +2353,7 @@ export const journeys: JourneyStage[] = [
       "Which company overhead accounts would you remove before any allocation?",
       "How will you handle labor hours that no one coded to a task?",
     ],
-    timeline: "One to two weeks for scope and data requests. The productivity work is slowest, because payroll, quantities, and daily reports have to be matched by task, and it often has to wait for the schedule analysis to define the affected periods.",
+    timeline: "Scope and data requests come first. The productivity work is the longest step, because payroll, quantities, and daily reports have to be matched by task, and it often has to wait for the schedule analysis to define the affected periods. Reports are typically completed within 60 days of receiving the records.",
     requiredDocuments: [
       "The scheduling expert's event list and preliminary delay windows",
       "Payroll, job cost, and quantity data in native form, with a cost code dictionary",
@@ -2401,7 +2401,7 @@ export const journeys: JourneyStage[] = [
       "What did you rely on for the post-injury earnings path, and what happens if that opinion changes?",
       "Which items in the report came from other experts, and did you check them for internal consistency?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with its tables and the sources for each assumption",
       "The complete reliance file and the list of materials considered",
@@ -2427,7 +2427,7 @@ export const journeys: JourneyStage[] = [
       {
         question: "What does the economist review before the deposition?",
         answer:
-          "The report, the reliance file, the opposing report, the sensitivity tables, and the sources of the inputs taken from other experts. In the two weeks before the deposition the economist confirms receipt of every record produced since the report, including any changed medical opinion; any change is made by supplemental report.",
+          "The report, the reliance file, the opposing report, the sensitivity tables, and the sources of the inputs taken from other experts. Before the deposition the economist confirms receipt of every record produced since the report, including any changed medical opinion; any change is made by supplemental report.",
       },
     ],
     sources: refsToSources(["SKOOG_CIECKA_KRUEGER_2011", "TREASURY_YIELD", "FRCP_26"]),
@@ -2453,7 +2453,7 @@ export const journeys: JourneyStage[] = [
       "How did you document the decedent's household services, and what wage rates did you apply?",
       "Which of your inputs came from the survivors and how did you verify them?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and the sources behind consumption, worklife, growth, and discount",
       "The survivor questionnaires or interview notes on household services and support",
@@ -2505,7 +2505,7 @@ export const journeys: JourneyStage[] = [
       "How does the result change under the opposing side's causation and life expectancy positions?",
       "What did you rely on for the post-injury earnings path?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and the causation and treating opinions it relies on",
       "The life care plan or treating recommendations with incremental items identified",
@@ -2557,7 +2557,7 @@ export const journeys: JourneyStage[] = [
       "How did you set the household services hours, and what wage rates did you apply?",
       "Which growth and discount rates did you apply, and what is the net effect?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and its sources",
       "Tax returns, pay stubs, and the employer's attendance and return-to-work records",
@@ -2609,7 +2609,7 @@ export const journeys: JourneyStage[] = [
       "How does the total change if the largest care items are removed or reduced?",
       "What supports the educational attainment assumption for a young claimant?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and the item-level tables tying each valued item to the plan",
       "The neuropsychological, treating, and work-capacity opinions",
@@ -2661,7 +2661,7 @@ export const journeys: JourneyStage[] = [
       "How did you treat items the plan lists as optional or conditional?",
       "What is the net effect of your growth and discount rates on the largest item?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with item-level present value tables",
       "The life care plan with its cost tables and life expectancy basis",
@@ -2713,7 +2713,7 @@ export const journeys: JourneyStage[] = [
       "How did you set the post-injury wage, and what supports it?",
       "How do the compensation measure and the civil measure differ in your report, and why are both stated?",
     ],
-    timeline: "In the week before the deposition for a benefit-stream valuation, or the two weeks before for a third-party damages report, the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition, whether on a benefit-stream valuation or a third-party damages report, the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and the schedule or payment history it relies on",
       "Employer wage records and tax returns",
@@ -2765,7 +2765,7 @@ export const journeys: JourneyStage[] = [
       "How did you treat periods when the employee was not searching for work?",
       "How did you value the equity awards the employee would have received?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with back pay, front pay, and benefits shown separately",
       "The employer's compensation policies and comparator data relied on",
@@ -2817,7 +2817,7 @@ export const journeys: JourneyStage[] = [
       "How did you treat replacement work with lower pay or fewer benefits?",
       "How did you handle the period before the employee found work?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with each component shown separately",
       "Pension, retiree health, and equity plan documents",
@@ -2869,7 +2869,7 @@ export const journeys: JourneyStage[] = [
       "How did you account for revenue the business replaced after the breach?",
       "Why did you select this discount rate for the lost profits?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with the revenue, cost, and present value schedules",
       "The contract, pre-dispute projections, and the general ledger detail relied on",
@@ -2921,7 +2921,7 @@ export const journeys: JourneyStage[] = [
       "How did you select the comparables and adjust them for size and growth?",
       "How does the conclusion change if the opposing valuation's rate is applied?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The valuation report with its schedules and reconciliation",
       "The normalized financial statements and the records supporting each adjustment",
@@ -2973,7 +2973,7 @@ export const journeys: JourneyStage[] = [
       "How does the income for support differ from the reported compensation, and why?",
       "What documents support each step of the tracing?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The valuation and income report with its schedules",
       "The general ledger detail and the personal expense analysis",
@@ -3025,7 +3025,7 @@ export const journeys: JourneyStage[] = [
       "How did you handle periods with no bank records, and how much of the total rests on estimate?",
       "How did you establish that each consequential loss was caused by the diversion?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The loss schedule with each transaction tied to its source document",
       "Bank statements, cancelled checks, and wire records for the period",
@@ -3077,7 +3077,7 @@ export const journeys: JourneyStage[] = [
       "What life expectancy did you apply, and what changes under the opposing side's figure?",
       "Which inputs came from other experts?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report and the sources behind attainment, hours, and rates",
       "School records, family history, or the household documentation relied on",
@@ -3129,7 +3129,7 @@ export const journeys: JourneyStage[] = [
       "Why did you prefer this method over the comparable price or profit split methods?",
       "What is the result under the opposing expert's comparable set?",
     ],
-    timeline: "In the two weeks before the deposition or the trial date the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition or the trial date the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report, the workpapers, and the comparables database extracts with the screening log",
       "The intercompany agreements, the documentation, and the financial statements relied on",
@@ -3181,7 +3181,7 @@ export const journeys: JourneyStage[] = [
       "What does the result look like if the opposing expert's design-around is accepted?",
       "Which of your inputs come from another expert, and what happens if that opinion is excluded?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and reviews the file; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report, the workpapers, and the license comparability analysis",
       "The licenses, the sales and cost data, and the forecasts relied on",
@@ -3233,7 +3233,7 @@ export const journeys: JourneyStage[] = [
       "Which costs did you treat as avoided, and how did you test them?",
       "What happens to your opinion if the secret is defined more narrowly?",
     ],
-    timeline: "In the ten days before the deposition the economist reviews the customer files, the head start, the overlap, and the alternative results against every record produced since the report; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist reviews the customer files, the head start, the overlap, and the alternative results against every record produced since the report; any change is made by supplemental report.",
     requiredDocuments: [
       "The final report with the customer schedule and the overlap reconciliation",
       "The underlying file for each disputed account",
@@ -3280,7 +3280,7 @@ export const journeys: JourneyStage[] = [
       "Which expenses did you treat as partly variable, and on what evidence?",
       "Was the claimed extra expense necessary under the governing terms, and what income did it preserve?",
     ],
-    timeline: "In the two weeks before the deposition the economist confirms receipt of every record produced since the report and checks the calculation against the source records; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist confirms receipt of every record produced since the report and checks the calculation against the source records; any change is made by supplemental report.",
     requiredDocuments: [
       "The report, the native model, and the source financial records",
       "Counsel's written instructions on the period and the policy terms",
@@ -3327,7 +3327,7 @@ export const journeys: JourneyStage[] = [
       "How did you test for bias from the people who did not respond?",
       "How does the total change if the violation rate is cut in half?",
     ],
-    timeline: "Allow three weeks for the economist to rerun and document the data processing and review the file; any change is made by supplemental report.",
+    timeline: "The economist reruns and documents the data processing and reviews the file before the deposition, so counsel should send the deposition date as soon as it is set; any change is made by supplemental report.",
     requiredDocuments: [
       "The report, the code or processing log, and the data dictionaries",
       "The sample design, the questionnaire, and the response records, if a survey was used",
@@ -3374,7 +3374,7 @@ export const journeys: JourneyStage[] = [
       "Why does your valuation use this multiple, and who in the deal used it?",
       "What did the buyer's diligence show about this issue, and did you take it into account?",
     ],
-    timeline: "In the weeks before testimony the economist checks the earn-out or adjustment against the ledger and each valuation input against the document it came from; any change is made by supplemental report.",
+    timeline: "Before testimony the economist checks the earn-out or adjustment against the ledger and each valuation input against the document it came from; any change is made by supplemental report.",
     requiredDocuments: [
       "The report with its native schedules and reconciliations",
       "The deal model, diligence reports, and board or committee papers relied on",
@@ -3421,7 +3421,7 @@ export const journeys: JourneyStage[] = [
       "Is there already an allowance for illiquidity in your rate or your multiples?",
       "What would your opinion be if the court selected the other side's date?",
     ],
-    timeline: "Allow two or three weeks. Reworking the adjustments from source records takes most of that time, and the review also covers later events and prior statements about the company's value; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist reworks the adjustments from source records, which is the longest step, and reviews later events and prior statements about the company's value; any change is made by supplemental report.",
     requiredDocuments: [
       "The report, valuation model, and a source index for each adjustment",
       "Compensation surveys and comparable transactions relied on",
@@ -3468,7 +3468,7 @@ export const journeys: JourneyStage[] = [
       "How did you choose the comparable units, and which did you reject?",
       "What replacement income did you assume, and where did the figure come from?",
     ],
-    timeline: "In the last two weeks the economist reviews the year-by-year projection, the costs, the replacement income, and prior statements by the operator; any change is made by supplemental report.",
+    timeline: "Before the deposition the economist reviews the year-by-year projection, the costs, the replacement income, and prior statements by the operator; any change is made by supplemental report.",
     requiredDocuments: [
       "The report, the projection model, and the unit's monthly statements",
       "Royalty reports, tax returns, and loan applications, reconciled to each other",
@@ -3563,7 +3563,7 @@ export const journeys: JourneyStage[] = [
       "How will you handle a cross-examination question about an assumption you could have set differently?",
       "Can you present the loss under the jury's choice of assumptions if the court permits it?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
     requiredDocuments: [
       "The final report and its tables",
       "Draft demonstratives and the sensitivity tables behind them",
@@ -3615,7 +3615,7 @@ export const journeys: JourneyStage[] = [
       "Where do you and the opposing economist differ, and what does each difference move?",
       "How will you present the loss by survivor if the framework requires it?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
     requiredDocuments: [
       "The final report with the consumption, worklife, and household services tables",
       "Draft demonstratives",
@@ -3667,7 +3667,7 @@ export const journeys: JourneyStage[] = [
       "What does the total look like under the opposing side's life expectancy?",
       "Which inputs did you take from the medical experts, and how will you say so on direct?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the medical testimony order is set and the demonstratives are drafted.",
+    timeline: "Preparation sessions are held before testimony, after the medical testimony order is set and the demonstratives are drafted.",
     requiredDocuments: [
       "The final report with the two-path tables",
       "The causation and treating opinions relied on",
@@ -3719,7 +3719,7 @@ export const journeys: JourneyStage[] = [
       "Which of the opposing economist's differences matter most, and how will you address them on direct?",
       "How will you handle cross on an unusual earnings year?",
     ],
-    timeline: "One preparation session in the week before testimony for a bounded loss; one to two sessions for a catastrophic claim.",
+    timeline: "Preparation is held before testimony and is shorter for a bounded loss than for a catastrophic claim.",
     requiredDocuments: [
       "The final report and its tables",
       "Draft demonstratives",
@@ -3771,7 +3771,7 @@ export const journeys: JourneyStage[] = [
       "How will you explain the growth rate for care against the discount rate?",
       "Which of the opposing economist's differences move the total most?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, sequenced after the medical and plan testimony so the economist's inputs are already in evidence.",
+    timeline: "Preparation sessions are held before testimony, sequenced after the medical and plan testimony so the economist's inputs are already in evidence.",
     requiredDocuments: [
       "The final report with item-level present value tables",
       "The work-capacity, neuropsychological, and plan testimony or reports",
@@ -3823,7 +3823,7 @@ export const journeys: JourneyStage[] = [
       "What does the total look like under the opposing economist's rates?",
       "How will you show the jury what happens to the number if a large plan item is removed?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, sequenced after the medical and plan testimony.",
+    timeline: "Preparation sessions are held before testimony, sequenced after the medical and plan testimony.",
     requiredDocuments: [
       "The final report with item-level present value tables",
       "The life care plan and the medical opinions on life expectancy",
@@ -3875,7 +3875,7 @@ export const journeys: JourneyStage[] = [
       "How will you handle cross about benefits already paid?",
       "What does the loss look like under the opposing post-injury wage?",
     ],
-    timeline: "One preparation session in the week before a hearing; one to two sessions before a third-party trial.",
+    timeline: "Preparation is held before the hearing or the third-party trial.",
     requiredDocuments: [
       "The final report and its tables",
       "The benefit schedule and the carrier's payment history",
@@ -3927,7 +3927,7 @@ export const journeys: JourneyStage[] = [
       "What does the total look like under the opposing economist's front pay period?",
       "How will you explain the value of lost equity or bonus components?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, with the back pay figure updated to the trial date.",
+    timeline: "Preparation sessions are held before testimony, with the back pay figure updated to the trial date.",
     requiredDocuments: [
       "The final report updated to the trial date",
       "Draft demonstratives",
@@ -3979,7 +3979,7 @@ export const journeys: JourneyStage[] = [
       "What does the total look like under the opposing economist's period?",
       "How will you handle cross on a replacement job that pays less?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, with the back pay figure updated to the trial date.",
+    timeline: "Preparation sessions are held before testimony, with the back pay figure updated to the trial date.",
     requiredDocuments: [
       "The final report updated to the trial date",
       "The pension and retiree health plan documents relied on",
@@ -4031,7 +4031,7 @@ export const journeys: JourneyStage[] = [
       "What does the total look like under the opposing expert's cost treatment?",
       "How will you present the discount rate and the risk it reflects?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
     requiredDocuments: [
       "The final report with revenue, cost, and present value schedules",
       "The contract, pre-dispute projections, and ledger detail relied on",
@@ -4083,7 +4083,7 @@ export const journeys: JourneyStage[] = [
       "How much of the gap between the two valuations does the rate explain, and how will you show it?",
       "How will you address a discount the opposing valuation applied and yours excluded?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the reconciliation of the two valuations is complete.",
+    timeline: "Preparation sessions are held before testimony, after the reconciliation of the two valuations is complete.",
     requiredDocuments: [
       "The valuation report with its schedules and reconciliation",
       "The normalized financial statements and supporting records",
@@ -4135,7 +4135,7 @@ export const journeys: JourneyStage[] = [
       "How much of the gap between the two valuations does each disagreement explain?",
       "How will you present a tracing with a gap in the statements?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the opposing report has been reconciled.",
+    timeline: "Preparation sessions are held before testimony, after the opposing report has been reconciled.",
     requiredDocuments: [
       "The valuation and income report with its schedules",
       "The ledger detail, personal expense analysis, and account statements relied on",
@@ -4187,7 +4187,7 @@ export const journeys: JourneyStage[] = [
       "How will you explain the tracing to a fact finder without a banking background?",
       "Where does the opposing expert differ, and what does each difference move?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the records are admitted or stipulated.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the records are admitted or stipulated.",
     requiredDocuments: [
       "The loss schedule with source documents for each line",
       "The bank and third-party records to be shown",
@@ -4239,7 +4239,7 @@ export const journeys: JourneyStage[] = [
       "What does the total look like under the opposing economist's life expectancy?",
       "Which inputs came from other experts, and how will you say so?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, sequenced after the medical and, if any, plan testimony.",
+    timeline: "Preparation sessions are held before testimony, sequenced after the medical and, if any, plan testimony.",
     requiredDocuments: [
       "The final report and its tables",
       "The school, family, or household documentation relied on for the but-for path",
@@ -4291,7 +4291,7 @@ export const journeys: JourneyStage[] = [
       "What does the result look like under the opposing comparable set?",
       "How will you explain the point in the range the result is measured to?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
     requiredDocuments: [
       "The final report with the range, the adjustment, and the sensitivity schedules",
       "The agreements, the documentation, and the financial statements relied on",
@@ -4343,7 +4343,7 @@ export const journeys: JourneyStage[] = [
       "What does the result look like under the opposing expert's licenses?",
       "How will you explain the damages period and the dates that limit it?",
     ],
-    timeline: "One to two preparation sessions in the week before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
+    timeline: "Preparation sessions are held before testimony, after the demonstratives are drafted and the opposing report has been analyzed.",
     requiredDocuments: [
       "The final report with the measures, the damages period, and the sensitivity schedules",
       "The licenses, the sales data, and the cost records relied on",
@@ -4395,7 +4395,7 @@ export const journeys: JourneyStage[] = [
       "If the jury rejects the covenant claim, which figure should it look at?",
       "What do you and the opposing economist agree on?",
     ],
-    timeline: "The week before testimony is for demonstratives and cross-examination, after rulings on which claims and which secrets will reach the fact finder.",
+    timeline: "Demonstratives and cross-examination are prepared after rulings on which claims and which secrets will reach the fact finder.",
     requiredDocuments: [
       "The final schedules by claim, customer, and period",
       "The exhibits that document the representative accounts",
@@ -4442,7 +4442,7 @@ export const journeys: JourneyStage[] = [
       "How will you show sales that were delayed rather than lost?",
       "Can the fact finder change one assumption and still use your schedule?",
     ],
-    timeline: "One to two weeks of preparation after rulings on policy interpretation, since those rulings may settle which alternatives remain in the case.",
+    timeline: "Preparation follows the rulings on policy interpretation, since those rulings may settle which alternatives remain in the case.",
     requiredDocuments: [
       "The weekly loss schedule with each alternative end date",
       "The orders and rulings that define the period and the measure of loss",
@@ -4489,7 +4489,7 @@ export const journeys: JourneyStage[] = [
       "What number applies if the jury finds fewer missed breaks than you assumed?",
       "Which amounts will the court, not the jury, decide?",
     ],
-    timeline: "Two weeks before testimony, once the trial plan, the final class list, and the court's rulings on representative proof are known.",
+    timeline: "Preparation begins once the trial plan, the final class list, and the court's rulings on representative proof are known.",
     requiredDocuments: [
       "The trial plan and the orders on representative evidence and class membership",
       "Final data for the class or collective, with exclusions, opt-ins or opt-outs, and releases applied",
@@ -4536,7 +4536,7 @@ export const journeys: JourneyStage[] = [
       "Which steps in the bridge depend on each other?",
       "If the fact finder accepts part of the adjustment, can the total be read from your exhibit?",
     ],
-    timeline: "Two weeks of preparation after the pretrial rulings, with time held to revise the bridge if an accounting determination or a legal ruling arrives late.",
+    timeline: "Preparation follows the pretrial rulings, with time held to revise the bridge if an accounting determination or a legal ruling arrives late.",
     requiredDocuments: [
       "The price bridge and the schedules behind each step",
       "Rulings on arbitrability, contractual limits, and the measure of damages",
@@ -4583,7 +4583,7 @@ export const journeys: JourneyStage[] = [
       "How will your numbers change if the court accepts some adjustments and rejects others?",
       "What would a payment plan over several years be worth on the valuation date?",
     ],
-    timeline: "One to two weeks before the hearing, longer if the court asks the experts to confer and file a joint statement of agreed and disputed points.",
+    timeline: "Preparation is held before the hearing and takes longer if the court asks the experts to confer and file a joint statement of agreed and disputed points.",
     requiredDocuments: [
       "The reconciliation of the two valuations and its supporting schedules",
       "Orders on the standard, the date, and the admissibility of later events",
@@ -4630,7 +4630,7 @@ export const journeys: JourneyStage[] = [
       "Can you show the replacement income without arguing that it was enough?",
       "Which measure are you presenting, and why is the other one not added to it?",
     ],
-    timeline: "One to two weeks before trial, after counsel has settled which measure goes to the jury and which end dates the evidence will support.",
+    timeline: "Preparation is held before trial, after counsel has settled which measure goes to the jury and which end dates the evidence will support.",
     requiredDocuments: [
       "The annual loss schedule with a subtotal for every end date in evidence",
       "The unit's monthly statements and royalty reports as admitted",
@@ -4677,7 +4677,7 @@ export const journeys: JourneyStage[] = [
       "Which costs did you exclude, and how will you show that you looked for them?",
       "How will you describe the overhead formula to someone who has never kept books?",
     ],
-    timeline: "Two to three weeks before the hearing, after the scheduling expert's opinions are final and the parties have resolved any change orders still open.",
+    timeline: "Preparation is held before the hearing, after the scheduling expert's opinions are final and the parties have resolved any change orders still open.",
     requiredDocuments: [
       "The cost schedule for each delay window and the labor comparison for each task",
       "Admitted daily reports, payroll, and quantity records for the example task",

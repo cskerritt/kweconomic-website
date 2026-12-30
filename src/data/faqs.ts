@@ -110,7 +110,7 @@ export const faqs: Faq[] = [
   {
     question: "How long does an economic damages report take?",
     answer:
-      "Most reports are delivered within several weeks after the records are complete, depending on the number of loss components, whether a business must be valued, and whether the analysis must be run under alternative scenarios. A rebuttal review of an opposing report is usually faster because the framework and most inputs are already on the table. Shorter timelines are considered case by case; [[/contact|contact us]] to discuss a deadline. Each [[/services|service]] page states its typical timeline.",
+      "Reports are typically completed within 60 days of receiving the records. In complex fraud and embezzlement, intellectual property, and transfer pricing matters, the schedule is set at the start of the engagement. The work depends on the number of loss components, whether a business must be valued, and whether the analysis must be run under alternative scenarios. Expedited work is by agreement; [[/contact|contact us]] to discuss a deadline. Each [[/services|service]] page describes the phases of the work.",
   },
   {
     question: "How much does a forensic economist cost?",

@@ -96,7 +96,7 @@ function htmlToText(html) {
  * Read from src/data/service-faqs.mjs when that shared module exists; until
  * then the same sentences are built here with the shared prose helpers.
  */
-function pillarFaqsFor(service, prose, shared) {
+function pillarFaqsFor(service, prose, shared, turnaround) {
   if (shared?.pillarFaqs) return shared.pillarFaqs(ORG_NAME, ORG_SHORT, service);
   const work = prose.workPhrase(service.shortName);
   const name = prose.proseName(service.shortName);
@@ -115,7 +115,7 @@ function pillarFaqsFor(service, prose, shared) {
     },
     {
       question: `What is the typical turnaround for a full ${name} report?`,
-      answer: `Most reports are delivered within several weeks after the records are complete, depending on the number of loss components and scenarios to be analyzed. Rush turnarounds are accommodated case by case.`,
+      answer: `${turnaround.serviceTurnaround(service.slug)} Expedited work is by agreement.`,
     },
   ];
 }
@@ -162,6 +162,7 @@ async function main() {
     { jurisdictionTables, tableStates, unconfirmedSentence },
     { circuitCourts, circuitOpinionTable },
     { commercialCourts, commercialCourtsHub, commercialCourtTable },
+    turnaround,
   ] = await Promise.all([
     load("/src/data/services.ts"),
     load("/src/data/team.ts"),
@@ -186,6 +187,7 @@ async function main() {
     load("/src/data/jurisdictions/index.ts"),
     load("/src/data/courts/circuits.ts"),
     load("/src/data/courts/commercial-courts.ts"),
+    load("/src/lib/turnaround.ts"),
   ]);
 
   await server.close();
@@ -437,7 +439,8 @@ async function main() {
     }
     if (s.timeline && s.timeline.length) {
       full.push("Typical timeline:");
-      s.timeline.forEach((t) => full.push(`- ${t.phase}: ${t.duration}`));
+      s.timeline.forEach((t) => full.push(`- ${t.phase}: ${t.detail}`));
+      full.push(`- Schedule: ${turnaround.serviceTurnaround(s.slug)}`);
       full.push("");
     }
     if (s.cost && s.cost.range) {
@@ -453,7 +456,7 @@ async function main() {
     }
     // The hand-authored FAQ the pillar page renders (services.ts `faqs`); the
     // templated set is only a fallback.
-    faqBlock(s.faqs ?? pillarFaqsFor(s, prose, sharedServiceFaqs));
+    faqBlock(s.faqs ?? pillarFaqsFor(s, prose, sharedServiceFaqs, turnaround));
   }
 
   h2("Case Types");
