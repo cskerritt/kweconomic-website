@@ -548,6 +548,10 @@ describe("tax and transfer pricing dispute case type: arm's length framing", () 
     expect(caseTypeSectionHeadings(tax)).toEqual(framing.sections);
     // The framework paragraph names the circuit whose appellate decisions
     // govern a business based in the place, and none where there is none.
+    const asFramework = caseTypeStateFramework(tax, "American Samoa", "fault text", circuitOfState("american-samoa"));
+    expect(asFramework).toContain("American Samoa has no federal district court of its own and lies in no federal judicial circuit, so counsel confirms the forum");
+    expect(asFramework).not.toContain("filed in the federal district where the business is based");
+    expect(asFramework).toContain("Whether American Samoa reallocates income between related companies");
     const txFramework = caseTypeStateFramework(tax, "Texas", "fault text", circuitOfState("texas"));
     expect(txFramework).toContain("for the circuit where a corporation has its principal place of business (for a business based in Texas, the Fifth Circuit), whose precedent the Tax Court follows");
     expect(txFramework).not.toMatch(/same federal arm's length rules|\{[a-zA-Z]+\}/);
@@ -571,7 +575,7 @@ describe("tax and transfer pricing dispute case type: arm's length framing", () 
     expect(courts).toContain(
       "Commercial and shareholder claims in Texas that turn on an intercompany price are heard in the District Court (General jurisdiction), with final appeals to the Supreme Court of Texas,",
     );
-    expect(courts).toContain("[[/case-types/divorce-and-marital-dissolution/texas|the court that hears divorce in Texas]].");
+    expect(courts).toContain("[[/case-types/divorce-and-marital-dissolution/texas|the court that hears divorce in Texas]], which counsel confirms.");
     // The entry carries its own appeals, so both appeal forms read the same,
     // and no sentence sends a federal tax appeal to the state's high court.
     expect(caseTypeStateCourts(tax, tx, "clause")).toBe(courts);
@@ -654,10 +658,10 @@ describe("framing entries: expert standard, forums, and court selection", () => 
       const taxStandard = caseTypeExpertStandard(tax, place, r);
       expect(taxStandard, r.stateSlug).toMatch(/^Federal tax forums test expert testimony under the federal rules of evidence, which the Tax Court applies by statute/);
       // "the U.S. Virgin Islands' courts", never "U.S. Virgin Islands's courts".
-      expect(taxStandard, r.stateSlug).toContain(`heard in ${placePossessive(st.name)} courts are tested under its own standard`);
+      expect(taxStandard, r.stateSlug).toContain(`heard in ${placePossessive(st.name)} courts are tested under the standard those courts apply`);
       expect(taxStandard, r.stateSlug).not.toContain("Islands's");
       expect(taxStandard, r.stateSlug).toContain(expertInquiryOf(r));
-      expect(taxStandard.endsWith("A transfer pricing report meets each of these inquiries by stating every method choice and naming the data behind every comparable."), r.stateSlug).toBe(true);
+      expect(taxStandard.endsWith("A transfer pricing report addresses each of these inquiries by stating every method choice and naming the data behind every comparable; the forum decides admissibility."), r.stateSlug).toBe(true);
       const divorceStandard = caseTypeExpertStandard(divorce, place, r);
       expect(divorceStandard.startsWith(expertInquiryOf(r)), r.stateSlug).toBe(true);
       for (const text of [taxStandard, divorceStandard]) {

@@ -208,7 +208,7 @@ describe("CaseTypeState /case-types/wrongful-death/new-jersey", () => {
     expect(juris).toContain("Highest court: Supreme Court of New Jersey.");
     expect(juris).toContain("Federal venues: D.N.J.");
     expect(juris).toMatch(/Court system: <a href="https:\/\/www\.njcourts\.gov" rel="noopener" target="_blank"[^>]*>njcourts\.gov<\/a>\./);
-    expect(juris).toContain("Outside the civil courts, wage-loss disputes in workers&#x27; compensation matters proceed before the <strong>New Jersey Division of Workers&#x27; Compensation</strong>.");
+    expect(juris).toContain("Wage-loss disputes in workers&#x27; compensation matters proceed before the <strong>New Jersey Division of Workers&#x27; Compensation</strong>.");
     expect(juris).not.toContain("Compensation forum:");
     // A death case gets the wrongful death / survival framework.
     expect(juris).toContain("Damages framework");
@@ -305,7 +305,7 @@ describe("CaseTypeState category gates", () => {
     const juris = section(html, "jurisdictional-notes");
     expect(juris).toContain("<strong class=\"text-navy\">Compensation forum:</strong> New Jersey Division of Workers&#x27; Compensation.");
     expect(juris).toContain("Third-party actions arising from the same injury proceed in the civil courts listed above");
-    expect(juris).not.toContain("Outside the civil courts, wage-loss disputes");
+    expect(juris).not.toContain("Wage-loss disputes");
     expect(juris).toContain("Damages framework");
     // The courts FAQ names the forum first; the civil courts only for the third-party action.
     const answers = node(html, "FAQPage")!.mainEntity!.map((q) => q.acceptedAnswer.text);

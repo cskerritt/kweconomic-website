@@ -13,6 +13,7 @@ import {
   serviceStateDirectAnswer,
   serviceStateGeographicFaqs,
   serviceStateLegalContext,
+  stateGeographicFaqs,
   SERVICE_GEO,
 } from "./geo-prose.mjs";
 import { caseTypePairStateLead, caseTypeStateDescription, getCaseType } from "./caseTypes";
@@ -582,7 +583,7 @@ describe("the state legal context by pillar category", () => {
       expect(serviceStateLegalContext(shortName, al), shortName).toBe(al.legalContext);
     }
     expect(al.legalContext).toContain("primary trial-level forum for the personal injury, wrongful death, employment, and commercial damages claims");
-    expect(al.legalContext).toContain("Workers' compensation claims, where the dispute is over wage-loss benefits rather than tort damages, are administered by the Alabama Department of Labor, Workers' Compensation Division.");
+    expect(al.legalContext).toContain("Workers' compensation claims, where the dispute is over wage-loss benefits rather than tort damages, are handled by the Alabama Circuit Court.");
   });
 
   it("gives the commercial pillars the claims they support and no compensation forum", () => {
@@ -749,5 +750,15 @@ describe("neutral wording across places", () => {
       expect(text, s.slug).not.toMatch(/(meets|satisf(y|ies)) that|answers (that|those)|meet the first question|is not there/);
       if (/addresses that inquiry/.test(text)) expect(text, s.slug).toMatch(/; the court decides admissibility\.$/);
     }
+  });
+});
+
+describe("the workers' compensation forum in the Alabama legal FAQ", () => {
+  it("names the circuit court in Alabama and the compensation forum elsewhere", () => {
+    const answer = (state: string) => stateGeographicFaqs(ORG_NAME, state).map((f) => f.answer).join(" ");
+    expect(answer("Alabama")).toContain("Contested workers' compensation claims are tried in the circuit court.");
+    expect(answer("Alabama")).not.toContain("rather than the civil courts");
+    expect(answer("Texas")).toContain("proceed before the compensation forum rather than the civil courts.");
+    expect(getRegulationsByState("alabama")!.compensationForum).toBe("Alabama Circuit Court");
   });
 });

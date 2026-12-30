@@ -3,7 +3,7 @@ import type { RelatedItem } from "@/components/RelatedContent";
 import { refsToSources } from "./references";
 import { expertInquiryOf } from "./regulations/state-regs";
 import type { CourtSelection } from "./courts/state-courts";
-import { ALABAMA_WRONGFUL_DEATH, LOCAL_TRADE_SECRET_LAW_UNSTATED, placeAttr, placeName, placePossessive, prosePlace } from "./geo-prose.mjs";
+import { ALABAMA_WRONGFUL_DEATH, LOCAL_TRADE_SECRET_LAW_UNSTATED, NO_FEDERAL_DISTRICT_COURT, placeAttr, placeName, placePossessive, prosePlace } from "./geo-prose.mjs";
 import { states } from "./states";
 
 /**
@@ -126,6 +126,9 @@ export interface CaseTypeFraming {
    * amounts separately, states every rate and table with its source, ..."
    * (caseTypePairStateFrameworkTail). */
   pairStateFrameworkTail: string;
+  /** Framework paragraph for a place with no federal district court of its own
+   * (NO_FEDERAL_DISTRICT_COURT), where the entry's paragraph names one. */
+  stateFrameworkNoDistrict?: string;
   /** Text the framework paragraph's `{circuitNote}` slot takes, with
    * `{place}` and `{circuit}` slots ("the Second Circuit"); empty where the
    * place sits in no federal circuit (caseTypeStateFramework). */
@@ -1082,24 +1085,24 @@ export const caseTypes: CaseType[] = [
     summaryShort:
       "A fraud or embezzlement economic claim asks whether the transaction record shows funds were diverted and, if so, how much, over what period, by what mechanism, and where they went, and quantifies any resulting loss.",
     inShort: [
-      "The claim consists of the amounts diverted, the consequential losses the diversion caused, the cost of investigation, and the current value of assets the funds bought.",
+      "The claim consists of the amounts alleged to have been diverted, any consequential losses, the cost of investigation, and the current value of assets the funds bought.",
       "Bank records, the general ledger, payroll and vendor files, and third-party records that confirm or contradict the internal books drive the number.",
       "Documented amounts, pattern-based estimates, and amounts that could not be determined are reported separately.",
     ],
     steps: [
-      "Map the scheme's mechanism from the records and identify each transaction that fits it.",
+      "Test the alleged mechanism against the records and identify the transactions that fit it and those that do not.",
       "Confirm the amounts against bank statements, cancelled checks, and third-party documents rather than the internal books alone.",
-      "Trace the diverted funds forward to the accounts and assets they reached, and quantify the consequential losses with the causal link explained.",
+      "Trace any diverted funds forward to the accounts and assets they reached, and quantify any consequential losses with the causal link explained.",
       "Separate the amounts established from records, the amounts estimated from patterns, and the amounts that could not be determined.",
     ],
     summary:
       "Fraud and embezzlement matters ask the economist to determine from the transaction record whether funds were diverted and, if so, how much, over what period, by what mechanism, and where they went, and then to quantify any loss to the business or the claimant. The analysis is built from the transaction record and states what was found, what could not be determined, and the basis for every amount.",
     lossComponents:
-      "The claim consists of the amounts diverted, reconstructed transaction by transaction from bank records, the general ledger, payroll, vendor files, and supporting documents; the consequential losses the diversion caused, such as lost profits when funds were unavailable to the business, penalties and interest, or the cost of borrowing to replace the funds; the cost of investigating and remediating the scheme; and, where the assets were converted into property or other holdings, the current value of what the funds bought. The drivers are the completeness of the bank and accounting records, the accounting system's audit trail, and third-party records that confirm or contradict the internal books.",
+      "The claim consists of the amounts alleged to have been diverted, reconstructed transaction by transaction from bank records, the general ledger, payroll, vendor files, and supporting documents; any consequential losses, such as lost profits when funds were unavailable to the business, penalties and interest, or the cost of borrowing to replace the funds; the cost of investigating and remediating the alleged scheme; and, where the assets were converted into property or other holdings, the current value of what the funds bought. The drivers are the completeness of the bank and accounting records, the accounting system's audit trail, and third-party records that confirm or contradict the internal books.",
     damagesExposure:
-      "The direct loss is usually the amount traced through the records, and its size depends on how long the scheme ran and how far back the records permit reconstruction. Consequential losses can exceed the direct loss when the diversion starved a business of working capital or caused a default. Where the funds were used to acquire assets, tracing to those assets can support recovery from the assets themselves, which changes the practical exposure. The analysis states the amounts by year and by method so that partial findings and limitations are visible.",
+      "The direct loss is usually the amount traced through the records, and its size depends on the length of the period at issue and how far back the records permit reconstruction. Consequential losses can exceed the direct loss when a diversion left a business short of working capital or caused a default. Where the funds were used to acquire assets, tracing to those assets can support recovery from the assets themselves, which changes the practical exposure. The analysis states the amounts by year and by method so that partial findings and limitations are visible.",
     economicImpact:
-      "The economist maps the scheme's mechanism from the records, identifies each transaction that fits it, and confirms the amounts against bank statements, cancelled checks, and third-party documents rather than the internal books alone. The diverted funds are traced forward to the accounts and assets they reached, and the consequential losses are quantified from the business's financial records with the causal link explained. The report separates the amounts established from records, the amounts estimated from patterns where records are missing, and the amounts that could not be determined, so the claim rests on a documented figure and the fact finder can see the limits of the evidence.",
+      "The economist tests the alleged mechanism against the records, identifies the transactions that fit it and those that do not, and confirms the amounts against bank statements, cancelled checks, and third-party documents rather than the internal books alone. Any diverted funds are traced forward to the accounts and assets they reached, and any consequential losses are quantified from the business's financial records with the causal link explained. The report separates the amounts established from records, the amounts estimated from patterns where records are missing, and the amounts that could not be determined, so the claim rests on a documented figure and the fact finder can see the limits of the evidence.",
     relevantServices: ["fraud-and-asset-tracing", "lost-profits-and-commercial-damages", "business-valuation", "expert-rebuttal-and-report-review"],
     relevantCredentials: ["Forensic Economist", "MBA"],
     faqs: [
@@ -1111,12 +1114,12 @@ export const caseTypes: CaseType[] = [
       {
         question: "How is the loss quantified when records are incomplete?",
         answer:
-          "The economist quantifies what the records support directly and, where a consistent pattern exists, estimates the missing periods with the method and its limitations stated. The report separates documented amounts from estimated amounts so counsel can decide how to present each.",
+          "The economist quantifies what the records support directly and, where a consistent pattern exists, estimates the missing periods with the method and its limitations stated. The report separates documented amounts from estimated amounts so each can be examined on its own basis.",
       },
       {
         question: "Can the analysis follow the money into assets?",
         answer:
-          "Yes. Tracing follows the diverted funds through the accounts they passed through to real estate, vehicles, investments, or other holdings, and documents each step. The report identifies the assets and the portion of their value attributable to the diverted funds.",
+          "Yes. Tracing follows the funds at issue through the accounts they passed through to real estate, vehicles, investments, or other holdings, and documents each step. The report identifies the assets and the portion of their value attributable to those funds.",
       },
       {
         question: "Does the economist offer an opinion on intent?",
@@ -1152,14 +1155,14 @@ export const caseTypes: CaseType[] = [
     lossComponents:
       "The claim consists of lost earnings and earning capacity from the date of injury across the person's expected worklife, lost fringe benefits, the replacement value of household services, and the present value of future care costs documented in a life care plan or treating recommendations. In a fatal injury the components become the survivors' loss of support, household services, and the estate's claim where the framework provides one. In mass tort settings the analysis may also require a consistent methodology applied across many claimants with different ages, occupations, and injuries. The drivers are the earnings and benefit history, the medical and work-capacity opinions, and the care plan.",
     damagesExposure:
-      "The exposure tracks the injury: burns, amputations, and neurological injuries produce large future earnings and care losses; less severe injuries produce a bounded past loss and limited future treatment. Because product cases often involve children, homemakers, and retirees, the household services and care components frequently outweigh the earnings loss, and the analysis must be built from those components rather than from wage records that do not exist. For fatal injuries the exposure follows the wrongful death structure with the personal consumption deduction as the key assumption.",
+      "The size of the claim follows the injury the record describes: burns, amputations, and neurological injuries can involve long earnings and care horizons, and less severe injuries a bounded past loss and limited future treatment. Where the injured person is a child, homemaker, or retiree, the analysis is built from household services and care components rather than a wage history. For fatal injuries the exposure follows the wrongful death structure with the personal consumption deduction as the key assumption.",
     economicImpact:
       "The economist establishes the but-for path from the person's earnings history or, for a child, student, or homemaker, from the educational path and occupational earnings data or from the household work the person performed, and projects it over the applicable worklife or life expectancy with growth. The post-injury path is drawn from actual earnings and the work-capacity opinions, and future care from the life care plan with category-specific cost growth. Household services are valued from time-use data and local replacement rates. All future streams are discounted to present value with the rate stated, and where the matter involves multiple claimants the report applies a documented common methodology so results are consistent and each claimant's figure can be traced to their own record.",
     relevantServices: ["personal-injury-economic-damages", "wrongful-death-economic-loss", "lost-earnings-and-earning-capacity", "household-services-valuation", "life-care-plan-cost-projection"],
     relevantCredentials: ["Forensic Economist", "NAFE", "AAEFE", "PhD"],
     faqs: [
       {
-        question: "How is the loss measured for a child injured by a product?",
+        question: "How is the loss measured when the injured person is a child?",
         answer:
           "The earnings path is projected from the educational attainment the record supports and occupational earnings data for that level, starting at the age the child would have entered the workforce. Household services and future care are projected over life expectancy. The report states the education assumption and shows how the result changes under alternatives.",
       },
@@ -1224,6 +1227,8 @@ export const caseTypes: CaseType[] = [
       // refund suit is brought where the business is based.
       stateFramework:
         "A federal transfer pricing dispute applies the same statute and regulations wherever the business is based, but where it is based decides which appellate decisions govern: an appeal from the Tax Court ordinarily goes to the federal court of appeals for the circuit where a corporation has its principal place of business{circuitNote}, whose precedent the Tax Court follows, and a refund suit is filed in the federal district where the business is based or in the Court of Federal Claims. Whether {place} reallocates income between related companies under its own tax, requires royalties or interest paid to an affiliate to be added back, or combines affiliates in one return, and whether a commercial, shareholder, or matrimonial claim in {place} adopts an arm's length benchmark, are questions counsel confirms; the report presents the analysis so it can be applied under either party's position.",
+      stateFrameworkNoDistrict:
+        "A federal transfer pricing dispute applies the same statute and regulations wherever the business is based. {place} has no federal district court of its own and lies in no federal judicial circuit, so counsel confirms the forum for a refund suit and the court of appeals whose decisions govern. Whether {place} reallocates income between related companies under its own tax, requires royalties or interest paid to an affiliate to be added back, or combines affiliates in one return, and whether a commercial, shareholder, or matrimonial claim in {place} adopts an arm's length benchmark, are questions counsel confirms; the report presents the analysis so it can be applied under either party's position.",
       circuitNote: " (for a business based in {place}, {circuit})",
       stateFrameworkQuestion: "Which rules govern a tax or transfer pricing dispute involving {place}?",
       sections: {
@@ -1240,12 +1245,12 @@ export const caseTypes: CaseType[] = [
       // selection: chancery, business, and general-jurisdiction courts), a
       // divorce in the court that hears divorce.
       courtsSentence:
-        "Federal income tax disputes over related-party prices are heard in the United States Tax Court or, on a refund claim, in a federal district court or the Court of Federal Claims; appeals from the Tax Court and the district courts ordinarily go to the federal court of appeals for the circuit where the business is based, and appeals from the Court of Federal Claims to the Federal Circuit. A dispute over {placePoss} own tax follows its administrative and appeal process. Commercial and shareholder claims in {placeP} that turn on an intercompany price are heard in {courts}, with final appeals to the {supremeCourt}, and a divorce in which one bears on income or the value of a business is heard in [[/case-types/divorce-and-marital-dissolution/{stateSlug}|the court that hears divorce in {placeP}]].",
+        "Federal income tax disputes over related-party prices are heard in the United States Tax Court or, on a refund claim, in a federal district court or the Court of Federal Claims; appeals from the Tax Court and the district courts ordinarily go to the federal court of appeals for the circuit where the business is based, and appeals from the Court of Federal Claims to the Federal Circuit. A dispute over {placePoss} own tax follows its administrative and appeal process. Commercial and shareholder claims in {placeP} that turn on an intercompany price are heard in {courts}, with final appeals to the {supremeCourt}, and a divorce in which an intercompany price bears on income or the value of a business is heard in [[/case-types/divorce-and-marital-dissolution/{stateSlug}|the court that hears divorce in {placeP}]], which counsel confirms.",
       // The federal tax forums apply the federal rules of evidence (the Tax
       // Court by statute); the state's own inquiry governs only the claims
       // heard in its courts.
       expertStandard:
-        "Federal tax forums test expert testimony under the federal rules of evidence, which the Tax Court applies by statute: whether the expert is qualified, whether the testimony rests on sufficient facts or data and on reliable methods, and whether those methods were reliably applied to the facts of the case. The commercial, shareholder, and matrimonial claims heard in {placePoss} courts are tested under its own standard, and a state tax appeal follows the rules of the forum that hears it. {inquiry} A transfer pricing report meets each of these inquiries by stating every method choice and naming the data behind every comparable.",
+        "Federal tax forums test expert testimony under the federal rules of evidence, which the Tax Court applies by statute: whether the expert is qualified, whether the testimony rests on sufficient facts or data and on reliable methods, and whether those methods were reliably applied to the facts of the case. The commercial, shareholder, and matrimonial claims heard in {placePoss} courts are tested under the standard those courts apply, and a tax appeal follows the rules of the forum that hears it. {inquiry} A transfer pricing report addresses each of these inquiries by stating every method choice and naming the data behind every comparable; the forum decides admissibility.",
       pairStateFrameworkTail:
         "The report states each transaction, method choice, and comparable screen with its source and shows the result under the opposing method, tested party, and comparables, so counsel can apply the rule of decision of the forum that hears the dispute to a documented result.",
       forums: {
@@ -1281,7 +1286,7 @@ export const caseTypes: CaseType[] = [
     damagesExposure:
       "The result usually turns on a few choices: the method, and whether a comparable price or a profit-based method is the more reliable on the facts; the tested party, and whether it is truly the simpler participant; the comparables and the screens that admitted or excluded them; the profit level indicator; the years of data; and the point within the range the forum uses. For intangibles, who owns them, who performed the functions that created their value, and whether the royalty base and terms match the comparables move the result most. Penalty exposure in a federal case depends on whether the documentation that existed when the return was filed supported a reasonable method, a separate question from whether the price was arm's length, and in commercial, shareholder, and divorce cases the restated profit carries into a damages claim or a valuation, where the governing contract or duty decides how it is used.",
     economicImpact:
-      "The economist starts from the intercompany agreements and tests their terms against the invoices, the ledger, and the companies' conduct, because a contractual allocation of risk is respected only where the conduct is consistent with it. The functional analysis follows, from organization charts, operating records, and interviews, to establish which company performed the research, manufacturing, marketing, distribution, and support functions, which owned the valuable intangibles, and which bore the market, inventory, credit, and currency risks. The method is selected under the best method rule with the rejected alternatives explained, the comparables are searched for and screened with every criterion stated, comparability adjustments are made where the data support them, and the arm's length range is computed from several years of data. The controlled result is compared with the range, the adjustment or restated profit is quantified by year, and the report shows the result under the opposing method, tested party, and comparable set, written for the forum that decides the dispute: as direct testimony in the Tax Court, as a disclosed report in a refund suit or a commercial case, or as the economic position put to an appeals officer or a competent authority.",
+      "The economist starts from the intercompany agreements and tests their terms against the invoices, the ledger, and the companies' conduct, because a contractual allocation of risk is respected only where the conduct is consistent with it. The functional analysis follows, from organization charts, operating records, and interviews, to establish which company performed the research, manufacturing, marketing, distribution, and support functions, which owned the valuable intangibles, and which bore the market, inventory, credit, and currency risks. The method is selected under the best method rule with the rejected alternatives explained, the comparables are searched for and screened with every criterion stated, comparability adjustments are made where the data support them, and the arm's length range is computed from several years of data. The controlled result is compared with the range, the adjustment or restated profit is quantified by year, and the report shows the result under the opposing method, tested party, and comparable set, written for the forum that decides the dispute: as direct testimony in the Tax Court, as a disclosed report in a refund suit or a commercial case, or as the economic analysis presented to an appeals officer or a competent authority.",
     relevantServices: ["transfer-pricing-expert-witness", "business-valuation", "expert-rebuttal-and-report-review"],
     relevantCredentials: ["Forensic Economist", "MBA", "PhD"],
     faqs: [
@@ -1335,7 +1340,7 @@ export const caseTypes: CaseType[] = [
       stateDescription:
         "Intellectual property infringement damages in {place}: the patent, trademark, copyright, and trade secret claims, the courts, and the analysis.",
       stateLead:
-        "{org} prepares economic damages analyses for intellectual property infringement cases involving {placeP}: the measure each patent, trademark, copyright, and trade secret claim carries, the sales, cost, and license records that drive it, and a report built for the federal courts, which alone hear patent and copyright claims, and for the {attr} courts that hear claims under {attr} law. Plaintiff and defense.",
+        "{org} prepares economic damages analyses for intellectual property infringement cases involving {placeP}: the measure each patent, trademark, copyright, and trade secret claim carries, the sales, cost, and license records that drive it, and a report that states which court's rules counsel has identified as governing; the federal courts alone hear patent and copyright claims, and {attr} courts hear claims under {attr} law. Plaintiff and defense.",
       stateStepsIntro:
         "The same four steps apply to an intellectual property infringement case involving {placeP}; the statute behind each claim, set out above, decides which measures enter the total.",
       // The federal measures first (they do not change with the state,
@@ -1365,7 +1370,7 @@ export const caseTypes: CaseType[] = [
       courtsSentenceNoDistrict:
         "Patent and copyright claims arise under federal law that only the federal courts may hear, and {placeP} has no federal district court of its own, so such a claim involving a business there is filed in a federal district court where venue lies, or, against the United States, in the Court of Federal Claims, and a federal trademark or trade secret claim can be filed in a district court as well. An appeal in a case with a claim or compulsory counterclaim under the patent laws goes to the United States Court of Appeals for the Federal Circuit from whichever district court hears it. Claims under {attr} law, such as {stateClaims}, are usually heard with the infringement claim when they are joined with a patent or copyright claim; brought on their own, they are heard in {courts}, with final appeals to the {supremeCourt}.",
       expertStandard:
-        "In the federal district courts, which hear patent and copyright infringement claims between private parties, damages testimony is tested under the federal rules of evidence: whether the expert is qualified, whether the testimony rests on sufficient facts or data, and whether reliable methods were reliably applied to the facts of the case, with the proponent showing each is more likely than not. Claims heard in {placePoss} own courts are tested under the standard those courts apply. {inquiry} An intellectual property damages report meets each of these inquiries by tying every royalty input, apportionment step, and sales figure to the record or to another expert's stated opinion.",
+        "In the federal district courts, which hear patent and copyright infringement claims between private parties, damages testimony is tested under the federal rules of evidence: whether the expert is qualified, whether the testimony rests on sufficient facts or data, and whether reliable methods were reliably applied to the facts of the case, with the proponent showing each is more likely than not. Claims heard in {placePoss} own courts are tested under the standard those courts apply. {inquiry} An intellectual property damages report addresses each of these inquiries by tying every royalty input, apportionment step, and sales figure to the record or to another expert's stated opinion; the court decides admissibility.",
       stateClaims: {
         stated: "trade secret misappropriation, unfair competition, and disputes over royalties owed under a license",
         unstated: "disputes over royalties owed under a license",
@@ -1596,19 +1601,19 @@ export const caseTypes: CaseType[] = [
       "Budgets, forecasts, and board materials both sides prepared before the dispute",
     ],
     economicImpact:
-      "The economist builds the analysis at the level where the dispute will be fought, which is usually the customer. Each account is placed on a timeline with its sales history, its renewal date, the date of the departure or disclosure, and the documents that explain the change, and the accounts are sorted into those the record ties to the conduct, those it ties to something else, and those in dispute. Expected attrition is taken from the owner's own retention before the events. Lost revenue on the affected accounts is reduced to incremental profit, and the defendant's gain is measured from its records and apportioned to the information it is found to have used. The head start is then applied as a stopping point: the time a competitor working from public information and its own effort would have needed, drawn from the technical evidence and from how long comparable development took. Finally the schedule is run across the claims, so that a sale counted as the owner's lost profit does not reappear as the defendant's gain or as contract damages, and the total can be read for any combination of claims that survives.",
+      "The economist builds the analysis at the level where the dispute is decided, which is usually the customer. Each account is placed on a timeline with its sales history, its renewal date, the date of the departure or disclosure, and the documents that explain the change, and the accounts are sorted into those the record ties to the conduct, those it ties to something else, and those in dispute. Expected attrition is taken from the owner's own retention before the events. Lost revenue on the affected accounts is reduced to incremental profit, and the defendant's gain is measured from its records and apportioned to the information it is found to have used. The head start is then applied as a stopping point: the time a competitor working from public information and its own effort would have needed, drawn from the technical evidence and from how long comparable development took. Finally the schedule is run across the claims, so that a sale counted as the owner's lost profit does not reappear as the defendant's gain or as contract damages, and the total can be read for any combination of claims that survives.",
     relevantServices: ["lost-profits-and-commercial-damages", "intellectual-property-damages", "business-valuation", "expert-rebuttal-and-report-review"],
     relevantCredentials: ["Forensic Economist", "MBA", "PhD"],
     faqs: [
       {
-        question: "How are damages measured when a former employee takes customers?",
+        question: "How are damages measured when a former employee is alleged to have taken customers?",
         answer:
-          "By rebuilding each account. The economist compares what the customer bought before the departure with what it bought afterward, removes the attrition the owner would have expected in any event, and asks what the documents show about why the customer left. The remaining lost revenue is reduced by the costs the owner no longer had to bear, and the claim runs only as long as the misconduct, rather than ordinary competition, explains the loss.",
+          "By rebuilding each account. The economist compares what the customer bought before the departure with what it bought afterward, removes the attrition the owner would have expected in any event, and asks what the documents show about why the customer left. The remaining lost revenue is reduced by the costs the owner no longer had to bear, and the claim runs only as long as the alleged misconduct, rather than ordinary competition, explains the loss.",
       },
       {
         question: "How does a head start differ from the term of a covenant?",
         answer:
-          "A head start is a finding about time saved: how long an honest competitor would have needed to reach the same point. A covenant's term is a promise the parties wrote down. The two can end on different dates for the same customer, so the economist keeps them apart, applies each only to the claim it belongs to, and shows what the total becomes if the fact finder accepts one period and not the other.",
+          "A head start is a finding about time saved: how long a competitor working without the information would have needed to reach the same point. A covenant's term is a promise the parties wrote down. The two can end on different dates for the same customer, so the economist keeps them apart, applies each only to the claim it belongs to, and shows what the total becomes if the fact finder accepts one period and not the other.",
       },
       {
         question: "Can contract damages be added to trade secret damages for the same customer?",
@@ -1890,9 +1895,9 @@ export const caseTypes: CaseType[] = [
           "The law and the court, with counsel instructing the economist on which to compute. Federal law can add liquidated damages equal to the unpaid wages, subject to a good faith defense, and states have their own penalties, interest rates, and rules about combining them. The economist computes each on the basis counsel supplies and keeps it in its own line, so the unpaid wages are never blended with an amount that depends on a legal finding.",
       },
       {
-        question: "How does a wage and hour model help an employer before certification?",
+        question: "What does a defense economist test before certification?",
         answer:
-          "It replaces a headline number with a tested one. A defense economist can show how many weeks in the class period had any overtime, how the claimed minutes compare with login and access data, whether the pattern is limited to certain sites, and what part of the claim falls outside the limitation period. The same work helps counsel judge a settlement range and see which records should be preserved and produced.",
+          "It tests the claimed figure against the records. A defense economist can show how many weeks in the class period had any overtime, how the claimed minutes compare with login and access data, whether the pattern is limited to certain sites, and what part of the claim falls outside the limitation period. The same work helps counsel on either side judge a settlement range and identify the records the analysis depends on.",
       },
     ],
     relatedReading: [
@@ -2148,7 +2153,7 @@ export const caseTypes: CaseType[] = [
           "Not by itself. A valuation measures the company, and bad conduct matters to the number only through its effects, such as profits sent elsewhere or a customer lost in the dispute. The law of the state decides whether those effects are restored in the price, handled as an adjustment, or pursued as a separate claim. The economist shows them on their own lines so that any of the three can be followed.",
       },
       {
-        question: "Can an oppressed owner recover unpaid distributions as well as the buyout price?",
+        question: "Can a minority owner recover unpaid distributions as well as the buyout price?",
         answer:
           "Possibly, if the two cover different money. Profits left in the company raise its value, so an owner who is paid a share of that value has already received part of the benefit. Profits paid out to other owners before the valuation date have left the company and may support a separate claim. The economist follows the cash to decide which description fits each year.",
       },
@@ -2281,7 +2286,7 @@ export const caseTypes: CaseType[] = [
       {
         question: "How is the owner's own work treated in the calculation?",
         answer:
-          "It is priced at what the work would cost to hire out. If the owner managed the store full time without a salary, part of the reported profit was pay for that job. After the termination the owner is free to earn pay elsewhere, so counting the whole amount as lost profit can overstate it to the extent the owner can earn pay elsewhere, a mitigation question for counsel. The report shows the market wage used, its source, and the profit left for the investment.",
+          "It is priced at what the work would cost to hire out. If the owner managed the store full time without a salary, part of the reported profit was pay for that job. After the termination the owner may be able to earn pay elsewhere, so counting the whole amount as lost profit can overstate the loss; how far it does is a mitigation question for counsel. The report shows the market wage used, its source, and the profit left for the investment.",
       },
       {
         question: "Can a franchisor recover royalties for the rest of the term?",
@@ -2639,7 +2644,8 @@ export function caseTypeStateFramework(c: CaseType, place: string, stateFramewor
   if (!c.framing) return stateFrameworkText;
   const circuitNote =
     circuit && c.framing.circuitNote ? fillSlots(c.framing.circuitNote, { place, circuit: `the ${circuit} Circuit` }) : "";
-  return fillSlots(c.framing.stateFramework, { place, circuitNote });
+  const text = NO_FEDERAL_DISTRICT_COURT.has(place) ? c.framing.stateFrameworkNoDistrict : undefined;
+  return fillSlots(text ?? c.framing.stateFramework, { place, circuitNote });
 }
 
 /**

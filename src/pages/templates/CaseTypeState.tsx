@@ -231,7 +231,7 @@ export default function CaseTypeState() {
               )}
               {regulations && isInjury && caseType.category !== "workers-comp" && (
                 <p className="text-neutral-700 mt-2">
-                  Outside the civil courts, wage-loss disputes in workers&#x27; compensation matters proceed before the <strong>{regulations.compensationForum}</strong>.
+                  Wage-loss disputes in workers&#x27; compensation matters proceed before the <strong>{regulations.compensationForum}</strong>.
                 </p>
               )}
             </div>

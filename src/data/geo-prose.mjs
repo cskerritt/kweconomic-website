@@ -232,7 +232,7 @@ export function buildStateNarrative(input) {
   const legalContext = [
     `${forumPhrase(stateName, forum)} is the primary trial-level forum for the personal injury, wrongful death, employment, and commercial damages claims these analyses support.`,
     compensationForum
-      ? `Workers' compensation claims, where the dispute is over wage-loss benefits rather than tort damages, are administered by the ${compensationForum}.`
+      ? `Workers' compensation claims, where the dispute is over wage-loss benefits rather than tort damages, are handled by the ${compensationForum}.`
       : "",
     appeals,
     federal,
@@ -844,7 +844,7 @@ export function stateGeographicFaqs(orgName, stateName) {
     },
     {
       question: `Which courts in ${place} hear the damages claims your reports support?`,
-      answer: `Personal injury, wrongful death, employment, and commercial damages claims are heard in ${placePossessive(stateName)} general-jurisdiction trial courts and, where jurisdiction allows, in ${federalDistrictCourts(place)}. Patent and copyright damages claims are heard only in the federal courts. Wage-loss disputes in workers' compensation matters proceed before the compensation forum rather than the civil courts. Attorneys are responsible for confirming the venue and the governing damages rules for their specific case.`,
+      answer: `Personal injury, wrongful death, employment, and commercial damages claims are heard in ${placePossessive(stateName)} general-jurisdiction trial courts and, where jurisdiction allows, in ${federalDistrictCourts(place)}. Patent and copyright damages claims are heard only in the federal courts. ${stateName === "Alabama" ? "Contested workers' compensation claims are tried in the circuit court." : "Wage-loss disputes in workers' compensation matters proceed before the compensation forum rather than the civil courts."} Attorneys are responsible for confirming the venue and the governing damages rules for their specific case.`,
     },
     {
       question: `How is present value calculated for a wrongful death claim in ${place}?`,

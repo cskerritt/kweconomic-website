@@ -259,13 +259,13 @@ describe("ServiceState hero, meta, credentials sidebar, and FAQ prose", () => {
           if (TORT_FRAMEWORK_PILLARS.has(service.slug)) {
             expect(venue).toBeUndefined();
             expect(text).toContain(regs.damagesContext);
-            expect(text).toContain("Outside the civil courts, wage-loss disputes in workers' compensation matters proceed before the");
+            expect(text).toContain("Wage-loss disputes in workers' compensation matters proceed before the");
             expect(text).toContain(regs.compensationForum);
           } else {
             expect(venue).toBeDefined();
             expect(text).toContain(venue!);
             expect(text).not.toContain(regs.damagesContext);
-            expect(text).not.toContain("Outside the civil courts, wage-loss disputes");
+            expect(text).not.toContain("Wage-loss disputes");
           }
         });
 

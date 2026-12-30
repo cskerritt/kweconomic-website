@@ -13,7 +13,7 @@ import { ORG_NAME } from "@/lib/brand";
 // forensic economist at each stage". Rendered in the hero and reused as the
 // CollectionPage description.
 const LEAD =
-  "Stage-by-stage guides for retaining, preparing, and using a forensic economist across each major case type: what the loss claim consists of, which records drive it, and how the number is defended. Pick the stage the matter is at, or start from the case type; each guide lists the actions to take, the records to gather, the pitfalls to avoid, and the questions counsel most often ask at that stage.";
+  "Stage-by-stage guides for retaining and working with a forensic economist across each major case type: what the loss claim consists of, which records drive it, and how the number is examined. Pick the stage the matter is at, or start from the case type; each guide lists the actions to take, the records to gather, the pitfalls to avoid, and the questions counsel most often ask at that stage.";
 
 const RELATED_RESOURCES = [
   { href: "/case-types", label: "Case types for economic damages analysis" },
@@ -26,7 +26,7 @@ export default function AttorneysHubPage() {
   usePageMeta({
     title: `Attorney Resources by Litigation Stage | ${ORG_NAME}`,
     description:
-      "Stage-by-stage attorney resources for retaining, preparing, and using a forensic economist: considering, retaining, deposition, and trial, for each case type.",
+      "Stage-by-stage attorney resources for retaining and working with a forensic economist: considering, retaining, deposition, and trial, for each case type.",
     canonical: url,
   });
   return (

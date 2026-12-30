@@ -251,7 +251,7 @@ export const services: ServiceEntry[] = [
         summary: "Product liability claims often involve an injured person whose exposure to the product bears no relation to their occupation, so the lost earnings analysis is built from that person's own path rather than from the circumstances of the injury. The economist establishes the but-for earnings base from the earnings history or, for a child, student, or homemaker, from the educational path and occupational earnings data, projects it over the applicable worklife with growth, and sets against it the post-injury path the work-capacity opinions support. In a mass tort setting the same documented method is applied to each claimant's own records so results are consistent in method and individual in result.",
         faqs: [
           {
-            question: "How is lost earning capacity measured for a child injured by a product?",
+            question: "How is lost earning capacity measured when the injured person is a child?",
             answer: "From the educational attainment the record supports and occupational earnings data for that level, starting at the age the child would have entered the workforce and projected over a full worklife. The report states the education assumption and shows how the result changes under alternatives.",
           },
           {
@@ -1286,7 +1286,7 @@ export const services: ServiceEntry[] = [
     faqs: [
       {
         question: "How is an embezzlement loss quantified?",
-        answer: "Transaction by transaction. The economist maps how the scheme worked from the records, identifies each transaction that fits it, confirms the amounts against bank statements, check images, and third-party documents rather than the internal books alone, and sums the loss by scheme, by year, and by account. Amounts established from records are separated from amounts estimated where records are missing.",
+        answer: "Transaction by transaction. The economist tests the alleged mechanism against the records, identifies the transactions that fit it and those that do not, confirms the amounts against bank statements, check images, and third-party documents rather than the internal books alone, and sums the amounts by pattern, by year, and by account. Amounts established from records are separated from amounts estimated where records are missing.",
       },
       {
         question: "What does asset tracing add to the loss figure?",
@@ -1309,11 +1309,11 @@ export const services: ServiceEntry[] = [
     sources: refsToSources(["ACFE", "FRE_702", "FRCP_26"]),
     caseTypeNotes: {
       "fraud-and-embezzlement": {
-        summary: "In a fraud or embezzlement matter the economist maps how the scheme worked from the records, identifies each transaction that fits it, and confirms the amounts against bank statements, check images, and third-party documents rather than the internal books alone. The diverted funds are traced forward through the accounts they passed through to the real estate, vehicles, investments, or other holdings they reached, and the loss is quantified by scheme, by year, and by account. The report separates amounts established from records, amounts estimated from patterns where records are missing, and amounts that could not be determined.",
+        summary: "In a fraud or embezzlement matter the economist tests the alleged mechanism against the records, identifies the transactions that fit it and those that do not, and confirms the amounts against bank statements, check images, and third-party documents rather than the internal books alone. Any diverted funds are traced forward through the accounts they passed through to the real estate, vehicles, investments, or other holdings they reached, and the amounts are quantified by pattern, by year, and by account. The report separates amounts established from records, amounts estimated from patterns where records are missing, and amounts that could not be determined.",
         faqs: [
           {
             question: "What happens to the loss figure when the bank or ledger records have gaps?",
-            answer: "The economist quantifies what the records support directly and, where a consistent pattern exists, estimates the missing periods with the method and its limitations stated. Documented amounts and estimated amounts are separated so counsel can decide how to present each.",
+            answer: "The economist quantifies what the records support directly and, where a consistent pattern exists, estimates the missing periods with the method and its limitations stated. Documented amounts and estimated amounts are separated so each can be examined on its own basis.",
           },
           {
             question: "Can the analysis support a restitution figure and an insurance claim as well as a civil claim?",
@@ -1449,7 +1449,7 @@ export const services: ServiceEntry[] = [
     sources: refsToSources(["IRC_482", "TREAS_REG_1_482_1", "OECD_TP_GUIDELINES", "TAX_COURT_RULE_143", "IRS_TP_EXAM_PROCESS"]),
     caseTypeNotes: {
       "tax-and-transfer-pricing-dispute": {
-        summary: "In a tax dispute the transfer pricing analysis answers the question the examination or the petition raises: whether the results of the controlled transactions are consistent with what unrelated parties would have realized in the same transactions under the same circumstances, and if not, how much income should be reallocated and between which companies. The economist rebuilds the delineation and the functional analysis from the agreements, the ledger, and the companies' conduct rather than from the group's documentation alone, evaluates the methods under the best method rule, assembles and screens the comparables, computes the range, and states the adjustment or its absence by year. The report is written for the forum: as direct testimony in the Tax Court, as a disclosed report in a refund suit, or as the economic position put to an appeals officer or a competent authority.",
+        summary: "In a tax dispute the transfer pricing analysis answers the question the examination or the petition raises: whether the results of the controlled transactions are consistent with what unrelated parties would have realized in the same transactions under the same circumstances, and if not, how much income should be reallocated and between which companies. The economist rebuilds the delineation and the functional analysis from the agreements, the ledger, and the companies' conduct rather than from the group's documentation alone, evaluates the methods under the best method rule, assembles and screens the comparables, computes the range, and states the adjustment or its absence by year. The report is written for the forum: as direct testimony in the Tax Court, as a disclosed report in a refund suit, or as the economic analysis presented to an appeals officer or a competent authority.",
         faqs: [
           {
             question: "Does the analysis start from the group's own transfer pricing documentation?",
@@ -1962,7 +1962,7 @@ export const services: ServiceEntry[] = [
         faqs: [
           {
             question: "What does the review look for in the transaction schedules?",
-            answer: "Whether each transaction ties to a bank record or third-party document, whether the scheme definition captures only unauthorized activity, whether the same transaction appears in more than one schedule, and whether the estimated portions are identified as estimates with the method stated.",
+            answer: "Whether each transaction ties to a bank record or third-party document, whether the pattern definition captures only unauthorized activity, whether the same transaction appears in more than one schedule, and whether the estimated portions are identified as estimates with the method stated.",
           },
           {
             question: "Does the review address intent?",
