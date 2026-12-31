@@ -635,7 +635,7 @@ export const REFERENCES: Record<string, Reference> = {
     "live-verified",
     "gov",
     "Seventh Judicial Circuit of Florida. Court information.",
-    "https://www.circuit7.org/",
+    "https://circuit7.org/",
   ),
   FL_CIR_5: R(
     "FL_CIR_5",
@@ -649,7 +649,7 @@ export const REFERENCES: Record<string, Reference> = {
     "live-verified",
     "gov",
     "Fourteenth Judicial Circuit of Florida. Courthouse locations.",
-    "https://www.jud14.flcourts.org/",
+    "https://jud14.flcourts.org/",
   ),
   VOLUSIA_CLERK: R(
     "VOLUSIA_CLERK",
@@ -747,7 +747,7 @@ export const REFERENCES: Record<string, Reference> = {
     "live-verified",
     "gov",
     "U.S. District Court, Northern District of California. Court locations.",
-    "https://www.cand.uscourts.gov/about-court/court-locations",
+    "https://cand.uscourts.gov/about-court/court-locations",
   ),
   SBSC_LOCATIONS: R(
     "SBSC_LOCATIONS",
@@ -768,7 +768,7 @@ export const REFERENCES: Record<string, Reference> = {
     "live-verified",
     "gov",
     "Superior Court of California, County of Santa Barbara. Courthouse locations.",
-    "https://santabarbara.courts.ca.gov/locations",
+    "https://www.santabarbara.courts.ca.gov/general-information/locations-contact-info",
   ),
   SHASTA_LOCATIONS: R(
     "SHASTA_LOCATIONS",
@@ -782,14 +782,14 @@ export const REFERENCES: Record<string, Reference> = {
     "live-verified",
     "gov",
     "Superior Court of California, County of Monterey. Courthouse locations.",
-    "https://monterey.courts.ca.gov/locations",
+    "https://www.monterey.courts.ca.gov/locations",
   ),
   TULARE_LOCATIONS: R(
     "TULARE_LOCATIONS",
     "live-verified",
     "gov",
     "Superior Court of California, County of Tulare. Courthouse locations.",
-    "https://tulare.courts.ca.gov/locations",
+    "https://www.tulare.courts.ca.gov/locations",
   ),
   VENTURA_CIVIL: R(
     "VENTURA_CIVIL",
