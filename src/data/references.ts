@@ -965,7 +965,7 @@ export const REFERENCES: Record<string, Reference> = {
     "anchor",
     "case-law",
     "Frye v. United States, 293 F. 1013 (D.C. Cir. 1923).",
-    "https://law.justia.com/cases/federal/appellate-courts/F/293/1013/",
+    "https://static.case.law/f/293/html/1013-01.html",
   ),
   // Public credential authorities. Static links from the reviewed source list.
   FJC_DAMAGE_GUIDE_3E: R(
