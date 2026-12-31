@@ -61,10 +61,14 @@ function Projection({ estimate }: { estimate: Estimate }) {
   const low = Math.min(0, ...amounts);
   const high = Math.max(0, ...amounts);
   if (low === high || rows.length < 2) return null;
-  const scale = (value: number) => 6 + 94 * (high - value) / (high - low);
+  // Rounded: engines differ in the last digit of Math.pow, and an unrounded
+  // baseline (99.99... against 100) gave Safari one grid line more than the
+  // prerendered chart has.
+  const round = (value: number) => Math.round(value * 100) / 100;
+  const scale = (value: number) => round(6 + 94 * (high - value) / (high - low));
   const origin = scale(0);
   const points = (key: "amount" | "pv") => rows.map((row, i) =>
-    (6 + 308 * i / (rows.length - 1)) + "," + scale(row[key]),
+    round(6 + 308 * i / (rows.length - 1)) + "," + scale(row[key]),
   ).join(" ");
   return (
     <figure className="mt-5 pt-4 border-t border-white/25">
