@@ -108,7 +108,7 @@ export const stateCourts: StateCourtSystemEntry[] = [
       { name: "Central District of California", abbreviation: "C.D. Cal." },
       { name: "Southern District of California", abbreviation: "S.D. Cal." },
     ],
-    filingPortalUrl: "https://www.courts.ca.gov",
+    filingPortalUrl: "https://courts.ca.gov",
   },
   // Colorado
   {
@@ -219,7 +219,7 @@ export const stateCourts: StateCourtSystemEntry[] = [
       { name: "Middle District of Georgia", abbreviation: "M.D. Ga." },
       { name: "Southern District of Georgia", abbreviation: "S.D. Ga." },
     ],
-    filingPortalUrl: "https://www.gasupreme.us",
+    filingPortalUrl: "https://www.gasupreme.gov",
   },
   // Hawaii
   {
@@ -294,7 +294,7 @@ export const stateCourts: StateCourtSystemEntry[] = [
       { name: "Northern District of Indiana", abbreviation: "N.D. Ind." },
       { name: "Southern District of Indiana", abbreviation: "S.D. Ind." },
     ],
-    filingPortalUrl: "https://www.in.gov/courts",
+    filingPortalUrl: "https://www.in.gov/courts/",
   },
   // Iowa
   {
@@ -326,7 +326,7 @@ export const stateCourts: StateCourtSystemEntry[] = [
     federalDistricts: [
       { name: "District of Kansas", abbreviation: "D. Kan." },
     ],
-    filingPortalUrl: "https://www.kscourts.org",
+    filingPortalUrl: "https://kscourts.gov",
   },
   // Kentucky
   {
@@ -344,7 +344,7 @@ export const stateCourts: StateCourtSystemEntry[] = [
       { name: "Eastern District of Kentucky", abbreviation: "E.D. Ky." },
       { name: "Western District of Kentucky", abbreviation: "W.D. Ky." },
     ],
-    filingPortalUrl: "https://kycourts.gov",
+    filingPortalUrl: "https://www.kycourts.gov",
   },
   // Louisiana
   {
@@ -596,7 +596,7 @@ export const stateCourts: StateCourtSystemEntry[] = [
     federalDistricts: [
       { name: "District of New Mexico", abbreviation: "D.N.M." },
     ],
-    filingPortalUrl: "https://www.nmcourts.gov",
+    filingPortalUrl: "https://nmcourts.gov",
   },
   // New York
   {
